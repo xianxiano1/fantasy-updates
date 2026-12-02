@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "version": "v8.2.2.1-preview-v4",
+  "channel": "exp",
+  "title": "异界幻想 V8.2.2.1 预览确认修正版 V4",
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 4965062,
+    "sha256": "925e53916179d325fe788bf08122f910db2f47b4541bea25ea1f2634424db215",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 V8.2.2.1"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
