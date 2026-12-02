@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.4exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.4exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.4exp",
+  "notes": [
+    "修复导入后变更 ID 的前端在更新列表中找不到的问题。",
+    "安装更新时同步前端正则名称。",
+    "新增同步角色卡名称选项。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5173684,
+    "sha256": "104251439949eb43b89777df2d4c2d75bce624c7ac365f293af25933ccc1e445",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.4exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
