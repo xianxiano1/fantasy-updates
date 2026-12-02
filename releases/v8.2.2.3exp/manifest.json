@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.3exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.3exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.3exp",
+  "notes": [
+    "更新配套世界书时按版本另行导入。同名内容不同则另建，内容相同则跳过，保留原书和角色绑定。",
+    "安装和回退前端后回读确认，写入不一致时报告失败。",
+    "聚合变量只携带推演记录的索引，省去历史叙述。日历任务仍可直接编辑。",
+    "自动变量因任务占用而跳过时，章节总结结束等待并记录原因。",
+    "移除右侧栏的版本与更新入口，保留系统设置中的入口。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5166001,
+    "sha256": "8fea3bbbbe940ad3618ae5e395b86e99e0e31e1dacb30483801d2435e0d37c36",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.3exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
