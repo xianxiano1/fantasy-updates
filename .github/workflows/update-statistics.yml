@@ -1,0 +1,63 @@
+name: Update public statistics snapshot
+
+on:
+  schedule:
+    - cron: '3-58/5 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: public-statistics-snapshot
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'xianxiano1/fantasy-updates' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Download hash-pinned validator without a GitHub token
+        env:
+          SNAPSHOT_SCRIPT_SHA256: 0b1dc1c625832d6f50e36d7d8163c9aeff8b227781db6d803a7f2cf857eaa9f9
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import os
+          import urllib.error
+          import urllib.request
+
+          url = "https://raw.githubusercontent.com/xianxiano1/fantasy-updates/main/snapshot-statistics.py"
+          destination = "/tmp/fantasy-snapshot-statistics.py"
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          request = urllib.request.Request(url, headers={"User-Agent": "fantasy-statistics-snapshot/1"})
+          opener = urllib.request.build_opener(NoRedirect)
+          try:
+              with opener.open(request, timeout=20) as response:
+                  if response.status != 200 or response.geturl() != url:
+                      raise SystemExit("validator source response rejected")
+                  source = response.read(100001)
+          except (urllib.error.URLError, TimeoutError, OSError) as exc:
+              raise SystemExit("validator source unavailable") from exc
+          if len(source) > 100000 or hashlib.sha256(source).hexdigest() != os.environ["SNAPSHOT_SCRIPT_SHA256"]:
+              raise SystemExit("validator source hash mismatch")
+          with open(destination, "xb") as output:
+              output.write(source)
+          PY
+
+      - name: Fetch and validate public statistics (no GitHub token)
+        env:
+          STATS_PUBLIC_URL: ${{ vars.STATS_PUBLIC_URL }}
+          STATS_ALLOWED_HOSTS: ${{ vars.STATS_ALLOWED_HOSTS }}
+        run: python3 /tmp/fantasy-snapshot-statistics.py fetch
+
+      - name: Revalidate and update only statistics.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 /tmp/fantasy-snapshot-statistics.py publish

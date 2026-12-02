@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.2exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.2exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.2exp",
+  "notes": [
+    "新增正式版与预览版更新通道、下载校验、安装前确认和可恢复备份。",
+    "新增可选公开统计；关闭联网后停止更新检查和统计请求，可在设置中重新开启。",
+    "修复章节总结过早缺失提示，等待正文和异步变量完成后再判断，并记录诊断原因。",
+    "保留聚合修改预览、取消、确认及楼层重生成的一致性校验。",
+    "大历史显示记录分片准备，减少集中复制对主线程的占用，并保留快照释放。",
+    "游玩时间统计新增“我的统计 / 冒险时光榜”双栏，支持时长与打开次数排名、搜索和分页。",
+    "轻量记录帧率、JS堆与响应延迟；普通采样每分钟清理，异常及前后上下文保留至手动清理。",
+    "管理员诊断补充供 agent 分析的结构化性能证据、采集耗时与失败阶段，完善世界书、设置、脚本及业务错误检查。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5166531,
+    "sha256": "2d61627b9176050b3f1cca6c9068939223d1bacbcabee70d5f2512971779f45c",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.2exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
