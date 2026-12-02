@@ -2,6 +2,16 @@
 
 当前预览包：**异界幻想 8.2.2.4exp**。
 
+## 许可证
+
+本仓库中由发布者有权授权的项目内容采用 **CC BY-NC 4.0**。非商业自用可修改，自用时无需额外署名。商业使用须另行取得权利人许可。[许可证全文](LICENSE)
+
+对外分享原版或修改版时，必须注明《异界幻想》和许可证，标注 **卡来自类脑社区**（类脑ΟΔΥΣΣΕΙΑ），并署名 **youyujun233** 或 **xianxiano**，任选其一。分享修改版时，标明改动。[项目来源](https://github.com/xianxiano1/fantasy-updates)
+
+> 《异界幻想》 · xianxiano · 卡来自类脑社区 · [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.zh-hans)
+
+第三方内容沿用各自的许可及署名要求。
+
 ## 下载
 
 - [前端正则 JSON](releases/v8.2.2.4exp/frontend.json)

@@ -37,4 +37,4 @@ python3 prepare-exp-release.py
 
 ## 授权记录
 
-本仓库目前未声明项目级许可证。源码保留原作者和二创署名，以及 Font Awesome Free 图标的 CC BY 4.0、JSZip 的 MIT 或 GPLv3 授权声明。
+项目许可和转载署名见[仓库 README](../../README.md#许可证)。源码保留原作者和二创署名，以及 Font Awesome Free 图标的 CC BY 4.0、JSZip 的 MIT 或 GPLv3 授权声明。
