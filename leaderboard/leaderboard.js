@@ -1,4 +1,4 @@
-const STATISTICS_URL = 'https://raw.githubusercontent.com/xianxiano1/fantasy-updates/main/statistics.json';
+import { fetchStatistics } from './statistics.mjs';
 const panel = document.getElementById('leaderboard-panel');
 const body = document.getElementById('leaderboard-body');
 const status = document.getElementById('table-status');
@@ -11,23 +11,6 @@ let players = [];
 let loaded = false;
 let requestId = 0;
 let controller;
-
-function readPlayers(data) {
-  if (data?.schemaVersion !== 1 || !Array.isArray(data.players) || data.players.length > 3000) {
-    throw new Error('Invalid statistics envelope');
-  }
-  const rows = data.players.map(player => {
-    if (typeof player?.nickname !== 'string' || !player.nickname.trim()
-        || [...player.nickname].length > 24
-        || !Number.isSafeInteger(player.opens) || player.opens < 0 || player.opens > 1000000000
-        || !Number.isSafeInteger(player.playSeconds) || player.playSeconds < 0 || player.playSeconds > 3155760000) {
-      throw new Error('Invalid public player record');
-    }
-    return { nickname: player.nickname, opens: player.opens, playSeconds: player.playSeconds };
-  });
-  return rows.sort((a, b) => b.playSeconds - a.playSeconds || b.opens - a.opens
-    || nameOrder.compare(a.nickname, b.nickname));
-}
 
 function appendDuration(cell, totalSeconds) {
   const hours = Math.floor(totalSeconds / 3600);
@@ -95,14 +78,9 @@ async function load() {
   panel.setAttribute('aria-busy', 'true');
   showStatus('正在读取旅人记录…');
   try {
-    const response = await fetch(STATISTICS_URL, {
-      cache: 'no-store', credentials: 'omit', signal: currentController.signal,
-      referrerPolicy: 'no-referrer',
-    });
-    if (!response.ok) throw new Error('Statistics request failed');
-    const raw = await response.text();
-    if (new TextEncoder().encode(raw).byteLength > 900000) throw new Error('Statistics exceed limit');
-    const next = readPlayers(JSON.parse(raw));
+    const data = await fetchStatistics(currentController.signal);
+    const next = data.players.sort((a, b) => b.playSeconds - a.playSeconds || b.opens - a.opens
+      || nameOrder.compare(a.nickname, b.nickname));
     if (id !== requestId) return;
     players = next;
     loaded = true;

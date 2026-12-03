@@ -1,6 +1,6 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.5exp**。
+当前预览包：**异界幻想 8.2.2.6exp**。
 
 ## 许可证
 
@@ -65,10 +65,22 @@
 
 ## 下载
 
-- [前端正则 JSON](releases/v8.2.2.5exp/frontend.json)
-- [配套世界书 JSON](releases/v8.2.2.5exp/worldbook.json)
-- [版本与文件校验信息](releases/v8.2.2.5exp/manifest.json)
-- [SHA-256 校验文件](releases/v8.2.2.5exp/SHA256SUMS)
+- [8.2.2.6exp 前端正则 JSON](releases/v8.2.2.6exp/frontend.json)
+- [8.2.2.6exp 配套世界书 JSON](releases/v8.2.2.6exp/worldbook.json)
+- [8.2.2.6exp 版本与文件校验信息](releases/v8.2.2.6exp/manifest.json)
+- [8.2.2.6exp SHA-256 校验文件](releases/v8.2.2.6exp/SHA256SUMS)
+
+## 历史版本
+
+各版本的前端与世界书均独立保留；下表的“前端”和“世界书”可直接下载 JSON，Release 页面也提供版本化附件。
+
+| 版本 | 本版变化与状态 | 下载 |
+| --- | --- | --- |
+| 8.2.2.5exp | 世界书按内容查重复用，保留原书与绑定；修复角色卡名称刷新。历史预览版。 | [前端](releases/v8.2.2.5exp/frontend.json) · [世界书](releases/v8.2.2.5exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.5exp) |
+| 8.2.2.4exp | 修复重新导入后前端 ID 改变导致安装列表为空；新增名称同步选项。历史预览版。 | [前端](releases/v8.2.2.4exp/frontend.json) · [世界书](releases/v8.2.2.4exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.4exp) |
+| 8.2.2.3exp | 增强安装回读、世界书按版本导入、变量上下文与总结等待。已知重新导入后可能找不到安装位置，后续版本已修复。 | [前端](releases/v8.2.2.3exp/frontend.json) · [世界书](releases/v8.2.2.3exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.3exp) |
+| 8.2.2.2exp | 加入更新通道、可选公开统计、冒险时光榜、章节总结等待与性能证据。历史预览版。 | [前端](releases/v8.2.2.2exp/frontend.json) · [世界书](releases/v8.2.2.2exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.2exp) |
+| 8.2.2.1-preview-v4 | 预览确认修正版 V4，后续更新的构建基线。 | [前端](releases/v8.2.2.1-preview-v4/frontend.json) · [世界书](releases/v8.2.2.1-preview-v4/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.1-preview-v4) |
 
 ## 安装与更新
 
@@ -78,15 +90,19 @@
 
 ## 本版内容
 
-- 更新时扫描全部世界书：条目与设置完全相同则沿用，兼容旧版名称及自定义名称，仅忽略顶层书名。
-- 内容不同或不存在时另建；同名冲突自动寻找空闲后缀。安装和回退保留原书与绑定。
-- 修复角色卡同步改名后列表与编辑器仍显示旧名的问题。“同步角色卡名称”默认勾选，可在下载前取消。
-- 从 8.2.2.4exp 首次升级仍由旧更新器执行；已有配套书时可取消“额外导入配套世界书”。重新载入 .5 后使用本版完整查重及名称同步逻辑。
+- 联网执行固定来源与严格数据白名单；官方更新保留版本路径、文件大小、SHA-256、前端 ID 校验及下载后确认安装，统计服务独立拒绝恶意请求。
+- 地图编辑和截图依赖固定内嵌，保留完整第三方许可；统计与榜单响应仅接收通过校验的 JSON 数据。
+- 修复管理员诊断在采集开始与结束时卡住整个酒馆的问题：存档读取、有限快照检查和报告序列化移至 Worker，主线程证据分段采集。
+- 报告为格式化 JSON，包含稳定字段、阶段状态、错误码、脱敏异常证据与覆盖范围；截断、跳过或失败标记为 `partial`。
+- 复制、下载和同一存档下重新打开复用报告；手动采集刷新，关闭窗口取消。
+- 沿用 8.2.2.5exp 的世界书内容查重、原书与绑定保留，以及默认勾选且可取消的角色卡名称同步。
+- 首次升级仍由已安装版本的更新器执行；重新载入 .6 后使用本版诊断及 .5 的查重与名称同步逻辑。
 
 ## 源码与交接
 
 每个新版本均在 `handoff/v版本号/` 保存对应源码包、接手说明、验证记录和 SHA-256 校验文件；发布检查会核对当前通道的接手材料。
 
+- [8.2.2.6exp 源码包、构建步骤和验证记录](handoff/v8.2.2.6exp/)
 - [8.2.2.5exp 源码包、构建步骤和常见问题](handoff/v8.2.2.5exp/)
 
 ## 公开统计
@@ -94,7 +110,7 @@
 公开统计的处理范围、公开方式与撤回操作见下方隐私说明。
 
 - 在“游玩时间统计”顶部选择“冒险时光榜”，按累计时长或打开次数查看排名、搜索昵称和翻页；默认页为“我的统计”。
-- [网页排行榜](https://xianxiano1.github.io/fantasy-updates/)：显示昵称、累计时长和打开次数，支持昵称搜索和手机浏览。
+- [网页排行榜](https://xianxiano1.github.io/fantasy-updates/)：直接读取固定统计服务，显示昵称、累计时长和打开次数，支持昵称搜索和手机浏览。
 - [公开统计快照](statistics.json)
 - 快照由 Cloudflare 服务汇总，并由 GitHub Actions 每 5 分钟尝试更新；可在 Actions 查看实际刷新结果。
 

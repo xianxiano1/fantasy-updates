@@ -1,0 +1,360 @@
+{
+  "version": "8.2.2.6exp",
+  "createdAt": "2026-12-03T12:43:30.673491+00:00",
+  "htmlSha256": "3cdd8dd4dfab6d7a56e27c0378f209995264e006a167ddf724ac266604d368c7",
+  "sourceArchiveSha256": "1cc7b52a787f820d122ec2f95c2ce8761327667a5b9fdb7343ba8d0db13fafe5",
+  "frontendSha256": "83e8f18cfe13c1968d77e7ea228ec8a199bb17ad08e901fb0ef1a921d2d60d2f",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "releaseManifestSha256": "b5ebdaee93728cabaadc219cfa680dca37f6ca501980f6134ae697e51857f2f0",
+  "sourceFiles": {
+    "fantasy-v8.2.2.6exp/LICENSE": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+    "fantasy-v8.2.2.6exp/PROJECT-README.md": "ea06b1d1bb0b65b34a51b9a29ae3cc0fb0f97584cb3e0695e9ec8a16174877b1",
+    "fantasy-v8.2.2.6exp/README.md": "ee5b8ad49fe9e9972817d7618eadd55c8e0bc16bf4795dac7270cd998b23e9b3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/RENDER-LAB.md": "fa939e98c1c6e103003963009b5a4e82389241efa494400061cf0bad75c7bf71",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/boundary-results.json": "a28e8c31e8a8fdab94f85afd5f0a3b8b4e27aafc797286ecbbc8805a3c8ebab0",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/boundary-tests.cjs": "7cad2ae44c8576b6c6f7bde4735bb662b891a5a123cf6c7cb08453f0d3177048",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/browser-driver/package-lock.json": "1a93b3d661992ed43a1411b857dff1268e8db5d49280ceab1816da292a7cf5ea",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/browser-driver/package.json": "b9d79d2edde792b6a6a87a6f752336cffcf0d5a0031cafbf9d9f288e13f97fad",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/build-exp-manifest.json": "3cbab9fddffea3a9a6a7357c092a30c998db0a7848b53667a4226d60f687a2ea",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/build-exp.py": "7595962e281ac69e4649c2fd001859873f3eb8216d00324c1dc11f0b9467fb37",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/chapter-summary-flow-results.json": "1543583b1b21a6f5a4f122d60ccf8ffcd375e663c80a3493889dd9596375634e",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/chapter-summary-flow-tests.cjs": "68d2122241e3f04fbc2e8c20987f531ceb193e9255df63680b7f8465902457eb",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/chapter-summary-results.json": "31a2c91c1eff7be2322ebd4b43eae86540f8a163339b61ca30538c58ca185abc",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/chapter-summary-tests.cjs": "cec4a9b9f953950e38df38215a73d7daac4281eef1f35c6a2fc4b04e731c3a7b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/chapter-summary.js": "3e4701877c5e5cd8600f3145a1882676ff76bb154542377e2f1e7e0e56bdcd82",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/clean-rebuild-results.json": "addccd7b34bddb4d5a686c2752f295aae17f81edd384467e8fb89251b5961b58",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-audit-results.json": "a5bbd5d340021ce7986a1285aca90a60c2048ba045ac662312893189e6f94ae2",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-audit-tests.cjs": "8345ac0b121b9d5f786b5fa80d59ca9644f49df09735d78a543bf33b64a9a6a6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-audit.js": "1e80b4018bfe89f10c5cffd83bec729b67d1dd2e956b2880ccda8433782d2e2b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-collector-results.json": "5269f15b312ad0e332f2a900445abdf9defddc0aa67737608ea66b758ff8de4a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-collector-tests.cjs": "f975ebfa08c56e497e7e8857d6e0d888faf7416b6a2fdf2106490aaf68200df8",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-collector.js": "a87542c4d24eb9fa46085694c07758fcf3eadbf3ae03db3b1eb4ca14f378a42b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-measure-results.json": "43760513032b72db149d45ac59940b4edba298440315d740feea215120d3dc10",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-measure-tests.cjs": "ca030b4c33a8ae21f7da2eafe68a94ac0068d75746d7833299f79674bff183a4",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-measure.js": "d56ef2facc4fa384ab69c08a1cb56ecc5f8d5990db970eae62fcf9594838e86b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/diagnostic-worker.js": "289b22df7d629d7070124531b9f5945ea0419fa51ffa24b9760d8548821ef1bb",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/exp-integration-results.json": "8bd9897d04fc09fd7b0beace86e116ee127e0b12e90d61e4092a941cde50ca51",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/exp-integration-tests.cjs": "8c74ee94814e6b70e59c98cdf1849a56020fcc7ef0a3f9194e0583e5db3507e2",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/feature-tests.cjs": "8f008b2a2b99b552c40d6d8e5ff62cb00975583e8a0c4f7a2b10281cf8a88517",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/final-regression-results.json": "58e945469e0241c1beb1e3da512b6d7e54c682b2536eb399a626912fc174e354",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/game-confirm.html": "bac413ae543a04f1d4d7f612dbbbd1f86197c4179b2ea622da5bef15c2d900cc",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/game-exp.html": "3cdd8dd4dfab6d7a56e27c0378f209995264e006a167ddf724ac266604d368c7",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/game-summary-fixed.html": "e9fa2dbeaa64cd9ec9324b41747d54fb87d356c980766ff98831475e2906c999",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/history-preparation-results.json": "86bd9f0b9c181a6bf979ee4ad8c7857d9dd69c68629bc4f4803fed75f33ef9fa",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/history-preparation-tests.cjs": "5fb781d63b81eab85933705aded14cf107fdbeab96c49bcbfdab50cd04db592b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/history-preparation.js": "7c9f6db68e3207b7f713a56b2f9b6f647823fe54dac6a53a1214be37f24109b9",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/leaderboard-results.json": "5199b9332389b138c57a532ec814a1a7b34ede737b62f09b70f136de927c0b9f",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/leaderboard-tests.cjs": "4c6cbe0d28019fb06cece6ea66a72145fef1f390fec50526c08825b0d63c876c",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/leaderboard-ui.js": "dae5557d9582efada2221c931585905eb767cb907bfc91768b78134d69ed4540",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/leaderboard.js": "beb7ba3c29bbdb80c4ef412b521e60d8f958de655dec80a4f07d73fb7bd03de3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/package-lock.json": "a96d4f7f85170adf2c03af300714c06fc657a2711837d5834e97d05c213081be",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/package.json": "91deecd73836ceebd81929be941c8071e012abe4c0c8557704a69a8ba69bbe63",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/patch-admin-diagnostics.py": "ddb9397e0fd8c1afa20ba44f274fdd38778d7535791139c70565b7d6b66c26d3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/patch-chapter-summary.py": "f876f55a3138640c4addd1efc651346f8b4926ee88e38216e6e3efc9155c82c6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/performance-diagnosis-results.json": "5643e7d8d4ad500231e7171997d3c37df151cda4ad6250eae262649f496da269",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/performance-diagnosis-tests.cjs": "e46f5a9c25af3b8b09793d8ca166a9400bbde3991a99d531a76ed8dc59e5dc4a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/performance-diagnosis.js": "f60f65172bf09a22656d23af7fde52fef7488c0f5b3f5d53390b53e79c8d3a9d",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/playtime-statistics-results.json": "3423fba90ab2f2ae6ce5abe0d988d905ad396e7a18f81b07f26a7aa9dc05dbb4",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/playtime-statistics-tests.cjs": "e63666e034b96fd35bb30ab5d8fbfe65d519e7ad8adb6b1017ce65281bae982a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/playtime-statistics.js": "719da70e464fb61e77dbf7cc3f64f998a65c92199cc0cd46ca4b00615847a96a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/qa-support.cjs": "09ed3d7e5a01f69fb3ffb36df402a7a3db562e59540bf73bfdee8585e72277b3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/review-v4-results.json": "6cc33f89aac9a726a484620568c16781bdce3e2b6788d11b1f395ec7334c1b03",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/review-v4-tests.cjs": "6f471f32a9c4a75556af2526a5b60be1d588a9f3a74ea08d86d82749bd551633",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/robustness-results.json": "1643f70e6625b86f0922e206202acc59e093a77f461b7a336f9d939238e88299",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/robustness-tests.cjs": "a204e61437594962892e6a91260f9063eb12664a2dfee2a28873df4230c2454a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/run-exp-regression.py": "3e416414819f214df1dfd0bf7631e591740c1ed4f5fee548e95f37d563c78f45",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/runtime-performance-results.json": "71df22f22558374ecd3e161988f443360eaf55824768c5e3c555b91e6ffc5313",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/runtime-performance-tests.cjs": "cc0fe88840c22c25f6886c8499a190c3fa2c26b3494a45339adb648c2b87c84d",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/runtime-performance.js": "cf0030b198912ad234ad2bfee6945d52ac66ea7518a7a9d4ef1dfac9bbbf7de6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/start-render-lab.sh": "3ddc309d4506368917154748dff02846f07486156f0a7ba090632796820c30d1",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-browser-tests.cjs": "5c96a122abd7821fe591eed3d12f2819934ed3753e9dd0d606827384332b8e06",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-checks.cjs": "467f6b157947f2f4500c86aaf3cabd0f53074f552cb5c3a3788cb17c5610e4a7",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-repeat-results.json": "5a9a2a4c57e826581028d76eadb00c87abbf8ecdf8cb9e53584fe66058555f37",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-results.json": "45fdef74a63f5e984201da7c6b4a83aed1bc3b7489f5d1cc0175ca20249ee745",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-1-compressed-sample.json": "57fdcd0dd662ecf3f34a4b916df112140c80c28cee912e44d1aea2bd652829e5",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-1-profile.json": "4366015f879a7c64c0f486a6da14ca0ba74b746c93513fcc2fcff894c436f2b4",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-1-results.json": "9bb55b5b84b3a257e38379225c438908ac797a6eca7ad7eadc26625d870d60c9",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-1-sample.json": "931ad89db14de22297bbc4dd4ea5d2f05cc841cf56e0038d1b1bce9f71b45616",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-1-trace.json": "48a48de4a132d819dfe1ccc530821499ddecb56f840e04551c9647b36a287426",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-2-compressed-sample.json": "24f45e7bde6b3f69173eaf74609456a6c3c7c8d747cdb267eebbe1f1dcdd3dd0",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-2-profile.json": "8c62595e6db93c8a54dca7e0a7c9923567f302758e399be8578bfa7833acf080",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-2-results.json": "b94ca6844603b9329f4b4e5c9588c8db3272d6ea57fdda8b7198586a17a918f6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-2-sample.json": "133cdb27303d64436859b120e3c3fb84ab639a8b8b21fc251c5b6aa1a33cb3b6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-2-trace.json": "0d63d19f65641f43a2546468f4cf5c9debbaf4d9a7a9bd3f626a94c490d4cf7b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-3-compressed-sample.json": "e38b547a016605b666cef45e112320d66bc1be11a760beb2fcc103478d0a2359",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-3-profile.json": "878c4827e669e1a3e04b21fbd1a5f21fc70b08510f056454f59f024a986083ac",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-3-results.json": "45fdef74a63f5e984201da7c6b4a83aed1bc3b7489f5d1cc0175ca20249ee745",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-3-sample.json": "2cc754acb006ff3a54db7952e3ad037431c2b4650d6d5f3f5a4f936bc098ee53",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-round-3-trace.json": "2f6d87fcf70f2089360197899e3c57a449b64f58ba314d00ca828444fe88735c",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-exp-checks.cjs": "dac16208b82abb6b59bcbd7696fb394140578385a78ce07b0b32d920332e1451",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-leaderboard-checks.cjs": "d97d098788c6e802072c52fce1219d4d70ce62779e35b2450bff2375d57741f2",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-mobile-checks.cjs": "55e5f816367f04af6649bc26942388491a380ba3b9775efd0f7f68c3c6765846",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-performance-checks.cjs": "d63186dc1ab1baaa4f1f5078559f81e180a4a617e2935357dcec7b33701760f1",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-test-ui.cjs": "98ef48a033c875a0b1eda387b001e695b76e27901023eea7fc672ad1c2735a3a",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-worldbook-checks.cjs": "b71baeb1c67dd0cd135a5ff5a1c17c10c53e4d082e643ab4b1e5fdd58e9b9cbf",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-worldbook-results.json": "dbab9525d985a33a572fc450a966e851f74bcc709bf60403961fcbfdcdd224f3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/test-results.json": "4c70060fed69adfd678881c7f46f5239b26ace9ac9fd30d44406130b43ab8487",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/test-runtime.cjs": "29344ab337bf81fd719cd35c5c916b01192a3c1115b543e588aed19328bc8ced",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-consent.js": "dc3a1addfc6cf8735143742ca60b09baead7d4d3bc08dd3dc30c123a5c4fd3bd",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-core-results.json": "142d068c1a952e25a8c3404486641301a248a1ac5cb63b697b5d7302721dab12",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-core-tests.cjs": "1c20415df4001fa0cda2b6090d99bb2df6902e5a5a3a261b8c8dc7ce474532c3",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-core.js": "304146804ab0915d8bb5e2f44d9b01a3419ee7ca356acfd59bbdc7ea658040d6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-startup-results.json": "42d9140033319784ffc551e21552e5c8f7e9a89041f2d16927321020f143e5de",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-startup-tests.cjs": "e737ac2fb806fd44eccdef3cbcd9e34c0b1a0c845bc9ef9413cd5ce2cac03a87",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-startup.js": "38ea8cc1cec2d8c7defe5c1e18579652a8bc04c9c32cb541bebcf72dca57d201",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-tavern-results.json": "721f5a2d70a3529835ea484e2ccf80bcadaa6532998f0267bbb25b04a3b75bb1",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-tavern-tests.cjs": "cdc5ec46b87ff71ec67a29820fa7f407c9767ab41419a2198d13f22b3aa0eb07",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-tavern.js": "49099242fc19eac6212a305ade90ba900e4540876f69168553bcb373854f88c0",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/updater-ui.js": "204d197a81c7e11286ba1249cc681ec7c10e0c907cc466e978a38f14a063081b",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-dependencies.json": "978fad0dd81e5fbd7777f3036210c914f131d760f1fd7d41c4ba1842c5b7962d",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-html2canvas-1.4.1.LICENSE.txt": "86200ce4e92d9a22c41c8647a55f7a5fddff304ff89b4d36ecc699ed8c123d2c",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-html2canvas-1.4.1.min.js": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-polygon-clipping-0.15.3.LICENSE.txt": "864ae9e4ed75e1571a3bcf5dc9070264213445b32e7e2af5bf60eba46fb656d0",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-polygon-clipping-0.15.3.min.js": "401649db18e2700ca0d20e405b8405316c60e7527edb78593a8671c6c98bbf59",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/vendor-splaytree-3.1.0.LICENSE.txt": "ee0abf2ef497474b599b4bda829e8bb52ef6a29feb2aff2d497fee9c110f44f6",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/verify-clean-rebuild.py": "7be90889287a8373f11dbb586dce1c15f6536f2a2bded1b3ccff7693837c6650",
+    "fantasy-v8.2.2.6exp/fantasy-feature-test/verify-diagnostic-repeat.py": "a6248abc53c056c99d561da92fcd71a657e0201f882cde9e86f96ee42ff405b7",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/index.html": "747f81945b0f1214185037329b42382f9644bccaca1ebc20610271282ed219c7",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/leaderboard.js": "1669ef98d27771d5a8c8aee17794beca9ffcf013845a415cca9bc466b8d517dd",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/security-test-results.json": "2927d386fdc34a7810cf7cac95bc595a1a06831769d83a42c3dc3ea10d6ad53e",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/security-tests.mjs": "6dca54a1197c9f8b9d13ca80d32b40ead1b2ae222d039ea80f6816bed2af689f",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/statistics.mjs": "39430d77d4fb5e25b456a4780362651ff49993545edf65b28271c9099a9bd246",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/leaderboard/styles.css": "5fb8a926a2b70b5a7ad5ab3f43e0a7d475dcd973db809f188944c44b77e738dd",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/prepare-exp-release.py": "8d3b05ed79625219e0788d63a24479b21ec785690c6b69c42dd1b191bd52dbbc",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/repo/channels/stable.json": "b29229269d8c4dd950229ffbb81540f82ee96d3681adc7a223608c2fc5db1fa9",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/SHA256SUMS": "ddb57c2427ff04d2e4f8c698bf301c03fa910ab4fad261301d9f8774c885002d",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/frontend.json": "925e53916179d325fe788bf08122f910db2f47b4541bea25ea1f2634424db215",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/manifest.json": "7afe15a05a78ee19d1f6c65a6c73c578f4d52b19707bc013264c779f97094172",
+    "fantasy-v8.2.2.6exp/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/deployment-security-results.json": "68a1c84ff68d0f589830c3a9e7b9d2425e4fca985d8e8e022abf6b2ff5d12d87",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/public-data-verification.json": "38adc7be4d0314010e08eeb0bd570b105ce3ecf7574c3d7dba6216c24cfeb87e",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/run-security-regression.py": "b6b8ff2ea4f0045d486b0ade651c2f677ce1a8d0fae7ce1005a6f2ef998735fb",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/schema.sql": "4b143272dfbc36f1645b852b95b24bcf28849b29b5353c8e1f779a9b9a3fb6ec",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/security-live-results.json": "6f2e719bf83f8f8f6f0bc89085270aa1873b0cc14dc6c98a3338dc2fd67171c4",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/security-live-tests.mjs": "4530d36d7ef1aace663e0d9b9905c29de638f4ea42feb06bfa7d45f05918ca63",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/snapshot-statistics.py": "b6c700dfc96ed748d13bb2ab97256f4ef589bb74ae199a9dbc4dcc998d263410",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/snapshot-tests.py": "cd68c6364682313772eea3262c2759404b36fbe9a600bcfda15cb35d054becd5",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/statistics-workflow.yml": "ade2506f6ba36c0e9d4050dcc032eeb72d47085b9e22da70318af38caa776fce",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/test-results.json": "1d10b80efdcca3c5a2402471fdfc7b0e7932ee10eb900a9677ab4ebec2db3184",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/worker-tests.mjs": "83e3206388905d3ea014f2c6bac68e91154c2c637c01aa67000b96bcc7d3b8c0",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/worker.mjs": "48d5700159aaab86703c1b1a2e62a49184a53a1afe1a90fa0af331410d922893",
+    "fantasy-v8.2.2.6exp/fantasy-stats-service/wrangler.example.toml": "4768d11740af68dc938b1299e3bcc7ad23588b9bd7900dad724298bbf6c90566"
+  },
+  "tests": [
+    {
+      "name": "regression",
+      "path": "fantasy-v8.2.2.6exp/fantasy-feature-test/final-regression-results.json",
+      "sha256": "58e945469e0241c1beb1e3da512b6d7e54c682b2536eb399a626912fc174e354"
+    },
+    {
+      "name": "tavern-worldbook",
+      "path": "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-worldbook-results.json",
+      "sha256": "dbab9525d985a33a572fc450a966e851f74bcc709bf60403961fcbfdcdd224f3"
+    },
+    {
+      "name": "tavern-diagnostics",
+      "path": "fantasy-v8.2.2.6exp/fantasy-feature-test/tavern-diagnostic-results.json",
+      "sha256": "45fdef74a63f5e984201da7c6b4a83aed1bc3b7489f5d1cc0175ca20249ee745"
+    }
+  ],
+  "regressionCounts": {
+    "total": 322,
+    "passed": 322,
+    "failed": 0
+  },
+  "tavernCounts": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "diagnosticCounts": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "cleanRebuild": {
+    "version": "8.2.2.6exp",
+    "checkedAt": "2026-12-03T12:33:42.382638+00:00",
+    "passed": true,
+    "sourceSha256": "3cdd8dd4dfab6d7a56e27c0378f209995264e006a167ddf724ac266604d368c7",
+    "buildManifestSha256": "3cbab9fddffea3a9a6a7357c092a30c998db0a7848b53667a4226d60f687a2ea",
+    "inputSha256": {
+      "diagnostic-collector.js": "a87542c4d24eb9fa46085694c07758fcf3eadbf3ae03db3b1eb4ca14f378a42b",
+      "diagnostic-worker.js": "289b22df7d629d7070124531b9f5945ea0419fa51ffa24b9760d8548821ef1bb",
+      "diagnostic-audit.js": "1e80b4018bfe89f10c5cffd83bec729b67d1dd2e956b2880ccda8433782d2e2b",
+      "diagnostic-measure.js": "d56ef2facc4fa384ab69c08a1cb56ecc5f8d5990db970eae62fcf9594838e86b",
+      "runtime-performance.js": "cf0030b198912ad234ad2bfee6945d52ac66ea7518a7a9d4ef1dfac9bbbf7de6",
+      "performance-diagnosis.js": "f60f65172bf09a22656d23af7fde52fef7488c0f5b3f5d53390b53e79c8d3a9d",
+      "history-preparation.js": "7c9f6db68e3207b7f713a56b2f9b6f647823fe54dac6a53a1214be37f24109b9",
+      "chapter-summary.js": "3e4701877c5e5cd8600f3145a1882676ff76bb154542377e2f1e7e0e56bdcd82",
+      "playtime-statistics.js": "719da70e464fb61e77dbf7cc3f64f998a65c92199cc0cd46ca4b00615847a96a",
+      "updater-core.js": "304146804ab0915d8bb5e2f44d9b01a3419ee7ca356acfd59bbdc7ea658040d6",
+      "updater-tavern.js": "49099242fc19eac6212a305ade90ba900e4540876f69168553bcb373854f88c0",
+      "updater-startup.js": "38ea8cc1cec2d8c7defe5c1e18579652a8bc04c9c32cb541bebcf72dca57d201",
+      "updater-consent.js": "dc3a1addfc6cf8735143742ca60b09baead7d4d3bc08dd3dc30c123a5c4fd3bd",
+      "updater-ui.js": "204d197a81c7e11286ba1249cc681ec7c10e0c907cc466e978a38f14a063081b",
+      "leaderboard.js": "beb7ba3c29bbdb80c4ef412b521e60d8f958de655dec80a4f07d73fb7bd03de3",
+      "leaderboard-ui.js": "dae5557d9582efada2221c931585905eb767cb907bfc91768b78134d69ed4540",
+      "vendor-dependencies.json": "978fad0dd81e5fbd7777f3036210c914f131d760f1fd7d41c4ba1842c5b7962d",
+      "vendor-polygon-clipping-0.15.3.min.js": "401649db18e2700ca0d20e405b8405316c60e7527edb78593a8671c6c98bbf59",
+      "vendor-polygon-clipping-0.15.3.LICENSE.txt": "864ae9e4ed75e1571a3bcf5dc9070264213445b32e7e2af5bf60eba46fb656d0",
+      "vendor-html2canvas-1.4.1.min.js": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
+      "vendor-html2canvas-1.4.1.LICENSE.txt": "86200ce4e92d9a22c41c8647a55f7a5fddff304ff89b4d36ecc699ed8c123d2c",
+      "vendor-splaytree-3.1.0.LICENSE.txt": "ee0abf2ef497474b599b4bda829e8bb52ef6a29feb2aff2d497fee9c110f44f6",
+      "game-confirm.html": "bac413ae543a04f1d4d7f612dbbbd1f86197c4179b2ea622da5bef15c2d900cc",
+      "game-summary-fixed.html": "e9fa2dbeaa64cd9ec9324b41747d54fb87d356c980766ff98831475e2906c999",
+      "patch-chapter-summary.py": "f876f55a3138640c4addd1efc651346f8b4926ee88e38216e6e3efc9155c82c6",
+      "patch-admin-diagnostics.py": "ddb9397e0fd8c1afa20ba44f274fdd38778d7535791139c70565b7d6b66c26d3",
+      "build-exp.py": "7595962e281ac69e4649c2fd001859873f3eb8216d00324c1dc11f0b9467fb37"
+    },
+    "testSha256": "7be90889287a8373f11dbb586dce1c15f6536f2a2bded1b3ccff7693837c6650",
+    "bytes": 5332610,
+    "commands": [
+      {
+        "command": "python3 patch-chapter-summary.py",
+        "exitCode": 0
+      },
+      {
+        "command": "python3 build-exp.py",
+        "exitCode": 0
+      }
+    ]
+  },
+  "host": {
+    "sillyTavernVersion": "1.19.1",
+    "sillyTavernCommit": "82b64a45c34facbc98ff4b9f33c067d3ccab6a17",
+    "tavernHelperVersion": "4.12.3",
+    "tavernHelperCommit": "326fb95b5dad16594e8f39bdafe325ee59fbb64f"
+  },
+  "upgradeNote": "The first upgrade uses the updater bundled with the installed version. Worker diagnostics and the .5 deduplication/name refresh behavior apply after .6 loads.",
+  "diagnosticRepeat": {
+    "version": "8.2.2.6exp",
+    "startedAt": "2026-12-03T12:27:17.640516+00:00",
+    "sourceSha256": "3cdd8dd4dfab6d7a56e27c0378f209995264e006a167ddf724ac266604d368c7",
+    "testSha256": "467f6b157947f2f4500c86aaf3cabd0f53074f552cb5c3a3788cb17c5610e4a7",
+    "runnerSha256": "a6248abc53c056c99d561da92fcd71a657e0201f882cde9e86f96ee42ff405b7",
+    "requiredRounds": 3,
+    "rounds": [
+      {
+        "round": 1,
+        "runId": "ce236e8b-4797-41d8-ab66-bf9331b0dbf9",
+        "exitCode": 0,
+        "passed": true,
+        "maxGapMs": 381.30000001192093,
+        "counts": {
+          "total": 14,
+          "passed": 14,
+          "failed": 0
+        },
+        "artifacts": {
+          "tavern-diagnostic-round-1-results.json": "9bb55b5b84b3a257e38379225c438908ac797a6eca7ad7eadc26625d870d60c9",
+          "tavern-diagnostic-round-1-sample.json": "931ad89db14de22297bbc4dd4ea5d2f05cc841cf56e0038d1b1bce9f71b45616",
+          "tavern-diagnostic-round-1-compressed-sample.json": "57fdcd0dd662ecf3f34a4b916df112140c80c28cee912e44d1aea2bd652829e5",
+          "tavern-diagnostic-round-1-trace.json": "48a48de4a132d819dfe1ccc530821499ddecb56f840e04551c9647b36a287426",
+          "tavern-diagnostic-round-1-profile.json": "4366015f879a7c64c0f486a6da14ca0ba74b746c93513fcc2fcff894c436f2b4"
+        },
+        "output": "PASS fixture_ready {\"baseline\":false,\"version\":\"8.2.2.6exp\",\"logs\":48,\"snapshotCharacters\":524288,\"metadataRows\":4000}\nPASS embedded_worker_integrity {}\nPASS collection_complete {\"durationMs\":618,\"reportBytes\":72171,\"heart\":{\"samples\":54,\"maxGapMs\":246.70000004768372,\"gapsOver250ms\":0,\"typed\":2,\"longGaps\":[],\"frames\":[]},\"reportStatus\":\"partial\"}\nPASS host_responsive_and_machine_json {\"maxGapMs\":246.70000004768372,\"reportBytes\":72171,\"partialCoverageExplicit\":true}\nPASS download_reuses_exact_cached_json {\"collectionsStarted\":1}\nPASS copy_reuses_exact_cached_json {}\nPASS reopen_reuses_current_scope_report {}\nPASS close_cancels_collection {\"running\":false,\"collectionsStarted\":2,\"completed\":1,\"cancelled\":1}\nPASS immediate_reopen_after_cancel_recovers {\"status\":\"partial\",\"running\":false}\nPASS recollection_recovers_after_cancel {\"maxGapMs\":238.69999998807907}\nPASS compressed_collection_measurements {\"heart\":{\"samples\":68,\"maxGapMs\":381.30000001192093,\"gapsOver250ms\":1,\"typed\":0,\"longGaps\":[{\"atMs\":1722.1000000238419,\"gapMs\":381.30000001192093}],\"frames\":[]},\"collectionSteps\":[{\"id\":\"database_open\",\"status\":\"passed\",\"durationMs\":10.7},{\"id\":\"archive_read_worker\",\"status\":\"passed\",\"durationMs\":62.4},{\"id\":\"archive_summary_worker\",\"status\":\"passed\",\"durationMs\":241.3},{\"id\":\"retained_evidence_worker\",\"status\":\"passed\",\"durationMs\":22.1},{\"id\":\"worldbook_config_worker\",\"status\":\"passed\",\"durationMs\":4.5},{\"id\":\"settings_worker\",\"status\":\"passed\",\"durationMs\":6.5},{\"id\":\"performance_history_worker\",\"status\":\"passed\",\"durationMs\":100.2}],\"reportBytes\":73098}\nPASS compressed_snapshots_bounded_in_real_worker {\"validated\":3,\"skipped\":{\"size\":5,\"budget\":0,\"validationLimit\":0},\"decodedCharacters\":1576542,\"maxGapMs\":381.30000001192093}\nPASS bundled_map_dependencies_work_without_frontend_script_downloads {\"sources\":[],\"intersection\":[[[[1,1],[2,1],[2,2],[1,2],[1,1]]]],\"canvas\":[16,16],\"pixel\":[255,0,0,255]}\nPASS no_browser_script_errors {}\nRESULT {\"total\":14,\"passed\":14,\"failed\":0}\n"
+      },
+      {
+        "round": 2,
+        "runId": "ab877c7a-22dc-4984-b89b-0c3b9bb8d6a5",
+        "exitCode": 0,
+        "passed": true,
+        "maxGapMs": 245.39999997615814,
+        "counts": {
+          "total": 14,
+          "passed": 14,
+          "failed": 0
+        },
+        "artifacts": {
+          "tavern-diagnostic-round-2-results.json": "b94ca6844603b9329f4b4e5c9588c8db3272d6ea57fdda8b7198586a17a918f6",
+          "tavern-diagnostic-round-2-sample.json": "133cdb27303d64436859b120e3c3fb84ab639a8b8b21fc251c5b6aa1a33cb3b6",
+          "tavern-diagnostic-round-2-compressed-sample.json": "24f45e7bde6b3f69173eaf74609456a6c3c7c8d747cdb267eebbe1f1dcdd3dd0",
+          "tavern-diagnostic-round-2-trace.json": "0d63d19f65641f43a2546468f4cf5c9debbaf4d9a7a9bd3f626a94c490d4cf7b",
+          "tavern-diagnostic-round-2-profile.json": "8c62595e6db93c8a54dca7e0a7c9923567f302758e399be8578bfa7833acf080"
+        },
+        "output": "PASS fixture_ready {\"baseline\":false,\"version\":\"8.2.2.6exp\",\"logs\":48,\"snapshotCharacters\":524288,\"metadataRows\":4000}\nPASS embedded_worker_integrity {}\nPASS collection_complete {\"durationMs\":905,\"reportBytes\":71965,\"heart\":{\"samples\":68,\"maxGapMs\":245.39999997615814,\"gapsOver250ms\":0,\"typed\":2,\"longGaps\":[],\"frames\":[]},\"reportStatus\":\"partial\"}\nPASS host_responsive_and_machine_json {\"maxGapMs\":245.39999997615814,\"reportBytes\":71965,\"partialCoverageExplicit\":true}\nPASS download_reuses_exact_cached_json {\"collectionsStarted\":1}\nPASS copy_reuses_exact_cached_json {}\nPASS reopen_reuses_current_scope_report {}\nPASS close_cancels_collection {\"running\":false,\"collectionsStarted\":2,\"completed\":1,\"cancelled\":1}\nPASS immediate_reopen_after_cancel_recovers {\"status\":\"partial\",\"running\":false}\nPASS recollection_recovers_after_cancel {\"maxGapMs\":213.69999998807907}\nPASS compressed_collection_measurements {\"heart\":{\"samples\":30,\"maxGapMs\":180.79999995231628,\"gapsOver250ms\":0,\"typed\":0,\"longGaps\":[],\"frames\":[]},\"collectionSteps\":[{\"id\":\"database_open\",\"status\":\"passed\",\"durationMs\":7.7},{\"id\":\"archive_read_worker\",\"status\":\"passed\",\"durationMs\":7.7},{\"id\":\"archive_summary_worker\",\"status\":\"passed\",\"durationMs\":206.9},{\"id\":\"retained_evidence_worker\",\"status\":\"passed\",\"durationMs\":11.8},{\"id\":\"worldbook_config_worker\",\"status\":\"passed\",\"durationMs\":2.1},{\"id\":\"settings_worker\",\"status\":\"passed\",\"durationMs\":1.8},{\"id\":\"performance_history_worker\",\"status\":\"passed\",\"durationMs\":53.3}],\"reportBytes\":73805}\nPASS compressed_snapshots_bounded_in_real_worker {\"validated\":3,\"skipped\":{\"size\":5,\"budget\":0,\"validationLimit\":0},\"decodedCharacters\":1576542,\"maxGapMs\":180.79999995231628}\nPASS bundled_map_dependencies_work_without_frontend_script_downloads {\"sources\":[],\"intersection\":[[[[1,1],[2,1],[2,2],[1,2],[1,1]]]],\"canvas\":[16,16],\"pixel\":[255,0,0,255]}\nPASS no_browser_script_errors {}\nRESULT {\"total\":14,\"passed\":14,\"failed\":0}\n"
+      },
+      {
+        "round": 3,
+        "runId": "cc7dc38f-f901-43a0-9355-788b211bc6f9",
+        "exitCode": 0,
+        "passed": true,
+        "maxGapMs": 311.19999998807907,
+        "counts": {
+          "total": 14,
+          "passed": 14,
+          "failed": 0
+        },
+        "artifacts": {
+          "tavern-diagnostic-round-3-results.json": "45fdef74a63f5e984201da7c6b4a83aed1bc3b7489f5d1cc0175ca20249ee745",
+          "tavern-diagnostic-round-3-sample.json": "2cc754acb006ff3a54db7952e3ad037431c2b4650d6d5f3f5a4f936bc098ee53",
+          "tavern-diagnostic-round-3-compressed-sample.json": "e38b547a016605b666cef45e112320d66bc1be11a760beb2fcc103478d0a2359",
+          "tavern-diagnostic-round-3-trace.json": "2f6d87fcf70f2089360197899e3c57a449b64f58ba314d00ca828444fe88735c",
+          "tavern-diagnostic-round-3-profile.json": "878c4827e669e1a3e04b21fbd1a5f21fc70b08510f056454f59f024a986083ac"
+        },
+        "output": "PASS fixture_ready {\"baseline\":false,\"version\":\"8.2.2.6exp\",\"logs\":48,\"snapshotCharacters\":524288,\"metadataRows\":4000}\nPASS embedded_worker_integrity {}\nPASS collection_complete {\"durationMs\":602,\"reportBytes\":70697,\"heart\":{\"samples\":55,\"maxGapMs\":196.9000000357628,\"gapsOver250ms\":0,\"typed\":2,\"longGaps\":[],\"frames\":[]},\"reportStatus\":\"partial\"}\nPASS host_responsive_and_machine_json {\"maxGapMs\":196.9000000357628,\"reportBytes\":70697,\"partialCoverageExplicit\":true}\nPASS download_reuses_exact_cached_json {\"collectionsStarted\":1}\nPASS copy_reuses_exact_cached_json {}\nPASS reopen_reuses_current_scope_report {}\nPASS close_cancels_collection {\"running\":false,\"collectionsStarted\":2,\"completed\":1,\"cancelled\":1}\nPASS immediate_reopen_after_cancel_recovers {\"status\":\"partial\",\"running\":false}\nPASS recollection_recovers_after_cancel {\"maxGapMs\":201}\nPASS compressed_collection_measurements {\"heart\":{\"samples\":65,\"maxGapMs\":311.19999998807907,\"gapsOver250ms\":1,\"typed\":0,\"longGaps\":[{\"atMs\":1631.800000011921,\"gapMs\":311.19999998807907}],\"frames\":[]},\"collectionSteps\":[{\"id\":\"database_open\",\"status\":\"passed\",\"durationMs\":10.8},{\"id\":\"archive_read_worker\",\"status\":\"passed\",\"durationMs\":6.3},{\"id\":\"archive_summary_worker\",\"status\":\"passed\",\"durationMs\":167.1},{\"id\":\"retained_evidence_worker\",\"status\":\"passed\",\"durationMs\":12.9},{\"id\":\"worldbook_config_worker\",\"status\":\"passed\",\"durationMs\":4.2},{\"id\":\"settings_worker\",\"status\":\"passed\",\"durationMs\":3.6},{\"id\":\"performance_history_worker\",\"status\":\"passed\",\"durationMs\":74.9}],\"reportBytes\":72113}\nPASS compressed_snapshots_bounded_in_real_worker {\"validated\":3,\"skipped\":{\"size\":5,\"budget\":0,\"validationLimit\":0},\"decodedCharacters\":1576542,\"maxGapMs\":311.19999998807907}\nPASS bundled_map_dependencies_work_without_frontend_script_downloads {\"sources\":[],\"intersection\":[[[[1,1],[2,1],[2,2],[1,2],[1,1]]]],\"canvas\":[16,16],\"pixel\":[255,0,0,255]}\nPASS no_browser_script_errors {}\nRESULT {\"total\":14,\"passed\":14,\"failed\":0}\n"
+      }
+    ],
+    "passed": true,
+    "finishedAt": "2026-12-03T12:31:11.790570+00:00"
+  },
+  "security": {
+    "localCounts": {
+      "total": 55,
+      "passed": 55,
+      "failed": 0
+    },
+    "productionCounts": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0
+    },
+    "cloudflareVersionId": "d86e5208-7adb-4ef4-8d79-886ac05da88f",
+    "workerSha256": "48d5700159aaab86703c1b1a2e62a49184a53a1afe1a90fa0af331410d922893",
+    "publicData": {
+      "checkedAt": "2026-12-03T12:40:55.908548+00:00",
+      "source": "https://fantasy-stats-service.fantasy-xianxiano1.workers.dev/v1/stats",
+      "validatorSha256": "b6c700dfc96ed748d13bb2ab97256f4ef589bb74ae199a9dbc4dcc998d263410",
+      "canonicalSnapshotSha256": "2826a67b2806df2fa2c348c97e30730c4e56a61d4cef8e8c8bf43abd7e288672",
+      "bytes": 282,
+      "strictSchemaPassed": true,
+      "allExistingNicknamesPassed": true,
+      "testNicknamesPresent": false,
+      "totals": {
+        "installations": 2,
+        "opens": 27,
+        "playSeconds": 374597
+      }
+    },
+    "files": {
+      "worker.mjs": "48d5700159aaab86703c1b1a2e62a49184a53a1afe1a90fa0af331410d922893",
+      "schema.sql": "4b143272dfbc36f1645b852b95b24bcf28849b29b5353c8e1f779a9b9a3fb6ec",
+      "worker-tests.mjs": "83e3206388905d3ea014f2c6bac68e91154c2c637c01aa67000b96bcc7d3b8c0",
+      "snapshot-statistics.py": "b6c700dfc96ed748d13bb2ab97256f4ef589bb74ae199a9dbc4dcc998d263410",
+      "snapshot-tests.py": "cd68c6364682313772eea3262c2759404b36fbe9a600bcfda15cb35d054becd5",
+      "statistics-workflow.yml": "ade2506f6ba36c0e9d4050dcc032eeb72d47085b9e22da70318af38caa776fce",
+      "run-security-regression.py": "b6b8ff2ea4f0045d486b0ade651c2f677ce1a8d0fae7ce1005a6f2ef998735fb",
+      "test-results.json": "1d10b80efdcca3c5a2402471fdfc7b0e7932ee10eb900a9677ab4ebec2db3184",
+      "security-live-tests.mjs": "4530d36d7ef1aace663e0d9b9905c29de638f4ea42feb06bfa7d45f05918ca63",
+      "security-live-results.json": "6f2e719bf83f8f8f6f0bc89085270aa1873b0cc14dc6c98a3338dc2fd67171c4",
+      "deployment-security-results.json": "68a1c84ff68d0f589830c3a9e7b9d2425e4fca985d8e8e022abf6b2ff5d12d87",
+      "public-data-verification.json": "38adc7be4d0314010e08eeb0bd570b105ce3ecf7574c3d7dba6216c24cfeb87e"
+    }
+  },
+  "websiteSecurity": {
+    "counts": {
+      "total": 19,
+      "passed": 19,
+      "failed": 0
+    },
+    "files": {
+      "index.html": "747f81945b0f1214185037329b42382f9644bccaca1ebc20610271282ed219c7",
+      "styles.css": "5fb8a926a2b70b5a7ad5ab3f43e0a7d475dcd973db809f188944c44b77e738dd",
+      "leaderboard.js": "1669ef98d27771d5a8c8aee17794beca9ffcf013845a415cca9bc466b8d517dd",
+      "statistics.mjs": "39430d77d4fb5e25b456a4780362651ff49993545edf65b28271c9099a9bd246",
+      "security-tests.mjs": "6dca54a1197c9f8b9d13ca80d32b40ead1b2ae222d039ea80f6816bed2af689f",
+      "security-test-results.json": "2927d386fdc34a7810cf7cac95bc595a1a06831769d83a42c3dc3ea10d6ad53e"
+    }
+  }
+}

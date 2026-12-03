@@ -46,6 +46,13 @@ NEW_LETTER_NUMBER_RANGES = (
     (0x1E6F0, 0x1E6F4), (0x1E6FE, 0x1E6FF), (0x2B73A, 0x2B73F), (0x2CEA2, 0x2CEAD),
     (0x2EBF0, 0x2EE5D), (0x323B0, 0x33479),
 )
+# Numeric members of the additions above must also take part in screening on
+# Python versions whose unicodedata cannot classify them yet.
+NEW_NUMBER_RANGES = (
+    (0x10D40, 0x10D49), (0x116D0, 0x116E3), (0x11BF0, 0x11BF9),
+    (0x11DE0, 0x11DE9), (0x16130, 0x16139), (0x16D70, 0x16D79),
+    (0x16FF4, 0x16FF6), (0x1CCF0, 0x1CCF9), (0x1E5F1, 0x1E5FA),
+)
 
 
 class SnapshotError(Exception):
@@ -63,8 +70,8 @@ NO_REDIRECT_OPENER = urllib.request.build_opener(NoRedirect)
 def _no_duplicate_keys(pairs):
     obj = {}
     for key, value in pairs:
-        if key in obj:
-            raise SnapshotError("JSON contains duplicate object keys")
+        if key in obj or key in {"__proto__", "constructor", "prototype"}:
+            raise SnapshotError("JSON contains duplicate or forbidden object keys")
         obj[key] = value
     return obj
 
@@ -81,7 +88,7 @@ def decode_json(raw: bytes):
                           parse_constant=_reject_constant)
     except SnapshotError:
         raise
-    except (UnicodeDecodeError, json.JSONDecodeError, RecursionError) as exc:
+    except (UnicodeDecodeError, ValueError, RecursionError) as exc:
         raise SnapshotError("statistics JSON is not valid UTF-8 JSON") from exc
 
 
@@ -99,7 +106,20 @@ def _valid_nickname(value):
         if (category[0] not in ("L", "N") and char not in "_· -"
                 and not any(start <= ord(char) <= end for start, end in NEW_LETTER_NUMBER_RANGES)):
             return False
-    return not re.fullmatch(r"[0-9]{6,}", value.replace(" ", ""))
+    folded = unicodedata.normalize("NFKC", value).lower()
+    compact = re.sub(r"[ _·-]", "", folded)
+    raw_compact = re.sub(r"[ _·-]", "", value)
+    for candidate in (raw_compact, compact):
+        if len(candidate) >= 6 and all(
+                unicodedata.category(char).startswith("N")
+                or any(start <= ord(char) <= end for start, end in NEW_NUMBER_RANGES)
+                for char in candidate):
+            return False
+    if re.search(r"http|www|javascript|apikey|apitoken|accesstoken|refreshtoken|privatekey|clientsecret|secret|password|passwd|authorization|bearer|credential|密钥|令牌|密码|授权", compact):
+        return False
+    if re.search(r"(?:(?:sk|pk|rk|ghp|gho|ghu|ghs|ghr|github_pat|xox[baprs])[_-][a-z0-9_-]{4,}|(?:aiza|akia|asia)[a-z0-9]{8,})", folded):
+        return False
+    return re.search(r"[a-f0-9]{12,}|[a-z0-9]{16,}", compact) is None
 
 
 def validate_statistics(data) -> dict:
@@ -137,39 +157,28 @@ def validate_statistics(data) -> dict:
         play_sum += player["playSeconds"]
     if opens_sum != totals["opens"] or play_sum != totals["playSeconds"]:
         raise SnapshotError("player sums do not match aggregate totals")
-    serialized = json.dumps(data, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8") + b"\n"
+    public = {"schemaVersion": 1, "frontendVersion": FRONTEND_VERSION,
+              "totals": {key: totals[key] for key in ("installations", "opens", "playSeconds")},
+              "players": [{key: player[key] for key in ("nickname", "opens", "playSeconds", "version")} for player in players]}
+    serialized = json.dumps(public, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8") + b"\n"
     if len(serialized) > MAX_STATS_BYTES:
         raise SnapshotError("normalized statistics JSON exceeds the byte limit")
-    return data
+    return public
 
 
 def canonical_snapshot(data) -> bytes:
-    validate_statistics(data)
-    return json.dumps(data, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8") + b"\n"
+    public = validate_statistics(data)
+    return json.dumps(public, ensure_ascii=False, separators=(",", ":"), sort_keys=True).encode("utf-8") + b"\n"
 
 
 def _host_allowed(host: str, configured: str) -> bool:
-    if not host or DNS_NAME_RE.fullmatch(host) is None:
-        return False
-    try:
-        ipaddress.ip_address(host)
-        return False
-    except ValueError:
-        pass
-    if host == "workers.dev" or host.endswith(".workers.dev"):
-        return True
-    allowed_hosts = set()
-    for item in configured.split(","):
-        candidate = item.strip().lower()
-        if candidate and DNS_NAME_RE.fullmatch(candidate):
-            try:
-                ipaddress.ip_address(candidate)
-            except ValueError:
-                allowed_hosts.add(candidate)
-    return host in allowed_hosts
+    # Repository variables cannot extend the project's fixed source allowlist.
+    return host == "fantasy-stats-service.fantasy-xianxiano1.workers.dev"
 
 
 def validate_source_url(value: str, allowed_hosts: str = "") -> str:
+    if not isinstance(value, str) or len(value) > 2048 or any(ord(char) <= 32 or ord(char) == 127 for char in value):
+        raise SnapshotError("invalid public statistics URL")
     try:
         parsed = urlsplit(value)
         port = parsed.port
@@ -180,14 +189,16 @@ def validate_source_url(value: str, allowed_hosts: str = "") -> str:
         raise SnapshotError("statistics URL must use HTTPS without credentials")
     if port not in (None, 443) or parsed.query or parsed.fragment or parsed.path not in ("/statistics.json", "/v1/stats"):
         raise SnapshotError("statistics URL path or URL options are not allowed")
-    if not _host_allowed(host, allowed_hosts):
+    if (not _host_allowed(host, allowed_hosts) or value not in (
+            "https://fantasy-stats-service.fantasy-xianxiano1.workers.dev/statistics.json",
+            "https://fantasy-stats-service.fantasy-xianxiano1.workers.dev/v1/stats")):
         raise SnapshotError("statistics URL host is not allowlisted")
     return value
 
 
 def fetch_statistics(url: str, allowed_hosts: str = "") -> bytes:
     source = validate_source_url(url, allowed_hosts)
-    request = urllib.request.Request(source, headers={"Accept": "application/json", "User-Agent": "fantasy-statistics-snapshot/1"})
+    request = urllib.request.Request(source, headers={"Accept": "application/json", "User-Agent": "fantasy-statistics-snapshot/1"}, method="GET")
     try:
         with NO_REDIRECT_OPENER.open(request, timeout=20) as response:
             if response.status != 200 or response.geturl() != source:
@@ -205,6 +216,8 @@ def fetch_statistics(url: str, allowed_hosts: str = "") -> bytes:
 
 
 def _api_request(method: str, token: str, body: bytes | None = None):
+    if method not in ("GET", "PUT") or (method == "GET" and body is not None) or (method == "PUT" and type(body) is not bytes):
+        raise SnapshotError("unsupported GitHub API request")
     headers = {"Accept": "application/vnd.github+json", "Authorization": f"Bearer {token}",
                "X-GitHub-Api-Version": "2022-11-28", "User-Agent": "fantasy-statistics-snapshot/1"}
     if body is not None:

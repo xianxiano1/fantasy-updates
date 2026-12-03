@@ -21,7 +21,7 @@ jobs:
     steps:
       - name: Download hash-pinned validator without a GitHub token
         env:
-          SNAPSHOT_SCRIPT_SHA256: 0b1dc1c625832d6f50e36d7d8163c9aeff8b227781db6d803a7f2cf857eaa9f9
+          SNAPSHOT_SCRIPT_SHA256: b6c700dfc96ed748d13bb2ab97256f4ef589bb74ae199a9dbc4dcc998d263410
         run: |
           python3 - <<'PY'
           import hashlib

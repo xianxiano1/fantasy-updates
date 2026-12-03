@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.6exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.6exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.6exp",
+  "notes": [
+    "联网采用固定来源与严格数据白名单；保留官方更新的校验、下载确认安装与恢复，云端独立校验绕过前端的请求。",
+    "地图编辑和截图所用第三方依赖固定内嵌分发，保留完整许可，运行时不再从 CDN 下载这两个脚本。",
+    "修复管理员诊断在采集开始和结束时阻塞整个酒馆页面：存档读取、快照检查和报告序列化移至 Worker。",
+    "诊断输出规范格式化 JSON；保留阶段状态、错误码、异常证据和覆盖范围，超限或跳过明确标为 partial。",
+    "复制、下载和同一存档下重新打开均复用已采集报告；手动采集才刷新，关闭窗口可取消。",
+    "沿用 8.2.2.5exp 的世界书内容查重、原书绑定保留及角色卡名称刷新功能。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5430603,
+    "sha256": "83e8f18cfe13c1968d77e7ea228ec8a199bb17ad08e901fb0ef1a921d2d60d2f",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.6exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}

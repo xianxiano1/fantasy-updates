@@ -82,6 +82,15 @@ jobs:
                           assert report['sourceSha256'] == evidence['htmlSha256']
                           assert report['counts']['total'] > 0 and report['counts']['failed'] == 0
                           assert report['counts']['total'] == report['counts']['passed']
+                          if version == '8.2.2.6exp' and check['name'] in {'tavern-worldbook', 'tavern-diagnostics'}:
+                              results = report['results']
+                              assert len({result['name'] for result in results}) == len(results)
+                              actual = {'total': len(results), 'passed': sum(result['status'] == 'passed' for result in results), 'failed': sum(result['status'] != 'passed' for result in results)}
+                              assert report['counts'] == actual
+                              key = 'tavernCounts' if check['name'] == 'tavern-worldbook' else 'diagnosticCounts'
+                              assert evidence[key] == actual
+                              if check['name'] == 'tavern-diagnostics':
+                                  assert actual == {'total': 14, 'passed': 14, 'failed': 0}
                           if check['name'] == 'regression':
                               assert report['allPassed'] is True
                               for suite in report['suites']:
@@ -90,9 +99,117 @@ jobs:
                                   assert evidence['sourceFiles'][suite_path] == suite['suiteSha256']
                           if check['name'] == 'tavern-worldbook':
                               assert report['frontendSha256'] == evidence['frontendSha256']
+                              if version == '8.2.2.6exp':
+                                  assert report['worldbookSha256'] == evidence['worldbookSha256']
                               script_path = str(Path(check['path']).parent / 'tavern-worldbook-checks.cjs')
                               assert evidence['sourceFiles'][script_path] == report['testSha256']
-                      assert {check['name'] for check in evidence['tests']} == {'regression', 'tavern-worldbook'}
+                          if check['name'] == 'tavern-diagnostics':
+                              assert report['counts']['passed'] >= 14
+                              script_path = str(Path(check['path']).parent / 'tavern-diagnostic-checks.cjs')
+                              assert evidence['sourceFiles'][script_path] == report['testSha256']
+                      required_tests = {'regression', 'tavern-worldbook'}
+                      if version == '8.2.2.6exp':
+                          required_tests.add('tavern-diagnostics')
+                          assert evidence['cleanRebuild']['passed'] is True
+                          assert evidence['cleanRebuild']['sourceSha256'] == evidence['htmlSha256']
+                          with zipfile.ZipFile(archive) as source:
+                              prefix = 'fantasy-v' + version + '/fantasy-feature-test/'
+                              build_raw = source.read(prefix + 'build-exp-manifest.json')
+                              build = json.loads(build_raw)
+                              required_inputs = set(build['modules']) | set(build['vendorInputs']) | {'game-confirm.html', 'game-summary-fixed.html', 'patch-chapter-summary.py', 'patch-admin-diagnostics.py', 'build-exp.py'}
+                              assert set(build['inputs']) == required_inputs
+                              assert build['version'] == version and build['sha256'] == evidence['htmlSha256']
+                              for name, expected_sha in build['inputs'].items():
+                                  assert Path(name).name == name
+                                  assert hashlib.sha256(source.read(prefix + name)).hexdigest() == expected_sha
+                              for name, expected_sha in build['modules'].items():
+                                  assert build['inputs'][name] == expected_sha
+                              clean = json.loads(source.read(prefix + 'clean-rebuild-results.json'))
+                              assert clean == evidence['cleanRebuild']
+                              assert clean['inputSha256'] == build['inputs']
+                              assert clean['buildManifestSha256'] == hashlib.sha256(build_raw).hexdigest()
+                              assert clean['testSha256'] == hashlib.sha256(source.read(prefix + 'verify-clean-rebuild.py')).hexdigest()
+                              regression = json.loads(source.read(prefix + 'final-regression-results.json'))
+                              expected_suites = {'feature-tests.cjs', 'review-v4-tests.cjs', 'boundary-tests.cjs', 'robustness-tests.cjs', 'updater-startup-tests.cjs', 'playtime-statistics-tests.cjs', 'updater-core-tests.cjs', 'updater-tavern-tests.cjs', 'chapter-summary-tests.cjs', 'chapter-summary-flow-tests.cjs', 'history-preparation-tests.cjs', 'leaderboard-tests.cjs', 'runtime-performance-tests.cjs', 'performance-diagnosis-tests.cjs', 'diagnostic-audit-tests.cjs', 'diagnostic-measure-tests.cjs', 'diagnostic-collector-tests.cjs', 'exp-integration-tests.cjs'}
+                              assert len(regression['suites']) == 18 and {suite['suite'] for suite in regression['suites']} == expected_suites
+                              totals = {'total': 0, 'passed': 0, 'failed': 0}
+                              for suite in regression['suites']:
+                                  counts = suite['counts']
+                                  assert counts['total'] > 0 and counts['total'] == counts['passed'] and counts['failed'] == 0
+                                  for key in totals:
+                                      totals[key] += counts[key]
+                              assert regression['counts'] == evidence['regressionCounts'] == totals
+                              assert regression['syntax']['externalScripts'] == 0
+                              html = source.read(prefix + 'game-exp.html').decode('utf-8')
+                              assert not re.search(r'<script\b[^>]*\bsrc\s*=', html, re.I)
+                              vendor = json.loads(source.read(prefix + 'vendor-dependencies.json'))
+                              for package in vendor['packages']:
+                                  for name, spec in package['files'].items():
+                                      data = source.read(prefix + name)
+                                      assert len(data) == spec['bytes'] and hashlib.sha256(data).hexdigest() == spec['sha256']
+                                      if name.endswith('.LICENSE.txt'):
+                                          assert data.decode('utf-8') in html
+                              repeat = json.loads(source.read(prefix + 'tavern-diagnostic-repeat-results.json'))
+                              assert repeat == evidence['diagnosticRepeat']
+                              assert repeat['version'] == version and repeat['passed'] is True and repeat['requiredRounds'] == 3
+                              assert repeat['sourceSha256'] == evidence['htmlSha256']
+                              assert repeat['testSha256'] == hashlib.sha256(source.read(prefix + 'tavern-diagnostic-checks.cjs')).hexdigest()
+                              assert repeat['runnerSha256'] == hashlib.sha256(source.read(prefix + 'verify-diagnostic-repeat.py')).hexdigest()
+                              assert [row['round'] for row in repeat['rounds']] == [1, 2, 3]
+                              assert len({row['runId'] for row in repeat['rounds']}) == 3
+                              assert all(re.fullmatch(r'[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}', row['runId']) for row in repeat['rounds'])
+                              for row in repeat['rounds']:
+                                  assert row['passed'] is True and row['exitCode'] == 0
+                                  assert row['counts'] == {'total': 14, 'passed': 14, 'failed': 0}
+                                  assert 0 < row['maxGapMs'] < 500
+                                  round_prefix = 'tavern-diagnostic-round-' + str(row['round']) + '-'
+                                  assert set(row['artifacts']) == {round_prefix + suffix for suffix in ('results.json', 'sample.json', 'compressed-sample.json', 'trace.json', 'profile.json')}
+                                  for name, expected_sha in row['artifacts'].items():
+                                      assert Path(name).name == name
+                                      assert hashlib.sha256(source.read(prefix + name)).hexdigest() == expected_sha
+                                  detail = json.loads(source.read(prefix + round_prefix + 'results.json'))
+                                  assert detail['runId'] == row['runId'] and detail['sourceSha256'] == repeat['sourceSha256'] and detail['testSha256'] == repeat['testSha256']
+                                  assert detail['counts'] == row['counts'] and all(result['status'] == 'passed' for result in detail['results'])
+                                  results = detail['results']
+                                  assert len({result['name'] for result in results}) == len(results)
+                                  actual = {'total': len(results), 'passed': sum(result['status'] == 'passed' for result in results), 'failed': sum(result['status'] != 'passed' for result in results)}
+                                  assert actual == row['counts']
+                                  gaps = [result.get('maxGapMs', result.get('heart', {}).get('maxGapMs', 0)) for result in detail['results']]
+                                  assert max(gaps) == row['maxGapMs']
+                                  sizes = [result['reportBytes'] for result in detail['results'] if 'reportBytes' in result]
+                                  assert len(sizes) >= 2 and all(0 < size < 300000 for size in sizes)
+                                  for suffix in ('sample.json', 'compressed-sample.json'):
+                                      sample = source.read(prefix + round_prefix + suffix)
+                                      assert len(sample) < 300000 and json.loads(sample)['schema'] == 'fantasy.admin.diagnostics'
+                              website = evidence['websiteSecurity']
+                              website_prefix = 'fantasy-v' + version + '/fantasy-github-release/leaderboard/'
+                              for name, expected_sha in website['files'].items():
+                                  assert Path(name).name == name
+                                  assert hashlib.sha256(source.read(website_prefix + name)).hexdigest() == expected_sha
+                              website_test = json.loads(source.read(website_prefix + 'security-test-results.json'))
+                              assert website_test['exitCode'] == 0 and website_test['counts'] == website['counts'] == {'total': 19, 'passed': 19, 'failed': 0}
+                              for name, expected_sha in website_test['sourceSha256'].items():
+                                  assert website['files'][name] == expected_sha and digest(root / 'leaderboard' / name) == expected_sha
+                              security = evidence['security']
+                              service_prefix = 'fantasy-v' + version + '/fantasy-stats-service/'
+                              for name, expected_sha in security['files'].items():
+                                  assert Path(name).name == name
+                                  assert hashlib.sha256(source.read(service_prefix + name)).hexdigest() == expected_sha
+                              local = json.loads(source.read(service_prefix + 'test-results.json'))
+                              assert local['allPassed'] and local['counts'] == security['localCounts'] == {'total': 55, 'passed': 55, 'failed': 0}
+                              for name, expected_sha in local['sourceSha256'].items():
+                                  assert hashlib.sha256(source.read(service_prefix + name)).hexdigest() == expected_sha
+                              live = json.loads(source.read(service_prefix + 'security-live-results.json'))
+                              deploy = json.loads(source.read(service_prefix + 'deployment-security-results.json'))
+                              assert live['counts'] == security['productionCounts'] == {'total': 17, 'passed': 17, 'failed': 0}
+                              assert live['noValidParticipantSubmitted'] and deploy['deployed']
+                              assert live['workerSha256'] == deploy['workerSha256'] == security['workerSha256'] == security['files']['worker.mjs']
+                              assert live['testSha256'] == security['files']['security-live-tests.mjs']
+                              public = json.loads(source.read(service_prefix + 'public-data-verification.json'))
+                              assert public == security['publicData']
+                              assert public['strictSchemaPassed'] and public['allExistingNicknamesPassed'] and not public['testNicknamesPresent']
+                              assert public['validatorSha256'] == security['files']['snapshot-statistics.py']
+                      assert {check['name'] for check in evidence['tests']} == required_tests
               manifest_path = root / 'releases' / tag / 'manifest.json'
               relative_manifest = str(manifest_path)
               assert release['manifest'] == relative_manifest or re.fullmatch(
