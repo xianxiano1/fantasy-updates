@@ -1,0 +1,100 @@
+name: Verify versioned release handoff
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'channels/**'
+      - 'releases/**'
+      - 'handoff/**'
+      - '.github/workflows/verify-release-handoff.yml'
+  pull_request:
+    paths:
+      - 'channels/**'
+      - 'releases/**'
+      - 'handoff/**'
+      - '.github/workflows/verify-release-handoff.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out release and handoff
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Verify current versions include source and handoff
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib
+          import json
+          import re
+          import zipfile
+          root = Path('.')
+          digest = lambda path: hashlib.sha256(path.read_bytes()).hexdigest()
+          for channel in ('exp', 'stable'):
+              descriptor = json.loads((root / 'channels' / (channel + '.json')).read_text())
+              release = descriptor.get('release')
+              if release is None:
+                  continue
+              version = release['version']
+              assert re.fullmatch(r'[0-9][a-zA-Z0-9.\-]{1,70}', version), 'Invalid version'
+              tag = 'v' + version
+              directory = root / 'handoff' / tag
+              expected = {'README.md', 'verification.json', 'source-' + tag + '.zip'}
+              for name in expected | {'SHA256SUMS'}:
+                  assert (directory / name).is_file(), f'Missing versioned handoff: {directory / name}'
+              checked = set()
+              for line in (directory / 'SHA256SUMS').read_text().splitlines():
+                  sha, name = line.split('  ', 1)
+                  assert name in expected, 'Unexpected handoff checksum entry'
+                  assert digest(directory / name) == sha, f'Handoff checksum mismatch: {name}'
+                  checked.add(name)
+              assert checked == expected
+              archive = directory / ('source-' + tag + '.zip')
+              with zipfile.ZipFile(archive) as source:
+                  assert source.testzip() is None
+                  names = source.namelist()
+                  prefix = 'fantasy-' + tag + '/'
+                  assert len(names) == len(set(names)), 'Duplicate archive entries'
+                  assert all(name.startswith(prefix) and '..' not in Path(name).parts for name in names)
+                  for required in ('fantasy-feature-test/build-exp.py', 'fantasy-feature-test/game-confirm.html',
+                                   'fantasy-feature-test/privacy-policy.md', 'fantasy-github-release/prepare-handoff.py',
+                                   'LICENSE', 'README.md', 'PRIVACY.md', 'SOURCE-SHA256SUMS'):
+                      assert prefix + required in names, f'Missing source input: {required}'
+                  source_checked = set()
+                  for line in source.read(prefix + 'SOURCE-SHA256SUMS').decode().splitlines():
+                      sha, name = line.split('  ', 1)
+                      assert prefix + name in names and name not in source_checked
+                      assert hashlib.sha256(source.read(prefix + name)).hexdigest() == sha
+                      source_checked.add(name)
+                  assert {prefix + name for name in source_checked} == set(names) - {prefix + 'SOURCE-SHA256SUMS'}
+                  source_html_sha = hashlib.sha256(source.read(prefix + 'fantasy-feature-test/game-exp.html')).hexdigest()
+                  source_policy = source.read(prefix + 'fantasy-feature-test/privacy-policy.md')
+                  assert source_policy == source.read(prefix + 'PRIVACY.md')
+                  assert any(name.endswith('/fantasy-github-release/prepare-handoff.py') for name in names)
+              evidence = json.loads((directory / 'verification.json').read_text())
+              assert evidence['version'] == version
+              assert evidence['sourceArchiveSha256'] == digest(archive)
+              assert evidence['regression']['allPassed']
+              assert evidence['privacyBrowser']['counts']['failed'] == 0
+              assert evidence['htmlSha256'] == source_html_sha == evidence['regression']['sourceSha256'] == evidence['privacyBrowser']['sourceSha256']
+              manifest_path = root / 'releases' / tag / 'manifest.json'
+              assert release['manifest'] == str(manifest_path)
+              assert digest(manifest_path) == release['manifestSha256']
+              manifest = json.loads(manifest_path.read_text())
+              assert manifest['version'] == version and manifest['channel'] == channel
+              assert evidence['releaseManifest'] == manifest
+              for key in ('frontend', 'worldbook'):
+                  spec = manifest[key]
+                  assert Path(spec['file']).name == spec['file']
+                  artifact = manifest_path.parent / spec['file']
+                  assert artifact.stat().st_size == spec['bytes'] and digest(artifact) == spec['sha256']
+              print(f'{channel}: {tag} source, handoff, tests and release checksums verified')
+          PY

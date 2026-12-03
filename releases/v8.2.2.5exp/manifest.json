@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.5exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.5exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.5exp",
+  "notes": [
+    "新增每环境首次隐私确认，协议全文随包离线可读。",
+    "拒绝后保留离线启动页；可重新选择，旧环境升级需重新确认。",
+    "同意前延迟游戏与外部资源加载，加固统计取消与撤回流程。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5645209,
+    "sha256": "dd97747775590beab0da169a3e484557e0d14f06200b12581459b866a8e6a1ba",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.5exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
