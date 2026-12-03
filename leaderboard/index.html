@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="异界幻想公开排行榜：昵称、累计游玩时长和打开次数。">
+  <title>冒险时光榜 · 异界幻想</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./leaderboard.js"></script>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <a class="brand" href="https://github.com/xianxiano1/fantasy-updates" aria-label="异界幻想 GitHub 项目">
+        <svg class="brand-mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2 28 9v14L16 30 4 23V9L16 2Z" stroke="currentColor"/><path d="m16 7 5 14-5-3-5 3L16 7Z" stroke="currentColor" stroke-linejoin="round"/><path d="M16 18v7" stroke="currentColor"/></svg>
+        <span>异界幻想</span>
+      </a>
+      <a class="project-link" href="https://github.com/xianxiano1/fantasy-updates">项目主页 <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <div class="page-heading">
+        <p class="eyebrow" lang="en">ADVENTURE RECORDS</p>
+        <h1>冒险时光榜</h1>
+        <p class="sort-note">按累计游玩时长排列</p>
+      </div>
+
+      <form class="toolbar" role="search" id="nickname-search-form">
+        <label class="search-field">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" stroke="currentColor" stroke-width="1.4"/><path d="m13 13 4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          <span class="sr-only">搜索昵称</span>
+          <input type="search" id="nickname-search" placeholder="搜索昵称" autocomplete="off" maxlength="100" aria-controls="leaderboard-body">
+        </label>
+      </form>
+
+      <section class="leaderboard-panel" aria-labelledby="leaderboard-title" aria-busy="true" id="leaderboard-panel">
+        <h2 class="sr-only" id="leaderboard-title">公开排行榜</h2>
+        <table>
+          <caption class="sr-only">昵称、累计时长和打开次数，按累计时长从高到低排列。</caption>
+          <colgroup><col class="nickname-column"><col class="duration-column"><col class="opens-column"></colgroup>
+          <thead><tr><th scope="col">昵称</th><th scope="col">累计时长</th><th scope="col" class="number-column">打开次数</th></tr></thead>
+          <tbody id="leaderboard-body"></tbody>
+        </table>
+        <div class="table-status" id="table-status" role="status" aria-live="polite">
+          <p id="status-message">正在读取旅人记录…</p>
+          <button type="button" id="retry-button" hidden>重新加载</button>
+        </div>
+      </section>
+      <noscript><p class="noscript-note">请启用 JavaScript 以读取公开排行榜。</p></noscript>
+    </main>
+
+    <footer>
+      <p class="network-note">部分联网功能（更新、公开统计）可能需要 VPN 才能使用。</p>
+      <p class="attribution">《异界幻想》 · xianxiano · <a href="https://discord.gg/odysseia">卡来自类脑社区</a> · <a href="https://github.com/xianxiano1/fantasy-updates/blob/main/LICENSE">全面禁止商用</a> · <a href="https://github.com/xianxiano1/fantasy-updates/blob/main/PRIVACY.md">隐私说明</a></p>
+    </footer>
+  </div>
+</body>
+</html>
