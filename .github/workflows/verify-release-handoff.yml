@@ -71,11 +71,45 @@ jobs:
                   evidence = json.loads((directory / 'verification.json').read_text())
                   assert evidence['version'] == version
                   assert evidence['sourceArchiveSha256'] == digest(archive)
+                  with zipfile.ZipFile(archive) as source:
+                      assert set(source.namelist()) == set(evidence['sourceFiles'])
+                      for name, expected_sha in evidence['sourceFiles'].items():
+                          assert hashlib.sha256(source.read(name)).hexdigest() == expected_sha, f'Source mismatch: {name}'
+                      for check in evidence['tests']:
+                          data = source.read(check['path'])
+                          assert hashlib.sha256(data).hexdigest() == check['sha256']
+                          report = json.loads(data)
+                          assert report['sourceSha256'] == evidence['htmlSha256']
+                          assert report['counts']['total'] > 0 and report['counts']['failed'] == 0
+                          assert report['counts']['total'] == report['counts']['passed']
+                          if check['name'] == 'regression':
+                              assert report['allPassed'] is True
+                              for suite in report['suites']:
+                                  assert suite['passed'] is True and suite['exitCode'] == 0
+                                  suite_path = str(Path(check['path']).parent / suite['suite'])
+                                  assert evidence['sourceFiles'][suite_path] == suite['suiteSha256']
+                          if check['name'] == 'tavern-worldbook':
+                              assert report['frontendSha256'] == evidence['frontendSha256']
+                              script_path = str(Path(check['path']).parent / 'tavern-worldbook-checks.cjs')
+                              assert evidence['sourceFiles'][script_path] == report['testSha256']
+                      assert {check['name'] for check in evidence['tests']} == {'regression', 'tavern-worldbook'}
               manifest_path = root / 'releases' / tag / 'manifest.json'
-              assert release['manifest'] == str(manifest_path)
+              relative_manifest = str(manifest_path)
+              assert release['manifest'] == relative_manifest or re.fullmatch(
+                  r'https://raw\.githubusercontent\.com/xianxiano1/fantasy-updates/[0-9a-f]{40}/' + re.escape(relative_manifest), release['manifest'])
               assert digest(manifest_path) == release['manifestSha256']
               manifest = json.loads(manifest_path.read_text())
               assert manifest['version'] == version and manifest['channel'] == channel
+              if not legacy:
+                  assert evidence['releaseManifestSha256'] == digest(manifest_path)
+                  assert evidence['frontendSha256'] == manifest['frontend']['sha256']
+                  assert evidence['worldbookSha256'] == manifest['worldbook']['sha256']
+                  with zipfile.ZipFile(archive) as source:
+                      html_path = 'fantasy-v' + version + '/fantasy-feature-test/game-exp.html'
+                      html = source.read(html_path)
+                      assert hashlib.sha256(html).hexdigest() == evidence['htmlSha256']
+                      frontend = json.loads((manifest_path.parent / 'frontend.json').read_bytes())
+                      assert html.decode('utf-8') in frontend['replaceString']
               for key in ('frontend', 'worldbook'):
                   spec = manifest[key]
                   assert Path(spec['file']).name == spec['file']

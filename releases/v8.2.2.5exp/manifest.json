@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.5exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.5exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.5exp",
+  "notes": [
+    "更新时按全部条目与设置查重世界书，内容完全相同则沿用，支持旧版名和自定义书名。",
+    "内容或设置不同、以及不存在配套世界书时另建；同名冲突自动使用空闲后缀。",
+    "安装和回退保留原书及原有绑定，复用前再次核对内容。",
+    "修复同步角色卡名称后的列表与编辑器刷新；同步名称默认勾选，可取消。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5175767,
+    "sha256": "99b358c29feb8dda4dadd23d1f88357143b64d8bb80b7bff6fdda49502a55144",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.5exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
