@@ -123,3 +123,12 @@
 [exp](channels/exp.json) 指向当前预览包。[stable](channels/stable.json) 在正式版发布前保持空通道。
 
 配套世界书共 51 条，文件内原名为“异界幻想世界书 V8.2.1exp”。
+
+## 历史版本
+
+- [8.2.2.1 预览 V4](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.1-preview-v4)
+- [8.2.2.2exp 源码与交接](handoff/v8.2.2.2exp)
+- [8.2.2.3exp 前端 HTML 归档](handoff/v8.2.2.3exp)
+- [8.2.2.4exp 源码与交接](handoff/v8.2.2.4exp)
+- [8.2.2.5exp 源码与交接](handoff/v8.2.2.5exp)
+- [8.2.2.6exp 源码与交接](handoff/v8.2.2.6exp)
