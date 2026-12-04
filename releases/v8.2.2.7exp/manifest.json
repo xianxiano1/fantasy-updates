@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.7exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.7exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.7exp",
+  "notes": [
+    "旧统计昵称可以更换或撤回，重新启用时沿用累计次数和游玩时长。",
+    "世界书查重优先检查配套书，单本无关世界书读取失败时继续处理。",
+    "管理员诊断新增错误和耗时摘要，按楼层和请求定位失败步骤，优先校验最新快照。",
+    "非流式加载动画居中显示，统计小字移至右下方。",
+    "备份页改为单层滚动，整理手机上的按钮。正文配色可以用当前正文试色。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5444070,
+    "sha256": "9e7f4844686c0c603260a1bd44aa55b08caacc871d23f173ee5371cffce49598",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.7exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
