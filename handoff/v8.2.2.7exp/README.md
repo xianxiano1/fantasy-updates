@@ -32,4 +32,6 @@ python3 prepare-exp-release.py
 
 `verification.json` 关联源码包、发布包和验证结果。核心回归在 `final-regression-results.json`，真实宿主在 `tavern-worldbook-results.json`。浏览器测试使用独立的 SillyTavern 1.19.1、酒馆助手 4.12.3 和 Chromium。
 
+在隔离酒馆运行 `node tavern-worldbook-checks.cjs --release-smoke` 可复测发布包启动、真实世界书安装和恢复。完整路径记录在 `tavern-worldbook-full-run.json`，9 项功能检查通过，浏览器零异常断言收到酒馆自身 AI Horde 状态接口的 500 响应引发的异常。独立重现见 `tavern-host-network-check.log`。快速复测使用固定的酒馆状态应答，真实正则和世界书接口照常执行。
+
 卡来自类脑社区。署名 youyujun233 / xianxiano。许可见随包 LICENSE 与 PROJECT-README。

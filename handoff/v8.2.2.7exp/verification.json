@@ -1,11 +1,11 @@
 {
   "version": "8.2.2.7exp",
-  "sourceArchiveSha256": "26caf915273f2c992c79f3d931f1ddfce47ff05b44197140e248ef9b252ffdd5",
+  "sourceArchiveSha256": "78855d538e435f8d21c7deea9edaa52e6ad1b91944701ff4ca77fafa0ea7f206",
   "sourceFiles": {
     "fantasy-v8.2.2.7exp/LICENSE": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
     "fantasy-v8.2.2.7exp/PRIVACY.md": "253c804e5b13c67b11e9a1b6d71bb92fa47062f522cfb4ea000266a34510c287",
     "fantasy-v8.2.2.7exp/PROJECT-README.md": "9b3fa62b2881480e6a12922077bb9db6972ebffb7095f080100493dc069bf717",
-    "fantasy-v8.2.2.7exp/README.md": "8aca165540fc345271fea559108b568c564a8af7de3d85c958b0f9c908825809",
+    "fantasy-v8.2.2.7exp/README.md": "68f5d378fce26d21593a732ae200707a2a0bb4cbbbb2205e76dede8a89e14d8e",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/RENDER-LAB.md": "fa939e98c1c6e103003963009b5a4e82389241efa494400061cf0bad75c7bf71",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/aggregate-prompt-patched.txt": "6f6749caaf4c050b1ad7151f11f4129a6010873fce7b63a788270bfcf17ebdd2",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/boundary-tests.cjs": "7cad2ae44c8576b6c6f7bde4735bb662b891a5a123cf6c7cb08453f0d3177048",
@@ -56,11 +56,14 @@
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-browser-tests.cjs": "5c96a122abd7821fe591eed3d12f2819934ed3753e9dd0d606827384332b8e06",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-diagnostic-checks.cjs": "47c5ac8dd304276f8d9e9deeed43fd49e94dbe2d7bff8506f4b2a5c44cf0cd19",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-exp-checks.cjs": "dac16208b82abb6b59bcbd7696fb394140578385a78ce07b0b32d920332e1451",
+    "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-host-network-check.log": "d0eb7276b4b3776e070853917bf60d61eaa2d5aff523ea88b5f726f651b4823c",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-leaderboard-checks.cjs": "d97d098788c6e802072c52fce1219d4d70ce62779e35b2450bff2375d57741f2",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-mobile-checks.cjs": "55e5f816367f04af6649bc26942388491a380ba3b9775efd0f7f68c3c6765846",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-performance-checks.cjs": "d63186dc1ab1baaa4f1f5078559f81e180a4a617e2935357dcec7b33701760f1",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-test-ui.cjs": "98ef48a033c875a0b1eda387b001e695b76e27901023eea7fc672ad1c2735a3a",
-    "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-worldbook-checks.cjs": "9ecf2b8754bb5c5ddc08d94ba4801a255bf8bc36145de2e2fc0ba2fe3dc4de86",
+    "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-worldbook-checks.cjs": "25fb333682ccd2b6161c95c9e17f67ccec89a179063e325b30007db60a16959e",
+    "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-worldbook-full-run.json": "8fd71ea7a740c426813f139e6bbaa5db7e12ea890b383954dabdd887e3771d6c",
+    "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-worldbook-results.json": "064570030b4e34243496d798ea798ed4f3bae8c64cd9adb81a91e47efd0d56ec",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/test-runtime.cjs": "29344ab337bf81fd719cd35c5c916b01192a3c1115b543e588aed19328bc8ced",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/updater-consent.js": "7892144800dc4cfef4488984fe900c3f9b82a02a7b276a0815001393b9cf8fcd",
     "fantasy-v8.2.2.7exp/fantasy-feature-test/updater-core-tests.cjs": "c4831435219cd48938c70ce431605e242f969f1ff7d7402ab5875f9c6b9c0b4b",
@@ -105,6 +108,11 @@
       "name": "regression",
       "path": "fantasy-v8.2.2.7exp/fantasy-feature-test/final-regression-results.json",
       "sha256": "1dd65aa2abdac994a6886771b29daaa4975e2416eb213af7edd9c280cb2223b9"
+    },
+    {
+      "name": "tavern-worldbook",
+      "path": "fantasy-v8.2.2.7exp/fantasy-feature-test/tavern-worldbook-results.json",
+      "sha256": "064570030b4e34243496d798ea798ed4f3bae8c64cd9adb81a91e47efd0d56ec"
     }
   ],
   "htmlSha256": "169618aea6e1f654a74a0ded93f033c196d0a64308c178747d92dbd5b976ce0e",
@@ -120,7 +128,12 @@
       "total": 326,
       "passed": 326,
       "failed": 0
+    },
+    "tavern-worldbook": {
+      "total": 3,
+      "passed": 3,
+      "failed": 0
     }
   },
-  "tavernValidationPending": true
+  "tavernValidationPending": false
 }
