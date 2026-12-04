@@ -1,0 +1,121 @@
+{
+  "version": "8.2.2.7exp-lab.1",
+  "htmlSha256": "0e192910d76596316e8dff6d70fca86149ac09021d67838b7f29e6276260cb84",
+  "frontendSha256": "380ba63a7d63b2b9031c9ee80a377c4baff031db23379b70f1d7734fd94c96e2",
+  "moduleChecks": {
+    "nodeTestUnits": 75,
+    "allPassed": true,
+    "logSha256": "4a7b3e30904e56a97db3a8fa2b352ac9504cec01a183875e5b43b08b2ed67438",
+    "note": "The custom UI and memory runners count as file units; their internal assertions are in the log."
+  },
+  "integration": {
+    "sourceSha256": "0e192910d76596316e8dff6d70fca86149ac09021d67838b7f29e6276260cb84",
+    "counts": {
+      "total": 9,
+      "passed": 9,
+      "failed": 0
+    },
+    "results": [
+      {
+        "name": "生成前端完整启动并注册各功能入口",
+        "status": "passed"
+      },
+      {
+        "name": "已确认正文仅给实际提及的在场NPC记录经历",
+        "status": "passed"
+      },
+      {
+        "name": "公共Store投影剔除私有实验数据",
+        "status": "passed"
+      },
+      {
+        "name": "来源修订替换经历且回退快照恢复对应经历",
+        "status": "passed"
+      },
+      {
+        "name": "角色切换使异步记忆准备失效",
+        "status": "passed"
+      },
+      {
+        "name": "真实世界失败写入退避并保留成功时间为空",
+        "status": "passed"
+      },
+      {
+        "name": "取消与过期世界结果不登记调度",
+        "status": "passed"
+      },
+      {
+        "name": "实际测量完成状态能被过程面板识别",
+        "status": "passed"
+      },
+      {
+        "name": "最终整页无脚本异常",
+        "status": "passed"
+      }
+    ]
+  },
+  "browser": {
+    "sourceSha256": "0e192910d76596316e8dff6d70fca86149ac09021d67838b7f29e6276260cb84",
+    "browser": "Chromium 145.0.7632.0",
+    "fixture": "isolated synthetic archive; native IndexedDB",
+    "counts": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0
+    },
+    "errors": [],
+    "results": [
+      {
+        "name": "原生IndexedDB与Chromium启动完整前端",
+        "status": "passed"
+      },
+      {
+        "name": "无档世界设定入口可见且可打开编辑器",
+        "status": "passed"
+      },
+      {
+        "name": "各新设置入口位于对应原页面",
+        "status": "passed"
+      },
+      {
+        "name": "真实持久化桥接转换旧档并保持数值",
+        "status": "passed"
+      },
+      {
+        "name": "加载当前档与另一旧档恢复各自属性规则",
+        "status": "passed"
+      },
+      {
+        "name": "整页撤回转换恢复旧值与七属性定义",
+        "status": "passed"
+      },
+      {
+        "name": "无档新开局继承自定义模板并初始化独立root",
+        "status": "passed"
+      },
+      {
+        "name": "手机页面无整体横向溢出且脚本无异常",
+        "status": "passed"
+      }
+    ]
+  },
+  "syntax": {
+    "sourceSha256": "0e192910d76596316e8dff6d70fca86149ac09021d67838b7f29e6276260cb84",
+    "parsedScripts": 25,
+    "externalScripts": 0,
+    "passed": true
+  },
+  "cleanRebuild": {
+    "passed": true,
+    "outputs": {
+      "game-lab.html": "0e192910d76596316e8dff6d70fca86149ac09021d67838b7f29e6276260cb84",
+      "frontend-lab.json": "380ba63a7d63b2b9031c9ee80a377c4baff031db23379b70f1d7734fd94c96e2",
+      "lab-build-manifest.json": "b203a247bb6965791af0ec22570e5b2b04373475441b82eb311afaafa2dc38fb"
+    }
+  },
+  "limits": [
+    "Chromium uses an isolated page and synthetic archives, not a full final SillyTavern import.",
+    "No live external model request was required for these checks.",
+    "Automated screenshot reading unavailable: no vision provider configured."
+  ]
+}
