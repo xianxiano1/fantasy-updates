@@ -1,0 +1,27 @@
+{
+  "version": "8.2.2.7exp-lab.2",
+  "channel": "local-experiment",
+  "updater": false,
+  "frontend": {
+    "file": "frontend-lab.json",
+    "bytes": 7207768,
+    "sha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f"
+  },
+  "html": {
+    "file": "game-lab.html",
+    "bytes": 5482727,
+    "sha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9"
+  },
+  "inputs": {
+    "lab-ui.js": "5d843e8162c344a1fb544424f69377c69ef052e0639d24a86f0c861f830bb4f0",
+    "lab-memory.js": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
+    "lab-world.js": "80e57df414f9f003be00564d9ddccfb585ff5867ca84f63a739cc589eac0cb61",
+    "lab-content.js": "18b21837931471cb1736e687f7393763e8f557fbe3440dc073beb729c666d4fe",
+    "lab-sandbox.js": "f9f2a2d7b04c722b093362521b42976f3b702bb67a502a3f3b6bd692090430d4",
+    "lab-runtime.js": "33a4a5b3cefffc56e1d081e051d1d34312bce2f29f24e7632c2e307edd96e228",
+    "lab-bridge.js": "520654ce4879daf9d06198187ab84b1efea22840a307d483ca7c01b5d0b237a4",
+    "lab-sandbox-bridge.js": "9acb9492406ccc4c98f26fece9747e42e649c0e7a2403496a7aff1bed4e905f5",
+    "lab-build.py": "bad6448b9f70a45e5ca052ed96fa57e418315d3141ee3ed2a6bc0bbac82b3c1f",
+    "lab-transport.py": "195a21d8974c28d621cfd3acaf29b3e92a6428a6e9515529a32b84831dbed9e5"
+  }
+}

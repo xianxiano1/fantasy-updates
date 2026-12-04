@@ -1,0 +1,227 @@
+{
+  "benchmark": "embedding-disabled prepare+select",
+  "startedAt": "2026-12-04T10:13:47.572Z",
+  "finishedAt": "2026-12-04T10:13:56.924Z",
+  "source": {
+    "path": "/root/workspace/fantasy-laboratory-v1/fantasy-feature-test/lab-memory.js",
+    "sha256": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
+    "baselineSha256": "db87bd52c1fbe0a4138402565807bf777b6d85aad1821886a534984132bc983d",
+    "baselineReconstruction": [
+      "Move const original = signatureOf(logs, query, owner, config) immediately after config declaration in prepare",
+      "Replace embedding-disabled deferLocalSelection branch with unconditional lexical selection"
+    ],
+    "productionSourceUnchanged": true
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "v8": "13.6.233.17-node.58",
+    "platform": "linux",
+    "arch": "arm64",
+    "osRelease": "5.10.226-android12-9-o-g11c6e37b2a8e",
+    "cpuModel": "unavailable",
+    "logicalCpus": 0,
+    "nodeExecArgv": [],
+    "timingClock": "node:perf_hooks performance.now",
+    "forcedGC": false,
+    "networkUsed": false,
+    "parallelBenchmarkWorkers": 1
+  },
+  "input": {
+    "synthetic": true,
+    "logs": 4000,
+    "bodyUtf16Units": {
+      "min": 500,
+      "max": 1000,
+      "total": 3000036
+    },
+    "snapshotBytesPerLog": 4096,
+    "snapshotTotalBytes": 16384000,
+    "serializedCorpusBytes": 26037440,
+    "chapterSummaryCount": 40,
+    "turnSummaryCount": 2000,
+    "embeddingEnabled": false,
+    "query": "林岚 north-tower 寻找信使 归还铜钥匙 期限",
+    "config": {
+      "embeddingEnabled": false,
+      "totalBudgetChars": 10000,
+      "recentMessages": 5,
+      "strongLimit": 8,
+      "weakLimit": 5,
+      "indexChars": 90,
+      "originalRefill": true,
+      "segmentedLargeSummaryStart": 25
+    }
+  },
+  "method": {
+    "repetitionsPerVariant": 5,
+    "warmupsPerVariant": 1,
+    "order": [
+      "baseline",
+      "current",
+      "current",
+      "baseline",
+      "baseline",
+      "current",
+      "current",
+      "baseline",
+      "baseline",
+      "current"
+    ],
+    "timedRegion": "prepare(...,{deferLocalSelection:true}) followed by actual select; VM compilation, corpus generation, fingerprinting and instrumentation excluded",
+    "freshMemoryInstancePerRun": true,
+    "sameCorpusObjectForBoth": true,
+    "instrumentation": "Separate untimed VM runs count function entries, owner eligibility predicate evaluations, candidate counts and stableHash UTF-16 input units. These are selected code-path work counts, not every loop or snapshot scan."
+  },
+  "summary": {
+    "baseline": {
+      "medianPrepareMs": 1015.364,
+      "medianSelectMs": 80.501,
+      "medianTotalMs": 1115.792,
+      "minTotalMs": 993.78,
+      "maxTotalMs": 1722.345
+    },
+    "current": {
+      "medianPrepareMs": 0.032,
+      "medianSelectMs": 84.661,
+      "medianTotalMs": 84.693,
+      "minTotalMs": 78.321,
+      "maxTotalMs": 104.434
+    }
+  },
+  "runs": {
+    "baseline": [
+      {
+        "repetition": 1,
+        "prepareMs": 914.829,
+        "selectMs": 78.951,
+        "totalMs": 993.78,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 2,
+        "prepareMs": 997.452,
+        "selectMs": 118.34,
+        "totalMs": 1115.792,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 3,
+        "prepareMs": 1015.364,
+        "selectMs": 80.501,
+        "totalMs": 1095.865,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 4,
+        "prepareMs": 1457.318,
+        "selectMs": 265.027,
+        "totalMs": 1722.345,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 5,
+        "prepareMs": 1097.128,
+        "selectMs": 75.123,
+        "totalMs": 1172.251,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      }
+    ],
+    "current": [
+      {
+        "repetition": 1,
+        "prepareMs": 0.032,
+        "selectMs": 78.29,
+        "totalMs": 78.321,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 2,
+        "prepareMs": 0.026,
+        "selectMs": 86.567,
+        "totalMs": 86.593,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 3,
+        "prepareMs": 0.033,
+        "selectMs": 104.401,
+        "totalMs": 104.434,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 4,
+        "prepareMs": 0.032,
+        "selectMs": 84.661,
+        "totalMs": 84.693,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      },
+      {
+        "repetition": 5,
+        "prepareMs": 0.034,
+        "selectMs": 78.539,
+        "totalMs": 78.574,
+        "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+      }
+    ]
+  },
+  "equivalence": {
+    "allTenTimedRunsEqual": true,
+    "instrumentedRunsEqual": true,
+    "sha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1",
+    "selectedSourceIds": [
+      "ai:3900",
+      "ai:3800",
+      "ai:3700",
+      "ai:3600",
+      "ai:3500",
+      "ai:3400",
+      "ai:3936",
+      "user:3977",
+      "user:3991",
+      "ai:3992",
+      "user:3993",
+      "ai:3994",
+      "user:3995"
+    ],
+    "recentLogIds": [
+      3996,
+      3997,
+      3998,
+      3999,
+      4000
+    ],
+    "promptChars": 9989,
+    "promptLogCount": 6,
+    "hiddenLogCount": 3388
+  },
+  "workCounts": {
+    "baseline": {
+      "candidateBuilds": 3,
+      "ownerEligibilityChecks": 12000,
+      "signatureCalls": 1,
+      "signatureInputRows": 4000,
+      "selectionCalls": 2,
+      "scoredSegments": 268,
+      "hashCalls": 4001,
+      "hashedUtf16Units": 3193349
+    },
+    "current": {
+      "candidateBuilds": 1,
+      "ownerEligibilityChecks": 4000,
+      "signatureCalls": 0,
+      "signatureInputRows": 0,
+      "selectionCalls": 1,
+      "scoredSegments": 134,
+      "hashCalls": 0,
+      "hashedUtf16Units": 0
+    }
+  },
+  "boundaries": [
+    "Node VM static module benchmark, not browser/SillyTavern end-to-end latency.",
+    "Single synthetic archive and owner; disabled embedding only. No remote API, rendering, database, disk loading, history preparation or archive serialization in timed region.",
+    "Baseline restores exactly the two changed paths in the current module, not a historical whole-repository checkout.",
+    "No peak-memory claim or memory measurement; fixed snapshot payload is carried as input but this pipeline does not serialize or clone it.",
+    "JIT, automatic GC, operating-system scheduling and concurrent machine load may affect timings; five alternating measurements are not a statistical guarantee.",
+    "Work counters run separately to avoid adding instrumentation overhead to reported timings."
+  ]
+}

@@ -1,0 +1,2357 @@
+{
+  "version": "8.2.2.7exp-lab.2",
+  "at": "2026-12-04T10:54:59.306066+00:00",
+  "htmlSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+  "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+  "evidencePolicy": "Only reports explicitly referenced here certify this build; other source-package reports document earlier baselines. The embedded verification precedes the source ZIP digest; the outer verification includes that digest.",
+  "moduleChecks": {
+    "tests": 79,
+    "allPassed": true,
+    "logSha256": "9e354a288f11ba42635547b5ef4d0675bfcbf70a700e668fd05420e9050f6359",
+    "note": "Custom runner files count as one Node test unit; their inner assertion counts remain in log."
+  },
+  "reports": {
+    "lab-integration-results.json": {
+      "sourceSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      },
+      "results": [
+        {
+          "name": "生成前端完整启动并注册各功能入口",
+          "status": "passed"
+        },
+        {
+          "name": "已确认正文仅给实际提及的在场NPC记录经历",
+          "status": "passed"
+        },
+        {
+          "name": "来源人物ID按完整边界匹配且同名不附会经历",
+          "status": "passed"
+        },
+        {
+          "name": "公共Store投影剔除私有实验数据",
+          "status": "passed"
+        },
+        {
+          "name": "来源修订替换经历且回退快照恢复对应经历",
+          "status": "passed"
+        },
+        {
+          "name": "删楼清理当前与可恢复压缩快照的同源经历",
+          "status": "passed"
+        },
+        {
+          "name": "角色切换使异步记忆准备失效",
+          "status": "passed"
+        },
+        {
+          "name": "真实世界失败写入退避并保留成功时间为空",
+          "status": "passed"
+        },
+        {
+          "name": "取消与过期世界结果不登记调度",
+          "status": "passed"
+        },
+        {
+          "name": "实际测量完成状态能被过程面板识别",
+          "status": "passed"
+        },
+        {
+          "name": "最终整页无脚本异常",
+          "status": "passed"
+        }
+      ]
+    },
+    "lab-browser-results.json": {
+      "sourceSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "browser": "Chromium 145.0.7632.0",
+      "fixture": "isolated synthetic archive; native IndexedDB",
+      "counts": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "errors": [],
+      "results": [
+        {
+          "name": "原生IndexedDB与Chromium启动完整前端",
+          "status": "passed"
+        },
+        {
+          "name": "无档世界设定入口可见且可打开编辑器",
+          "status": "passed"
+        },
+        {
+          "name": "各新设置入口位于对应原页面",
+          "status": "passed"
+        },
+        {
+          "name": "真实持久化桥接转换旧档并保持数值",
+          "status": "passed"
+        },
+        {
+          "name": "加载当前档与另一旧档恢复各自属性规则",
+          "status": "passed"
+        },
+        {
+          "name": "整页撤回转换恢复旧值与七属性定义",
+          "status": "passed"
+        },
+        {
+          "name": "无档新开局继承自定义模板并初始化独立root",
+          "status": "passed"
+        },
+        {
+          "name": "手机页面无整体横向溢出且脚本无异常",
+          "status": "passed"
+        }
+      ]
+    },
+    "host-load-fixed.json": {
+      "at": "2026-12-04T10:31:41.038Z",
+      "version": "8.2.2.7exp-lab.2",
+      "method": "SillyTavern 1.19.1 + Tavern Helper 4.12.2; native regex file import; raw trigger message; actual iframe; Chromium 145",
+      "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "htmlSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "results": [
+        {
+          "name": "最终正则通过酒馆原生导入和助手iframe启动",
+          "status": "passed"
+        },
+        {
+          "name": "实际助手渲染后全部脚本与构建输入逐字一致且语法有效",
+          "status": "passed",
+          "scriptCount": 25
+        },
+        {
+          "name": "真实助手首页世界设定按钮和编辑器可操作",
+          "status": "passed"
+        },
+        {
+          "name": "宿主刷新后同一正则再次初始化成功并保持脚本文本",
+          "status": "passed"
+        },
+        {
+          "name": "真实宿主启动和刷新无脚本与Promise异常",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "telemetry": {
+        "startedAt": "2026-12-04T10:31:33.475Z",
+        "elapsedMs": 7546,
+        "events": [
+          {
+            "system": "startup",
+            "phase": "诊断探针已执行",
+            "detail": "",
+            "at": "2026-12-04T10:31:33.476Z",
+            "elapsedMs": 1
+          },
+          {
+            "system": "grid",
+            "phase": "等待游戏本体就绪",
+            "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+            "at": "2026-12-04T10:31:35.076Z",
+            "elapsedMs": 1601
+          },
+          {
+            "system": "settings",
+            "phase": "写入成功",
+            "detail": "V650_REMOVED_SYSTEMS_MIGRATED",
+            "at": "2026-12-04T10:31:36.272Z",
+            "elapsedMs": 2797
+          },
+          {
+            "system": "grid",
+            "phase": "等待游戏本体就绪",
+            "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+            "at": "2026-12-04T10:31:36.593Z",
+            "elapsedMs": 3118
+          },
+          {
+            "system": "settings",
+            "phase": "写入成功",
+            "detail": "FANTASY_LIVING_WORLD_ENGINE_V7",
+            "at": "2026-12-04T10:31:36.914Z",
+            "elapsedMs": 3439
+          },
+          {
+            "system": "grid",
+            "phase": "等待游戏本体就绪",
+            "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+            "at": "2026-12-04T10:31:36.918Z",
+            "elapsedMs": 3443
+          },
+          {
+            "system": "startup",
+            "phase": "启动遮罩已解除",
+            "detail": "",
+            "at": "2026-12-04T10:31:37.351Z",
+            "elapsedMs": 3876
+          },
+          {
+            "system": "grid",
+            "phase": "正在初始化地图界面",
+            "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+            "at": "2026-12-04T10:31:37.623Z",
+            "elapsedMs": 4148
+          },
+          {
+            "system": "grid",
+            "phase": "像素地图已就绪",
+            "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+            "at": "2026-12-04T10:31:37.625Z",
+            "elapsedMs": 4150
+          },
+          {
+            "system": "settings",
+            "phase": "写入成功",
+            "detail": "FANTASY_LIVING_WORLD_ENGINE_V7",
+            "at": "2026-12-04T10:31:38.471Z",
+            "elapsedMs": 4996
+          }
+        ],
+        "errors": [
+          {
+            "source": "resource",
+            "message": "IMG http://127.0.0.1:8018/",
+            "at": "2026-12-04T10:31:33.890Z"
+          },
+          {
+            "source": "resource",
+            "message": "IMG http://127.0.0.1:8018/",
+            "at": "2026-12-04T10:31:33.890Z"
+          },
+          {
+            "source": "resource",
+            "message": "IMG http://127.0.0.1:8018/",
+            "at": "2026-12-04T10:31:33.890Z"
+          },
+          {
+            "source": "resource",
+            "message": "IMG http://127.0.0.1:8018/",
+            "at": "2026-12-04T10:31:33.890Z"
+          }
+        ]
+      },
+      "counts": {
+        "passed": 5,
+        "failed": 0
+      }
+    },
+    "host-save-fixed.json": {
+      "at": "2026-12-04T10:34:50.956Z",
+      "version": "8.2.2.7exp-lab.2",
+      "method": "Actual SillyTavern + Tavern Helper; delivered regex; native IndexedDB; UI clicks; real HTTP relay to controlled local model response",
+      "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "rows": [
+        {
+          "name": "真实助手载入已有存档并解除加载遮罩",
+          "status": "passed"
+        },
+        {
+          "name": "变量请求通过酒馆后端转发，取消预览后保持存档原值",
+          "status": "passed"
+        },
+        {
+          "name": "真实变量预览确认后内存与IndexedDB一致",
+          "status": "passed"
+        },
+        {
+          "name": "宿主刷新重新载入后保留已确认变量",
+          "status": "passed"
+        },
+        {
+          "name": "真实助手手机宽度无整页横向溢出",
+          "status": "passed"
+        },
+        {
+          "name": "两次操作各请求一次且宿主无脚本异常",
+          "status": "passed"
+        }
+      ],
+      "requests": 2,
+      "geometry": {
+        "width": 307,
+        "scrollWidth": 307
+      },
+      "errors": [],
+      "counts": {
+        "passed": 6,
+        "failed": 0
+      }
+    },
+    "host-feature-results.json": {
+      "at": "2026-12-04T10:37:26.008Z",
+      "htmlSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "method": "Actual SillyTavern 1.19.1 + Tavern Helper 4.12.2 iframe, native IndexedDB, synthetic archive, UI file uploads and confirmation; clock via guarded runtime mutation",
+      "rows": [
+        {
+          "name": "完整回合的已保存正文来源包含在场NPC与楼层",
+          "status": "passed",
+          "evidence": {
+            "id": 2,
+            "facts": {
+              "npcIds": [
+                "C1"
+              ],
+              "placeIds": [],
+              "completedTaskIds": []
+            },
+            "source": {
+              "archive": "19项完整回合验收",
+              "owner": "B1",
+              "sourceId": "log:2",
+              "floor": 2,
+              "logId": 2,
+              "revision": 0
+            }
+          }
+        },
+        {
+          "name": "真实书信UI寄出在途信件并保存",
+          "status": "passed",
+          "evidence": {
+            "id": "letter:0",
+            "status": "queued",
+            "delay": 60
+          }
+        },
+        {
+          "name": "真实书信UI撤回在途信并落库",
+          "status": "passed"
+        },
+        {
+          "name": "游戏时间提交送达一次且知情范围按收件人筛选",
+          "status": "passed",
+          "evidence": {
+            "status": "delivered",
+            "deliveredAt": 540,
+            "recipientOnly": true
+          }
+        },
+        {
+          "name": "内容文件实际上传预览确认后持久化",
+          "status": "passed"
+        },
+        {
+          "name": "已确认事实发现剧情与支线，接受按钮提交",
+          "status": "passed"
+        },
+        {
+          "name": "读取章节不推进，已确认状态提交才前进",
+          "status": "passed",
+          "evidence": {
+            "before": "first",
+            "after": "last"
+          }
+        },
+        {
+          "name": "剧情退出UI确认后停止注入",
+          "status": "passed"
+        },
+        {
+          "name": "素材候选UI确认已发生后退出候选列表",
+          "status": "passed"
+        },
+        {
+          "name": "上传图片实际解码裁剪并原子应用头像",
+          "status": "passed",
+          "evidence": {
+            "localImages": 1,
+            "avatarBytes": 11983
+          }
+        },
+        {
+          "name": "图库同图独立立绘用途持久化",
+          "status": "passed"
+        },
+        {
+          "name": "刷新重载后书信剧情素材与两种图片保持提交结果",
+          "status": "passed"
+        },
+        {
+          "name": "上述真实宿主交互无脚本异常",
+          "status": "passed"
+        }
+      ],
+      "errors": [],
+      "counts": {
+        "passed": 13,
+        "failed": 0
+      }
+    },
+    "host-world-results.json": {
+      "at": "2026-12-04T10:40:44.648Z",
+      "htmlSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "method": "Actual SillyTavern + Helper, native IndexedDB, guarded synthetic archive, actual custom API via host relay to controlled local HTTP response; world public runNow and actual parser/commit",
+      "rows": [
+        {
+          "name": "真实世界请求经过酒馆后端并原子保存已提交场外人物",
+          "status": "passed",
+          "evidence": {
+            "ok": true,
+            "state": "场外推演已保存",
+            "world": {
+              "version": 1,
+              "mail": {
+                "seq": 0,
+                "items": [],
+                "receipts": {}
+              },
+              "schedule": {
+                "actors": {
+                  "C2": {
+                    "nextAt": 1920,
+                    "lastAttemptAt": 480,
+                    "lastSuccessAt": 480,
+                    "failures": 0,
+                    "owner": "B1"
+                  }
+                },
+                "receipts": {
+                  "B1:world:2:1年1月1日 08:00:C2": {
+                    "success": true,
+                    "at": 480
+                  }
+                }
+              },
+              "results": [
+                {
+                  "owner": "B1",
+                  "sourceId": "world:2:1年1月1日 08:00",
+                  "at": 480,
+                  "kind": "success",
+                  "title": "已保存",
+                  "detail": "正文和本次变化已保存。"
+                }
+              ]
+            },
+            "report": {
+              "accepted": {
+                "npcPatches": [
+                  {
+                    "id": "C2",
+                    "fields": {
+                      "status": "场外推演已保存"
+                    },
+                    "reason": ""
+                  }
+                ],
+                "moneyChanges": [],
+                "itemChanges": [],
+                "poolChanges": [],
+                "relationChanges": [],
+                "npcLifeChanges": []
+              },
+              "rejected": [
+                "首次基线或无可靠新增时间：不追扣资源。"
+              ]
+            }
+          }
+        },
+        {
+          "name": "同游戏时间已成功人物不会再次进入实际请求候选",
+          "status": "passed",
+          "evidence": {
+            "relevantIds": []
+          }
+        },
+        {
+          "name": "真实无效世界返回触发失败退避而不登记成功",
+          "status": "passed",
+          "evidence": {
+            "ok": false,
+            "prior": 480,
+            "actor": {
+              "nextAt": 2040,
+              "lastAttemptAt": 1980,
+              "lastSuccessAt": 480,
+              "failures": 1,
+              "owner": "B1"
+            },
+            "result": {
+              "owner": "B1",
+              "sourceId": "world:2:1年1月2日 09:00",
+              "at": 1980,
+              "kind": "prose-only",
+              "title": "正文已保存，变化待处理",
+              "detail": "可从本轮重新结算变化。"
+            }
+          }
+        },
+        {
+          "name": "世界事件保持原回合scope且无运行异常",
+          "status": "passed",
+          "evidence": {
+            "events": [
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 2,
+                "turnId": "",
+                "stage": "world",
+                "status": "queued",
+                "kind": "world",
+                "at": 1796380649758
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 2,
+                "turnId": "",
+                "stage": "world",
+                "status": "completed",
+                "outcome": "committed",
+                "kind": "world",
+                "at": 1796380650741
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 3,
+                "turnId": "",
+                "stage": "world",
+                "status": "queued",
+                "kind": "world",
+                "at": 1796380751173
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 3,
+                "turnId": "",
+                "stage": "world",
+                "status": "completed",
+                "outcome": "committed",
+                "kind": "world",
+                "at": 1796380751593
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 4,
+                "turnId": "",
+                "stage": "world",
+                "status": "queued",
+                "kind": "world",
+                "at": 1796380843809
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 4,
+                "turnId": "",
+                "stage": "world",
+                "status": "completed",
+                "outcome": "committed",
+                "kind": "world",
+                "at": 1796380844175
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 4,
+                "turnId": "",
+                "stage": "world",
+                "status": "queued",
+                "kind": "world",
+                "at": 1796380844400
+              },
+              {
+                "stage": "世界推演",
+                "status": "failed",
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 4,
+                "turnId": "",
+                "kind": "world",
+                "at": 1796380844554
+              },
+              {
+                "archive": "世界请求最终验收",
+                "owner": "B1",
+                "epoch": 4,
+                "turnId": "",
+                "stage": "world",
+                "status": "failed",
+                "reason": "unknown",
+                "kind": "failure",
+                "at": 1796380844555
+              }
+            ]
+          }
+        }
+      ],
+      "requests": [
+        {
+          "url": "/v1/chat/completions",
+          "mode": "success",
+          "chars": 12824,
+          "containsC2": true
+        },
+        {
+          "url": "/v1/chat/completions",
+          "mode": "invalid",
+          "chars": 13492,
+          "containsC2": true
+        }
+      ],
+      "errors": [],
+      "counts": {
+        "passed": 4,
+        "failed": 0
+      }
+    },
+    "host-memory-results.json": {
+      "at": "2026-12-04T10:54:08.070Z",
+      "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "method": "Actual SillyTavern + Tavern Helper; synthetic archive, real backend HTTP relay to controlled local model; actual send/delete controls",
+      "rows": [
+        {
+          "name": "真实宿主准备、召回和正文提示词包含远期总结及NPC经历",
+          "status": "passed",
+          "evidence": {
+            "requestCount": 1,
+            "hasHistoryMemory": true,
+            "hasOldFact": true,
+            "report": {
+              "sourceSegments": 10,
+              "expanded": 7,
+              "indexed": 4,
+              "expandedChars": 246,
+              "budget": 6000,
+              "memoryBudget": 5982,
+              "directChars": 18,
+              "usedChars": 497,
+              "strongRecall": 2,
+              "weakRecall": 5,
+              "refilledOriginals": 0,
+              "candidates": [
+                {
+                  "sourceId": "ai:1",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 1,
+                  "end": 1,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "只带索引",
+                  "selected": false
+                },
+                {
+                  "sourceId": "ai:2",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 2,
+                  "end": 2,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "只带索引",
+                  "selected": false
+                },
+                {
+                  "sourceId": "ai:3",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 3,
+                  "end": 3,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "只带索引",
+                  "selected": false
+                },
+                {
+                  "sourceId": "ai:4",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "本轮摘要",
+                  "start": 4,
+                  "end": 4,
+                  "score": 52,
+                  "level": "strong",
+                  "reasons": [
+                    "提到人物：测试旅伴",
+                    "命中人物编号",
+                    "命中相关词"
+                  ],
+                  "excludedReason": "",
+                  "selected": true
+                },
+                {
+                  "sourceId": "ai:5",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 5,
+                  "end": 5,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "只带索引",
+                  "selected": false
+                },
+                {
+                  "sourceId": "ai:6",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 6,
+                  "end": 6,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "",
+                  "selected": true
+                },
+                {
+                  "sourceId": "ai:7",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 7,
+                  "end": 7,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "",
+                  "selected": true
+                },
+                {
+                  "sourceId": "ai:8",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 8,
+                  "end": 8,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "",
+                  "selected": true
+                },
+                {
+                  "sourceId": "ai:9",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 9,
+                  "end": 9,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "",
+                  "selected": true
+                },
+                {
+                  "sourceId": "ai:10",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 10,
+                  "end": 10,
+                  "score": 0,
+                  "level": "weak",
+                  "reasons": [],
+                  "excludedReason": "",
+                  "selected": true
+                }
+              ],
+              "indexItems": [
+                {
+                  "sourceId": "ai:1",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 1,
+                  "end": 1
+                },
+                {
+                  "sourceId": "ai:2",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 2,
+                  "end": 2
+                },
+                {
+                  "sourceId": "ai:3",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 3,
+                  "end": 3
+                },
+                {
+                  "sourceId": "ai:5",
+                  "revision": "1",
+                  "owner": "B1",
+                  "kind": "原文补缺",
+                  "start": 5,
+                  "end": 5
+                }
+              ]
+            }
+          }
+        },
+        {
+          "name": "本次确认正文只为实际提及人物保存楼层来源",
+          "status": "passed",
+          "evidence": {
+            "sources": [
+              {
+                "npcId": "C1",
+                "sourceId": "log:4",
+                "floor": 4
+              },
+              {
+                "npcId": "C1",
+                "sourceId": "log:14",
+                "floor": 14
+              }
+            ]
+          }
+        },
+        {
+          "name": "真实右键删楼同步清理当前、初始及所有可恢复快照经历",
+          "status": "passed",
+          "evidence": {
+            "logExists": false,
+            "currentHas": false,
+            "initialHas": false,
+            "snapshotHas": false,
+            "memoryHas": false
+          }
+        },
+        {
+          "name": "重载保留其他来源且删除来源未复活",
+          "status": "passed",
+          "evidence": {
+            "remaining": [
+              "log:14"
+            ]
+          }
+        },
+        {
+          "name": "真实快照回溯截断后续楼层且已删经历未复活",
+          "status": "passed",
+          "evidence": {
+            "lastLogId": 12,
+            "remaining": []
+          }
+        }
+      ],
+      "requests": [
+        {
+          "url": "/v1/chat/completions",
+          "stream": false,
+          "chars": 26646
+        }
+      ],
+      "errors": [],
+      "counts": {
+        "passed": 5,
+        "failed": 0
+      }
+    }
+  },
+  "fullHostTurn": {
+    "at": "2026-12-04T10:35:32.782Z",
+    "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+    "result": {
+      "logs": [
+        {
+          "id": 1,
+          "type": "user",
+          "content": "> 与测试旅伴确认明早去码头"
+        },
+        {
+          "id": 2,
+          "type": "ai",
+          "content": "<content>测试旅伴把旧钥匙放在桌上，约好明早一起去码头。你们在旅馆整理行装。</content>\n<y_actions>y_update(\"B1\",{\"4\":\"完整回合已确认\"})\ny_summary_s(\"与测试旅伴确认明早去码头。\")</y_actions>",
+          "facts": {
+            "npcIds": [
+              "C1"
+            ],
+            "placeIds": [],
+            "completedTaskIds": []
+          },
+          "labSource": {
+            "archive": "19项完整回合验收",
+            "owner": "B1",
+            "sourceId": "log:2",
+            "floor": 2,
+            "logId": 2,
+            "revision": 0
+          }
+        }
+      ],
+      "status": "完整回合已确认",
+      "events": [
+        {
+          "archive": "加载修复验收",
+          "owner": "B1",
+          "epoch": 1,
+          "turnId": "",
+          "operationId": "op_1",
+          "stage": "显示历史",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380488876
+        },
+        {
+          "archive": "加载修复验收",
+          "owner": "B1",
+          "epoch": 1,
+          "turnId": "",
+          "operationId": "op_1",
+          "stage": "显示历史",
+          "status": "completed",
+          "durationMs": 12.9,
+          "kind": "measure",
+          "at": 1796380488888
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "",
+          "operationId": "op_2",
+          "stage": "显示历史",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380493754
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "",
+          "operationId": "op_2",
+          "stage": "显示历史",
+          "status": "completed",
+          "durationMs": 16.9,
+          "kind": "measure",
+          "at": 1796380493771
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "",
+          "operationId": "op_3",
+          "stage": "保存状态",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380494275
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "",
+          "operationId": "op_3",
+          "stage": "保存状态",
+          "status": "completed",
+          "durationMs": 105.3,
+          "kind": "measure",
+          "at": 1796380494380
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "stage": "准备本轮",
+          "status": "running",
+          "kind": "main",
+          "at": 1796380508059
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "stage": "查找旧事",
+          "status": "running",
+          "kind": "memory",
+          "at": 1796380509213
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "stage": "查找旧事",
+          "status": "completed",
+          "kind": "memory",
+          "at": 1796380509220
+        },
+        {
+          "type": "selection",
+          "budget": 10000,
+          "usedChars": 0,
+          "sourceSegments": 0,
+          "expanded": 0,
+          "indexed": 0,
+          "strongRecall": 0,
+          "weakRecall": 0,
+          "refilledOriginals": 0,
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "kind": "memory",
+          "at": 1796380509225
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "operationId": "op_5",
+          "stage": "生成正文",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380509261
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "stage": "主剧情 API",
+          "status": "failed",
+          "durationMs": 1622,
+          "requestId": "v822-api-mx8uknzu-1",
+          "callId": "v822-api-mx8uknzu-1",
+          "operationId": "call:v822-api-mx8uknzu-1",
+          "route": "parent",
+          "model": "unknown",
+          "modelAttribution": "unknown",
+          "call": true,
+          "kind": "request",
+          "at": 1796380510928
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "operationId": "op_5",
+          "stage": "生成正文",
+          "status": "failed",
+          "reason": "unknown",
+          "durationMs": 1677.5,
+          "kind": "measure",
+          "at": 1796380510938
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 2,
+          "turnId": "Lmx8ukn17_4",
+          "stage": "本轮处理结束",
+          "status": "ended",
+          "kind": "main",
+          "at": 1796380511095
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "",
+          "operationId": "op_6",
+          "stage": "显示历史",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380523881
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "",
+          "operationId": "op_6",
+          "stage": "显示历史",
+          "status": "completed",
+          "durationMs": 17.3,
+          "kind": "measure",
+          "at": 1796380523899
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "",
+          "operationId": "op_7",
+          "stage": "保存状态",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380523984
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "",
+          "operationId": "op_7",
+          "stage": "保存状态",
+          "status": "completed",
+          "durationMs": 37.7,
+          "kind": "measure",
+          "at": 1796380524022
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "准备本轮",
+          "status": "running",
+          "kind": "main",
+          "at": 1796380529634
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "查找旧事",
+          "status": "running",
+          "kind": "memory",
+          "at": 1796380531026
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "查找旧事",
+          "status": "completed",
+          "kind": "memory",
+          "at": 1796380531032
+        },
+        {
+          "type": "selection",
+          "budget": 10000,
+          "usedChars": 0,
+          "sourceSegments": 0,
+          "expanded": 0,
+          "indexed": 0,
+          "strongRecall": 0,
+          "weakRecall": 0,
+          "refilledOriginals": 0,
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "kind": "memory",
+          "at": 1796380531033
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "operationId": "op_9",
+          "stage": "生成正文",
+          "status": "running",
+          "kind": "measure",
+          "at": 1796380531043
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "主剧情 API",
+          "status": "completed",
+          "durationMs": 525,
+          "requestId": "v822-api-mx8ul4s1-2",
+          "callId": "v822-api-mx8ul4s1-2",
+          "operationId": "call:v822-api-mx8ul4s1-2",
+          "route": "parent",
+          "model": "unknown",
+          "modelAttribution": "unknown",
+          "call": true,
+          "kind": "request",
+          "at": 1796380531583
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "operationId": "op_9",
+          "stage": "生成正文",
+          "status": "completed",
+          "durationMs": 541,
+          "kind": "measure",
+          "at": 1796380531584
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "prose",
+          "status": "completed",
+          "outcome": "committed",
+          "logId": 2,
+          "kind": "commit",
+          "at": 1796380532530
+        },
+        {
+          "archive": "19项完整回合验收",
+          "owner": "B1",
+          "epoch": 3,
+          "turnId": "Lmx8ul3oi_8",
+          "stage": "本轮处理结束",
+          "status": "ended",
+          "kind": "main",
+          "at": 1796380532647
+        }
+      ],
+      "text": "",
+      "telemetry": [
+        {
+          "source": "resource",
+          "message": "IMG http://127.0.0.1:8018/",
+          "at": "2026-12-04T10:34:37.292Z"
+        },
+        {
+          "source": "resource",
+          "message": "IMG http://127.0.0.1:8018/",
+          "at": "2026-12-04T10:34:37.292Z"
+        },
+        {
+          "source": "resource",
+          "message": "IMG http://127.0.0.1:8018/",
+          "at": "2026-12-04T10:34:37.292Z"
+        },
+        {
+          "source": "resource",
+          "message": "IMG http://127.0.0.1:8018/",
+          "at": "2026-12-04T10:34:37.469Z"
+        }
+      ]
+    },
+    "requests": [
+      {
+        "url": "/v1/chat/completions",
+        "stream": true,
+        "chars": 25861
+      }
+    ],
+    "errors": []
+  },
+  "limits": [
+    "真实宿主使用合成存档和受控本地模型响应，覆盖酒馆后端转发、实际解析、事务和界面。",
+    "宿主未配置embedding端点与模型；语义融合的真实外部服务效果待用户配置后验证。",
+    "长档基准是Node VM模块对照，不是浏览器完整回合或峰值内存测量。"
+  ],
+  "memory-acceptance.json": {
+    "generatedAt": "2026-12-04T10:17:11.958Z",
+    "scope": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "18"
+    ],
+    "source": {
+      "file": "lab-memory.js",
+      "sha256": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720"
+    },
+    "summary": {
+      "moduleChecks": 13,
+      "passed": 13,
+      "failed": 0,
+      "legacySuite": "passed",
+      "realEmbedding": "unconfigured",
+      "benchmarkSourceMatches": true,
+      "overall": "module evidence complete; real embedding and full host-generation chain not fully accepted"
+    },
+    "fixes": [
+      {
+        "problem": "C10命中C1及place-10命中place-1",
+        "resolution": "按稳定编号边界匹配实体与地点ID"
+      },
+      {
+        "problem": "同名仅名称可被误附会",
+        "resolution": "名称/别名必须唯一；明确ID优先，事实元数据存在时不以另一人物名称覆盖"
+      }
+    ],
+    "checks": [
+      {
+        "id": "01a",
+        "name": "章节/宏观覆盖去重和来源区间",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "macroRange": [
+            1,
+            10
+          ],
+          "suppressedCoveredSourceId": "ai:4",
+          "sourceKinds": [
+            "宏观总结",
+            "原文补缺"
+          ]
+        }
+      },
+      {
+        "id": "01b",
+        "name": "修订、物理删楼和跨玩家私有原文隔离",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "revisionRecomputed": true,
+          "deletedPhysicalCandidateRemoved": true,
+          "privateOtherOwnerExcluded": true
+        }
+      },
+      {
+        "id": "01c",
+        "name": "删楼显式失效幂等、跨玩家隔离与缓存报告清理",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "explicitSourceInvalidation": true,
+          "idempotent": true,
+          "otherOwnerPreserved": true,
+          "otherSourcePreserved": true,
+          "reportCleared": true
+        }
+      },
+      {
+        "id": "02a",
+        "name": "C10不匹配C1，名称改动仍按稳定ID检索",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "exactId": "C10",
+          "excludedId": "C1",
+          "renamePreservesId": true
+        }
+      },
+      {
+        "id": "02b",
+        "name": "同名仅名称不推断实体；明确ID和唯一别名可消歧",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "ambiguousName": "林岚",
+          "requiresIdOrUniqueAlias": true
+        }
+      },
+      {
+        "id": "02c",
+        "name": "地点ID精确匹配与已取消承诺不获得待办加权",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "placeIdPrefixCollisionExcluded": true,
+          "cancelledCommitmentNotBoosted": true,
+          "openCommitmentBoosted": true
+        }
+      },
+      {
+        "id": "03a",
+        "name": "语义缓存增量、修订失效及选择融合（合成传输）",
+        "status": "passed",
+        "kind": "synthetic_transport",
+        "evidence": {
+          "transport": "synthetic_only",
+          "firstInputCount": 13,
+          "repeatInputCount": 1,
+          "revisedInputCount": 2,
+          "sourceDeletionInvalidatesPreparedScores": true
+        }
+      },
+      {
+        "id": "03b",
+        "name": "乱序索引接受；重复、缺失与非数值向量回退（合成传输）",
+        "status": "passed",
+        "kind": "synthetic_transport",
+        "evidence": {
+          "reverseAccepted": true,
+          "duplicateMissingNonfiniteFallback": true,
+          "transport": "synthetic_only"
+        }
+      },
+      {
+        "id": "03c",
+        "name": "来源删除后晚到语义回包不再提供旧候选",
+        "status": "passed",
+        "kind": "synthetic_transport",
+        "evidence": {
+          "lateReplyIgnored": true,
+          "emptyStaleResult": true,
+          "transport": "synthetic_only"
+        }
+      },
+      {
+        "id": "04",
+        "name": "强弱数量、原文回填范围、近期排重和超长裁剪",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "strong": 1,
+          "weak": 1,
+          "refilledOriginals": 1,
+          "clippedUsedChars": 230
+        }
+      },
+      {
+        "id": "05",
+        "name": "预算等于实际注入字符并保留排除解释与作用域",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "actualPromptCharacters": 336,
+          "budget": 512,
+          "tokenEstimate": false,
+          "actualServiceTokensProvided": false,
+          "reportOwnerIsolation": true
+        }
+      },
+      {
+        "id": "06a",
+        "name": "确认事实、NPC在场回退、修订替换与过期修订拒绝",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "unconfirmedRejected": true,
+          "unmentionedPresentNpcExcluded": true,
+          "revisionReplaced": true,
+          "olderRevisionIgnored": true,
+          "sourceFloor": 4
+        }
+      },
+      {
+        "id": "06b",
+        "name": "同名在场回退不附会、跨玩家私有分区与快照回退",
+        "status": "passed",
+        "kind": "synthetic_module",
+        "evidence": {
+          "ambiguousFallbackExcluded": true,
+          "otherOwnerExcluded": true,
+          "restoredSnapshotHasNoFutureExperience": true,
+          "requiresHostSnapshotRestore": true
+        }
+      }
+    ],
+    "legacySuite": {
+      "command": "node lab-memory-tests.cjs",
+      "exitCode": 0,
+      "status": "passed",
+      "summary": "lab-memory-tests: source/coverage/relevance/budget/privacy/embedding/UI/browser assertions passed",
+      "error": null
+    },
+    "realEmbedding": {
+      "authorization": "read-only existing 9225 CDP / 8018 / TH-message--1--0 / FantasyWorldDB.settings",
+      "status": "unconfigured",
+      "reason": "no_complete_embedding_endpoint_and_model",
+      "availability": [],
+      "networkRequests": 0,
+      "hostModuleAvailable": true,
+      "credentialsExposed": false,
+      "configurationMutated": false
+    },
+    "features": [
+      {
+        "id": "01",
+        "name": "分层来源与去重",
+        "checks": [
+          "01a",
+          "01b",
+          "01c"
+        ],
+        "sourceAnchors": [
+          "function buildCandidates",
+          "const sourceFor",
+          "const rangeOf",
+          "function invalidateSource"
+        ],
+        "hostBoundary": "物理日志删除能移除候选；NPC经历随状态快照存储，宿主删楼/回退还必须恢复对应状态。",
+        "status": "module_passed_host_chain_pending",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 172,
+            "anchor": "function buildCandidates"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 124,
+            "anchor": "const sourceFor"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 128,
+            "anchor": "const rangeOf"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 631,
+            "anchor": "function invalidateSource"
+          }
+        ]
+      },
+      {
+        "id": "02",
+        "name": "人物、地点和当前事项检索",
+        "checks": [
+          "02a",
+          "02b",
+          "02c"
+        ],
+        "sourceAnchors": [
+          "const hasId",
+          "function uniqueNameMention",
+          "function entityMatch",
+          "function scoreCandidate"
+        ],
+        "hostBoundary": "同名仅名称不归属具体实体。明确ID和唯一别名可消歧；不把检索候选当成新事实。",
+        "status": "module_passed_host_chain_pending",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 35,
+            "anchor": "const hasId"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 155,
+            "anchor": "function uniqueNameMention"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 231,
+            "anchor": "function entityMatch"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 246,
+            "anchor": "function scoreCandidate"
+          }
+        ]
+      },
+      {
+        "id": "03",
+        "name": "本地与向量检索融合",
+        "checks": [
+          "03a",
+          "03b",
+          "03c"
+        ],
+        "sourceAnchors": [
+          "const signatureOf",
+          "async function requestEmbeddings",
+          "async function prepare"
+        ],
+        "hostBoundary": "缓存/索引/失效/超时/断网与格式边界为合成传输测试；实际服务结果另列realEmbedding，不能互相替代。",
+        "status": "module_passed_real_service_unverified",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 465,
+            "anchor": "const signatureOf"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 492,
+            "anchor": "async function requestEmbeddings"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 532,
+            "anchor": "async function prepare"
+          }
+        ]
+      },
+      {
+        "id": "04",
+        "name": "强弱召回与原文回填",
+        "checks": [
+          "04"
+        ],
+        "sourceAnchors": [
+          "function createSelection"
+        ],
+        "hostBoundary": "真实生成请求最终提示词包含情况仍需宿主完整回合证据。",
+        "status": "module_passed_host_chain_pending",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 316,
+            "anchor": "function createSelection"
+          }
+        ]
+      },
+      {
+        "id": "05",
+        "name": "分层预算与召回解释",
+        "checks": [
+          "05"
+        ],
+        "sourceAnchors": [
+          "const stats = {",
+          "function scopedReport",
+          "async function renderPage"
+        ],
+        "hostBoundary": "计量为实际注入字符串长度（UTF-16字符单位），不是服务账单token。",
+        "status": "module_passed_host_chain_pending",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 432,
+            "anchor": "const stats = {"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 651,
+            "anchor": "function scopedReport"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 714,
+            "anchor": "async function renderPage"
+          }
+        ]
+      },
+      {
+        "id": "06",
+        "name": "NPC个人经历",
+        "checks": [
+          "06a",
+          "06b"
+        ],
+        "sourceAnchors": [
+          "function augmentState",
+          "function experiences"
+        ],
+        "hostBoundary": "confirmed/facts是宿主提供的事实契约，不对自然语言做真伪判定；需宿主正确标记提交、在场提及、楼层及回退。",
+        "status": "module_passed_host_chain_pending",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 581,
+            "anchor": "function augmentState"
+          },
+          {
+            "file": "lab-memory.js",
+            "line": 655,
+            "anchor": "function experiences"
+          }
+        ]
+      },
+      {
+        "id": "18",
+        "name": "长档复制与扫描量",
+        "checks": [],
+        "sourceAnchors": [
+          "async function prepare"
+        ],
+        "hostBoundary": "本次复用独立benchmark；不声称峰值内存、浏览器端到端延迟或所有存档均同等改善。",
+        "status": "benchmark_passed",
+        "sourceLocations": [
+          {
+            "file": "lab-memory.js",
+            "line": 532,
+            "anchor": "async function prepare"
+          }
+        ]
+      }
+    ],
+    "benchmark": {
+      "file": "lab-memory-benchmark-results.json",
+      "generatedAt": "2026-12-04T10:13:56.924Z",
+      "sourceSha256": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
+      "sourceMatches": true,
+      "summary": {
+        "baseline": {
+          "medianPrepareMs": 1015.364,
+          "medianSelectMs": 80.501,
+          "medianTotalMs": 1115.792,
+          "minTotalMs": 993.78,
+          "maxTotalMs": 1722.345
+        },
+        "current": {
+          "medianPrepareMs": 0.032,
+          "medianSelectMs": 84.661,
+          "medianTotalMs": 84.693,
+          "minTotalMs": 78.321,
+          "maxTotalMs": 104.434
+        }
+      },
+      "equivalence": {
+        "allTenTimedRunsEqual": true,
+        "instrumentedRunsEqual": true,
+        "sha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1",
+        "selectedSourceIds": [
+          "ai:3900",
+          "ai:3800",
+          "ai:3700",
+          "ai:3600",
+          "ai:3500",
+          "ai:3400",
+          "ai:3936",
+          "user:3977",
+          "user:3991",
+          "ai:3992",
+          "user:3993",
+          "ai:3994",
+          "user:3995"
+        ],
+        "recentLogIds": [
+          3996,
+          3997,
+          3998,
+          3999,
+          4000
+        ],
+        "promptChars": 9989,
+        "promptLogCount": 6,
+        "hiddenLogCount": 3388
+      },
+      "workCounts": {
+        "baseline": {
+          "candidateBuilds": 3,
+          "ownerEligibilityChecks": 12000,
+          "signatureCalls": 1,
+          "signatureInputRows": 4000,
+          "selectionCalls": 2,
+          "scoredSegments": 268,
+          "hashCalls": 4001,
+          "hashedUtf16Units": 3193349
+        },
+        "current": {
+          "candidateBuilds": 1,
+          "ownerEligibilityChecks": 4000,
+          "signatureCalls": 0,
+          "signatureInputRows": 0,
+          "selectionCalls": 1,
+          "scoredSegments": 134,
+          "hashCalls": 0,
+          "hashedUtf16Units": 0
+        }
+      },
+      "boundaries": [
+        "Node VM static module benchmark, not browser/SillyTavern end-to-end latency.",
+        "Single synthetic archive and owner; disabled embedding only. No remote API, rendering, database, disk loading, history preparation or archive serialization in timed region.",
+        "Baseline restores exactly the two changed paths in the current module, not a historical whole-repository checkout.",
+        "No peak-memory claim or memory measurement; fixed snapshot payload is carried as input but this pipeline does not serialize or clone it.",
+        "JIT, automatic GC, operating-system scheduling and concurrent machine load may affect timings; five alternating measurements are not a statistical guarantee.",
+        "Work counters run separately to avoid adding instrumentation overhead to reported timings."
+      ]
+    },
+    "hostEvidenceBoundary": [
+      "本报告的功能断言来自独立合成状态与原模块回归；完整宿主生成/重算/删楼/回退链路由主验收另行合并。",
+      "宿主仅进行了已授权的配置只读核查；没有刷新、导航或写入持久配置。",
+      "没有embedding配置时不发外部请求；mock向量不能作为真实语义服务的通过证据。"
+    ]
+  },
+  "world-transaction-acceptance.json": {
+    "at": "2026-12-04T10:31:36.279Z",
+    "sourceSha256": "80e57df414f9f003be00564d9ddccfb585ff5867ca84f63a739cc589eac0cb61",
+    "results": [
+      {
+        "command": "node --test lab-world-tests.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "output": "✔ Browser UMD and CommonJS expose the same bounded public API (6.007135ms)\n✔ mail advances only with game time, keeps receipts and replays without duplicate (2.738385ms)\n✔ mail body is private to sender and delivered recipient, even with manipulated clocks (0.452864ms)\n✔ mail rejects sender impersonation and receipt reuse with different content (1.047812ms)\n✔ confirmed NPC incoming mail needs a trusted sender whitelist and source (0.630156ms)\n✔ cancelled/unknown-time mail never delivers; bounds reject before content is added (0.806198ms)\n✔ mail can arrive immediately and preserves literal text rather than interpreting commands (0.393333ms)\n✔ mail capacity and delivery receipts are bounded without forgetting earlier receipts (11.080834ms)\n✔ selectDue filters actual offstage living NPCs, preserves row shape and does not mutate (2.111302ms)\n✔ world receipt records only ids actually submitted and only a settled success counts (1.547396ms)\n✔ world failures use bounded exponential wait and never update last success (0.708281ms)\n✔ cancelled/unsubmitted/missing-success jobs cannot consume the world schedule (0.447188ms)\n✔ world budget, payload ceiling, zero limit, unknown time and rewind are meaningful (1.287448ms)\n✔ a returned-to-scene actor does not receive offstage settlement (0.47276ms)\n✔ full-block rejection classifications never advertise partial success (0.664791ms)\n✔ per-owner result history is bounded and private (0.757916ms)\n✔ world settlement capacity rejects the whole batch before any actor is marked (8.13625ms)\n✔ a safely retried failed evaluation can settle successfully with the same stable receipt (0.778958ms)\n✔ deferred program combat exposes no methods or settings (0.622604ms)\n✔ negative death wording preserves living offstage candidates (0.400469ms)\n✔ installation reads only world configuration and registers only editable world prompts (0.867552ms)\n✔ mail UI writes once and renders untrusted content as literal text (901.459063ms)\n✔ world page displays owner-private saved/rejected results without a combat entry (26.774895ms)\n✔ death predicate follows original explicit status and negative-word boundaries (0.996302ms)\n✔ disabled scheduling and forced evaluation still filter present, dead and missing actors (0.757917ms)\n✔ DOMException numeric abort codes remain cancelled and changed snapshots remain stale (0.391615ms)\n✔ settlement marks only submitted still-offstage living actors and cancelled jobs leave receipts untouched (0.774323ms)\nℹ tests 27\nℹ suites 0\nℹ pass 27\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 1198.156979\n"
+      },
+      {
+        "command": "node boundary-tests.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "output": "PASS 真实切档入口：聚合等待回包时加载另一存档，取消旧请求\nPASS 真实切档入口：聚合预览时加载另一存档，关闭并取消预览\nPASS 真实切档入口：重生成预览时加载另一存档，关闭并取消预览\nPASS 真实角色切换：聚合预览切到另一玩家，取消旧预览\nPASS 真实角色切换：重生成预览切到另一玩家，取消旧预览\nPASS 历史预览一致性：存在保留字段时展示该楼实际将写入的新值\nPASS 当前预览一致性：保留较新字段，逐项前后值与最终 Store 相同\nPASS 重生成取消副作用：NPC 可见性、待写授权和属性点均保持\nPASS 重生成确认：计算和模型各执行一次\nPASS 预览条目：过滤空对象和相同数组造成的虚假变化\nPASS 总结预览一致性：缺少大总结时保留累计层数且不展示删除\nPASS 总结预览一致性：大总结使累计层数归零也展示出来\nPASS 真实界面副作用：新增 NPC 预览取消前不出现登场弹幕或红点\nPASS 真实角色往返切换：返回原角色后旧输入弹窗仍失效\nPASS 属性点真实变更：预览与取消不写入，确认后保存同一数值\nPASS 属性点并发：预览后外部改动使旧确认失效\nRESULT {\"total\":16,\"passed\":16,\"failed\":0}\n"
+      },
+      {
+        "command": "node robustness-tests.cjs",
+        "exitCode": 0,
+        "passed": true,
+        "output": "PASS 聚合停止：等待回包时取消，迟到回包不生效且可重试\nPASS 实际停止按钮：重生成等待回包时停止，保留数据并正常结束\nPASS aggregate：预览时停止任务，关闭窗口且不写入\nPASS regen：预览时停止任务，关闭窗口且不写入\nPASS 聚合重复确认：同一按钮连续点击只提交一次\nPASS 重生成重复确认：属性点不会因连续点击重复增加\nPASS aggregate：预览时存档被删除，旧确认不重建存档\nPASS regen：预览时存档被删除，旧确认不重建存档\nPASS 目标楼层被删除：旧确认保留剩余日志及 Store\nPASS aggregate：预览后的未保存内存编辑使旧确认失效\nPASS regen：预览后的未保存内存编辑使旧确认失效\nPASS 聚合持久化：确认新 NPC 与物品后重建网页仍可读取\nPASS 重生成持久化：确认属性点、总结与楼层快照后重建网页一致\nRESULT {\"total\":13,\"passed\":13,\"failed\":0}\n"
+      }
+    ],
+    "features": [
+      {
+        "id": "07",
+        "status": "module_passed",
+        "checks": [
+          "每次预算及字数",
+          "仅离场存活且存在",
+          "按游戏时间到期",
+          "同receipt幂等",
+          "仅实际提交且仍可写的人物更新调度",
+          "指数退避封顶和重试成功清零",
+          "取消和过期不登记成功"
+        ]
+      },
+      {
+        "id": "08",
+        "status": "module_passed",
+        "checks": [
+          "仅当前发送人",
+          "寄信receipt幂等",
+          "送达前后知情范围",
+          "撤回在途",
+          "重载无重复送达",
+          "回退快照恢复在途",
+          "不明时间不投递"
+        ]
+      },
+      {
+        "id": "10",
+        "status": "module_passed",
+        "checks": [
+          "指令错误整块拒绝",
+          "正文保存与变化结算分别呈现",
+          "已取消DOMException不误报失败",
+          "WORLD_STATE_CHANGED归过期",
+          "旧请求scope与修订校验",
+          "已有边界和健壮性套件"
+        ]
+      }
+    ],
+    "fixes": [
+      "DOMException AbortError的数值code=20不遮蔽name。",
+      "世界状态已变化判为过期，过期回包不登记失败退避。"
+    ],
+    "boundaries": [
+      "模块和原事务边界用例采用受控合成状态；真实酒馆世界请求及保存见host-world-results.json。",
+      "书信时钟推进与回退由已确认存档状态驱动；不判断书信主张本身是否属实。",
+      "结构和事务校验不保证模型叙述与状态语义永远一致。"
+    ]
+  },
+  "content-acceptance.json": {
+    "at": "2026-12-04T10:24:37.094Z",
+    "sourceSha256": "18b21837931471cb1736e687f7393763e8f557fbe3440dc073beb729c666d4fe",
+    "testSha256": "051dbdceb3a1d65f8abf973e5f070976b8740f8cb29cf166454b7652c83568a3",
+    "command": "node --test lab-content-tests.cjs",
+    "exitCode": 0,
+    "counts": {
+      "tests": 24,
+      "passed": 24,
+      "failed": 0
+    },
+    "features": [
+      {
+        "id": "11",
+        "name": "版本、来源、依赖与载入预览",
+        "anchors": [
+          "function normalizePackage",
+          "function inspectPackage",
+          "function importInto",
+          "async function previewUI"
+        ],
+        "checks": [
+          "依赖和反向依赖冲突",
+          "同作者同版本变化/降级拒绝",
+          "同名不同作者独立作品",
+          "预览变更后须重看",
+          "导出可复用且不带进度"
+        ],
+        "status": "module_passed",
+        "locations": [
+          {
+            "file": "lab-content.js",
+            "line": 132,
+            "anchor": "function normalizePackage"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 201,
+            "anchor": "function inspectPackage"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 262,
+            "anchor": "function importInto"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 522,
+            "anchor": "async function previewUI"
+          }
+        ]
+      },
+      {
+        "id": "12",
+        "name": "相邻章节与退出",
+        "anchors": [
+          "function nearbyChapters",
+          "function transition",
+          "async function exit"
+        ],
+        "checks": [
+          "仅确认事实可推进",
+          "读取不推进",
+          "稳定章ID升级映射",
+          "章节移除待确认",
+          "明确退出停止注入与快照回退"
+        ],
+        "status": "module_passed",
+        "locations": [
+          {
+            "file": "lab-content.js",
+            "line": 369,
+            "anchor": "function nearbyChapters"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 278,
+            "anchor": "function transition"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 419,
+            "anchor": "async function exit"
+          }
+        ]
+      },
+      {
+        "id": "13",
+        "name": "遇人到地点支线",
+        "anchors": [
+          "function evaluate",
+          "function advance",
+          "async function accept"
+        ],
+        "checks": [
+          "准确实体条件",
+          "发现/接受/完成/谢绝",
+          "每角色可见与私有进度",
+          "来源版本及快照回退"
+        ],
+        "status": "module_passed",
+        "locations": [
+          {
+            "file": "lab-content.js",
+            "line": 200,
+            "anchor": "function evaluate"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 307,
+            "anchor": "function advance"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 418,
+            "anchor": "async function accept"
+          }
+        ]
+      },
+      {
+        "id": "14",
+        "name": "素材适用与防重复",
+        "anchors": [
+          "function eligibleMaterials",
+          "function markMaterial"
+        ],
+        "checks": [
+          "世界/年代/主题/前提/游戏时间范围",
+          "同主题冷却",
+          "标记已发生后移出",
+          "候选不会自行变事实"
+        ],
+        "status": "module_passed",
+        "locations": [
+          {
+            "file": "lab-content.js",
+            "line": 335,
+            "anchor": "function eligibleMaterials"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 357,
+            "anchor": "function markMaterial"
+          }
+        ]
+      },
+      {
+        "id": "15",
+        "name": "共享图库",
+        "anchors": [
+          "function resolveImage",
+          "async function imageEditor",
+          "async function readUpload"
+        ],
+        "checks": [
+          "真实图片解码与裁剪",
+          "头像和立绘独立默认用途",
+          "明确ID/唯一名称绑定与同名拒绝",
+          "本地优先与包升级",
+          "保存并应用同一受保护变更",
+          "图像桥失败回滚"
+        ],
+        "status": "module_passed",
+        "locations": [
+          {
+            "file": "lab-content.js",
+            "line": 427,
+            "anchor": "function resolveImage"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 585,
+            "anchor": "async function imageEditor"
+          },
+          {
+            "file": "lab-content.js",
+            "line": 642,
+            "anchor": "async function readUpload"
+          }
+        ]
+      }
+    ],
+    "boundaries": [
+      "模块用例使用合成状态和受控图片/DOM；实际酒馆文件上传、确认、刷新持久化另见host-feature-results.json。",
+      "confirmed与实体事实由宿主已完成提交提供，模块不判断自然语言真伪。",
+      "内容包是本实验格式；旧格式需在制作页重新整理。"
+    ]
+  },
+  "ui-runtime-acceptance.json": {
+    "at": "2026-12-04T10:19:58.937Z",
+    "sourceHashes": {
+      "lab-ui.js": "5d843e8162c344a1fb544424f69377c69ef052e0639d24a86f0c861f830bb4f0",
+      "lab-runtime.js": "33a4a5b3cefffc56e1d081e051d1d34312bce2f29f24e7632c2e307edd96e228",
+      "lab-bridge.js": "520654ce4879daf9d06198187ab84b1efea22840a307d483ca7c01b5d0b237a4"
+    },
+    "method": "Independent Chromium 430x932; real layout and scroll events, isolated UI module synthetic host; separate runtime regression suite",
+    "rows": [
+      {
+        "name": "430像素长正文布局无整体横向溢出且末尾允许跟随",
+        "status": "passed",
+        "evidence": {
+          "width": 430,
+          "scroll": 430,
+          "follow": true
+        }
+      },
+      {
+        "name": "上翻暂停流式新增与正式楼层替换的自动跟随",
+        "status": "passed",
+        "evidence": {
+          "top": 300,
+          "after": 300,
+          "paused": true
+        }
+      },
+      {
+        "name": "阅读设置保存并保持当前可见楼层锚点",
+        "status": "passed",
+        "evidence": {
+          "logId": "2",
+          "font": 22
+        }
+      },
+      {
+        "name": "跟随开关与回到最新只在显式操作后恢复",
+        "status": "passed",
+        "evidence": {
+          "off": false,
+          "on": true,
+          "paused": false
+        }
+      },
+      {
+        "name": "历史页拒绝自动跟随，回到最新调用历史出口",
+        "status": "passed",
+        "evidence": {
+          "before": false,
+          "after": true,
+          "historyActive": false
+        }
+      },
+      {
+        "name": "切屏恢复阅读锚点且不重建历史内容",
+        "status": "passed",
+        "evidence": {
+          "logId": "2",
+          "count": 35
+        }
+      },
+      {
+        "name": "独立浏览器专项无脚本异常",
+        "status": "passed"
+      },
+      {
+        "name": "异步scope、取消失败、服务用量和调用去重原套件通过",
+        "status": "passed",
+        "evidence": {
+          "command": "node --test lab-runtime-tests.cjs lab-ui-tests.cjs",
+          "exitCode": 0
+        }
+      }
+    ],
+    "errors": [],
+    "counts": {
+      "passed": 8,
+      "failed": 0
+    },
+    "boundaries": [
+      "流式片段和正式楼层替换由受控DOM操作产生，真实酒馆生成另见host-turn-probe.json。",
+      "页面隐藏事件为合成生命周期事件，测试锚点恢复逻辑；未测Android系统挂起。",
+      "实际服务返回usage缺失时显示未知，父宿主模型名称与传输次数不推定。"
+    ]
+  },
+  "lab-memory-benchmark-results.json": {
+    "benchmark": "embedding-disabled prepare+select",
+    "startedAt": "2026-12-04T10:13:47.572Z",
+    "finishedAt": "2026-12-04T10:13:56.924Z",
+    "source": {
+      "path": "/root/workspace/fantasy-laboratory-v1/fantasy-feature-test/lab-memory.js",
+      "sha256": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
+      "baselineSha256": "db87bd52c1fbe0a4138402565807bf777b6d85aad1821886a534984132bc983d",
+      "baselineReconstruction": [
+        "Move const original = signatureOf(logs, query, owner, config) immediately after config declaration in prepare",
+        "Replace embedding-disabled deferLocalSelection branch with unconditional lexical selection"
+      ],
+      "productionSourceUnchanged": true
+    },
+    "environment": {
+      "node": "v24.22.1",
+      "v8": "13.6.233.17-node.58",
+      "platform": "linux",
+      "arch": "arm64",
+      "osRelease": "5.10.226-android12-9-o-g11c6e37b2a8e",
+      "cpuModel": "unavailable",
+      "logicalCpus": 0,
+      "nodeExecArgv": [],
+      "timingClock": "node:perf_hooks performance.now",
+      "forcedGC": false,
+      "networkUsed": false,
+      "parallelBenchmarkWorkers": 1
+    },
+    "input": {
+      "synthetic": true,
+      "logs": 4000,
+      "bodyUtf16Units": {
+        "min": 500,
+        "max": 1000,
+        "total": 3000036
+      },
+      "snapshotBytesPerLog": 4096,
+      "snapshotTotalBytes": 16384000,
+      "serializedCorpusBytes": 26037440,
+      "chapterSummaryCount": 40,
+      "turnSummaryCount": 2000,
+      "embeddingEnabled": false,
+      "query": "林岚 north-tower 寻找信使 归还铜钥匙 期限",
+      "config": {
+        "embeddingEnabled": false,
+        "totalBudgetChars": 10000,
+        "recentMessages": 5,
+        "strongLimit": 8,
+        "weakLimit": 5,
+        "indexChars": 90,
+        "originalRefill": true,
+        "segmentedLargeSummaryStart": 25
+      }
+    },
+    "method": {
+      "repetitionsPerVariant": 5,
+      "warmupsPerVariant": 1,
+      "order": [
+        "baseline",
+        "current",
+        "current",
+        "baseline",
+        "baseline",
+        "current",
+        "current",
+        "baseline",
+        "baseline",
+        "current"
+      ],
+      "timedRegion": "prepare(...,{deferLocalSelection:true}) followed by actual select; VM compilation, corpus generation, fingerprinting and instrumentation excluded",
+      "freshMemoryInstancePerRun": true,
+      "sameCorpusObjectForBoth": true,
+      "instrumentation": "Separate untimed VM runs count function entries, owner eligibility predicate evaluations, candidate counts and stableHash UTF-16 input units. These are selected code-path work counts, not every loop or snapshot scan."
+    },
+    "summary": {
+      "baseline": {
+        "medianPrepareMs": 1015.364,
+        "medianSelectMs": 80.501,
+        "medianTotalMs": 1115.792,
+        "minTotalMs": 993.78,
+        "maxTotalMs": 1722.345
+      },
+      "current": {
+        "medianPrepareMs": 0.032,
+        "medianSelectMs": 84.661,
+        "medianTotalMs": 84.693,
+        "minTotalMs": 78.321,
+        "maxTotalMs": 104.434
+      }
+    },
+    "runs": {
+      "baseline": [
+        {
+          "repetition": 1,
+          "prepareMs": 914.829,
+          "selectMs": 78.951,
+          "totalMs": 993.78,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 2,
+          "prepareMs": 997.452,
+          "selectMs": 118.34,
+          "totalMs": 1115.792,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 3,
+          "prepareMs": 1015.364,
+          "selectMs": 80.501,
+          "totalMs": 1095.865,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 4,
+          "prepareMs": 1457.318,
+          "selectMs": 265.027,
+          "totalMs": 1722.345,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 5,
+          "prepareMs": 1097.128,
+          "selectMs": 75.123,
+          "totalMs": 1172.251,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        }
+      ],
+      "current": [
+        {
+          "repetition": 1,
+          "prepareMs": 0.032,
+          "selectMs": 78.29,
+          "totalMs": 78.321,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 2,
+          "prepareMs": 0.026,
+          "selectMs": 86.567,
+          "totalMs": 86.593,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 3,
+          "prepareMs": 0.033,
+          "selectMs": 104.401,
+          "totalMs": 104.434,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 4,
+          "prepareMs": 0.032,
+          "selectMs": 84.661,
+          "totalMs": 84.693,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        },
+        {
+          "repetition": 5,
+          "prepareMs": 0.034,
+          "selectMs": 78.539,
+          "totalMs": 78.574,
+          "selectionSha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1"
+        }
+      ]
+    },
+    "equivalence": {
+      "allTenTimedRunsEqual": true,
+      "instrumentedRunsEqual": true,
+      "sha256": "fea602b039e4d6f8a960bfacd3f0f021066080e302c549810498c8721498c1a1",
+      "selectedSourceIds": [
+        "ai:3900",
+        "ai:3800",
+        "ai:3700",
+        "ai:3600",
+        "ai:3500",
+        "ai:3400",
+        "ai:3936",
+        "user:3977",
+        "user:3991",
+        "ai:3992",
+        "user:3993",
+        "ai:3994",
+        "user:3995"
+      ],
+      "recentLogIds": [
+        3996,
+        3997,
+        3998,
+        3999,
+        4000
+      ],
+      "promptChars": 9989,
+      "promptLogCount": 6,
+      "hiddenLogCount": 3388
+    },
+    "workCounts": {
+      "baseline": {
+        "candidateBuilds": 3,
+        "ownerEligibilityChecks": 12000,
+        "signatureCalls": 1,
+        "signatureInputRows": 4000,
+        "selectionCalls": 2,
+        "scoredSegments": 268,
+        "hashCalls": 4001,
+        "hashedUtf16Units": 3193349
+      },
+      "current": {
+        "candidateBuilds": 1,
+        "ownerEligibilityChecks": 4000,
+        "signatureCalls": 0,
+        "signatureInputRows": 0,
+        "selectionCalls": 1,
+        "scoredSegments": 134,
+        "hashCalls": 0,
+        "hashedUtf16Units": 0
+      }
+    },
+    "boundaries": [
+      "Node VM static module benchmark, not browser/SillyTavern end-to-end latency.",
+      "Single synthetic archive and owner; disabled embedding only. No remote API, rendering, database, disk loading, history preparation or archive serialization in timed region.",
+      "Baseline restores exactly the two changed paths in the current module, not a historical whole-repository checkout.",
+      "No peak-memory claim or memory measurement; fixed snapshot payload is carried as input but this pipeline does not serialize or clone it.",
+      "JIT, automatic GC, operating-system scheduling and concurrent machine load may affect timings; five alternating measurements are not a statistical guarantee.",
+      "Work counters run separately to avoid adding instrumentation overhead to reported timings."
+    ]
+  },
+  "cleanRebuild": {
+    "version": "8.2.2.7exp-lab.2",
+    "at": "2026-12-04T10:55:08.519543+00:00",
+    "passed": true,
+    "method": "Exact delivered source zip; source-files hash checks; fresh temporary directory; python3 lab-build.py; byte-for-byte three outputs",
+    "sourceZipSha256": "8ca67f341c9cb408d3bf6f787982e0353788a4f16ba38247d6b8dda5a76a142e",
+    "sourceFileCount": 147,
+    "outputs": {
+      "game-lab.html": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+      "frontend-lab.json": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+      "lab-build-manifest.json": "df1b89bdfb0a0d5368521ad95598d0c07b9c3c8a2c9225f82054338df42753e2"
+    }
+  }
+}

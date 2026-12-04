@@ -1,0 +1,13 @@
+{
+  "version": "8.2.2.7exp-lab.2",
+  "at": "2026-12-04T10:55:08.519543+00:00",
+  "passed": true,
+  "method": "Exact delivered source zip; source-files hash checks; fresh temporary directory; python3 lab-build.py; byte-for-byte three outputs",
+  "sourceZipSha256": "8ca67f341c9cb408d3bf6f787982e0353788a4f16ba38247d6b8dda5a76a142e",
+  "sourceFileCount": 147,
+  "outputs": {
+    "game-lab.html": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+    "frontend-lab.json": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+    "lab-build-manifest.json": "df1b89bdfb0a0d5368521ad95598d0c07b9c3c8a2c9225f82054338df42753e2"
+  }
+}

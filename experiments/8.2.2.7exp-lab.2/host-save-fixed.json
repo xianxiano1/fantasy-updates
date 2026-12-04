@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-04T10:34:50.956Z",
+  "version": "8.2.2.7exp-lab.2",
+  "method": "Actual SillyTavern + Tavern Helper; delivered regex; native IndexedDB; UI clicks; real HTTP relay to controlled local model response",
+  "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+  "rows": [
+    {
+      "name": "真实助手载入已有存档并解除加载遮罩",
+      "status": "passed"
+    },
+    {
+      "name": "变量请求通过酒馆后端转发，取消预览后保持存档原值",
+      "status": "passed"
+    },
+    {
+      "name": "真实变量预览确认后内存与IndexedDB一致",
+      "status": "passed"
+    },
+    {
+      "name": "宿主刷新重新载入后保留已确认变量",
+      "status": "passed"
+    },
+    {
+      "name": "真实助手手机宽度无整页横向溢出",
+      "status": "passed"
+    },
+    {
+      "name": "两次操作各请求一次且宿主无脚本异常",
+      "status": "passed"
+    }
+  ],
+  "requests": 2,
+  "geometry": {
+    "width": 307,
+    "scrollWidth": 307
+  },
+  "errors": [],
+  "counts": {
+    "passed": 6,
+    "failed": 0
+  }
+}

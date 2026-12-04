@@ -1,0 +1,133 @@
+{
+  "at": "2026-12-04T10:31:41.038Z",
+  "version": "8.2.2.7exp-lab.2",
+  "method": "SillyTavern 1.19.1 + Tavern Helper 4.12.2; native regex file import; raw trigger message; actual iframe; Chromium 145",
+  "frontendSha256": "707145e3d058f093343a6a28d423feadc42d3030189c66dcfe0d600439bf483f",
+  "htmlSha256": "b658e17891b80c1e83d9e577d08e0a12b03495a1d7e106e58a4ea82b85ddd6b9",
+  "results": [
+    {
+      "name": "最终正则通过酒馆原生导入和助手iframe启动",
+      "status": "passed"
+    },
+    {
+      "name": "实际助手渲染后全部脚本与构建输入逐字一致且语法有效",
+      "status": "passed",
+      "scriptCount": 25
+    },
+    {
+      "name": "真实助手首页世界设定按钮和编辑器可操作",
+      "status": "passed"
+    },
+    {
+      "name": "宿主刷新后同一正则再次初始化成功并保持脚本文本",
+      "status": "passed"
+    },
+    {
+      "name": "真实宿主启动和刷新无脚本与Promise异常",
+      "status": "passed"
+    }
+  ],
+  "errors": [],
+  "telemetry": {
+    "startedAt": "2026-12-04T10:31:33.475Z",
+    "elapsedMs": 7546,
+    "events": [
+      {
+        "system": "startup",
+        "phase": "诊断探针已执行",
+        "detail": "",
+        "at": "2026-12-04T10:31:33.476Z",
+        "elapsedMs": 1
+      },
+      {
+        "system": "grid",
+        "phase": "等待游戏本体就绪",
+        "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+        "at": "2026-12-04T10:31:35.076Z",
+        "elapsedMs": 1601
+      },
+      {
+        "system": "settings",
+        "phase": "写入成功",
+        "detail": "V650_REMOVED_SYSTEMS_MIGRATED",
+        "at": "2026-12-04T10:31:36.272Z",
+        "elapsedMs": 2797
+      },
+      {
+        "system": "grid",
+        "phase": "等待游戏本体就绪",
+        "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+        "at": "2026-12-04T10:31:36.593Z",
+        "elapsedMs": 3118
+      },
+      {
+        "system": "settings",
+        "phase": "写入成功",
+        "detail": "FANTASY_LIVING_WORLD_ENGINE_V7",
+        "at": "2026-12-04T10:31:36.914Z",
+        "elapsedMs": 3439
+      },
+      {
+        "system": "grid",
+        "phase": "等待游戏本体就绪",
+        "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+        "at": "2026-12-04T10:31:36.918Z",
+        "elapsedMs": 3443
+      },
+      {
+        "system": "startup",
+        "phase": "启动遮罩已解除",
+        "detail": "",
+        "at": "2026-12-04T10:31:37.351Z",
+        "elapsedMs": 3876
+      },
+      {
+        "system": "grid",
+        "phase": "正在初始化地图界面",
+        "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+        "at": "2026-12-04T10:31:37.623Z",
+        "elapsedMs": 4148
+      },
+      {
+        "system": "grid",
+        "phase": "像素地图已就绪",
+        "detail": "{\"duplicates\":0,\"empty\":0,\"idConflicts\":0,\"missingParents\":0}",
+        "at": "2026-12-04T10:31:37.625Z",
+        "elapsedMs": 4150
+      },
+      {
+        "system": "settings",
+        "phase": "写入成功",
+        "detail": "FANTASY_LIVING_WORLD_ENGINE_V7",
+        "at": "2026-12-04T10:31:38.471Z",
+        "elapsedMs": 4996
+      }
+    ],
+    "errors": [
+      {
+        "source": "resource",
+        "message": "IMG http://127.0.0.1:8018/",
+        "at": "2026-12-04T10:31:33.890Z"
+      },
+      {
+        "source": "resource",
+        "message": "IMG http://127.0.0.1:8018/",
+        "at": "2026-12-04T10:31:33.890Z"
+      },
+      {
+        "source": "resource",
+        "message": "IMG http://127.0.0.1:8018/",
+        "at": "2026-12-04T10:31:33.890Z"
+      },
+      {
+        "source": "resource",
+        "message": "IMG http://127.0.0.1:8018/",
+        "at": "2026-12-04T10:31:33.890Z"
+      }
+    ]
+  },
+  "counts": {
+    "passed": 5,
+    "failed": 0
+  }
+}
