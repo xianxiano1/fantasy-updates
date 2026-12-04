@@ -1,6 +1,6 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.6exp**。
+当前预览包：**异界幻想 8.2.2.7exp**。
 
 ## 许可证
 
@@ -65,10 +65,10 @@
 
 ## 下载
 
-- [8.2.2.6exp 前端正则 JSON](releases/v8.2.2.6exp/frontend.json)
-- [8.2.2.6exp 配套世界书 JSON](releases/v8.2.2.6exp/worldbook.json)
-- [8.2.2.6exp 版本与文件校验信息](releases/v8.2.2.6exp/manifest.json)
-- [8.2.2.6exp SHA-256 校验文件](releases/v8.2.2.6exp/SHA256SUMS)
+- [8.2.2.7exp 前端正则 JSON](releases/v8.2.2.7exp/frontend.json)
+- [8.2.2.7exp 配套世界书 JSON](releases/v8.2.2.7exp/worldbook.json)
+- [8.2.2.7exp 版本与文件校验信息](releases/v8.2.2.7exp/manifest.json)
+- [8.2.2.7exp SHA-256 校验文件](releases/v8.2.2.7exp/SHA256SUMS)
 
 ## 历史版本
 
@@ -76,10 +76,11 @@
 
 | 版本 | 本版变化与状态 | 下载 |
 | --- | --- | --- |
-| 8.2.2.5exp | 世界书按内容查重复用，保留原书与绑定；修复角色卡名称刷新。历史预览版。 | [前端](releases/v8.2.2.5exp/frontend.json) · [世界书](releases/v8.2.2.5exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.5exp) |
-| 8.2.2.4exp | 修复重新导入后前端 ID 改变导致安装列表为空；新增名称同步选项。历史预览版。 | [前端](releases/v8.2.2.4exp/frontend.json) · [世界书](releases/v8.2.2.4exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.4exp) |
-| 8.2.2.3exp | 增强安装回读、世界书按版本导入、变量上下文与总结等待。已知重新导入后可能找不到安装位置，后续版本已修复。 | [前端](releases/v8.2.2.3exp/frontend.json) · [世界书](releases/v8.2.2.3exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.3exp) |
-| 8.2.2.2exp | 加入更新通道、可选公开统计、冒险时光榜、章节总结等待与性能证据。历史预览版。 | [前端](releases/v8.2.2.2exp/frontend.json) · [世界书](releases/v8.2.2.2exp/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.2exp) |
+| 8.2.2.6exp | 管理员诊断移到 Worker，更新统计和外部资源校验。历史预览版。 | [前端](releases/v8.2.2.6exp/frontend.json) · [世界书](releases/v8.2.2.6exp/worldbook.json) · [源码](handoff/v8.2.2.6exp) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.6exp) |
+| 8.2.2.5exp | 世界书按内容查重复用，保留原书与绑定；修复角色卡名称刷新。历史预览版。 | [前端](releases/v8.2.2.5exp/frontend.json) · [世界书](releases/v8.2.2.5exp/worldbook.json) · [源码](handoff/v8.2.2.5exp) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.5exp) |
+| 8.2.2.4exp | 修复重新导入后前端 ID 改变导致安装列表为空；新增名称同步选项。历史预览版。 | [前端](releases/v8.2.2.4exp/frontend.json) · [世界书](releases/v8.2.2.4exp/worldbook.json) · [源码](handoff/v8.2.2.4exp) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.4exp) |
+| 8.2.2.3exp | 增强安装回读、世界书按版本导入、变量上下文与总结等待。已知重新导入后可能找不到安装位置，后续版本已修复。 | [前端](releases/v8.2.2.3exp/frontend.json) · [世界书](releases/v8.2.2.3exp/worldbook.json) · [归档](handoff/v8.2.2.3exp) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.3exp) |
+| 8.2.2.2exp | 加入更新通道、可选公开统计、冒险时光榜、章节总结等待与性能证据。历史预览版。 | [前端](releases/v8.2.2.2exp/frontend.json) · [世界书](releases/v8.2.2.2exp/worldbook.json) · [源码](handoff/v8.2.2.2exp) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.2exp) |
 | 8.2.2.1-preview-v4 | 预览确认修正版 V4，后续更新的构建基线。 | [前端](releases/v8.2.2.1-preview-v4/frontend.json) · [世界书](releases/v8.2.2.1-preview-v4/worldbook.json) · [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.1-preview-v4) |
 
 ## 安装与更新
@@ -90,18 +91,17 @@
 
 ## 本版内容
 
-- 联网执行固定来源与严格数据白名单；官方更新保留版本路径、文件大小、SHA-256、前端 ID 校验及下载后确认安装，统计服务独立拒绝恶意请求。
-- 地图编辑和截图依赖固定内嵌，保留完整第三方许可；统计与榜单响应仅接收通过校验的 JSON 数据。
-- 修复管理员诊断在采集开始与结束时卡住整个酒馆的问题：存档读取、有限快照检查和报告序列化移至 Worker，主线程证据分段采集。
-- 报告为格式化 JSON，包含稳定字段、阶段状态、错误码、脱敏异常证据与覆盖范围；截断、跳过或失败标记为 `partial`。
-- 复制、下载和同一存档下重新打开复用报告；手动采集刷新，关闭窗口取消。
-- 沿用 8.2.2.5exp 的世界书内容查重、原书与绑定保留，以及默认勾选且可取消的角色卡名称同步。
-- 首次升级仍由已安装版本的更新器执行；重新载入 .6 后使用本版诊断及 .5 的查重与名称同步逻辑。
+- 旧统计昵称可以更换或撤回，重新启用时沿用累计次数和游玩时长。
+- 世界书查重优先检查配套书，单本无关世界书读取失败时继续处理。
+- 管理员诊断新增错误和耗时摘要，按楼层和请求定位失败步骤，优先校验最新快照。
+- 非流式加载动画居中显示，统计小字移至右下方。
+- 备份页改为单层滚动，整理手机上的按钮。正文配色可以用当前正文试色。
 
 ## 源码与交接
 
 每个新版本均在 `handoff/v版本号/` 保存对应源码包、接手说明、验证记录和 SHA-256 校验文件；发布检查会核对当前通道的接手材料。
 
+- [8.2.2.7exp 源码包、构建步骤和验证记录](handoff/v8.2.2.7exp/)
 - [8.2.2.6exp 源码包、构建步骤和验证记录](handoff/v8.2.2.6exp/)
 - [8.2.2.5exp 源码包、构建步骤和常见问题](handoff/v8.2.2.5exp/)
 
@@ -123,12 +123,3 @@
 [exp](channels/exp.json) 指向当前预览包。[stable](channels/stable.json) 在正式版发布前保持空通道。
 
 配套世界书共 51 条，文件内原名为“异界幻想世界书 V8.2.1exp”。
-
-## 历史版本
-
-- [8.2.2.1 预览 V4](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.1-preview-v4)
-- [8.2.2.2exp 源码与交接](handoff/v8.2.2.2exp)
-- [8.2.2.3exp 前端 HTML 归档](handoff/v8.2.2.3exp)
-- [8.2.2.4exp 源码与交接](handoff/v8.2.2.4exp)
-- [8.2.2.5exp 源码与交接](handoff/v8.2.2.5exp)
-- [8.2.2.6exp 源码与交接](handoff/v8.2.2.6exp)
