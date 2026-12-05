@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "method": "fresh extraction of the actual delivery source ZIP",
+  "sourceZipSha256": "24a31e370be8f30048e0821b3018cb8db69213e2cba78dfcb4e3b036352a6c5c",
+  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+  "htmlByteIdentical": true,
+  "frontendByteIdentical": true,
+  "counts": {
+    "total": 2,
+    "passed": 2,
+    "failed": 0
+  },
+  "commands": [
+    {
+      "command": [
+        "python3",
+        "-I",
+        "patch-chapter-summary.py"
+      ],
+      "exitCode": 0,
+      "stdoutSha256": "fd3dc5ce08370cf7a43265755433e605a4a63e08ea240a64413114a05d1914b2",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "python3",
+        "-I",
+        "build-exp.py"
+      ],
+      "exitCode": 0,
+      "stdoutSha256": "748460bfa5ba32f122ecc60cee562cc421a597643355f5aaa27406120f893e81",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

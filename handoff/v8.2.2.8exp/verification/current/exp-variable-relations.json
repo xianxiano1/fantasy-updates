@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+  "rawReportSha256": "d78b4c90b74adac3c51c19068b653f59604f1672c1010a26cf65160b5abc88cc",
+  "rawReportFile": "variable-relations-results.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/variable-relations-results.json"
+}

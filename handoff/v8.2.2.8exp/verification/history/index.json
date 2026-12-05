@@ -1,0 +1,270 @@
+{
+  "classification": "historical-not-a-current-gate",
+  "reports": [
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/boundary-results.json",
+      "sha256": "5634e1b48d228aa90303fc8d593e6e0e9542225966a58f19067fec6100eeb10b",
+      "counts": {
+        "total": 16,
+        "passed": 16,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/chapter-summary-flow-results.json",
+      "sha256": "c6a7e5616bacb01850cca82676fde692d7ad5592f3b2ff8265ab1c3273b0099b",
+      "counts": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/chapter-summary-results.json",
+      "sha256": "78294bcf71fe98595958a0beded8c7436773c0386e35529d2fe8531331e0a7a3"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/clean-rebuild-results.json",
+      "sha256": "2087165e1d028d081bcdf3702adca076a584ba5c9b80244ccd0f8acd2944ed2e",
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/diagnostic-audit-results.json",
+      "sha256": "e863e7e970c93ff6ac5b39a658d50e96e4b37e48f885efef2be75f45f981aede"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/diagnostic-collector-results.json",
+      "sha256": "046639126b425e01b5fd7ae069865f40e9e6282f788d6b519b01702ddd49253c",
+      "counts": {
+        "total": 25,
+        "passed": 25,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/diagnostic-measure-results.json",
+      "sha256": "43760513032b72db149d45ac59940b4edba298440315d740feea215120d3dc10",
+      "counts": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/exp-integration-results.json",
+      "sha256": "eb6c2d3494579cdb8e713140c4af57c94fe8bc4eca6f7887cf59ed03a17fe857",
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/final-regression-results.json",
+      "sha256": "c53236357d08a62c64c3a3355377e4fe2f9401c8158cc8359a0914de5193f9e0",
+      "counts": {
+        "total": 326,
+        "passed": 326,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/history-preparation-results.json",
+      "sha256": "584deb80bf5266e86920e16296abccf55290d3118ce88cd49fa535b6192e60b7",
+      "counts": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0
+      },
+      "claimedSourceSha256": "7c9f6db68e3207b7f713a56b2f9b6f647823fe54dac6a53a1214be37f24109b9"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/leaderboard-results.json",
+      "sha256": "5199b9332389b138c57a532ec814a1a7b34ede737b62f09b70f136de927c0b9f",
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/mail-context-results.json",
+      "sha256": "e0f92c344cfcb9fa51534bbe8a87de8ae899f90b59fcd95c16e84f70ef0fcbe6",
+      "counts": {
+        "total": 29,
+        "passed": 29,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/map-redraw-results.json",
+      "sha256": "c0effc5f19b91eed469b42b5d26ebe7d91250a62fe578c337bde976a95852e70",
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/performance-diagnosis-results.json",
+      "sha256": "5643e7d8d4ad500231e7171997d3c37df151cda4ad6250eae262649f496da269",
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/playtime-statistics-results.json",
+      "sha256": "3423fba90ab2f2ae6ce5abe0d988d905ad396e7a18f81b07f26a7aa9dc05dbb4",
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      },
+      "claimedSourceSha256": "719da70e464fb61e77dbf7cc3f64f998a65c92199cc0cd46ca4b00615847a96a"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/review-v4-results.json",
+      "sha256": "b4d00d472d26ef2938600ba59122ad9c42bc44102ddf4105c5fb5dc8d2a56860",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/robustness-results.json",
+      "sha256": "69cc8d4645fd592e17b7ab71379cfd5bf006ed2d18147e76206406f98ac42b30",
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/runtime-performance-results.json",
+      "sha256": "71df22f22558374ecd3e161988f443360eaf55824768c5e3c555b91e6ffc5313",
+      "counts": {
+        "total": 29,
+        "passed": 29,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/tavern-host-network-check.log",
+      "sha256": "d0eb7276b4b3776e070853917bf60d61eaa2d5aff523ea88b5f726f651b4823c"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/tavern-worldbook-full-run.json",
+      "sha256": "8fd71ea7a740c426813f139e6bbaa5db7e12ea890b383954dabdd887e3771d6c",
+      "counts": {
+        "total": 10,
+        "passed": 9,
+        "failed": 1
+      },
+      "claimedSourceSha256": "169618aea6e1f654a74a0ded93f033c196d0a64308c178747d92dbd5b976ce0e"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/tavern-worldbook-results.json",
+      "sha256": "064570030b4e34243496d798ea798ed4f3bae8c64cd9adb81a91e47efd0d56ec",
+      "counts": {
+        "total": 3,
+        "passed": 3,
+        "failed": 0
+      },
+      "claimedSourceSha256": "169618aea6e1f654a74a0ded93f033c196d0a64308c178747d92dbd5b976ce0e"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/test-results.json",
+      "sha256": "de27b575260375b9911e69a2b4281f6653555e0f8dc809e4676a5a5615f95c3a",
+      "counts": {
+        "total": 52,
+        "passed": 52,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/updater-core-results.json",
+      "sha256": "895b12e7daa39a7e6edb4fae6319967c787bba953232b422209988545bfada9d",
+      "counts": {
+        "total": 40,
+        "passed": 40,
+        "failed": 0
+      },
+      "claimedSourceSha256": "940af52850c55e8b32413512f86947d28094d036d7748b34a60ea187a5c45434"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/updater-startup-results.json",
+      "sha256": "6c7ce871f620285c188c1fcecef00e3e742512b4749632355766c5967237a58c",
+      "counts": {
+        "total": 22,
+        "passed": 22,
+        "failed": 0
+      }
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/updater-tavern-results.json",
+      "sha256": "eb104accbd2a3eba0778da856f8d0dc25e19dffd3b6516d1e6279125975eb445",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "claimedSourceSha256": "673dd79aaec6ff5b1b5194ab563ba4c033e64b405ea973f9064558e6c68b0194"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/variable-relations-results.json",
+      "sha256": "d78b4c90b74adac3c51c19068b653f59604f1672c1010a26cf65160b5abc88cc",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/variable-safety-results.json",
+      "sha256": "182d20cd176eb20447b94aba984d6e537fef54b557776a6ed01bcd70b7afd487",
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+    }
+  ]
+}

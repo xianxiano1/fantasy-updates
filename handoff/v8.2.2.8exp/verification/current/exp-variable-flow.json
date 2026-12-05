@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+  "rawReportSha256": "71252bafa42e848e93e9894536bec7c96e6ff1d016734953b71cbf42668da038",
+  "rawReportFile": "flow-exp-results.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "variable-analysis/flow-exp-results.json"
+}

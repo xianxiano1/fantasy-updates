@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+  "rawReportSha256": "f61d38d58f67bd2af518e60d0406cd9a3977abfb0d7d062f8dcc6bc407e48e85",
+  "rawReportFile": "final-validation-exp.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "final-validation-exp.json"
+}

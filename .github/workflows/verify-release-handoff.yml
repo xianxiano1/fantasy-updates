@@ -8,12 +8,14 @@ on:
       - 'releases/**'
       - 'handoff/**'
       - '.github/workflows/verify-release-handoff.yml'
+      - 'scripts/verify-delivery-handoff.py'
   pull_request:
     paths:
       - 'channels/**'
       - 'releases/**'
       - 'handoff/**'
       - '.github/workflows/verify-release-handoff.yml'
+      - 'scripts/verify-delivery-handoff.py'
   workflow_dispatch:
 
 permissions:
@@ -45,6 +47,10 @@ jobs:
                   continue
               version = release['version']
               assert re.fullmatch(r'[0-9][a-zA-Z0-9.\-]{1,70}', version), 'Invalid version'
+              if version == '8.2.2.8exp':
+                  import runpy
+                  runpy.run_path('scripts/verify-delivery-handoff.py')['verify'](root, channel, release)
+                  continue
               tag = 'v' + version
               directory = root / 'handoff' / tag
               legacy = version == '8.2.2.4exp'

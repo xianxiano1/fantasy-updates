@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.8exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.8exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.8exp",
+  "notes": [
+    "修复地图整图重绘的关闭、取消、重试与过期请求处理。",
+    "正常自动变量与重应用逐条校验并提交合法变更，保留失败目标、原指令及原因供下一回合补正；手动聚合入口沿用原有整批确认。",
+    "新信、本轮相关与重读书信保留全文；成功消费的旧信摘要保留约定、期限及待答问题，消费标记随正文成功保存。",
+    "两版保留各自完整前端和源码，附最终零失败报告摘要及交付源码 ZIP 的字节一致重建证明。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 5476311,
+    "sha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.8exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}

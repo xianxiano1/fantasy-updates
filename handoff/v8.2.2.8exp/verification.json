@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.8exp",
+  "variant": "exp",
+  "passed": true,
+  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "sourceZipSha256": "24a31e370be8f30048e0821b3018cb8db69213e2cba78dfcb4e3b036352a6c5c",
+  "gates": {
+    "exp:map-redraw": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "c0effc5f19b91eed469b42b5d26ebe7d91250a62fe578c337bde976a95852e70",
+      "rawReportFile": "map-redraw-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/map-redraw-results.json"
+    },
+    "exp:variable-relations": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "d78b4c90b74adac3c51c19068b653f59604f1672c1010a26cf65160b5abc88cc",
+      "rawReportFile": "variable-relations-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/variable-relations-results.json"
+    },
+    "exp:mail-context": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "e0f92c344cfcb9fa51534bbe8a87de8ae899f90b59fcd95c16e84f70ef0fcbe6",
+      "rawReportFile": "mail-context-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 29,
+        "passed": 29,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/mail-context-results.json"
+    },
+    "exp:variable-safety": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "182d20cd176eb20447b94aba984d6e537fef54b557776a6ed01bcd70b7afd487",
+      "rawReportFile": "variable-safety-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/variable-safety-results.json"
+    },
+    "exp:final-regression": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "c53236357d08a62c64c3a3355377e4fe2f9401c8158cc8359a0914de5193f9e0",
+      "rawReportFile": "final-regression-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 326,
+        "passed": 326,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/final-regression-results.json"
+    },
+    "exp:variable-flow": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "71252bafa42e848e93e9894536bec7c96e6ff1d016734953b71cbf42668da038",
+      "rawReportFile": "flow-exp-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "variable-analysis/flow-exp-results.json"
+    },
+    "exp:full-validation": {
+      "classification": "current-final-gate",
+      "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+      "rawReportSha256": "f61d38d58f67bd2af518e60d0406cd9a3977abfb0d7d062f8dcc6bc407e48e85",
+      "rawReportFile": "final-validation-exp.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "final-validation-exp.json"
+    }
+  },
+  "aggregate": {
+    "classification": "current-all-checks-gate",
+    "passed": true,
+    "immutable": true,
+    "frozenInputCount": 135,
+    "frozenInputsSha256": "1b83483054f8ffc5915efd5961f25d99003de550dd46845ca5be99dbe23e68d6",
+    "counts": {
+      "total": 24,
+      "passed": 24,
+      "failed": 0
+    },
+    "htmlSha256": {
+      "exp": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+      "lab": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    "rawReportSha256": "56b5895403dac3a6e085c28dfce5859050b5f6f37cc9c33b253362f828274d43",
+    "localReportPath": "final-verification-runs.json"
+  },
+  "cleanRebuild": {
+    "passed": true,
+    "method": "fresh extraction of the actual delivery source ZIP",
+    "sourceZipSha256": "24a31e370be8f30048e0821b3018cb8db69213e2cba78dfcb4e3b036352a6c5c",
+    "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+    "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
+    "htmlByteIdentical": true,
+    "frontendByteIdentical": true,
+    "counts": {
+      "total": 2,
+      "passed": 2,
+      "failed": 0
+    },
+    "commands": [
+      {
+        "command": [
+          "python3",
+          "-I",
+          "patch-chapter-summary.py"
+        ],
+        "exitCode": 0,
+        "stdoutSha256": "fd3dc5ce08370cf7a43265755433e605a4a63e08ea240a64413114a05d1914b2",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "command": [
+          "python3",
+          "-I",
+          "build-exp.py"
+        ],
+        "exitCode": 0,
+        "stdoutSha256": "748460bfa5ba32f122ecc60cee562cc421a597643355f5aaa27406120f893e81",
+        "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "attribution": "卡来自类脑社区；原作 youyujun233，二创 xianxiano。原有署名及许可随源码保留。"
+}
