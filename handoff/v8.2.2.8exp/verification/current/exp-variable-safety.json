@@ -1,8 +1,8 @@
 {
   "classification": "current-final-gate",
-  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
-  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
-  "rawReportSha256": "182d20cd176eb20447b94aba984d6e537fef54b557776a6ed01bcd70b7afd487",
+  "sourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86",
+  "frontendSha256": "543386226c22b3363bd35544592027f854eede5afd22a81d7bc4bd4cc52336e6",
+  "rawReportSha256": "2e5b24e9f2e0d072c416afb507a1bbb2b4f791609f061fbbc11eec9f92f8308a",
   "rawReportFile": "variable-safety-results.json",
   "hashField": "sourceSha256",
   "counts": {
@@ -12,5 +12,5 @@
   },
   "passed": true,
   "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
-  "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/variable-safety-results.json"
+  "localReportPath": "exp-final-source/fantasy-v8.2.2.8exp/fantasy-feature-test/variable-safety-results.json"
 }

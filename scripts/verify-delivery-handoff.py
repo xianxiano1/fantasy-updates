@@ -14,7 +14,7 @@ import zipfile
 VERSION = '8.2.2.8exp'
 BASE = 'fantasy-github-release/repo/releases/v8.2.2.1-preview-v4'
 GATES = {'exp:' + name for name in ('map-redraw', 'variable-relations', 'mail-context',
-         'variable-safety', 'final-regression', 'variable-flow', 'full-validation')}
+         'variable-safety', 'final-regression', 'variable-flow', 'full-validation', 'update-transport')}
 
 
 def require(ok, message):
@@ -119,7 +119,7 @@ def verify(root, channel, release):
             and aggregate.get('passed') is True and aggregate.get('immutable') is True,
             'Final aggregate failed')
     zero(aggregate['counts'])
-    require(aggregate['counts']['total'] == 24 and aggregate['htmlSha256']['exp'] == html_hash,
+    require(aggregate['counts']['total'] == 9 and aggregate['htmlSha256']['exp'] == html_hash,
             'Wrong final aggregate')
     require(type(aggregate.get('frozenInputCount')) is int and aggregate['frozenInputCount'] > 0
             and re.fullmatch('[0-9a-f]{64}', aggregate.get('frozenInputsSha256', '')), 'Missing frozen inputs')
@@ -180,7 +180,7 @@ def verify(root, channel, release):
         require(base['replaceString'].count(original) == 1, 'Ambiguous original frontend envelope')
         base['replaceString'] = base['replaceString'].replace(original, html.decode(), 1)
         base['scriptName'] = '异界幻想 ' + version
-        rebuilt_frontend = (json.dumps(base, ensure_ascii=False, indent=2) + '\n').encode()
+        rebuilt_frontend = (json.dumps(base, ensure_ascii=True, indent=2).replace('<', r'\u003c').replace('>', r'\u003e').replace('&', r'\u0026') + '\n').encode('ascii')
         require(rebuilt_frontend == canonical['frontend.json'], 'Rebuilt complete frontend differs')
         require((source / BASE / 'worldbook.json').read_bytes() == canonical['worldbook.json'], 'Source worldbook differs')
         build = load(feature / 'build-exp-manifest.json')

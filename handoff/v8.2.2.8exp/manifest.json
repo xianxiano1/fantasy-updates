@@ -4,8 +4,8 @@
   "variant": "exp",
   "frontend": {
     "file": "frontend-8.2.2.8exp.json",
-    "bytes": 5476311,
-    "sha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69"
+    "bytes": 6270985,
+    "sha256": "543386226c22b3363bd35544592027f854eede5afd22a81d7bc4bd4cc52336e6"
   },
   "worldbook": {
     "file": "worldbook-8.2.2.8exp.json",
@@ -14,10 +14,10 @@
   },
   "source": {
     "file": "source-8.2.2.8exp.zip",
-    "bytes": 5810949,
-    "sha256": "24a31e370be8f30048e0821b3018cb8db69213e2cba78dfcb4e3b036352a6c5c"
+    "bytes": 5825522,
+    "sha256": "17bf098fbaa917d47669452f3d320192a56b7692aef010e87b6356d53a755e71"
   },
-  "htmlSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
+  "htmlSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86",
   "attribution": "卡来自类脑社区；原作 youyujun233，二创 xianxiano。原有署名及许可随源码保留。",
   "buildInputs": {
     "diagnostic-collector.js": "a87542c4d24eb9fa46085694c07758fcf3eadbf3ae03db3b1eb4ca14f378a42b",
@@ -29,7 +29,7 @@
     "history-preparation.js": "7c9f6db68e3207b7f713a56b2f9b6f647823fe54dac6a53a1214be37f24109b9",
     "chapter-summary.js": "3e4701877c5e5cd8600f3145a1882676ff76bb154542377e2f1e7e0e56bdcd82",
     "playtime-statistics.js": "719da70e464fb61e77dbf7cc3f64f998a65c92199cc0cd46ca4b00615847a96a",
-    "updater-core.js": "940af52850c55e8b32413512f86947d28094d036d7748b34a60ea187a5c45434",
+    "updater-core.js": "c74d8eaf4e77ae5cd103e4db45e18a6305d1b4651bf66e042b8be7edceb0aa89",
     "updater-tavern.js": "673dd79aaec6ff5b1b5194ab563ba4c033e64b405ea973f9064558e6c68b0194",
     "updater-startup.js": "f73168a35ca7c15c6ccea228d2ddb35a2ce0026019eb3bb870150660e525d503",
     "updater-consent.js": "7892144800dc4cfef4488984fe900c3f9b82a02a7b276a0815001393b9cf8fcd",

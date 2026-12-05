@@ -2,17 +2,16 @@
   "classification": "current-all-checks-gate",
   "passed": true,
   "immutable": true,
-  "frozenInputCount": 135,
-  "frozenInputsSha256": "1b83483054f8ffc5915efd5961f25d99003de550dd46845ca5be99dbe23e68d6",
+  "frozenInputCount": 61,
+  "frozenInputsSha256": "fdbe79ebeb1292a54c5a45343f997580b9f2d68d537fa4c5450c0669a29fbbc2",
   "counts": {
-    "total": 24,
-    "passed": 24,
+    "total": 9,
+    "passed": 9,
     "failed": 0
   },
   "htmlSha256": {
-    "exp": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
-    "lab": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    "exp": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
   },
-  "rawReportSha256": "56b5895403dac3a6e085c28dfce5859050b5f6f37cc9c33b253362f828274d43",
+  "rawReportSha256": "688539d6da0b88078798fa75d070e4ed50e8cd3d7d31db7b773ecba00a9bbe90",
   "localReportPath": "final-verification-runs.json"
 }

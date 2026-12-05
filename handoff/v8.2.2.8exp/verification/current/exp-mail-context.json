@@ -1,8 +1,8 @@
 {
   "classification": "current-final-gate",
-  "sourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620",
-  "frontendSha256": "c8adef4a066a5922203b637e68c5017013c7e6143b1288920c178cf35e81ad69",
-  "rawReportSha256": "e0f92c344cfcb9fa51534bbe8a87de8ae899f90b59fcd95c16e84f70ef0fcbe6",
+  "sourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86",
+  "frontendSha256": "543386226c22b3363bd35544592027f854eede5afd22a81d7bc4bd4cc52336e6",
+  "rawReportSha256": "5b7c0f3e1db4f6f2bdbb97962c8d8ffcacd9b0bef152bcabe12dbed5288baefc",
   "rawReportFile": "mail-context-results.json",
   "hashField": "sourceSha256",
   "counts": {
@@ -12,5 +12,5 @@
   },
   "passed": true,
   "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
-  "localReportPath": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/mail-context-results.json"
+  "localReportPath": "exp-final-source/fantasy-v8.2.2.8exp/fantasy-feature-test/mail-context-results.json"
 }

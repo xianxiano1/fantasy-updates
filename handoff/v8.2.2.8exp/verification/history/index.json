@@ -4,7 +4,7 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/boundary-results.json",
-      "sha256": "5634e1b48d228aa90303fc8d593e6e0e9542225966a58f19067fec6100eeb10b",
+      "sha256": "859d1ef408f90ca0728155ad3dc29a704b4e78f449b52c4c591d23edbca40b1a",
       "counts": {
         "total": 16,
         "passed": 16,
@@ -14,29 +14,29 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/chapter-summary-flow-results.json",
-      "sha256": "c6a7e5616bacb01850cca82676fde692d7ad5592f3b2ff8265ab1c3273b0099b",
+      "sha256": "350edebe434b658ec59486e9069e834b49e186a70ebc5744c474b805db6b41b8",
       "counts": {
         "total": 8,
         "passed": 8,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/chapter-summary-results.json",
-      "sha256": "78294bcf71fe98595958a0beded8c7436773c0386e35529d2fe8531331e0a7a3"
+      "sha256": "636139dc622d3ebfb6ee0d61034da573d232a9210d4b8c4df83bb55ef215895f"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/clean-rebuild-results.json",
-      "sha256": "2087165e1d028d081bcdf3702adca076a584ba5c9b80244ccd0f8acd2944ed2e",
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "sha256": "1018c0422bb94c568306e232db3cd4078fe4583891cf60e3d069221f0f4883c8",
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/diagnostic-audit-results.json",
-      "sha256": "e863e7e970c93ff6ac5b39a658d50e96e4b37e48f885efef2be75f45f981aede"
+      "sha256": "514eb0a395e06d53bb586256d3fdf9fa154400fb423c0e6a31146bd97a38c7c6"
     },
     {
       "classification": "historical-not-a-current-gate",
@@ -61,29 +61,29 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/exp-integration-results.json",
-      "sha256": "eb6c2d3494579cdb8e713140c4af57c94fe8bc4eca6f7887cf59ed03a17fe857",
+      "sha256": "c050df44b95c3df32e83c2e5cf2d7abe144b26c29e3cc3efac4ab87eae963c40",
       "counts": {
         "total": 13,
         "passed": 13,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/final-regression-results.json",
-      "sha256": "c53236357d08a62c64c3a3355377e4fe2f9401c8158cc8359a0914de5193f9e0",
+      "sha256": "318cfd6259afa577ebafad7893ab049ecc95b681274ca43de11082daa859cab3",
       "counts": {
-        "total": 326,
-        "passed": 326,
+        "total": 330,
+        "passed": 330,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/history-preparation-results.json",
-      "sha256": "584deb80bf5266e86920e16296abccf55290d3118ce88cd49fa535b6192e60b7",
+      "sha256": "98b849d401ef1c87f576509bd39ad915bee7c2ff0e1f334a1441045c62b7216d",
       "counts": {
         "total": 5,
         "passed": 5,
@@ -104,24 +104,24 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/mail-context-results.json",
-      "sha256": "e0f92c344cfcb9fa51534bbe8a87de8ae899f90b59fcd95c16e84f70ef0fcbe6",
+      "sha256": "5b7c0f3e1db4f6f2bdbb97962c8d8ffcacd9b0bef152bcabe12dbed5288baefc",
       "counts": {
         "total": 29,
         "passed": 29,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/map-redraw-results.json",
-      "sha256": "c0effc5f19b91eed469b42b5d26ebe7d91250a62fe578c337bde976a95852e70",
+      "sha256": "063350010f1aae2e62e4a85c54ea3ca578ec075a553cb7bf564979068620689e",
       "counts": {
         "total": 12,
         "passed": 12,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
@@ -147,7 +147,7 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/review-v4-results.json",
-      "sha256": "b4d00d472d26ef2938600ba59122ad9c42bc44102ddf4105c5fb5dc8d2a56860",
+      "sha256": "37545f65fc8d21eca68800ebffb911d06fda486446b8a6aea84b51d5d042a46c",
       "counts": {
         "total": 14,
         "passed": 14,
@@ -157,13 +157,13 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/robustness-results.json",
-      "sha256": "69cc8d4645fd592e17b7ab71379cfd5bf006ed2d18147e76206406f98ac42b30",
+      "sha256": "e6dc53e39593d3e7928224072a45be04faa3efc99f97e40fa9b5eaaa9a148f11",
       "counts": {
         "total": 13,
         "passed": 13,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
@@ -205,7 +205,7 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/test-results.json",
-      "sha256": "de27b575260375b9911e69a2b4281f6653555e0f8dc809e4676a5a5615f95c3a",
+      "sha256": "6e7c1bb19c828b505146d8da100375062f671a41f713e921c1ae957384aeea60",
       "counts": {
         "total": 52,
         "passed": 52,
@@ -215,13 +215,13 @@
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/updater-core-results.json",
-      "sha256": "895b12e7daa39a7e6edb4fae6319967c787bba953232b422209988545bfada9d",
+      "sha256": "0c32e0c1e7f870a0c2e134ad0fd932726dcf3c77fb382da63ada50462089f6ac",
       "counts": {
-        "total": 40,
-        "passed": 40,
+        "total": 44,
+        "passed": 44,
         "failed": 0
       },
-      "claimedSourceSha256": "940af52850c55e8b32413512f86947d28094d036d7748b34a60ea187a5c45434"
+      "claimedSourceSha256": "c74d8eaf4e77ae5cd103e4db45e18a6305d1b4651bf66e042b8be7edceb0aa89"
     },
     {
       "classification": "historical-not-a-current-gate",
@@ -246,25 +246,36 @@
     },
     {
       "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/updater-transport-results.json",
+      "sha256": "ff6ed638c854038e0d905fc5417e13713beb9083d299b7441ffee3c8f351c773",
+      "counts": {
+        "total": 6,
+        "passed": 6,
+        "failed": 0
+      },
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/variable-relations-results.json",
-      "sha256": "d78b4c90b74adac3c51c19068b653f59604f1672c1010a26cf65160b5abc88cc",
+      "sha256": "e85322c11b034ecaab767d84f49ee9e3f55df6fb6de81595baba021d68e3078d",
       "counts": {
         "total": 14,
         "passed": 14,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     },
     {
       "classification": "historical-not-a-current-gate",
       "file": "fantasy-feature-test/variable-safety-results.json",
-      "sha256": "182d20cd176eb20447b94aba984d6e537fef54b557776a6ed01bcd70b7afd487",
+      "sha256": "2e5b24e9f2e0d072c416afb507a1bbb2b4f791609f061fbbc11eec9f92f8308a",
       "counts": {
         "total": 10,
         "passed": 10,
         "failed": 0
       },
-      "claimedSourceSha256": "5086e0e48206d7b2ec2ababbe01f60e9eab3be44beba9041b99c822642a4a620"
+      "claimedSourceSha256": "660027e06a2bb74862d1978be5115ce1337ba830555a6f393faaa42deca54a86"
     }
   ]
 }
