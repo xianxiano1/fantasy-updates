@@ -2,12 +2,12 @@
   "classification": "current-final-gate",
   "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
   "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-  "rawReportSha256": "1d4e7c77d83ef7b147b53a9f40594e8b1f1b84c9c353321d1ed37f8e7a396092",
+  "rawReportSha256": "9f94969035ae9e82b8ae36135ab1f48cde84fddc5fd06262b3ad7f60c9ad39fd",
   "rawReportFile": "final-validation-lab.json",
   "hashField": "sourceSha256",
   "counts": {
-    "total": 16,
-    "passed": 16,
+    "total": 17,
+    "passed": 17,
     "failed": 0
   },
   "passed": true,
