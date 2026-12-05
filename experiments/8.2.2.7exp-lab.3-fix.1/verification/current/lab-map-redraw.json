@@ -1,8 +1,8 @@
 {
   "classification": "current-final-gate",
-  "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-  "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-  "rawReportSha256": "36d928ca12458e547dc1765b74e1df9cf0bd743755d33bc81547636efee79766",
+  "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+  "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+  "rawReportSha256": "c5bd4bb175bf36f9ad53a8a4d214f2e881968be6be70311b830771301c248d0a",
   "rawReportFile": "map-redraw-results.json",
   "hashField": "sourceSha256",
   "counts": {

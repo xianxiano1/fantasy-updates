@@ -1,13 +1,13 @@
 {
   "classification": "current-final-gate",
-  "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-  "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-  "rawReportSha256": "13c8920bd263b5be051501d927b9b0bc44a1b913c51c967ba257fa45becb9f95",
+  "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+  "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+  "rawReportSha256": "7f474002a91ff47088f8aabdb3056aafd47e98aa9463fc32b3b4cbec52cf996e",
   "rawReportFile": "mail-context-results.json",
   "hashField": "sourceSha256",
   "counts": {
-    "total": 29,
-    "passed": 29,
+    "total": 30,
+    "passed": 30,
     "failed": 0
   },
   "passed": true,

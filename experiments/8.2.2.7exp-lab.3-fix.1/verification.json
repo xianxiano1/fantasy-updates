@@ -3,16 +3,16 @@
   "version": "8.2.2.7exp-lab.3-fix.1",
   "variant": "lab",
   "passed": true,
-  "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-  "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
+  "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+  "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
   "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
-  "sourceZipSha256": "8d1742d6242b5973f0a3cdccfb7445cf73c6b20162b30d18a8e90eb4469b5c01",
+  "sourceZipSha256": "fd2c4bcebb58e10711763cf24353472f4c0f632e5f3b851e3cde5766ff3de7af",
   "gates": {
     "lab:map-redraw": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "36d928ca12458e547dc1765b74e1df9cf0bd743755d33bc81547636efee79766",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "c5bd4bb175bf36f9ad53a8a4d214f2e881968be6be70311b830771301c248d0a",
       "rawReportFile": "map-redraw-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -26,9 +26,9 @@
     },
     "lab:variable-relations": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "d3b18cf1ef8e35cd40fb4dd68b6fdf60418d333cbac36959e42aa12f55838dd2",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "8807bff92cac117ecf836c65a8b88c2c329ed1cc023fe0c620b60a42654f1fc3",
       "rawReportFile": "variable-relations-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -42,14 +42,14 @@
     },
     "lab:mail-context": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "13c8920bd263b5be051501d927b9b0bc44a1b913c51c967ba257fa45becb9f95",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "7f474002a91ff47088f8aabdb3056aafd47e98aa9463fc32b3b4cbec52cf996e",
       "rawReportFile": "mail-context-results.json",
       "hashField": "sourceSha256",
       "counts": {
-        "total": 29,
-        "passed": 29,
+        "total": 30,
+        "passed": 30,
         "failed": 0
       },
       "passed": true,
@@ -58,9 +58,9 @@
     },
     "lab:variable-safety": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "3978e035c61dc6a013b67361768a779084a8af282bc9cdb1d980767b0538b376",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "0642969454a7c24132d6ecd2cce10fb682b00ca86106f77b4ef4d14111254d52",
       "rawReportFile": "variable-safety-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -74,9 +74,9 @@
     },
     "lab:lab-browser": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "8b3b496707a3a85f917d26437a70fa42eb49b101c6f248b76f6a46853ae22e1d",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "969ece91acea8b8b57bbfe7dfdafd72e948b4261d4dda7ef697428f00b8c2505",
       "rawReportFile": "lab-browser-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -90,9 +90,9 @@
     },
     "lab:lab-integration": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "7e0bf4e0a9af3ebb4c63e6d75fafff638423935b820c57e4228ee8684109299d",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "9ec1e21b4803ebca80fd77449a8033437b72d1c5f762de5127b5d401feec4f69",
       "rawReportFile": "lab-integration-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -106,9 +106,9 @@
     },
     "lab:variable-flow": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "a5f8c5019a393a0d42a696dcc313de5c86ac389cdf4eb7a287f71493d5805db8",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "ef7d6caf98b80639857fa190cac1556f282ada1b100e63f1a48d085b68b79e0a",
       "rawReportFile": "flow-lab-results.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -122,9 +122,9 @@
     },
     "lab:full-validation": {
       "classification": "current-final-gate",
-      "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-      "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
-      "rawReportSha256": "9f94969035ae9e82b8ae36135ab1f48cde84fddc5fd06262b3ad7f60c9ad39fd",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "18b0eba6e215564d46b404f9e7589337b32fbf4edbc4bbcf72e255b43af6e5e7",
       "rawReportFile": "final-validation-lab.json",
       "hashField": "sourceSha256",
       "counts": {
@@ -135,6 +135,22 @@
       "passed": true,
       "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
       "localReportPath": "final-validation-lab.json"
+    },
+    "lab:real-host": {
+      "classification": "current-final-gate",
+      "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+      "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+      "rawReportSha256": "85afb9d00b902b3aa86c2463ff82413ab69bacb703e69ff829f8f40be6b95b91",
+      "rawReportFile": "lab-real-host-results.json",
+      "hashField": "sourceSha256",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "passed": true,
+      "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+      "localReportPath": "delivery-analysis/lab-real-host-results.json"
     }
   },
   "aggregate": {
@@ -142,24 +158,24 @@
     "passed": true,
     "immutable": true,
     "frozenInputCount": 76,
-    "frozenInputsSha256": "1465bba9e87a9d8d80c7f827cc28551598ab9e832bc680b9a23d7af8d3963e4d",
+    "frozenInputsSha256": "3372ccf42d5d886db940ed7a949216f3c29bb3f02df2958874478be105103912",
     "counts": {
       "total": 17,
       "passed": 17,
       "failed": 0
     },
     "htmlSha256": {
-      "lab": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+      "lab": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8"
     },
-    "rawReportSha256": "fe61d7139798345f0f742de8796434cc2278c58417eeae187f8481121a72660f",
+    "rawReportSha256": "feaa8833310204b122b87747909f940d6660224cf2a1221980eb17cfe3cbb5b1",
     "localReportPath": "lab-final-verification-runs.json"
   },
   "cleanRebuild": {
     "passed": true,
     "method": "fresh extraction of the actual delivery source ZIP",
-    "sourceZipSha256": "8d1742d6242b5973f0a3cdccfb7445cf73c6b20162b30d18a8e90eb4469b5c01",
-    "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
-    "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
+    "sourceZipSha256": "fd2c4bcebb58e10711763cf24353472f4c0f632e5f3b851e3cde5766ff3de7af",
+    "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+    "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
     "htmlByteIdentical": true,
     "frontendByteIdentical": true,
     "counts": {
@@ -175,7 +191,7 @@
           "lab-build.py"
         ],
         "exitCode": 0,
-        "stdoutSha256": "e2c24f16ac519b323f513794323fefc28e9f434341f3f379d907640ab050b54a",
+        "stdoutSha256": "3ae2cbfdeb30b05d30c2151c86601a18bd4d2cb90200d456784f20add26814f2",
         "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
       }
     ]

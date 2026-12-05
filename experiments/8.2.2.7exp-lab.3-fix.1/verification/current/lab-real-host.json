@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
+  "frontendSha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4",
+  "rawReportSha256": "85afb9d00b902b3aa86c2463ff82413ab69bacb703e69ff829f8f40be6b95b91",
+  "rawReportFile": "lab-real-host-results.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 14,
+    "passed": 14,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "delivery-analysis/lab-real-host-results.json"
+}

@@ -20,18 +20,18 @@
       "origin": "lab3-final-source/fantasy-lab-v1/PROJECT-README.md"
     },
     "README-DELIVERY.md": {
-      "sha256": "4056e687b47f218d550df3e45bcc7b1f012e6ba0130460f66dd01bb77531984d",
-      "bytes": 2210,
+      "sha256": "bef50a65d0a3086ffff340927cd711865092d090318e2c24ce67b38b90fc7b55",
+      "bytes": 2297,
       "origin": "generated delivery guide"
     },
     "README.md": {
-      "sha256": "98b900bbf2070f34808a06cb9d06b735f1c89333f2a86458452df2439b2c8604",
-      "bytes": 1419,
+      "sha256": "4fcee6d57813c94e3e596f2d60076e333161a3b8be2d32d5a8a415c247bcc5de",
+      "bytes": 1887,
       "origin": "lab3-final-source/fantasy-lab-v1/README.md"
     },
     "delivery-tools/package-updates.py": {
-      "sha256": "b5e71a27414af58336177b09e8ef693a3a779f5b1c65b24b04c095708ca0213d",
-      "bytes": 43059,
+      "sha256": "29b2051cf8cdcd4c6c0de8425287702a6d0aed0132c13f261384f8afa29f7bb9",
+      "bytes": 43800,
       "origin": "package-lab-updates.py"
     },
     "fantasy-feature-test/boundary-tests.cjs": {
@@ -50,7 +50,7 @@
       "origin": "exp-final-source/fantasy-v8.2.2.8exp/fantasy-feature-test/browser-driver/package.json"
     },
     "fantasy-feature-test/build-exp-manifest.json": {
-      "sha256": "0d1ead4abefd09af6ac35155d1df35f13b8e3149d01fed3ac31a28e05ab9009d",
+      "sha256": "a6b86698353726684e48f8c0f6801236d1b2cb7a08ffe3de55145fcbefa0d808",
       "bytes": 5734,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/build-exp-manifest.json"
     },
@@ -150,7 +150,7 @@
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-browser-tests.cjs"
     },
     "fantasy-feature-test/lab-build-manifest.json": {
-      "sha256": "e2c24f16ac519b323f513794323fefc28e9f434341f3f379d907640ab050b54a",
+      "sha256": "3ae2cbfdeb30b05d30c2151c86601a18bd4d2cb90200d456784f20add26814f2",
       "bytes": 2094,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-build-manifest.json"
     },
@@ -173,6 +173,11 @@
       "sha256": "52a5bc053437e79e4f12b5a63ec8c3858605e1744db5bbbde3a705e250a74a8d",
       "bytes": 7310,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-editor-integration.py"
+    },
+    "fantasy-feature-test/lab-host-checks.cjs": {
+      "sha256": "1f0e2b65d9ee25637231735721b15e88436cc437b764f44891f89b9842f075a7",
+      "bytes": 14188,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-host-checks.cjs"
     },
     "fantasy-feature-test/lab-integration-tests.cjs": {
       "sha256": "0d69aa935e8e527e7c5c679af9abdde89ec5a2e77fc6a13e9ffe094b8c9befac",
@@ -265,13 +270,13 @@
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/leaderboard.js"
     },
     "fantasy-feature-test/mail-context-tests.cjs": {
-      "sha256": "f031d5de519c777722e6cdf34c4c45afdcb8bd74f96620cbcabe88bff532b892",
-      "bytes": 22209,
+      "sha256": "a01b9c96a907cfdfa5c6e172ff9169dd2b4e3a582740c6ff70d802c632eef365",
+      "bytes": 23387,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/mail-context-tests.cjs"
     },
     "fantasy-feature-test/mail-context.js": {
-      "sha256": "0bece0922737a2f49fe658fe5be88e7221d7f19e92e798b7bab70d72d05d6636",
-      "bytes": 14594,
+      "sha256": "931e4dc12e6adae52f96b844eb349ac27042b140c04a70cadb8e12663acb33c1",
+      "bytes": 14596,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/mail-context.js"
     },
     "fantasy-feature-test/map-redraw-dialog.js": {
@@ -415,8 +420,8 @@
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-worldbook-checks.cjs"
     },
     "fantasy-feature-test/test-runtime.cjs": {
-      "sha256": "29344ab337bf81fd719cd35c5c916b01192a3c1115b543e588aed19328bc8ced",
-      "bytes": 2999,
+      "sha256": "c4e9c601710efbc7cad5747e59d95711bd7c11730fcf9e0dd702ab3aec887fa8",
+      "bytes": 3016,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/test-runtime.cjs"
     },
     "fantasy-feature-test/updater-consent.js": {
@@ -460,8 +465,8 @@
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-ui.js"
     },
     "fantasy-feature-test/variable-repair-flow-tests.cjs": {
-      "sha256": "e0d5345c572661e14545a228bd69cc9d270526b0f6cfedb5ace34d8662a06376",
-      "bytes": 18794,
+      "sha256": "8b087b2c818d4613527d346aa049c9033c399f5b23d5b20e72eb1999f1883d9b",
+      "bytes": 19170,
       "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/variable-repair-flow-tests.cjs"
     },
     "fantasy-feature-test/variable-repair.js": {
@@ -530,52 +535,57 @@
       "origin": "exp-final-source/fantasy-v8.2.2.8exp/licenses/CC-BY-NC-4.0-legacy.txt"
     },
     "verification/current/final-verification-runs.json": {
-      "sha256": "a1d67dba53b8ad66c30f6306300ea45cd3ddade463711705c0d6451b91167a26",
+      "sha256": "4433d6ff528d17bc3ec2eb441cf0d8af96ede04de9754360cd91c3962783054f",
       "bytes": 524,
       "origin": "normalized all-checks gate"
     },
     "verification/current/lab-full-validation.json": {
-      "sha256": "e8b97d49562adb21a8b545fe279a5690e96081b473033dc1c84a149f18a354d7",
+      "sha256": "98e7b6588a87eb906657da455887bb24fbb76614c9fd247962c04c7844d07ea2",
       "bytes": 614,
       "origin": "normalized final gate"
     },
     "verification/current/lab-lab-browser.json": {
-      "sha256": "e425f08e61562dd94f69cfecfeeffc814a0399e10a1a95412088b61e6ae63e39",
+      "sha256": "d041e52818d50e312b11884da012e73a75a5bb02243ae479acdf0b2d2923b3cc",
       "bytes": 666,
       "origin": "normalized final gate"
     },
     "verification/current/lab-lab-integration.json": {
-      "sha256": "df827769fef00299136438f17172e7ae1c248a7393b645a6c8c1daf27cd7cf91",
+      "sha256": "aa679a2a35a05b250081b92f1e5cace500994d3aac7a406951dc120ef3b48105",
       "bytes": 674,
       "origin": "normalized final gate"
     },
     "verification/current/lab-mail-context.json": {
-      "sha256": "cd060c80078771f972231c1680bea6102a350b35aff82fce8b5e343b0ad79350",
+      "sha256": "cd82e0f60863153397f6810bf5213d367c879b545c57d5a075190b17a82807ac",
       "bytes": 668,
       "origin": "normalized final gate"
     },
     "verification/current/lab-map-redraw.json": {
-      "sha256": "81f1c421af7a247756cb5f8d0b872bda38b1fa6ba9d3afffba6eb209f9bd572b",
+      "sha256": "000eae6830651d17b1368780e1bbbea210e2cc405b8d6c2d42f9c79c1bd3eaa3",
       "bytes": 664,
       "origin": "normalized final gate"
     },
+    "verification/current/lab-real-host.json": {
+      "sha256": "e0eb1315d0058573c18016f56c364dab867d19f7e08bd8d79150edc4c6893c6e",
+      "bytes": 634,
+      "origin": "normalized final gate"
+    },
     "verification/current/lab-variable-flow.json": {
-      "sha256": "c585bbc54fcf39f503658e2b493fd0436a09233f2927765c2416a4262cc114c6",
+      "sha256": "86b420ab94b2bf50e3b062e29ae4adf9f95e6025e5d320039cb9a68e52fc04da",
       "bytes": 624,
       "origin": "normalized final gate"
     },
     "verification/current/lab-variable-relations.json": {
-      "sha256": "556f18c5875c9403daf8b94cc45a686ff3e8a904aa80b8eaae4c7f55d74504ae",
+      "sha256": "64227cb12639900ae76a022d5251399772a66d2f1a387d9dedd186a5a93d313b",
       "bytes": 680,
       "origin": "normalized final gate"
     },
     "verification/current/lab-variable-safety.json": {
-      "sha256": "7cf77d4ee8c90a1f9f2af0ccaca137488b250428a4963c2b2267966c1beb050c",
+      "sha256": "335ac8dc3cd3b0a257c6e116b1e91d75ca3439246e03a30dec69169ca8b7cca3",
       "bytes": 674,
       "origin": "normalized final gate"
     },
     "verification/history/index.json": {
-      "sha256": "498b8eea9ff960af5c98ab7a6325402d0d57c56fb7cffcbf35b01713e6dd5935",
+      "sha256": "7aeea603f72664d836ae2dabb2dfd67e40347abe40628cee61123a0b13216c8a",
       "bytes": 3881,
       "origin": "normalized historical index"
     },

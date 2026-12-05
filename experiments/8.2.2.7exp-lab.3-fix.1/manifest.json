@@ -4,8 +4,8 @@
   "variant": "lab",
   "frontend": {
     "file": "frontend-8.2.2.7exp-lab.3-fix.1.json",
-    "bytes": 7237689,
-    "sha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d"
+    "bytes": 7237693,
+    "sha256": "030411f18fa6d0f1378991d487d37a7a51e62c1e4f226765191556d4aa376eb4"
   },
   "worldbook": {
     "file": "worldbook-8.2.2.7exp-lab.3-fix.1.json",
@@ -14,10 +14,10 @@
   },
   "source": {
     "file": "source-8.2.2.7exp-lab.3-fix.1.zip",
-    "bytes": 4593545,
-    "sha256": "8d1742d6242b5973f0a3cdccfb7445cf73c6b20162b30d18a8e90eb4469b5c01"
+    "bytes": 4600712,
+    "sha256": "fd2c4bcebb58e10711763cf24353472f4c0f632e5f3b851e3cde5766ff3de7af"
   },
-  "htmlSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
+  "htmlSha256": "d6f1f7bc84c64ea4831039dc2a2ad589b5328eb3e20816fea516ec1a23428da8",
   "attribution": "卡来自类脑社区；原作 youyujun233，二创 xianxiano。原有署名及许可随源码保留。",
   "buildInputs": {
     "diagnostic-collector.js": "a87542c4d24eb9fa46085694c07758fcf3eadbf3ae03db3b1eb4ca14f378a42b",
@@ -52,7 +52,7 @@
     "patch-variable-relations.py": "50ac2f54ad03de6b25a22a697268971b9f0c81ac744608c967d10d7a037b81cb",
     "variable-repair.js": "00c9cd4f8c32a4c5c4cabb2fe25ac3bf171e2140a2289db04ff7732afc6fe3e5",
     "patch-variable-repair.py": "ba8ddc274b38331a514bfc2cbac0fe3dc3a9f8a1c5b16b8f3a5326cc814092f8",
-    "mail-context.js": "0bece0922737a2f49fe658fe5be88e7221d7f19e92e798b7bab70d72d05d6636",
+    "mail-context.js": "931e4dc12e6adae52f96b844eb349ac27042b140c04a70cadb8e12663acb33c1",
     "patch-mail-context.py": "a80e27d2df3f619f6262333c7c5a10c87bdf0ac7a5177f89ce71fdad1f92e820",
     "lab-ui.js": "25ef14114143994ae069e5e3f5116760dbdcf917afcb962101a0215e1653eebe",
     "lab-memory.js": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
