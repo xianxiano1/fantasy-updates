@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
+  "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
+  "rawReportSha256": "8b3b496707a3a85f917d26437a70fa42eb49b101c6f248b76f6a46853ae22e1d",
+  "rawReportFile": "lab-browser-results.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-browser-results.json"
+}

@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.7exp-lab.3-fix.1",
+  "variant": "lab",
+  "attribution": "卡来自类脑社区；原作 youyujun233，二创 xianxiano。原有署名及许可随源码保留。",
+  "files": {
+    "LICENSE": {
+      "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+      "bytes": 19347,
+      "origin": "lab3-final-source/fantasy-lab-v1/LICENSE"
+    },
+    "PRIVACY.md": {
+      "sha256": "253c804e5b13c67b11e9a1b6d71bb92fa47062f522cfb4ea000266a34510c287",
+      "bytes": 6281,
+      "origin": "exp-final-source/fantasy-v8.2.2.7exp/PRIVACY.md"
+    },
+    "PROJECT-README.md": {
+      "sha256": "9b3fa62b2881480e6a12922077bb9db6972ebffb7095f080100493dc069bf717",
+      "bytes": 9267,
+      "origin": "lab3-final-source/fantasy-lab-v1/PROJECT-README.md"
+    },
+    "README-DELIVERY.md": {
+      "sha256": "c1f45d62fe766c749b50b4edcbee3f0cc17cab84da8cb92d49efc2171f4565b4",
+      "bytes": 2846,
+      "origin": "generated delivery guide"
+    },
+    "README.md": {
+      "sha256": "98b900bbf2070f34808a06cb9d06b735f1c89333f2a86458452df2439b2c8604",
+      "bytes": 1419,
+      "origin": "lab3-final-source/fantasy-lab-v1/README.md"
+    },
+    "delivery-tools/package-updates.py": {
+      "sha256": "9f11e4ec278c66466085edcfcdde3650a02e95736a4d331681ca045628e2c39d",
+      "bytes": 43183,
+      "origin": "package-updates.py"
+    },
+    "fantasy-feature-test/boundary-tests.cjs": {
+      "sha256": "1df91a6cfb22f4f9d1e7b2d09c99c72b02b24b8d0f3d41c0adaeac629f0d2d55",
+      "bytes": 15424,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/boundary-tests.cjs"
+    },
+    "fantasy-feature-test/browser-driver/package-lock.json": {
+      "sha256": "1a93b3d661992ed43a1411b857dff1268e8db5d49280ceab1816da292a7cf5ea",
+      "bytes": 605,
+      "origin": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/browser-driver/package-lock.json"
+    },
+    "fantasy-feature-test/browser-driver/package.json": {
+      "sha256": "b9d79d2edde792b6a6a87a6f752336cffcf0d5a0031cafbf9d9f288e13f97fad",
+      "bytes": 61,
+      "origin": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/browser-driver/package.json"
+    },
+    "fantasy-feature-test/build-exp-manifest.json": {
+      "sha256": "eee016ab91ed8c261b25e8bb1436f21a11659cb6fd4308cc7ed7372a684d939a",
+      "bytes": 5734,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/build-exp-manifest.json"
+    },
+    "fantasy-feature-test/build-exp.py": {
+      "sha256": "9b21636c99be17d4a3e3e05d8a607a32f7ba0c69e7d13ad28fcdf21b0b035e5f",
+      "bytes": 32676,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/build-exp.py"
+    },
+    "fantasy-feature-test/chapter-summary-flow-tests.cjs": {
+      "sha256": "68d2122241e3f04fbc2e8c20987f531ceb193e9255df63680b7f8465902457eb",
+      "bytes": 6466,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/chapter-summary-flow-tests.cjs"
+    },
+    "fantasy-feature-test/chapter-summary-tests.cjs": {
+      "sha256": "a9a156c75f0a2a20ade9f008df30514ce5470367bf31994646c85d147a8fb6a0",
+      "bytes": 6396,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/chapter-summary-tests.cjs"
+    },
+    "fantasy-feature-test/chapter-summary.js": {
+      "sha256": "3e4701877c5e5cd8600f3145a1882676ff76bb154542377e2f1e7e0e56bdcd82",
+      "bytes": 10144,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/chapter-summary.js"
+    },
+    "fantasy-feature-test/diagnostic-audit-tests.cjs": {
+      "sha256": "8345ac0b121b9d5f786b5fa80d59ca9644f49df09735d78a543bf33b64a9a6a6",
+      "bytes": 11697,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-audit-tests.cjs"
+    },
+    "fantasy-feature-test/diagnostic-audit.js": {
+      "sha256": "1e80b4018bfe89f10c5cffd83bec729b67d1dd2e956b2880ccda8433782d2e2b",
+      "bytes": 14863,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-audit.js"
+    },
+    "fantasy-feature-test/diagnostic-collector-tests.cjs": {
+      "sha256": "12e005bb2561ada247fca4a453872a2e148afbbb032c0178e644171da81043c1",
+      "bytes": 14609,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-collector-tests.cjs"
+    },
+    "fantasy-feature-test/diagnostic-collector.js": {
+      "sha256": "a87542c4d24eb9fa46085694c07758fcf3eadbf3ae03db3b1eb4ca14f378a42b",
+      "bytes": 9368,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-collector.js"
+    },
+    "fantasy-feature-test/diagnostic-measure-tests.cjs": {
+      "sha256": "ca030b4c33a8ae21f7da2eafe68a94ac0068d75746d7833299f79674bff183a4",
+      "bytes": 3551,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-measure-tests.cjs"
+    },
+    "fantasy-feature-test/diagnostic-measure.js": {
+      "sha256": "d56ef2facc4fa384ab69c08a1cb56ecc5f8d5990db970eae62fcf9594838e86b",
+      "bytes": 5387,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-measure.js"
+    },
+    "fantasy-feature-test/diagnostic-worker.js": {
+      "sha256": "55aa8cbd5a6a88cc651df84446f52876f00ae3d3667dd31c8d22dddc8033598b",
+      "bytes": 22079,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/diagnostic-worker.js"
+    },
+    "fantasy-feature-test/exp-integration-tests.cjs": {
+      "sha256": "5460f6dd752e42bc8e9d881a359d9f981da3db2f457cffc21cdcfe628a163782",
+      "bytes": 10071,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/exp-integration-tests.cjs"
+    },
+    "fantasy-feature-test/feature-tests.cjs": {
+      "sha256": "8f008b2a2b99b552c40d6d8e5ff62cb00975583e8a0c4f7a2b10281cf8a88517",
+      "bytes": 25318,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/feature-tests.cjs"
+    },
+    "fantasy-feature-test/fixtures/frontend-8.2.2.6exp.json": {
+      "sha256": "83e8f18cfe13c1968d77e7ea228ec8a199bb17ad08e901fb0ef1a921d2d60d2f",
+      "bytes": 5430603,
+      "origin": "exp-final-source/fantasy-v8.2.2.7exp/fantasy-feature-test/fixtures/frontend-8.2.2.6exp.json"
+    },
+    "fantasy-feature-test/game-confirm.html": {
+      "sha256": "bac413ae543a04f1d4d7f612dbbbd1f86197c4179b2ea622da5bef15c2d900cc",
+      "bytes": 4872883,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/game-confirm.html"
+    },
+    "fantasy-feature-test/history-preparation-tests.cjs": {
+      "sha256": "5fb781d63b81eab85933705aded14cf107fdbeab96c49bcbfdab50cd04db592b",
+      "bytes": 4064,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/history-preparation-tests.cjs"
+    },
+    "fantasy-feature-test/history-preparation.js": {
+      "sha256": "7c9f6db68e3207b7f713a56b2f9b6f647823fe54dac6a53a1214be37f24109b9",
+      "bytes": 1367,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/history-preparation.js"
+    },
+    "fantasy-feature-test/lab-bridge.js": {
+      "sha256": "63b648ca3ac2f876cb5875fb3140a72d9ea4df719af4fe228c58d451a633618e",
+      "bytes": 17479,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-bridge.js"
+    },
+    "fantasy-feature-test/lab-browser-tests.cjs": {
+      "sha256": "5654fef7496bb0f1dab9ef6988f43b73e197d4993e8760ca1508bef0409e5ef1",
+      "bytes": 12197,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-browser-tests.cjs"
+    },
+    "fantasy-feature-test/lab-build-manifest.json": {
+      "sha256": "e2c24f16ac519b323f513794323fefc28e9f434341f3f379d907640ab050b54a",
+      "bytes": 2094,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-build-manifest.json"
+    },
+    "fantasy-feature-test/lab-build.py": {
+      "sha256": "23991806d179aedc68f04004a84a114eefcd362c26dbe2d2b1045695a8c51aac",
+      "bytes": 20450,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-build.py"
+    },
+    "fantasy-feature-test/lab-content-tests.cjs": {
+      "sha256": "051dbdceb3a1d65f8abf973e5f070976b8740f8cb29cf166454b7652c83568a3",
+      "bytes": 30334,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-content-tests.cjs"
+    },
+    "fantasy-feature-test/lab-content.js": {
+      "sha256": "18b21837931471cb1736e687f7393763e8f557fbe3440dc073beb729c666d4fe",
+      "bytes": 66476,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-content.js"
+    },
+    "fantasy-feature-test/lab-editor-integration.py": {
+      "sha256": "52a5bc053437e79e4f12b5a63ec8c3858605e1744db5bbbde3a705e250a74a8d",
+      "bytes": 7310,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-editor-integration.py"
+    },
+    "fantasy-feature-test/lab-integration-tests.cjs": {
+      "sha256": "0d69aa935e8e527e7c5c679af9abdde89ec5a2e77fc6a13e9ffe094b8c9befac",
+      "bytes": 6361,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-integration-tests.cjs"
+    },
+    "fantasy-feature-test/lab-memory-benchmark.cjs": {
+      "sha256": "301dc93ce2ee65123663257e90b98a8a043063bc13f7cb57161aa52c816f2ec6",
+      "bytes": 11483,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-memory-benchmark.cjs"
+    },
+    "fantasy-feature-test/lab-memory-tests.cjs": {
+      "sha256": "000c7a2087a706ae3508f4a2e582e2e71f987792f4dfd99fbcbf822f99a04c9d",
+      "bytes": 17095,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-memory-tests.cjs"
+    },
+    "fantasy-feature-test/lab-memory.js": {
+      "sha256": "59776b15142303f052c8f5f03d79c3e455bcf658c372a996245f93b58e289720",
+      "bytes": 53092,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-memory.js"
+    },
+    "fantasy-feature-test/lab-runtime-tests.cjs": {
+      "sha256": "b7322b879b5b167549a285dd5ec5c9e1c39578b4000e53846f602fd3e3ef4cd0",
+      "bytes": 7952,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-runtime-tests.cjs"
+    },
+    "fantasy-feature-test/lab-runtime.js": {
+      "sha256": "6f5bc7bd6b7534673724b99800dcce17a472cce67583316364da9a006a5af376",
+      "bytes": 13737,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-runtime.js"
+    },
+    "fantasy-feature-test/lab-sandbox-bridge-tests.cjs": {
+      "sha256": "c9a1e4d696f7e5e0f8a7dfdd47a8b2876394f7d4c36bb0a8ed7624f199ff02ba",
+      "bytes": 13336,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-sandbox-bridge-tests.cjs"
+    },
+    "fantasy-feature-test/lab-sandbox-bridge.js": {
+      "sha256": "af417ac3299db00da34c6feb7226877b994f32ef5f85d66fd81de6259dd38c1b",
+      "bytes": 20718,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-sandbox-bridge.js"
+    },
+    "fantasy-feature-test/lab-sandbox-tests.cjs": {
+      "sha256": "9f7c5adfba5e0bc97ebe755f14a5b254be5de0869e9fdbb5df56d9d935cd340d",
+      "bytes": 16500,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-sandbox-tests.cjs"
+    },
+    "fantasy-feature-test/lab-sandbox.js": {
+      "sha256": "70b65baebe5425c72f04a1df4f42b1b6c1fcb4cfbeb721bfb5073eef5d5b5422",
+      "bytes": 31251,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-sandbox.js"
+    },
+    "fantasy-feature-test/lab-transport.py": {
+      "sha256": "195a21d8974c28d621cfd3acaf29b3e92a6428a6e9515529a32b84831dbed9e5",
+      "bytes": 682,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-transport.py"
+    },
+    "fantasy-feature-test/lab-ui-tests.cjs": {
+      "sha256": "658cd26e40a5908c54765e0ec975aed96f928d30b049126d43882d4076536dd5",
+      "bytes": 16627,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-ui-tests.cjs"
+    },
+    "fantasy-feature-test/lab-ui.js": {
+      "sha256": "25ef14114143994ae069e5e3f5116760dbdcf917afcb962101a0215e1653eebe",
+      "bytes": 26888,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-ui.js"
+    },
+    "fantasy-feature-test/lab-world-tests.cjs": {
+      "sha256": "ed86e41533475ef877f06bd61459bb4de4b16923979ee98f340a6f97f70542b4",
+      "bytes": 18994,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-world-tests.cjs"
+    },
+    "fantasy-feature-test/lab-world.js": {
+      "sha256": "80e57df414f9f003be00564d9ddccfb585ff5867ca84f63a739cc589eac0cb61",
+      "bytes": 22909,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/lab-world.js"
+    },
+    "fantasy-feature-test/leaderboard-tests.cjs": {
+      "sha256": "4c6cbe0d28019fb06cece6ea66a72145fef1f390fec50526c08825b0d63c876c",
+      "bytes": 5952,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/leaderboard-tests.cjs"
+    },
+    "fantasy-feature-test/leaderboard-ui.js": {
+      "sha256": "dae5557d9582efada2221c931585905eb767cb907bfc91768b78134d69ed4540",
+      "bytes": 23758,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/leaderboard-ui.js"
+    },
+    "fantasy-feature-test/leaderboard.js": {
+      "sha256": "beb7ba3c29bbdb80c4ef412b521e60d8f958de655dec80a4f07d73fb7bd03de3",
+      "bytes": 3523,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/leaderboard.js"
+    },
+    "fantasy-feature-test/mail-context-tests.cjs": {
+      "sha256": "f031d5de519c777722e6cdf34c4c45afdcb8bd74f96620cbcabe88bff532b892",
+      "bytes": 22209,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/mail-context-tests.cjs"
+    },
+    "fantasy-feature-test/mail-context.js": {
+      "sha256": "0bece0922737a2f49fe658fe5be88e7221d7f19e92e798b7bab70d72d05d6636",
+      "bytes": 14594,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/mail-context.js"
+    },
+    "fantasy-feature-test/map-redraw-dialog.js": {
+      "sha256": "4a585353e486f7aa41de9a30dfe55540e822329acbb2a5031cda813688b14de3",
+      "bytes": 8143,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/map-redraw-dialog.js"
+    },
+    "fantasy-feature-test/map-redraw-tests.cjs": {
+      "sha256": "c262cef9995f3bc76a6a31ad09beeb015503d56e7dca1b297b341fd7b74e2cd1",
+      "bytes": 10568,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/map-redraw-tests.cjs"
+    },
+    "fantasy-feature-test/package-lock.json": {
+      "sha256": "a96d4f7f85170adf2c03af300714c06fc657a2711837d5834e97d05c213081be",
+      "bytes": 13132,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/package-lock.json"
+    },
+    "fantasy-feature-test/package.json": {
+      "sha256": "91deecd73836ceebd81929be941c8071e012abe4c0c8557704a69a8ba69bbe63",
+      "bytes": 107,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/package.json"
+    },
+    "fantasy-feature-test/patch-admin-diagnostics.py": {
+      "sha256": "c0afad61a7e8038276099926daafbbeb3b4577b57f613c4dc09b528c3c530b21",
+      "bytes": 15479,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-admin-diagnostics.py"
+    },
+    "fantasy-feature-test/patch-chapter-summary.py": {
+      "sha256": "f7f9b2bddf78715c54dd5134d353c9282906138c9e48f43cb6c4b783860e3ca5",
+      "bytes": 16219,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-chapter-summary.py"
+    },
+    "fantasy-feature-test/patch-mail-context.py": {
+      "sha256": "a80e27d2df3f619f6262333c7c5a10c87bdf0ac7a5177f89ce71fdad1f92e820",
+      "bytes": 7888,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-mail-context.py"
+    },
+    "fantasy-feature-test/patch-map-redraw.py": {
+      "sha256": "61d0752c6df74b0319412ceef09418b172d6fb2669b5cb6b0c26ee1b89f356b3",
+      "bytes": 1529,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-map-redraw.py"
+    },
+    "fantasy-feature-test/patch-variable-relations.py": {
+      "sha256": "50ac2f54ad03de6b25a22a697268971b9f0c81ac744608c967d10d7a037b81cb",
+      "bytes": 1425,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-variable-relations.py"
+    },
+    "fantasy-feature-test/patch-variable-repair.py": {
+      "sha256": "ba8ddc274b38331a514bfc2cbac0fe3dc3a9f8a1c5b16b8f3a5326cc814092f8",
+      "bytes": 13108,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/patch-variable-repair.py"
+    },
+    "fantasy-feature-test/performance-diagnosis-tests.cjs": {
+      "sha256": "e46f5a9c25af3b8b09793d8ca166a9400bbde3991a99d531a76ed8dc59e5dc4a",
+      "bytes": 6489,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/performance-diagnosis-tests.cjs"
+    },
+    "fantasy-feature-test/performance-diagnosis.js": {
+      "sha256": "f60f65172bf09a22656d23af7fde52fef7488c0f5b3f5d53390b53e79c8d3a9d",
+      "bytes": 7676,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/performance-diagnosis.js"
+    },
+    "fantasy-feature-test/playtime-statistics-tests.cjs": {
+      "sha256": "e63666e034b96fd35bb30ab5d8fbfe65d519e7ad8adb6b1017ce65281bae982a",
+      "bytes": 4350,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/playtime-statistics-tests.cjs"
+    },
+    "fantasy-feature-test/playtime-statistics.js": {
+      "sha256": "719da70e464fb61e77dbf7cc3f64f998a65c92199cc0cd46ca4b00615847a96a",
+      "bytes": 3204,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/playtime-statistics.js"
+    },
+    "fantasy-feature-test/qa-support.cjs": {
+      "sha256": "09ed3d7e5a01f69fb3ffb36df402a7a3db562e59540bf73bfdee8585e72277b3",
+      "bytes": 4783,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/qa-support.cjs"
+    },
+    "fantasy-feature-test/review-v4-tests.cjs": {
+      "sha256": "6f471f32a9c4a75556af2526a5b60be1d588a9f3a74ea08d86d82749bd551633",
+      "bytes": 9431,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/review-v4-tests.cjs"
+    },
+    "fantasy-feature-test/robustness-tests.cjs": {
+      "sha256": "a204e61437594962892e6a91260f9063eb12664a2dfee2a28873df4230c2454a",
+      "bytes": 8182,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/robustness-tests.cjs"
+    },
+    "fantasy-feature-test/run-exp-regression.py": {
+      "sha256": "33f4e2d5890265e701963ccedb434e6f9c30f11e7718ce8661ddd0a8a3d951b1",
+      "bytes": 4030,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/run-exp-regression.py"
+    },
+    "fantasy-feature-test/runtime-performance-tests.cjs": {
+      "sha256": "cc0fe88840c22c25f6886c8499a190c3fa2c26b3494a45339adb648c2b87c84d",
+      "bytes": 17586,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/runtime-performance-tests.cjs"
+    },
+    "fantasy-feature-test/runtime-performance.js": {
+      "sha256": "cf0030b198912ad234ad2bfee6945d52ac66ea7518a7a9d4ef1dfac9bbbf7de6",
+      "bytes": 29086,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/runtime-performance.js"
+    },
+    "fantasy-feature-test/tavern-browser-tests.cjs": {
+      "sha256": "5c96a122abd7821fe591eed3d12f2819934ed3753e9dd0d606827384332b8e06",
+      "bytes": 15588,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-browser-tests.cjs"
+    },
+    "fantasy-feature-test/tavern-diagnostic-checks.cjs": {
+      "sha256": "47c5ac8dd304276f8d9e9deeed43fd49e94dbe2d7bff8506f4b2a5c44cf0cd19",
+      "bytes": 20118,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-diagnostic-checks.cjs"
+    },
+    "fantasy-feature-test/tavern-exp-checks.cjs": {
+      "sha256": "dac16208b82abb6b59bcbd7696fb394140578385a78ce07b0b32d920332e1451",
+      "bytes": 17790,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-exp-checks.cjs"
+    },
+    "fantasy-feature-test/tavern-leaderboard-checks.cjs": {
+      "sha256": "d97d098788c6e802072c52fce1219d4d70ce62779e35b2450bff2375d57741f2",
+      "bytes": 18335,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-leaderboard-checks.cjs"
+    },
+    "fantasy-feature-test/tavern-mobile-checks.cjs": {
+      "sha256": "55e5f816367f04af6649bc26942388491a380ba3b9775efd0f7f68c3c6765846",
+      "bytes": 12154,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-mobile-checks.cjs"
+    },
+    "fantasy-feature-test/tavern-performance-checks.cjs": {
+      "sha256": "d63186dc1ab1baaa4f1f5078559f81e180a4a617e2935357dcec7b33701760f1",
+      "bytes": 3110,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-performance-checks.cjs"
+    },
+    "fantasy-feature-test/tavern-test-ui.cjs": {
+      "sha256": "98ef48a033c875a0b1eda387b001e695b76e27901023eea7fc672ad1c2735a3a",
+      "bytes": 2241,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-test-ui.cjs"
+    },
+    "fantasy-feature-test/tavern-worldbook-checks.cjs": {
+      "sha256": "25fb333682ccd2b6161c95c9e17f67ccec89a179063e325b30007db60a16959e",
+      "bytes": 22867,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/tavern-worldbook-checks.cjs"
+    },
+    "fantasy-feature-test/test-runtime.cjs": {
+      "sha256": "29344ab337bf81fd719cd35c5c916b01192a3c1115b543e588aed19328bc8ced",
+      "bytes": 2999,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/test-runtime.cjs"
+    },
+    "fantasy-feature-test/updater-consent.js": {
+      "sha256": "7892144800dc4cfef4488984fe900c3f9b82a02a7b276a0815001393b9cf8fcd",
+      "bytes": 5951,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-consent.js"
+    },
+    "fantasy-feature-test/updater-core-tests.cjs": {
+      "sha256": "c4831435219cd48938c70ce431605e242f969f1ff7d7402ab5875f9c6b9c0b4b",
+      "bytes": 24300,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-core-tests.cjs"
+    },
+    "fantasy-feature-test/updater-core.js": {
+      "sha256": "cf14afdaf30d85c75e3e271c7ad6bf18e87e39943b2dd094ea8d1da0cd237970",
+      "bytes": 43044,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-core.js"
+    },
+    "fantasy-feature-test/updater-startup-tests.cjs": {
+      "sha256": "b0f6ed2710cc6507080704f0a8544e8397f0cb1252fdc6b71ab28f29ab5f57cb",
+      "bytes": 15816,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-startup-tests.cjs"
+    },
+    "fantasy-feature-test/updater-startup.js": {
+      "sha256": "f73168a35ca7c15c6ccea228d2ddb35a2ce0026019eb3bb870150660e525d503",
+      "bytes": 18702,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-startup.js"
+    },
+    "fantasy-feature-test/updater-tavern-tests.cjs": {
+      "sha256": "cdc5ec46b87ff71ec67a29820fa7f407c9767ab41419a2198d13f22b3aa0eb07",
+      "bytes": 9296,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-tavern-tests.cjs"
+    },
+    "fantasy-feature-test/updater-tavern.js": {
+      "sha256": "673dd79aaec6ff5b1b5194ab563ba4c033e64b405ea973f9064558e6c68b0194",
+      "bytes": 16563,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-tavern.js"
+    },
+    "fantasy-feature-test/updater-ui.js": {
+      "sha256": "204d197a81c7e11286ba1249cc681ec7c10e0c907cc466e978a38f14a063081b",
+      "bytes": 21081,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/updater-ui.js"
+    },
+    "fantasy-feature-test/variable-repair-flow-tests.cjs": {
+      "sha256": "e0d5345c572661e14545a228bd69cc9d270526b0f6cfedb5ace34d8662a06376",
+      "bytes": 18794,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/variable-repair-flow-tests.cjs"
+    },
+    "fantasy-feature-test/variable-repair.js": {
+      "sha256": "00c9cd4f8c32a4c5c4cabb2fe25ac3bf171e2140a2289db04ff7732afc6fe3e5",
+      "bytes": 7380,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/variable-repair.js"
+    },
+    "fantasy-feature-test/variable-safety-tests.cjs": {
+      "sha256": "7d71eb47538c64e2ffdfa79d672f313b7e9cf017917b7f25d2842fe8a6b2d9bd",
+      "bytes": 18271,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/variable-safety-tests.cjs"
+    },
+    "fantasy-feature-test/vendor-dependencies.json": {
+      "sha256": "978fad0dd81e5fbd7777f3036210c914f131d760f1fd7d41c4ba1842c5b7962d",
+      "bytes": 2489,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-dependencies.json"
+    },
+    "fantasy-feature-test/vendor-html2canvas-1.4.1.LICENSE.txt": {
+      "sha256": "86200ce4e92d9a22c41c8647a55f7a5fddff304ff89b4d36ecc699ed8c123d2c",
+      "bytes": 1061,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-html2canvas-1.4.1.LICENSE.txt"
+    },
+    "fantasy-feature-test/vendor-html2canvas-1.4.1.min.js": {
+      "sha256": "e87e550794322e574a1fda0c1549a3c70dae5a93d9113417a429016838eab8cb",
+      "bytes": 198689,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-html2canvas-1.4.1.min.js"
+    },
+    "fantasy-feature-test/vendor-polygon-clipping-0.15.3.LICENSE.txt": {
+      "sha256": "864ae9e4ed75e1571a3bcf5dc9070264213445b32e7e2af5bf60eba46fb656d0",
+      "bytes": 1327,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-polygon-clipping-0.15.3.LICENSE.txt"
+    },
+    "fantasy-feature-test/vendor-polygon-clipping-0.15.3.min.js": {
+      "sha256": "401649db18e2700ca0d20e405b8405316c60e7527edb78593a8671c6c98bbf59",
+      "bytes": 26185,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-polygon-clipping-0.15.3.min.js"
+    },
+    "fantasy-feature-test/vendor-splaytree-3.1.0.LICENSE.txt": {
+      "sha256": "ee0abf2ef497474b599b4bda829e8bb52ef6a29feb2aff2d497fee9c110f44f6",
+      "bytes": 1101,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/vendor-splaytree-3.1.0.LICENSE.txt"
+    },
+    "fantasy-feature-test/verify-clean-rebuild.py": {
+      "sha256": "3405b9f787a739cf238e4a9c6a69463b30f8394cb18a5c3cf4432d8cd7a09af1",
+      "bytes": 2556,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/verify-clean-rebuild.py"
+    },
+    "fantasy-feature-test/verify-diagnostic-repeat.py": {
+      "sha256": "56d44ce9224e55f5fe4c9d7117ec8554a0ba01c4c8d2edc5a0874608d75f3de4",
+      "bytes": 3381,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/verify-diagnostic-repeat.py"
+    },
+    "fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/frontend.json": {
+      "sha256": "925e53916179d325fe788bf08122f910db2f47b4541bea25ea1f2634424db215",
+      "bytes": 4965062,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/frontend.json"
+    },
+    "fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/worldbook.json": {
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+      "bytes": 224660,
+      "origin": "lab3-final-source/fantasy-lab-v1/fantasy-github-release/repo/releases/v8.2.2.1-preview-v4/worldbook.json"
+    },
+    "licenses/CC-BY-NC-4.0-legacy.txt": {
+      "sha256": "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0",
+      "bytes": 19347,
+      "origin": "exp-final-source/fantasy-v8.2.2.7exp/licenses/CC-BY-NC-4.0-legacy.txt"
+    },
+    "verification/current/final-verification-runs.json": {
+      "sha256": "2a97b6a385d7ffd9a7d3fcbe324ac9eee98604e5bb2d0808e6f4256d66560382",
+      "bytes": 600,
+      "origin": "normalized all-checks gate"
+    },
+    "verification/current/lab-full-validation.json": {
+      "sha256": "7f91fc3337df5a797964c6c903ba268e6388eb7903a9ede490ed620819b124a5",
+      "bytes": 614,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-lab-browser.json": {
+      "sha256": "e425f08e61562dd94f69cfecfeeffc814a0399e10a1a95412088b61e6ae63e39",
+      "bytes": 666,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-lab-integration.json": {
+      "sha256": "df827769fef00299136438f17172e7ae1c248a7393b645a6c8c1daf27cd7cf91",
+      "bytes": 674,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-mail-context.json": {
+      "sha256": "312b86128f3f78c451fde1264459eb572f061a051eeb5bf3d0deb1be30bbe37e",
+      "bytes": 668,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-map-redraw.json": {
+      "sha256": "81f1c421af7a247756cb5f8d0b872bda38b1fa6ba9d3afffba6eb209f9bd572b",
+      "bytes": 664,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-variable-flow.json": {
+      "sha256": "60fb144aaa1ee58af3bc38fb3145b4b19b649ef662c6ddc575ac20c355648ac5",
+      "bytes": 624,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-variable-relations.json": {
+      "sha256": "556f18c5875c9403daf8b94cc45a686ff3e8a904aa80b8eaae4c7f55d74504ae",
+      "bytes": 680,
+      "origin": "normalized final gate"
+    },
+    "verification/current/lab-variable-safety.json": {
+      "sha256": "7cf77d4ee8c90a1f9f2af0ccaca137488b250428a4963c2b2267966c1beb050c",
+      "bytes": 674,
+      "origin": "normalized final gate"
+    },
+    "verification/history/index.json": {
+      "sha256": "8f585861e9d3760d5c859ff9b27e683681d5b8fa1ded6557abe617c13e9f914e",
+      "bytes": 3477,
+      "origin": "normalized historical index"
+    },
+    "加载修复说明.md": {
+      "sha256": "1b8f3db3a8e3f96803e1e2f4e72f8785eec465ae9646824ec608a2d2cc813d7f",
+      "bytes": 1962,
+      "origin": "lab3-final-source/fantasy-lab-v1/加载修复说明.md"
+    }
+  },
+  "derivedBuildInputs": {
+    "game-summary-fixed.html": "bbdd68fcb2bc8ea8b8e035501d65ab1bb996ccd377f97b0438ae175dd6458299"
+  },
+  "omitted": [
+    {
+      "file": "fantasy-feature-test/frontend-lab.json",
+      "reason": "private reproduction or regenerable artifact"
+    },
+    {
+      "file": "fantasy-feature-test/game-exp.html",
+      "reason": "private reproduction or regenerable artifact"
+    },
+    {
+      "file": "fantasy-feature-test/game-lab.html",
+      "reason": "private reproduction or regenerable artifact"
+    },
+    {
+      "file": "fantasy-feature-test/game-summary-fixed.html",
+      "reason": "private reproduction or regenerable artifact"
+    },
+    {
+      "file": "fantasy-feature-test/variable-regression-sample.cjs",
+      "reason": "private reproduction or regenerable artifact"
+    },
+    {
+      "file": "fantasy-feature-test/variable-relations-tests.cjs",
+      "reason": "private reproduction or regenerable artifact"
+    }
+  ],
+  "historyPolicy": "Historical reports are metadata summaries, never current final gates."
+}

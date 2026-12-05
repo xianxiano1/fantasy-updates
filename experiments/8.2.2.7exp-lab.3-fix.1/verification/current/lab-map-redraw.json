@@ -1,0 +1,16 @@
+{
+  "classification": "current-final-gate",
+  "sourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404",
+  "frontendSha256": "8cf2beeee46763d84032647d11329edf91113b1fe9fc8939329f844b3e29657d",
+  "rawReportSha256": "36d928ca12458e547dc1765b74e1df9cf0bd743755d33bc81547636efee79766",
+  "rawReportFile": "map-redraw-results.json",
+  "hashField": "sourceSha256",
+  "counts": {
+    "total": 12,
+    "passed": 12,
+    "failed": 0
+  },
+  "passed": true,
+  "publication": "Normalized metadata only; private fixture text and raw logs omitted.",
+  "localReportPath": "lab3-final-source/fantasy-lab-v1/fantasy-feature-test/map-redraw-results.json"
+}

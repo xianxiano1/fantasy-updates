@@ -1,0 +1,92 @@
+{
+  "classification": "historical-not-a-current-gate",
+  "reports": [
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/clean-rebuild-results.json",
+      "sha256": "34c79a0c7414b3baacb7e7127a8ba80be8b9244d284f815bfccc908c7a92dcea",
+      "claimedSourceSha256": "b32513227264432c4322909ec4e2c9173e6f3e5ab89c6cbcd29298b578e74dca"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/lab-browser-narrative.png",
+      "sha256": "7d3fe6062bb752cf86ba4dcdd7268f5b1218d24985d2304650a8f07a1cf92a52"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/lab-browser-reading-settings.png",
+      "sha256": "6ba424d3aece066d8bcf8e4d3b89b493f629baa0e0bf03ffc4a066581748ce87"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/lab-browser-results.json",
+      "sha256": "8b3b496707a3a85f917d26437a70fa42eb49b101c6f248b76f6a46853ae22e1d",
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/lab-browser-world.png",
+      "sha256": "6a6899c9fbef076fb7c910e266a7b910c54fbee1e006150e0f4c9bf1232d4184"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/lab-integration-results.json",
+      "sha256": "7e0bf4e0a9af3ebb4c63e6d75fafff638423935b820c57e4228ee8684109299d",
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/mail-context-results.json",
+      "sha256": "db44f63a0e0c293e9fce8a9f3e4dc227948c36e41b6df840817fb9cf533ec204",
+      "counts": {
+        "total": 29,
+        "passed": 29,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/map-redraw-results.json",
+      "sha256": "36d928ca12458e547dc1765b74e1df9cf0bd743755d33bc81547636efee79766",
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/variable-relations-results.json",
+      "sha256": "d3b18cf1ef8e35cd40fb4dd68b6fdf60418d333cbac36959e42aa12f55838dd2",
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    },
+    {
+      "classification": "historical-not-a-current-gate",
+      "file": "fantasy-feature-test/variable-safety-results.json",
+      "sha256": "3978e035c61dc6a013b67361768a779084a8af282bc9cdb1d980767b0538b376",
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      },
+      "claimedSourceSha256": "c19ce971c53355f79a6f6dbe1d6bd6a128304eadf7a0301cb4069cfbe313f404"
+    }
+  ]
+}
