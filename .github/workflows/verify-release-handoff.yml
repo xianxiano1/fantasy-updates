@@ -47,6 +47,10 @@ jobs:
                   continue
               version = release['version']
               assert re.fullmatch(r'[0-9][a-zA-Z0-9.\-]{1,70}', version), 'Invalid version'
+              if version == '8.2.2.8exp-1':
+                  import runpy
+                  runpy.run_path('scripts/verify-exp8-1.py')['verify'](root, channel, release)
+                  continue
               if version == '8.2.2.8exp':
                   import runpy
                   runpy.run_path('scripts/verify-delivery-handoff.py')['verify'](root, channel, release)

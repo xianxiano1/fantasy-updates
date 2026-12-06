@@ -1,0 +1,950 @@
+{
+  "version": "8.2.2.8exp-1",
+  "passed": true,
+  "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+  "frontendSha256": "a069d5c4015fa164db48309a7652c90647c44dd690a6833b5c97d020a7aa143b",
+  "sourceZipSha256": "b9d2832d55097f15e619d9b5a77396152b9853d7e94dfc0a04221fff21d28d1b",
+  "sourceZipRebuilt": true,
+  "realHost": {
+    "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+    "frontendSha256": "a069d5c4015fa164db48309a7652c90647c44dd690a6833b5c97d020a7aa143b",
+    "harnessSha256": "6379bee737fb6ce7d93f957f71f269024299aefec9295a2e631b66a06f70e2aa",
+    "method": "Native full regex JSON import into dedicated SillyTavern/TavernHelper; actual DOM, HTTP relay and IndexedDB; synthetic model responses and controlled time.",
+    "results": [
+      {
+        "name": "随包原始基线JSON可经原生入口导入并启动",
+        "status": "passed"
+      },
+      {
+        "name": "候选完整JSON原生导入并由真实酒馆助手启动",
+        "status": "passed",
+        "version": "8.2.2.8exp-1",
+        "helperVersion": "4.12.3"
+      },
+      {
+        "name": "宿主渲染后所有脚本与构建逐字节一致且语法有效",
+        "status": "passed",
+        "scripts": 28
+      },
+      {
+        "name": "书信模块在实际宿主中成功加载",
+        "status": "passed"
+      },
+      {
+        "name": "旧结构合成存档副本载入，原有文书、任务和正文保留",
+        "status": "passed"
+      },
+      {
+        "name": "真实变量预览确认：普通变量写入文书、奖励与任务状态，前端无额外发奖",
+        "status": "passed"
+      },
+      {
+        "name": "真实文书更新与任务状态重写成功，资源保持模型指定最终值",
+        "status": "passed"
+      },
+      {
+        "name": "真实楼层重算：错误指令留下待补正项，任务记录、文书、合法变量与正文保留",
+        "status": "passed"
+      },
+      {
+        "name": "真实文书删除写入数据库",
+        "status": "passed"
+      },
+      {
+        "name": "真实任务按钮重复提交只加入一个交接意图，不改变资源和任务状态",
+        "status": "passed"
+      },
+      {
+        "name": "交接后的普通AI变量直接保存报酬与closed状态",
+        "status": "passed"
+      },
+      {
+        "name": "实际宿主DOM前台计时，隐藏iframe停计、恢复继续；使用受控时钟",
+        "status": "passed"
+      },
+      {
+        "name": "本地时间面板显示逐存档时长",
+        "status": "passed"
+      },
+      {
+        "name": "云端请求经本机拦截核验，只含账号累计统计且无存档名",
+        "status": "passed",
+        "requestsIntercepted": 1
+      },
+      {
+        "name": "手机宽度下保持可用且无整页横向溢出",
+        "status": "passed"
+      },
+      {
+        "name": "宿主刷新后委托奖励、文书变更与旧数据保持一致",
+        "status": "passed",
+        "scripts": 28
+      },
+      {
+        "name": "候选真实宿主全程无脚本异常",
+        "status": "passed",
+        "requests": 5
+      }
+    ],
+    "pageErrors": [],
+    "requests": 5,
+    "version": "8.2.2.8exp-1",
+    "helperVersion": "4.12.3",
+    "counts": {
+      "total": 17,
+      "passed": 17,
+      "failed": 0
+    },
+    "passed": true
+  },
+  "gates": {
+    "regression": {
+      "version": "8.2.2.8exp-1",
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "testedAt": "2026-12-06T02:55:12.926566+00:00",
+      "allPassed": true,
+      "syntax": {
+        "inlineScriptsChecked": 28,
+        "externalScripts": 0
+      },
+      "counts": {
+        "total": 418,
+        "passed": 418,
+        "failed": 0
+      },
+      "suites": [
+        {
+          "suite": "playtime-focus-tests.cjs",
+          "suiteSha256": "bc22512d02b0b9d757d2312bd394a0e5135cc159ec4bb488e02b3b05c6b2c7c1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "variable-relations-tests.cjs",
+          "suiteSha256": "8cdbe52f81605cd4c3d2fcfebc54dd9babba8764f99eb1173b8535747aa192d9",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 14,
+            "passed": 14,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "variable-repair-flow-tests.cjs",
+          "suiteSha256": "1f47bd20ff713c2ee63f9707802b77e7703473a537098642ccc33922670a1167",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "variable-safety-tests.cjs",
+          "suiteSha256": "d1325d588994a53f37f3d4f7d3db01142c2073835a22832004f4a7f1ec99440b",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "mail-context-tests.cjs",
+          "suiteSha256": "a01b9c96a907cfdfa5c6e172ff9169dd2b4e3a582740c6ff70d802c632eef365",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 30,
+            "passed": 30,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "feature-tests.cjs",
+          "suiteSha256": "8f008b2a2b99b552c40d6d8e5ff62cb00975583e8a0c4f7a2b10281cf8a88517",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 52,
+            "passed": 52,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "task-settlement-tests.cjs",
+          "suiteSha256": "ff161bfa5d274377865f0294c5150365d6dbe6a1917bfb307b3c7d5367cc3533",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 11,
+            "passed": 11,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "review-v4-tests.cjs",
+          "suiteSha256": "6f471f32a9c4a75556af2526a5b60be1d588a9f3a74ea08d86d82749bd551633",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 14,
+            "passed": 14,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "boundary-tests.cjs",
+          "suiteSha256": "7b62ebc76695b85963c89d4ca3f3dea821a115cecd8a115a52e071cecf4a67e1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 16,
+            "passed": 16,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "robustness-tests.cjs",
+          "suiteSha256": "a204e61437594962892e6a91260f9063eb12664a2dfee2a28873df4230c2454a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-startup-tests.cjs",
+          "suiteSha256": "d4fb7045e5ef095badd01cfb18de9880647e8529e299d89542a8482cb52c75e4",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 22,
+            "passed": 22,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "playtime-statistics-tests.cjs",
+          "suiteSha256": "e63666e034b96fd35bb30ab5d8fbfe65d519e7ad8adb6b1017ce65281bae982a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 11,
+            "passed": 11,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-core-tests.cjs",
+          "suiteSha256": "7702a0d0dff974d6b3937a87c831b7828f325384f3e0338dae11ae4c7fa4a960",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 44,
+            "passed": 44,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-tavern-tests.cjs",
+          "suiteSha256": "cdc5ec46b87ff71ec67a29820fa7f407c9767ab41419a2198d13f22b3aa0eb07",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 14,
+            "passed": 14,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "chapter-summary-tests.cjs",
+          "suiteSha256": "37726f654ae925722f2954f48b222b01e5bbec06c19b8e5c799aa89f35e783c7",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "passed": 7,
+            "failed": 0,
+            "total": 7
+          }
+        },
+        {
+          "suite": "chapter-summary-flow-tests.cjs",
+          "suiteSha256": "68d2122241e3f04fbc2e8c20987f531ceb193e9255df63680b7f8465902457eb",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "history-preparation-tests.cjs",
+          "suiteSha256": "5fb781d63b81eab85933705aded14cf107fdbeab96c49bcbfdab50cd04db592b",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 5,
+            "passed": 5,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "leaderboard-tests.cjs",
+          "suiteSha256": "4c6cbe0d28019fb06cece6ea66a72145fef1f390fec50526c08825b0d63c876c",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "runtime-performance-tests.cjs",
+          "suiteSha256": "cc0fe88840c22c25f6886c8499a190c3fa2c26b3494a45339adb648c2b87c84d",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 29,
+            "passed": 29,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "performance-diagnosis-tests.cjs",
+          "suiteSha256": "e46f5a9c25af3b8b09793d8ca166a9400bbde3991a99d531a76ed8dc59e5dc4a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-audit-tests.cjs",
+          "suiteSha256": "8345ac0b121b9d5f786b5fa80d59ca9644f49df09735d78a543bf33b64a9a6a6",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 25,
+            "passed": 25,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-measure-tests.cjs",
+          "suiteSha256": "ca030b4c33a8ae21f7da2eafe68a94ac0068d75746d7833299f79674bff183a4",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 9,
+            "passed": 9,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-collector-tests.cjs",
+          "suiteSha256": "12e005bb2561ada247fca4a453872a2e148afbbb032c0178e644171da81043c1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 25,
+            "passed": 25,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "exp-integration-tests.cjs",
+          "suiteSha256": "36fea43e3ac83f630d31f86bd6d535ea6680cda89eec8960e98190e517e232d7",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        }
+      ],
+      "scope": "full local fixtures"
+    },
+    "publicRegression": {
+      "version": "8.2.2.8exp-1",
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "testedAt": "2026-12-06T03:29:41.963082+00:00",
+      "allPassed": true,
+      "syntax": {
+        "inlineScriptsChecked": 28,
+        "externalScripts": 0
+      },
+      "counts": {
+        "total": 404,
+        "passed": 404,
+        "failed": 0
+      },
+      "suites": [
+        {
+          "suite": "playtime-focus-tests.cjs",
+          "suiteSha256": "bc22512d02b0b9d757d2312bd394a0e5135cc159ec4bb488e02b3b05c6b2c7c1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "variable-repair-flow-tests.cjs",
+          "suiteSha256": "1f47bd20ff713c2ee63f9707802b77e7703473a537098642ccc33922670a1167",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "variable-safety-tests.cjs",
+          "suiteSha256": "d1325d588994a53f37f3d4f7d3db01142c2073835a22832004f4a7f1ec99440b",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "mail-context-tests.cjs",
+          "suiteSha256": "a01b9c96a907cfdfa5c6e172ff9169dd2b4e3a582740c6ff70d802c632eef365",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 30,
+            "passed": 30,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "feature-tests.cjs",
+          "suiteSha256": "8f008b2a2b99b552c40d6d8e5ff62cb00975583e8a0c4f7a2b10281cf8a88517",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 52,
+            "passed": 52,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "task-settlement-tests.cjs",
+          "suiteSha256": "ff161bfa5d274377865f0294c5150365d6dbe6a1917bfb307b3c7d5367cc3533",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 11,
+            "passed": 11,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "review-v4-tests.cjs",
+          "suiteSha256": "6f471f32a9c4a75556af2526a5b60be1d588a9f3a74ea08d86d82749bd551633",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 14,
+            "passed": 14,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "boundary-tests.cjs",
+          "suiteSha256": "7b62ebc76695b85963c89d4ca3f3dea821a115cecd8a115a52e071cecf4a67e1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 16,
+            "passed": 16,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "robustness-tests.cjs",
+          "suiteSha256": "a204e61437594962892e6a91260f9063eb12664a2dfee2a28873df4230c2454a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-startup-tests.cjs",
+          "suiteSha256": "d4fb7045e5ef095badd01cfb18de9880647e8529e299d89542a8482cb52c75e4",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 22,
+            "passed": 22,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "playtime-statistics-tests.cjs",
+          "suiteSha256": "e63666e034b96fd35bb30ab5d8fbfe65d519e7ad8adb6b1017ce65281bae982a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 11,
+            "passed": 11,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-core-tests.cjs",
+          "suiteSha256": "7702a0d0dff974d6b3937a87c831b7828f325384f3e0338dae11ae4c7fa4a960",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 44,
+            "passed": 44,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "updater-tavern-tests.cjs",
+          "suiteSha256": "cdc5ec46b87ff71ec67a29820fa7f407c9767ab41419a2198d13f22b3aa0eb07",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 14,
+            "passed": 14,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "chapter-summary-tests.cjs",
+          "suiteSha256": "37726f654ae925722f2954f48b222b01e5bbec06c19b8e5c799aa89f35e783c7",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "passed": 7,
+            "failed": 0,
+            "total": 7
+          }
+        },
+        {
+          "suite": "chapter-summary-flow-tests.cjs",
+          "suiteSha256": "68d2122241e3f04fbc2e8c20987f531ceb193e9255df63680b7f8465902457eb",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 8,
+            "passed": 8,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "history-preparation-tests.cjs",
+          "suiteSha256": "5fb781d63b81eab85933705aded14cf107fdbeab96c49bcbfdab50cd04db592b",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 5,
+            "passed": 5,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "leaderboard-tests.cjs",
+          "suiteSha256": "4c6cbe0d28019fb06cece6ea66a72145fef1f390fec50526c08825b0d63c876c",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 10,
+            "passed": 10,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "runtime-performance-tests.cjs",
+          "suiteSha256": "cc0fe88840c22c25f6886c8499a190c3fa2c26b3494a45339adb648c2b87c84d",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 29,
+            "passed": 29,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "performance-diagnosis-tests.cjs",
+          "suiteSha256": "e46f5a9c25af3b8b09793d8ca166a9400bbde3991a99d531a76ed8dc59e5dc4a",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-audit-tests.cjs",
+          "suiteSha256": "8345ac0b121b9d5f786b5fa80d59ca9644f49df09735d78a543bf33b64a9a6a6",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 25,
+            "passed": 25,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-measure-tests.cjs",
+          "suiteSha256": "ca030b4c33a8ae21f7da2eafe68a94ac0068d75746d7833299f79674bff183a4",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 9,
+            "passed": 9,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "diagnostic-collector-tests.cjs",
+          "suiteSha256": "12e005bb2561ada247fca4a453872a2e148afbbb032c0178e644171da81043c1",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 25,
+            "passed": 25,
+            "failed": 0
+          }
+        },
+        {
+          "suite": "exp-integration-tests.cjs",
+          "suiteSha256": "36fea43e3ac83f630d31f86bd6d535ea6680cda89eec8960e98190e517e232d7",
+          "exitCode": 0,
+          "passed": true,
+          "counts": {
+            "total": 13,
+            "passed": 13,
+            "failed": 0
+          }
+        }
+      ],
+      "scope": "public synthetic fixtures"
+    },
+    "realArchiveHost": {
+      "version": "8.2.2.8exp-1",
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "frontendSha256": "a069d5c4015fa164db48309a7652c90647c44dd690a6833b5c97d020a7aa143b",
+      "harnessSha256": "82158b0b4e6ec8e6f19f0e5ca69724b17cca47cb7e0ed92c5db56a625a69eb46",
+      "fixture": {
+        "sha256": "c99bb106694ad6a4db6cb514b88da53db0f1962b41c580a32e638be8323b1fb0",
+        "bytes": 32526243,
+        "logs": 7117,
+        "documents": 42,
+        "tasks": 2
+      },
+      "method": "Native archive file import and export in dedicated SillyTavern/TavernHelper, original private archive data with only the test archive name replaced; exact content hashes, real IndexedDB and DOM; workflow model responses and clock are controlled locally; no original archive contents in public evidence.",
+      "results": [
+        {
+          "name": "当前完整前端原生导入并在真实酒馆中启动",
+          "status": "passed"
+        },
+        {
+          "name": "真实宿主内28段脚本与本轮构建一致",
+          "status": "passed",
+          "scripts": 28
+        },
+        {
+          "name": "真实32.5MB旧档经文件入口导入，全部楼层、文书、任务、物品、地点及配置保留",
+          "status": "passed",
+          "logs": 7117,
+          "documents": 42,
+          "tasks": 2
+        },
+        {
+          "name": "原生再次导出回读保留全部楼层与头像及属性点附加数据",
+          "status": "passed"
+        },
+        {
+          "name": "7000余楼层实际载入，旧文书、任务与原正文完整",
+          "status": "passed",
+          "logs": 7117,
+          "loadMilliseconds": 10696
+        },
+        {
+          "name": "真实大存档正文可见且书信模块加载",
+          "status": "passed"
+        },
+        {
+          "name": "宿主刷新后旧档正文、任务、文书、物品与自定义规则保持",
+          "status": "passed"
+        },
+        {
+          "name": "私密旧档两项委托重复提交只排交接意图，奖励记录、状态与资源保持不变",
+          "status": "passed",
+          "tasks": 2,
+          "queuedIntents": 2
+        },
+        {
+          "name": "真实楼层普通变量直接结算交接报酬与任务状态，合法变更总结保存，错误指令单独记录",
+          "status": "passed",
+          "rejectedCommands": 1
+        },
+        {
+          "name": "真实变量请求停止及预览取消均保留待补正，迟到本机响应未落库",
+          "status": "passed",
+          "cancellationPaths": 2
+        },
+        {
+          "name": "真实正常发送触发自动补正：目标原文原因齐全，同变量一次、新变量后续提示、纯总结回合消费",
+          "status": "passed",
+          "automaticTurns": 3
+        },
+        {
+          "name": "宿主刷新后任务状态、普通变量奖励、补正消费与计时保持，原楼层及文书指纹一致",
+          "status": "passed",
+          "tasks": 2,
+          "legacyOrphanItemsRemoved": 2,
+          "originalLogs": 7117,
+          "mockedMainCalls": 3,
+          "localRelayCalls": 6,
+          "forwardedBackendCalls": 0,
+          "blockedBackendCalls": 0,
+          "foregroundMilliseconds": 10000
+        },
+        {
+          "name": "真实大存档在手机宽度下无整页横向溢出",
+          "status": "passed"
+        },
+        {
+          "name": "真实旧档导入载入与刷新全程无脚本异常",
+          "status": "passed"
+        },
+        {
+          "name": "用户原始导出文件SHA256保持一致",
+          "status": "passed"
+        }
+      ],
+      "pageErrors": [],
+      "blockedExternalRequests": 296,
+      "importChangedTableIds": [
+        "0"
+      ],
+      "workflow": {
+        "passed": true,
+        "rewardMode": "model-variables",
+        "coverage": {
+          "rewards": true,
+          "variables": true,
+          "cancellation": true,
+          "playtime": true,
+          "automaticRepair": true
+        },
+        "taskOutcomes": {
+          "modelSettled": 1,
+          "pending": 1,
+          "frontendAutoRewards": 0
+        },
+        "legacyOrphanCleanup": {
+          "normalTurns": 3,
+          "removedItems": 2
+        },
+        "proseSha256": "c7496d41879eccfa8fbfcc11f751d2931780a29634462934f8c4e8c07a3a1802",
+        "logsSha256": "ae9b4facbc5bffb9269a97808d2ab9922743441e40013ddd8a24fa6d6cb23473",
+        "mockedMainCalls": 3,
+        "localRelayCalls": 6,
+        "forwardedBackendCalls": 0,
+        "moduleSha256": "1e9a456b99eebd3702976d5a825edbab6343c634c56b2484574cf23897af3b19"
+      },
+      "counts": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0
+      },
+      "passed": true
+    },
+    "task-settlement-results.json": {
+      "schema": "fantasy.task-settlement-tests",
+      "schemaVersion": 2,
+      "source": "/root/workspace/fantasy-updater-json-fix/exp-final-source/fantasy-v8.2.2.8exp/fantasy-feature-test/game-exp.html",
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "method": "Full game boot, normal variable operations and action queue; synthetic API responses and fake IndexedDB persistence.",
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      },
+      "results": [
+        {
+          "name": "任务指引要求变量AI按正文用普通指令写奖励与任务状态",
+          "status": "passed"
+        },
+        {
+          "name": "仅完成或关闭任务不执行奖励JSON也不创建领取回执",
+          "status": "passed"
+        },
+        {
+          "name": "自动变量明确写入钱经验物品与closed，任务报酬不会额外叠加",
+          "status": "passed"
+        },
+        {
+          "name": "普通最终值重放不会触发任务奖励的第二次自动发放",
+          "status": "passed"
+        },
+        {
+          "name": "手动提交及双击只排一个交接意图，内存与存档资源状态均不变",
+          "status": "passed"
+        },
+        {
+          "name": "未完成、已结算和其他角色任务不会进入当前角色提交队列",
+          "status": "passed"
+        },
+        {
+          "name": "损坏的奖励记录不由提交按钮解析，也不阻止普通状态更新",
+          "status": "passed"
+        },
+        {
+          "name": "已移除的发奖指令作为失败项记录，普通变量和总结继续保存",
+          "status": "passed"
+        },
+        {
+          "name": "文书变量新增更新状态删除实际修改Store35",
+          "status": "passed"
+        },
+        {
+          "name": "修复版书信模块在HTML实体解码后加载",
+          "status": "passed"
+        },
+        {
+          "name": "旧的任务回执字段不再干预普通任务状态变量",
+          "status": "passed"
+        }
+      ]
+    },
+    "playtime-focus-results.json": {
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "method": "Controllable foreground clock plus full game runtime with fake IndexedDB; host visibility is also checked in real-host tests.",
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      },
+      "results": [
+        {
+          "name": "进入存档前不计时，进入后从该边界开始",
+          "status": "passed"
+        },
+        {
+          "name": "前台阅读或等待生成超过两分钟仍持续计时",
+          "status": "passed"
+        },
+        {
+          "name": "切后台结清此前末段，后台不累计，恢复从新边界开始",
+          "status": "passed"
+        },
+        {
+          "name": "切档末段归旧档，新档不继承旧档间隔",
+          "status": "passed"
+        },
+        {
+          "name": "创角、退出存档与关闭计时均隔离",
+          "status": "passed"
+        },
+        {
+          "name": "同时间重复采样不重复累计，倒退时钟不产生负数",
+          "status": "passed"
+        },
+        {
+          "name": "手机长时间挂起不会将整段后台补为前台时长",
+          "status": "passed"
+        },
+        {
+          "name": "真实页面计时写入持久时钟并映射到存档",
+          "status": "passed"
+        },
+        {
+          "name": "真实页面连续前台三分钟无操作仍增加三分钟",
+          "status": "passed"
+        },
+        {
+          "name": "实际visibilitychange保存前台末段且后台零增长",
+          "status": "passed"
+        },
+        {
+          "name": "真实页面切换存档后分别保存，重复tick不增时",
+          "status": "passed"
+        },
+        {
+          "name": "本地游玩时间面板显示每个存档名称及各自时长",
+          "status": "passed"
+        },
+        {
+          "name": "账号统计接口只返回累计数值，不暴露存档清单",
+          "status": "passed"
+        }
+      ]
+    },
+    "transport": {
+      "passed": true,
+      "counts": {
+        "total": 7,
+        "passed": 7,
+        "failed": 0
+      },
+      "sourceSha256": "7d5478dbcd53a52083a39c1282b983db565cf06d0376d37c13c0fbefa1b9cfe6",
+      "frontendSha256": "a069d5c4015fa164db48309a7652c90647c44dd690a6833b5c97d020a7aa143b",
+      "testSha256": "cb6ffe79a98892ee39362e3248df87ce95a268e8e60c88d0652490cf15abedba",
+      "results": [
+        {
+          "name": "传输JSON全为ASCII且不包含字面HTML三字符",
+          "status": "passed"
+        },
+        {
+          "name": "传输封装解码后完整HTML与构建逐字符相等",
+          "status": "passed"
+        },
+        {
+          "name": "原更新器复现GitHub二进制MIME报错",
+          "status": "passed"
+        },
+        {
+          "name": "旧更新器可下载解析转义后的完整前端到ready",
+          "status": "passed"
+        },
+        {
+          "name": "已安装.8的旧更新器可识别.8-1为新修订并下载到ready",
+          "status": "passed"
+        },
+        {
+          "name": "修复后的更新器可下载解析二进制响应到ready",
+          "status": "passed"
+        },
+        {
+          "name": "二进制响应仍执行实际字节SHA校验",
+          "status": "passed"
+        }
+      ]
+    }
+  },
+  "checkedAt": "2026-12-06T03:47:25.760186+00:00"
+}

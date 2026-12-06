@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.8exp-1",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.8exp-1",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.8exp-1",
+  "notes": [
+    "修复旧存档文书变量新增、更新、状态与删除的执行问题。",
+    "任务只记录奖励和进度；提交按钮加入交接意图，实际报酬由变量AI按正文用普通指令结算并更新任务状态。",
+    "变量失败按条记录并在后续正常回合定向补正，合法变量、正文与总结继续保存。",
+    "修复前台存档计时：后台与退出停计，本地显示各存档时长，联网统计仅发送账号累计。",
+    "修复酒馆助手中的书信脚本加载，兼容旧更新器的下载和校验。",
+    "附真实旧存档副本验收、公开回归与实际源码ZIP重建证据。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 7113470,
+    "sha256": "a069d5c4015fa164db48309a7652c90647c44dd690a6833b5c97d020a7aa143b",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.8exp-1"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
