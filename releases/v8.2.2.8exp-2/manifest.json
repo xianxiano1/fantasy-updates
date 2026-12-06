@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.8exp-2",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.8exp-2",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.8exp-2",
+  "notes": [
+    "修复世界推演回写扁平存档快照时的常量赋值错误，推演后的最新状态会正确写回该回合快照。",
+    "悬浮球原“角色制作器”快捷位改为打开 NPC 花名册，已保存的快捷位自动沿用。",
+    "包含 8.2.2.8exp-1 的全部修复；公开回归 420 项通过。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 7113542,
+    "sha256": "d54ee8d30f474351613b59b3e8078d16091c2cc21b5325de44d9ab0e0cb1f410",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.8exp-2"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
