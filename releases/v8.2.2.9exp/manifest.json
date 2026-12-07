@@ -3,11 +3,12 @@
   "version": "8.2.2.9exp",
   "channel": "exp",
   "title": "异界幻想 8.2.2.9exp",
-  "page": "https://github.com/xianxiano1/fantasy-updates/releases",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp",
   "notes": [
-    "修复更新中断后无法重新安装的问题。",
+    "修复更新中断后无法重新安装，可在更新中心确认放弃未完成的更新记录。",
+    "修复世界推演快照写回。悬浮球原「角色制作器」快捷位改为打开 NPC 花名册。",
     "修复存档计时、书信、变量补正、地标、地图重绘、章节总结和诊断问题。",
-    "等待真实酒馆与真实旧存档验收。"
+    "真实酒馆宿主与 6.6.0 旧存档验收各通过 17 项。完整更新公告见 GitHub。"
   ],
   "frontend": {
     "file": "frontend.json",
