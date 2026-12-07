@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Verify the exp .8-1 release, evidence and byte-identical source rebuild."""
+"""Verify an exp revision release, evidence and byte-identical source rebuild."""
 from pathlib import Path,PurePosixPath
 import hashlib,json,re,stat,subprocess,sys,tempfile,zipfile
-VERSION='8.2.2.8exp-1'
-TAG='v'+VERSION
+VERSIONS={'8.2.2.8exp-1','8.2.2.9exp'}
 SHA=lambda raw:hashlib.sha256(raw).hexdigest()
 def require(ok,message):
     if not ok:raise ValueError(message)
@@ -23,7 +22,8 @@ def inventory(root):
     require(seen==set(files)-{'SHA256SUMS'},'Incomplete checksums');return files
 
 def verify(root,channel,release):
-    root=Path(root);require(channel=='exp' and release['version']==VERSION,'Wrong revision release')
+    VERSION=release['version'];require(channel=='exp' and VERSION in VERSIONS,'Wrong revision release')
+    TAG='v'+VERSION;root=Path(root)
     canonical_root=root/'releases'/TAG;canonical=inventory(canonical_root)
     require(set(canonical)=={'frontend.json','worldbook.json','manifest.json','SHA256SUMS'},'Canonical inventory differs')
     require(release['manifest']==f'releases/{TAG}/manifest.json' and SHA(canonical['manifest.json'])==release['manifestSha256'],'Channel manifest differs')
@@ -49,7 +49,7 @@ def verify(root,channel,release):
     require(workflow.get('rewardMode')=='model-variables' and workflow.get('taskOutcomes',{}).get('frontendAutoRewards')==0,'Wrong task reward mode')
     source_name='source-'+VERSION+'.zip';raw_source=handoff[source_name];require(SHA(raw_source)==evidence['sourceZipSha256'],'Source ZIP differs')
     prefix='fantasy-'+VERSION+'/'
-    with tempfile.TemporaryDirectory(prefix='verify-exp8-1-') as directory:
+    with tempfile.TemporaryDirectory(prefix='verify-exp-release-') as directory:
         work=Path(directory)
         with zipfile.ZipFile(root/'handoff'/TAG/source_name) as z:
             entries=z.infolist();names=[i.filename for i in entries];require(len(names)==len(set(names)) and z.testzip() is None,'Damaged ZIP');require(sum(i.file_size for i in entries)<256*1024*1024,'Oversized ZIP')
