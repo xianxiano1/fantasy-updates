@@ -1,0 +1,87 @@
+{
+  "htmlSha256": "5597c45404bc72f4bef0afeff3a499b3249f46bac274ee0ddf3312c4d1f79279",
+  "suites": [
+    {
+      "suite": "fix-diagnostics-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "fix-performance-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-content-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-integration-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-memory-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-runtime-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-sandbox-bridge-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-sandbox-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-ui-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-world-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "variable-repair-flow-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "mail-context-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "playtime-focus-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "playtime-statistics-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "fix-variable-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "fix-base-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "fix-mail-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "fix-chapter-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "lab-browser-tests.cjs",
+      "exit": 0
+    },
+    {
+      "suite": "map-redraw-tests.cjs",
+      "exit": 0
+    }
+  ],
+  "passed": true,
+  "version": "8.2.2.9exp-lab.1"
+}
