@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.9exp",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.9exp",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases",
+  "notes": [
+    "修复更新中断后无法重新安装的问题。",
+    "修复存档计时、书信、变量补正、地标、地图重绘、章节总结和诊断问题。",
+    "等待真实酒馆与真实旧存档验收。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 7169560,
+    "sha256": "75fa4c620b4354ee8437ce92fca83716f36c003709b35ca4f4cee1277ca2ef01",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.9exp"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
