@@ -1,87 +1,23 @@
 {
-  "htmlSha256": "5597c45404bc72f4bef0afeff3a499b3249f46bac274ee0ddf3312c4d1f79279",
-  "suites": [
-    {
-      "suite": "fix-diagnostics-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "fix-performance-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-content-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-integration-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-memory-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-runtime-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-sandbox-bridge-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-sandbox-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-ui-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-world-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "variable-repair-flow-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "mail-context-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "playtime-focus-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "playtime-statistics-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "fix-variable-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "fix-base-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "fix-mail-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "fix-chapter-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "lab-browser-tests.cjs",
-      "exit": 0
-    },
-    {
-      "suite": "map-redraw-tests.cjs",
-      "exit": 0
-    }
-  ],
+  "version": "8.2.2.9exp-lab.1",
+  "scope": "readable frontend transport and interaction; earlier business regression retained under history",
+  "sourceSha256": "5597c45404bc72f4bef0afeff3a499b3249f46bac274ee0ddf3312c4d1f79279",
+  "frontendSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+  "acceptedFrontendSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+  "acceptedReportSha256": "3b0d82bb5900dcc66da8d2cfd0edc10c95da24665b7eb1f6a351e940fe4da54c",
   "passed": true,
-  "version": "8.2.2.9exp-lab.1"
+  "sourceZipRebuilt": true,
+  "sourceZipSha256": "81bad3d67b433cd120a891f73edb083f92e76c0635c60dd4440116c49b7f15e6",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "releaseManifestSha256": "987b86cf57e108207086695771e6d793e6c1b4fd0240fbdcfefb0d4c05f83081",
+  "cleanRebuild": {
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+    "htmlSha256": "5597c45404bc72f4bef0afeff3a499b3249f46bac274ee0ddf3312c4d1f79279",
+    "sourceInputsUnchanged": true
+  },
+  "notes": [
+    "换为非编码版。"
+  ]
 }
