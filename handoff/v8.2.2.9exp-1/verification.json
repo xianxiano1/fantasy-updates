@@ -1,0 +1,23 @@
+{
+  "version": "8.2.2.9exp-1",
+  "scope": "readable frontend transport and interaction; earlier business regression retained under history",
+  "sourceSha256": "f18b0fc07af8852535d29e569277c09e2c902df5b40ad8c3099db8f7fd22766e",
+  "frontendSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+  "acceptedFrontendSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+  "acceptedReportSha256": "3b0d82bb5900dcc66da8d2cfd0edc10c95da24665b7eb1f6a351e940fe4da54c",
+  "passed": true,
+  "sourceZipRebuilt": true,
+  "sourceZipSha256": "e8b7299c86ace93516b0060b04853500a35ea5323b0dc7f31908529e10d50185",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "releaseManifestSha256": "77cfbfbbf098f2d071339e654d34dd16b88cb59e8e68672a72576834056a6fbb",
+  "cleanRebuild": {
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+    "htmlSha256": "f18b0fc07af8852535d29e569277c09e2c902df5b40ad8c3099db8f7fd22766e",
+    "sourceInputsUnchanged": true
+  },
+  "notes": [
+    "换为非编码版。"
+  ]
+}

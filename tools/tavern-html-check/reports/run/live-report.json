@@ -1,0 +1,3890 @@
+{
+  "passed": true,
+  "startedAt": "2026-12-11T20:25:24.347Z",
+  "cases": [
+    {
+      "input": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+      "inputSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+      "mode": "srcdoc",
+      "passed": true,
+      "errors": [],
+      "failedRequests": [],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "[Story String Validation] Story String is missing a field: anchorBefore. Adding it at the start."
+        },
+        {
+          "type": "warning",
+          "text": "[Story String Validation] Story String is missing a field: anchorAfter. Adding it at the end."
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 634.8000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 16.900000005960464,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 1018.4000000059605,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 974.3000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "action": "initial",
+      "formattingMs": 634.8000000119209,
+      "autoFix": true,
+      "helperMode": false,
+      "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+      "codeBlocks": 1,
+      "heartbeat": true,
+      "performanceWarning": false,
+      "scrollActions": [
+        {
+          "selector": "#fantasy-network-choice [data-choice-offline]",
+          "before": 0,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 147,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 114,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 0,
+          "after": 99,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 147,
+          "after": 99,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 99,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 257,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 257,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        }
+      ],
+      "iframeSource": {
+        "hasSrcdoc": true
+      },
+      "onboarding": [
+        {
+          "text": "×\n更新与公开统计\n\n启用后，每次打开检查所选通道的新版本，并同步这个环境的打开次数与累计游玩时长。\n\n公开统计文件汇总昵称、打开次数、游玩时长与前端版本。环境数和打开次数从本版首次打开起计，游玩时长沿用已有累计值。统计服务使用随机环境编号合并记录。\n\n这个环境的公开昵称\n\n部分联网功能（更新、公开统计）可能需要 VPN 才能使用。\n\n游玩时长每 5 分钟同步，切到后台时补同步。GitHub 统计文件定期更新。联网方式可在“版本与更新”中调整。\n\n查看统计文件\n\n启用联网与公开统计\n保持离线",
+          "choice": "保持离线"
+        }
+      ],
+      "iframeCount": 1,
+      "ready": {
+        "title": "异界幻想 8.2.2.9exp",
+        "scripts": 38,
+        "width": 307,
+        "height": 932,
+        "visibleButtons": [
+          {
+            "id": "start-new-life-btn",
+            "text": "开始新人生",
+            "title": ""
+          },
+          {
+            "id": "load-life-btn",
+            "text": "继续人生 (无)",
+            "title": ""
+          },
+          {
+            "id": "select-life-btn",
+            "text": "选择存档",
+            "title": ""
+          },
+          {
+            "id": "fp-open-roster-btn",
+            "text": "NPC 花名册",
+            "title": ""
+          },
+          {
+            "id": "splash-fullscreen-btn",
+            "text": "",
+            "title": "全屏"
+          },
+          {
+            "id": "splash-settings-btn",
+            "text": "",
+            "title": "缓存管理"
+          },
+          {
+            "id": "splash-import-btn",
+            "text": "",
+            "title": "系统设置"
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-creation-end.png"
+        }
+      ],
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 8.2.2.9exp\n\n开始新人生\n继续人生 (无)\n选择存档\nNPC 花名册",
+          "buttons": [
+            {
+              "id": "start-new-life-btn",
+              "text": "开始新人生",
+              "title": "",
+              "bounds": {
+                "x": 81.5,
+                "y": 462.90625,
+                "width": 144,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "load-life-btn",
+              "text": "继续人生 (无)",
+              "title": "",
+              "bounds": {
+                "x": 73.5,
+                "y": 535.375,
+                "width": 160,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "select-life-btn",
+              "text": "选择存档",
+              "title": "",
+              "bounds": {
+                "x": 89.5,
+                "y": 607.84375,
+                "width": 128,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "fp-open-roster-btn",
+              "text": "NPC 花名册",
+              "title": "",
+              "bounds": {
+                "x": 104.5,
+                "y": 674.3125,
+                "width": 98,
+                "height": 44
+              }
+            },
+            {
+              "id": "splash-fullscreen-btn",
+              "text": "",
+              "title": "全屏",
+              "bounds": {
+                "x": 257,
+                "y": 20,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-settings-btn",
+              "text": "",
+              "title": "缓存管理",
+              "bounds": {
+                "x": 20,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-import-btn",
+              "text": "",
+              "title": "系统设置",
+              "bounds": {
+                "x": 257,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            }
+          ]
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+          "buttons": [
+            {
+              "id": "",
+              "text": "×",
+              "title": "",
+              "bounds": {
+                "x": 239.40516662597656,
+                "y": 123.78384399414062,
+                "width": 40.62522888183594,
+                "height": 40.62522888183594
+              }
+            },
+            {
+              "id": "",
+              "text": "清空",
+              "title": "",
+              "bounds": {
+                "x": 237.47064208984375,
+                "y": 225.86077880859375,
+                "width": 42.55975341796875,
+                "height": 38.690673828125
+              }
+            },
+            {
+              "id": "open-regex-settings-btn",
+              "text": "正文与正则设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 336.6128845214844,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-chat-background-settings-btn",
+              "text": "聊天背景设置",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 336.6128845214844,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-fun-settings-btn",
+              "text": "趣味设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 400.4525146484375,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v713-open-performance",
+              "text": "性能与防烧屏",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 400.4525146484375,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-v82-images",
+              "text": "文生图与头像",
+              "title": "文生图、人物头像、NovelAI、NAI、SD、ComfyUI",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 464.29217529296875,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v81-playtime-entry",
+              "text": "游玩时间统计",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 464.29217529296875,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-game-settings-btn",
+              "text": "游戏设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 602.1278076171875,
+                "width": 102.34898376464844,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "open-world-sim-settings-btn",
+              "text": "世界推演设置",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 602.1278076171875,
+                "width": 102.36408996582031,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "open-v646-combat-settings",
+              "text": "战斗推演设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 665.9674072265625,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-territory-settings-btn",
+              "text": "领地设置",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 665.9674072265625,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v822-open-multiplayer-settings",
+              "text": "多主角管理",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 729.8070678710938,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v822-open-api-routing",
+              "text": "一键设置 LLM API",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 867.6426391601562,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v823-open-builtin-prompts",
+              "text": "内置提示词管理",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 867.6426391601562,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-logic-settings-btn",
+              "text": "分步变量设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 931.4822998046875,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-npc-update-settings-btn",
+              "text": "NPC 更新设置",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 931.4822998046875,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-polish-settings-btn",
+              "text": "正文润色设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 995.3219604492188,
+                "width": 102.34898376464844,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "open-summary-config-btn",
+              "text": "记忆与总结",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 995.3219604492188,
+                "width": 102.36408996582031,
+                "height": 56.10150146484375
+              }
+            },
+            {
+              "id": "v660-ai-settings-button",
+              "text": "技能升级与队列",
+              "title": "技能升级专用 API、提示词与升级队列",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1059.16162109375,
+                "width": 102.34898376464844,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "v642-open-main-lorebook",
+              "text": "主世界书管理",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1059.16162109375,
+                "width": 102.36408996582031,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "open-v645-data-manager",
+              "text": "备份与全部数据",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1196.9971923828125,
+                "width": 102.34898376464844,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "dm-open-manager-btn",
+              "text": "聚合数据管理",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1196.9971923828125,
+                "width": 102.36408996582031,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "open-v651-item-organizer-btn",
+              "text": "一键整理",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1260.8367919921875,
+                "width": 102.34898376464844,
+                "height": 56.1015625
+              }
+            },
+            {
+              "id": "v64-open-size-analyzer",
+              "text": "存档体积分析",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1260.8367919921875,
+                "width": 102.36408996582031,
+                "height": 56.1015625
+              }
+            },
+            {
+              "id": "v81-compat-entry",
+              "text": "存档兼容检查",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1324.676513671875,
+                "width": 102.34898376464844,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "fantasy-update-settings-entry",
+              "text": "版本与更新",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1324.676513671875,
+                "width": 102.36408996582031,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "ux-open-health-btn",
+              "text": "数据健康检查",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1462.5120849609375,
+                "width": 102.34898376464844,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "v668-open-usage",
+              "text": "调用消耗统计",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1462.5120849609375,
+                "width": 102.36408996582031,
+                "height": 56.1014404296875
+              }
+            },
+            {
+              "id": "open-prompt-inspector-btn",
+              "text": "提示词查看器",
+              "title": "",
+              "bounds": {
+                "x": 40.49571228027344,
+                "y": 1526.3516845703125,
+                "width": 102.34898376464844,
+                "height": 56.1015625
+              }
+            },
+            {
+              "id": "v641-open-diagnostics",
+              "text": "管理员诊断",
+              "title": "",
+              "bounds": {
+                "x": 150.58282470703125,
+                "y": 1526.3516845703125,
+                "width": 102.36408996582031,
+                "height": 56.1015625
+              }
+            },
+            {
+              "id": "v82-scripts-entry",
+              "text": "脚本管理器\n自定义前端脚本",
+              "title": "",
+              "bounds": {
+                "x": 52.10292053222656,
+                "y": 1647.668212890625,
+                "width": 189.23678588867188,
+                "height": 60.7261962890625
+              }
+            }
+          ]
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+          "buttons": [
+            {
+              "id": "creation-fullscreen-btn",
+              "text": "",
+              "title": "",
+              "bounds": {
+                "x": 256,
+                "y": 21,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "",
+              "text": "刷新世界书列表",
+              "title": "",
+              "bounds": {
+                "x": 46,
+                "y": 757.515625,
+                "width": 205,
+                "height": 42.390625
+              }
+            },
+            {
+              "id": "creation-prev-btn",
+              "text": "返回主菜单",
+              "title": "",
+              "bounds": {
+                "x": 15,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            },
+            {
+              "id": "creation-next-btn",
+              "text": "下一步",
+              "title": "",
+              "bounds": {
+                "x": 158.5,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-splash-start.png",
+      "settingsInteraction": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+      "settingsReopened": true,
+      "creationInteraction": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "iframeHeartbeat": true
+    },
+    {
+      "input": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+      "inputSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+      "mode": "blob",
+      "passed": true,
+      "errors": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:37833/684b2790-1635-41e8-ba25-c8ac0442975e",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "blob:http://127.0.0.1:37833/161b6af4-bf22-4465-87e4-5cfe5f374a76",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 649.3000000119209,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 9.099999994039536,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 678.5,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 798.3999999761581,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "action": "initial",
+      "formattingMs": 649.3000000119209,
+      "autoFix": true,
+      "helperMode": true,
+      "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+      "codeBlocks": 1,
+      "heartbeat": true,
+      "performanceWarning": false,
+      "scrollActions": [
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 114,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 0,
+          "after": 99,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 147,
+          "after": 99,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 99,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 257,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 257,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        }
+      ],
+      "iframeSource": {
+        "src": "blob",
+        "hasSrcdoc": false
+      },
+      "iframeCount": 1,
+      "ready": {
+        "title": "异界幻想 8.2.2.9exp",
+        "scripts": 38,
+        "width": 307,
+        "height": 932,
+        "visibleButtons": [
+          {
+            "id": "start-new-life-btn",
+            "text": "开始新人生",
+            "title": ""
+          },
+          {
+            "id": "load-life-btn",
+            "text": "继续人生 (无)",
+            "title": ""
+          },
+          {
+            "id": "select-life-btn",
+            "text": "选择存档",
+            "title": ""
+          },
+          {
+            "id": "fp-open-roster-btn",
+            "text": "NPC 花名册",
+            "title": ""
+          },
+          {
+            "id": "splash-fullscreen-btn",
+            "text": "",
+            "title": "全屏"
+          },
+          {
+            "id": "splash-settings-btn",
+            "text": "",
+            "title": "缓存管理"
+          },
+          {
+            "id": "splash-import-btn",
+            "text": "",
+            "title": "系统设置"
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-creation-end.png"
+        }
+      ],
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 8.2.2.9exp\n\n开始新人生\n继续人生 (无)\n选择存档\nNPC 花名册",
+          "buttons": [
+            {
+              "id": "start-new-life-btn",
+              "text": "开始新人生",
+              "title": "",
+              "bounds": {
+                "x": 81.5,
+                "y": 462.90625,
+                "width": 144,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "load-life-btn",
+              "text": "继续人生 (无)",
+              "title": "",
+              "bounds": {
+                "x": 73.5,
+                "y": 535.375,
+                "width": 160,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "select-life-btn",
+              "text": "选择存档",
+              "title": "",
+              "bounds": {
+                "x": 89.5,
+                "y": 607.84375,
+                "width": 128,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "fp-open-roster-btn",
+              "text": "NPC 花名册",
+              "title": "",
+              "bounds": {
+                "x": 104.5,
+                "y": 674.3125,
+                "width": 98,
+                "height": 44
+              }
+            },
+            {
+              "id": "splash-fullscreen-btn",
+              "text": "",
+              "title": "全屏",
+              "bounds": {
+                "x": 257,
+                "y": 20,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-settings-btn",
+              "text": "",
+              "title": "缓存管理",
+              "bounds": {
+                "x": 20,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-import-btn",
+              "text": "",
+              "title": "系统设置",
+              "bounds": {
+                "x": 257,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            }
+          ]
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+          "buttons": [
+            {
+              "id": "",
+              "text": "×",
+              "title": "",
+              "bounds": {
+                "x": 241.65655517578125,
+                "y": 114.81594848632812,
+                "width": 41.6898193359375,
+                "height": 41.6898193359375
+              }
+            },
+            {
+              "id": "",
+              "text": "清空",
+              "title": "",
+              "bounds": {
+                "x": 239.67132568359375,
+                "y": 219.56784057617188,
+                "width": 43.675048828125,
+                "height": 39.70458984375
+              }
+            },
+            {
+              "id": "open-regex-settings-btn",
+              "text": "正文与正则设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 333.22222900390625,
+                "width": 105.03106689453125,
+                "height": 57.571685791015625
+              }
+            },
+            {
+              "id": "open-chat-background-settings-btn",
+              "text": "聊天背景设置",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 333.22222900390625,
+                "width": 105.04656982421875,
+                "height": 57.571685791015625
+              }
+            },
+            {
+              "id": "open-fun-settings-btn",
+              "text": "趣味设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 398.7348327636719,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v713-open-performance",
+              "text": "性能与防烧屏",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 398.7348327636719,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-v82-images",
+              "text": "文生图与头像",
+              "title": "文生图、人物头像、NovelAI、NAI、SD、ComfyUI",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 464.2474060058594,
+                "width": 105.03106689453125,
+                "height": 57.571685791015625
+              }
+            },
+            {
+              "id": "v81-playtime-entry",
+              "text": "游玩时间统计",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 464.2474060058594,
+                "width": 105.04656982421875,
+                "height": 57.571685791015625
+              }
+            },
+            {
+              "id": "open-game-settings-btn",
+              "text": "游戏设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 605.6950073242188,
+                "width": 105.03106689453125,
+                "height": 57.57171630859375
+              }
+            },
+            {
+              "id": "open-world-sim-settings-btn",
+              "text": "世界推演设置",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 605.6950073242188,
+                "width": 105.04656982421875,
+                "height": 57.57171630859375
+              }
+            },
+            {
+              "id": "open-v646-combat-settings",
+              "text": "战斗推演设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 671.2076416015625,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-territory-settings-btn",
+              "text": "领地设置",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 671.2076416015625,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v822-open-multiplayer-settings",
+              "text": "多主角管理",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 736.72021484375,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v822-open-api-routing",
+              "text": "一键设置 LLM API",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 878.1678466796875,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v823-open-builtin-prompts",
+              "text": "内置提示词管理",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 878.1678466796875,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-logic-settings-btn",
+              "text": "分步变量设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 943.680419921875,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-npc-update-settings-btn",
+              "text": "NPC 更新设置",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 943.680419921875,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-polish-settings-btn",
+              "text": "正文润色设置",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1009.1929931640625,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-summary-config-btn",
+              "text": "记忆与总结",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1009.1929931640625,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v660-ai-settings-button",
+              "text": "技能升级与队列",
+              "title": "技能升级专用 API、提示词与升级队列",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1074.70556640625,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v642-open-main-lorebook",
+              "text": "主世界书管理",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1074.70556640625,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-v645-data-manager",
+              "text": "备份与全部数据",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1216.1531982421875,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "dm-open-manager-btn",
+              "text": "聚合数据管理",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1216.1531982421875,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-v651-item-organizer-btn",
+              "text": "一键整理",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1281.665771484375,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v64-open-size-analyzer",
+              "text": "存档体积分析",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1281.665771484375,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v81-compat-entry",
+              "text": "存档兼容检查",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1347.1783447265625,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "fantasy-update-settings-entry",
+              "text": "版本与更新",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1347.1783447265625,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "ux-open-health-btn",
+              "text": "数据健康检查",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1488.6259765625,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v668-open-usage",
+              "text": "调用消耗统计",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1488.6259765625,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "open-prompt-inspector-btn",
+              "text": "提示词查看器",
+              "title": "",
+              "bounds": {
+                "x": 37.534610748291016,
+                "y": 1554.1385498046875,
+                "width": 105.03106689453125,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v641-open-diagnostics",
+              "text": "管理员诊断",
+              "title": "",
+              "bounds": {
+                "x": 150.506591796875,
+                "y": 1554.1385498046875,
+                "width": 105.04656982421875,
+                "height": 57.5716552734375
+              }
+            },
+            {
+              "id": "v82-scripts-entry",
+              "text": "脚本管理器\n自定义前端脚本",
+              "title": "",
+              "bounds": {
+                "x": 49.445987701416016,
+                "y": 1678.6341552734375,
+                "width": 194.19580078125,
+                "height": 62.317626953125
+              }
+            }
+          ]
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+          "buttons": [
+            {
+              "id": "creation-fullscreen-btn",
+              "text": "",
+              "title": "",
+              "bounds": {
+                "x": 256,
+                "y": 21,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "",
+              "text": "刷新世界书列表",
+              "title": "",
+              "bounds": {
+                "x": 46,
+                "y": 757.515625,
+                "width": 205,
+                "height": 42.390625
+              }
+            },
+            {
+              "id": "creation-prev-btn",
+              "text": "返回主菜单",
+              "title": "",
+              "bounds": {
+                "x": 15,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            },
+            {
+              "id": "creation-next-btn",
+              "text": "下一步",
+              "title": "",
+              "bounds": {
+                "x": 158.5,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-splash-start.png",
+      "settingsInteraction": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+      "settingsReopened": true,
+      "creationInteraction": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "iframeHeartbeat": true
+    },
+    {
+      "input": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-lab.1-无编码封装修复前端.json",
+      "inputSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+      "mode": "srcdoc",
+      "passed": true,
+      "errors": [],
+      "failedRequests": [],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 1141.5,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 10.300000011920929,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 862.1999999880791,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 818.3000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "action": "initial",
+      "formattingMs": 1141.5,
+      "autoFix": true,
+      "helperMode": false,
+      "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+      "codeBlocks": 1,
+      "heartbeat": true,
+      "performanceWarning": true,
+      "scrollActions": [
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 114,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 0,
+          "after": 50,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 147,
+          "after": 50,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 50,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 257,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 257,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        }
+      ],
+      "iframeSource": {
+        "hasSrcdoc": true
+      },
+      "iframeCount": 1,
+      "ready": {
+        "title": "异界幻想 · 秘境试验版",
+        "scripts": 37,
+        "width": 307,
+        "height": 932,
+        "visibleButtons": [
+          {
+            "id": "start-new-life-btn",
+            "text": "开始新人生",
+            "title": ""
+          },
+          {
+            "id": "lab-start-sandbox",
+            "text": "自定义数据与规则",
+            "title": ""
+          },
+          {
+            "id": "load-life-btn",
+            "text": "继续人生 (无)",
+            "title": ""
+          },
+          {
+            "id": "select-life-btn",
+            "text": "选择存档",
+            "title": ""
+          },
+          {
+            "id": "fp-open-roster-btn",
+            "text": "NPC 花名册",
+            "title": ""
+          },
+          {
+            "id": "splash-fullscreen-btn",
+            "text": "",
+            "title": "全屏"
+          },
+          {
+            "id": "splash-settings-btn",
+            "text": "",
+            "title": "缓存管理"
+          },
+          {
+            "id": "splash-import-btn",
+            "text": "",
+            "title": "系统设置"
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-creation-end.png"
+        }
+      ],
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 秘境试验版\n\n开始新人生\n自定义数据与规则\n继续人生 (无)\n选择存档\nNPC 花名册",
+          "buttons": [
+            {
+              "id": "start-new-life-btn",
+              "text": "开始新人生",
+              "title": "",
+              "bounds": {
+                "x": 81.5,
+                "y": 414.4375,
+                "width": 144,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "lab-start-sandbox",
+              "text": "自定义数据与规则",
+              "title": "",
+              "bounds": {
+                "x": 73,
+                "y": 486.90625,
+                "width": 161,
+                "height": 76.9375
+              }
+            },
+            {
+              "id": "load-life-btn",
+              "text": "继续人生 (无)",
+              "title": "",
+              "bounds": {
+                "x": 73.5,
+                "y": 583.84375,
+                "width": 160,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "select-life-btn",
+              "text": "选择存档",
+              "title": "",
+              "bounds": {
+                "x": 89.5,
+                "y": 656.3125,
+                "width": 128,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "fp-open-roster-btn",
+              "text": "NPC 花名册",
+              "title": "",
+              "bounds": {
+                "x": 104.5,
+                "y": 722.78125,
+                "width": 98,
+                "height": 44
+              }
+            },
+            {
+              "id": "splash-fullscreen-btn",
+              "text": "",
+              "title": "全屏",
+              "bounds": {
+                "x": 257,
+                "y": 20,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-settings-btn",
+              "text": "",
+              "title": "缓存管理",
+              "bounds": {
+                "x": 20,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-import-btn",
+              "text": "",
+              "title": "系统设置",
+              "bounds": {
+                "x": 257,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            }
+          ]
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+          "buttons": [
+            {
+              "id": "",
+              "text": "×",
+              "title": "",
+              "bounds": {
+                "x": 241.65689086914062,
+                "y": 114.81465148925781,
+                "width": 41.689971923828125,
+                "height": 41.68998718261719
+              }
+            },
+            {
+              "id": "",
+              "text": "清空",
+              "title": "",
+              "bounds": {
+                "x": 239.67164611816406,
+                "y": 219.56692504882812,
+                "width": 43.67521667480469,
+                "height": 39.704742431640625
+              }
+            },
+            {
+              "id": "open-regex-settings-btn",
+              "text": "正文与正则设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 333.2217712402344,
+                "width": 105.03145599365234,
+                "height": 57.571868896484375
+              }
+            },
+            {
+              "id": "open-chat-background-settings-btn",
+              "text": "聊天背景设置",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 333.2217712402344,
+                "width": 105.04696655273438,
+                "height": 57.571868896484375
+              }
+            },
+            {
+              "id": "open-fun-settings-btn",
+              "text": "趣味设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 398.7345886230469,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "v713-open-performance",
+              "text": "性能与防烧屏",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 398.7345886230469,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-v82-images",
+              "text": "文生图与头像",
+              "title": "文生图、人物头像、NovelAI、NAI、SD、ComfyUI",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 464.2474365234375,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "v81-playtime-entry",
+              "text": "游玩时间统计",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 464.2474365234375,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-game-settings-btn",
+              "text": "游戏设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 605.695556640625,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-world-sim-settings-btn",
+              "text": "世界推演设置",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 605.695556640625,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-v646-combat-settings",
+              "text": "战斗推演设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 671.2084350585938,
+                "width": 105.03145599365234,
+                "height": 57.57183837890625
+              }
+            },
+            {
+              "id": "open-territory-settings-btn",
+              "text": "领地设置",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 671.2084350585938,
+                "width": 105.04696655273438,
+                "height": 57.57183837890625
+              }
+            },
+            {
+              "id": "v822-open-multiplayer-settings",
+              "text": "多主角管理",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 736.7212524414062,
+                "width": 105.03145599365234,
+                "height": 57.57183837890625
+              }
+            },
+            {
+              "id": "v822-open-api-routing",
+              "text": "一键设置 LLM API",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 878.1693725585938,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "v823-open-builtin-prompts",
+              "text": "内置提示词管理",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 878.1693725585938,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-logic-settings-btn",
+              "text": "分步变量设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 943.6821899414062,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-npc-update-settings-btn",
+              "text": "NPC 更新设置",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 943.6821899414062,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-polish-settings-btn",
+              "text": "正文润色设置",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1009.195068359375,
+                "width": 105.03145599365234,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "open-summary-config-btn",
+              "text": "记忆与总结",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1009.195068359375,
+                "width": 105.04696655273438,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "v660-ai-settings-button",
+              "text": "技能升级与队列",
+              "title": "技能升级专用 API、提示词与升级队列",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1074.7078857421875,
+                "width": 105.03145599365234,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "v642-open-main-lorebook",
+              "text": "主世界书管理",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1074.7078857421875,
+                "width": 105.04696655273438,
+                "height": 57.5718994140625
+              }
+            },
+            {
+              "id": "open-v645-data-manager",
+              "text": "备份与全部数据",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1216.156005859375,
+                "width": 105.03145599365234,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "dm-open-manager-btn",
+              "text": "聚合数据管理",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1216.156005859375,
+                "width": 105.04696655273438,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "open-v651-item-organizer-btn",
+              "text": "一键整理",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1281.6689453125,
+                "width": 105.03145599365234,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "v64-open-size-analyzer",
+              "text": "存档体积分析",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1281.6689453125,
+                "width": 105.04696655273438,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "v81-compat-entry",
+              "text": "存档兼容检查",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1347.181640625,
+                "width": 105.03145599365234,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "fantasy-update-settings-entry",
+              "text": "版本信息",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1347.181640625,
+                "width": 105.04696655273438,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "ux-open-health-btn",
+              "text": "数据健康检查",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1488.6298828125,
+                "width": 105.03145599365234,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "v668-open-usage",
+              "text": "调用消耗统计",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1488.6298828125,
+                "width": 105.04696655273438,
+                "height": 57.57177734375
+              }
+            },
+            {
+              "id": "open-prompt-inspector-btn",
+              "text": "提示词查看器",
+              "title": "",
+              "bounds": {
+                "x": 37.53417205810547,
+                "y": 1554.142578125,
+                "width": 105.03145599365234,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "v641-open-diagnostics",
+              "text": "管理员诊断",
+              "title": "",
+              "bounds": {
+                "x": 150.50657653808594,
+                "y": 1554.142578125,
+                "width": 105.04696655273438,
+                "height": 57.572021484375
+              }
+            },
+            {
+              "id": "v82-scripts-entry",
+              "text": "脚本管理器\n自定义前端脚本",
+              "title": "",
+              "bounds": {
+                "x": 49.445594787597656,
+                "y": 1678.638671875,
+                "width": 194.196533203125,
+                "height": 62.31787109375
+              }
+            }
+          ]
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+          "buttons": [
+            {
+              "id": "creation-fullscreen-btn",
+              "text": "",
+              "title": "",
+              "bounds": {
+                "x": 256,
+                "y": 21,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "",
+              "text": "刷新世界书列表",
+              "title": "",
+              "bounds": {
+                "x": 46,
+                "y": 757.515625,
+                "width": 205,
+                "height": 42.390625
+              }
+            },
+            {
+              "id": "creation-prev-btn",
+              "text": "返回主菜单",
+              "title": "",
+              "bounds": {
+                "x": 15,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            },
+            {
+              "id": "creation-next-btn",
+              "text": "下一步",
+              "title": "",
+              "bounds": {
+                "x": 158.5,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-splash-start.png",
+      "settingsInteraction": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+      "settingsReopened": true,
+      "creationInteraction": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "iframeHeartbeat": true
+    },
+    {
+      "input": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-lab.1-无编码封装修复前端.json",
+      "inputSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+      "mode": "blob",
+      "passed": true,
+      "errors": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:37833/5ab8a207-06b4-4f10-96f2-d88c7b07b85a",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "blob:http://127.0.0.1:37833/6081f980-8fe5-48a0-84f5-01f94355f0cb",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 843.2999999821186,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 13.299999982118607,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 1221.5,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 733.9000000059605,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "action": "initial",
+      "formattingMs": 843.2999999821186,
+      "autoFix": true,
+      "helperMode": true,
+      "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+      "codeBlocks": 1,
+      "heartbeat": true,
+      "performanceWarning": false,
+      "scrollActions": [
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 114,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 0,
+          "after": 50,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 114,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#start-new-life-btn",
+          "before": 147,
+          "after": 50,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#creation-prev-btn",
+          "before": 50,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 0,
+          "after": 257,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 257,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1113
+        },
+        {
+          "selector": "#splash-import-btn",
+          "before": 37,
+          "after": 147,
+          "height": 856,
+          "scrollHeight": 1003
+        },
+        {
+          "selector": "#system-settings-overlay .modal-close-btn",
+          "before": 147,
+          "after": 0,
+          "height": 856,
+          "scrollHeight": 1003
+        }
+      ],
+      "iframeSource": {
+        "src": "blob",
+        "hasSrcdoc": false
+      },
+      "iframeCount": 1,
+      "ready": {
+        "title": "异界幻想 · 秘境试验版",
+        "scripts": 37,
+        "width": 307,
+        "height": 932,
+        "visibleButtons": [
+          {
+            "id": "start-new-life-btn",
+            "text": "开始新人生",
+            "title": ""
+          },
+          {
+            "id": "lab-start-sandbox",
+            "text": "自定义数据与规则",
+            "title": ""
+          },
+          {
+            "id": "load-life-btn",
+            "text": "继续人生 (无)",
+            "title": ""
+          },
+          {
+            "id": "select-life-btn",
+            "text": "选择存档",
+            "title": ""
+          },
+          {
+            "id": "fp-open-roster-btn",
+            "text": "NPC 花名册",
+            "title": ""
+          },
+          {
+            "id": "splash-fullscreen-btn",
+            "text": "",
+            "title": "全屏"
+          },
+          {
+            "id": "splash-settings-btn",
+            "text": "",
+            "title": "缓存管理"
+          },
+          {
+            "id": "splash-import-btn",
+            "text": "",
+            "title": "系统设置"
+          }
+        ]
+      },
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-creation-end.png"
+        }
+      ],
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 秘境试验版\n\n开始新人生\n自定义数据与规则\n继续人生 (无)\n选择存档\nNPC 花名册",
+          "buttons": [
+            {
+              "id": "start-new-life-btn",
+              "text": "开始新人生",
+              "title": "",
+              "bounds": {
+                "x": 81.5,
+                "y": 414.4375,
+                "width": 144,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "lab-start-sandbox",
+              "text": "自定义数据与规则",
+              "title": "",
+              "bounds": {
+                "x": 73,
+                "y": 486.90625,
+                "width": 161,
+                "height": 76.9375
+              }
+            },
+            {
+              "id": "load-life-btn",
+              "text": "继续人生 (无)",
+              "title": "",
+              "bounds": {
+                "x": 73.5,
+                "y": 583.84375,
+                "width": 160,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "select-life-btn",
+              "text": "选择存档",
+              "title": "",
+              "bounds": {
+                "x": 89.5,
+                "y": 656.3125,
+                "width": 128,
+                "height": 52.46875
+              }
+            },
+            {
+              "id": "fp-open-roster-btn",
+              "text": "NPC 花名册",
+              "title": "",
+              "bounds": {
+                "x": 104.5,
+                "y": 722.78125,
+                "width": 98,
+                "height": 44
+              }
+            },
+            {
+              "id": "splash-fullscreen-btn",
+              "text": "",
+              "title": "全屏",
+              "bounds": {
+                "x": 257,
+                "y": 20,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-settings-btn",
+              "text": "",
+              "title": "缓存管理",
+              "bounds": {
+                "x": 20,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "splash-import-btn",
+              "text": "",
+              "title": "系统设置",
+              "bounds": {
+                "x": 257,
+                "y": 882,
+                "width": 30,
+                "height": 30
+              }
+            }
+          ]
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+          "buttons": [
+            {
+              "id": "",
+              "text": "×",
+              "title": "",
+              "bounds": {
+                "x": 239.40838623046875,
+                "y": 123.77107238769531,
+                "width": 40.626739501953125,
+                "height": 40.626739501953125
+              }
+            },
+            {
+              "id": "",
+              "text": "清空",
+              "title": "",
+              "bounds": {
+                "x": 237.47377014160156,
+                "y": 225.851806640625,
+                "width": 42.56135559082031,
+                "height": 38.692138671875
+              }
+            },
+            {
+              "id": "open-regex-settings-btn",
+              "text": "正文与正则设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 336.6080627441406,
+                "width": 102.35279846191406,
+                "height": 56.103607177734375
+              }
+            },
+            {
+              "id": "open-chat-background-settings-btn",
+              "text": "聊天背景设置",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 336.6080627441406,
+                "width": 102.367919921875,
+                "height": 56.103607177734375
+              }
+            },
+            {
+              "id": "open-fun-settings-btn",
+              "text": "趣味设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 400.4500732421875,
+                "width": 102.35279846191406,
+                "height": 56.103607177734375
+              }
+            },
+            {
+              "id": "v713-open-performance",
+              "text": "性能与防烧屏",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 400.4500732421875,
+                "width": 102.367919921875,
+                "height": 56.103607177734375
+              }
+            },
+            {
+              "id": "open-v82-images",
+              "text": "文生图与头像",
+              "title": "文生图、人物头像、NovelAI、NAI、SD、ComfyUI",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 464.2921142578125,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v81-playtime-entry",
+              "text": "游玩时间统计",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 464.2921142578125,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-game-settings-btn",
+              "text": "游戏设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 602.1328125,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-world-sim-settings-btn",
+              "text": "世界推演设置",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 602.1328125,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-v646-combat-settings",
+              "text": "战斗推演设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 665.974853515625,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-territory-settings-btn",
+              "text": "领地设置",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 665.974853515625,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v822-open-multiplayer-settings",
+              "text": "多主角管理",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 729.81689453125,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v822-open-api-routing",
+              "text": "一键设置 LLM API",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 867.65771484375,
+                "width": 102.35279846191406,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "v823-open-builtin-prompts",
+              "text": "内置提示词管理",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 867.65771484375,
+                "width": 102.367919921875,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "open-logic-settings-btn",
+              "text": "分步变量设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 931.4996337890625,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-npc-update-settings-btn",
+              "text": "NPC 更新设置",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 931.4996337890625,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-polish-settings-btn",
+              "text": "正文润色设置",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 995.3416748046875,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-summary-config-btn",
+              "text": "记忆与总结",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 995.3416748046875,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v660-ai-settings-button",
+              "text": "技能升级与队列",
+              "title": "技能升级专用 API、提示词与升级队列",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1059.1837158203125,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v642-open-main-lorebook",
+              "text": "主世界书管理",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1059.1837158203125,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-v645-data-manager",
+              "text": "备份与全部数据",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1197.0245361328125,
+                "width": 102.35279846191406,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "dm-open-manager-btn",
+              "text": "聚合数据管理",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1197.0245361328125,
+                "width": 102.367919921875,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "open-v651-item-organizer-btn",
+              "text": "一键整理",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1260.8665771484375,
+                "width": 102.35279846191406,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "v64-open-size-analyzer",
+              "text": "存档体积分析",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1260.8665771484375,
+                "width": 102.367919921875,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "v81-compat-entry",
+              "text": "存档兼容检查",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1324.7086181640625,
+                "width": 102.35279846191406,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "fantasy-update-settings-entry",
+              "text": "版本信息",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1324.7086181640625,
+                "width": 102.367919921875,
+                "height": 56.103515625
+              }
+            },
+            {
+              "id": "ux-open-health-btn",
+              "text": "数据健康检查",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1462.54931640625,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v668-open-usage",
+              "text": "调用消耗统计",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1462.54931640625,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "open-prompt-inspector-btn",
+              "text": "提示词查看器",
+              "title": "",
+              "bounds": {
+                "x": 40.49149703979492,
+                "y": 1526.391357421875,
+                "width": 102.35279846191406,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v641-open-diagnostics",
+              "text": "管理员诊断",
+              "title": "",
+              "bounds": {
+                "x": 150.5827178955078,
+                "y": 1526.391357421875,
+                "width": 102.367919921875,
+                "height": 56.1036376953125
+              }
+            },
+            {
+              "id": "v82-scripts-entry",
+              "text": "脚本管理器\n自定义前端脚本",
+              "title": "",
+              "bounds": {
+                "x": 52.09914016723633,
+                "y": 1647.71240234375,
+                "width": 189.2438507080078,
+                "height": 60.728515625
+              }
+            }
+          ]
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+          "buttons": [
+            {
+              "id": "creation-fullscreen-btn",
+              "text": "",
+              "title": "",
+              "bounds": {
+                "x": 256,
+                "y": 21,
+                "width": 30,
+                "height": 30
+              }
+            },
+            {
+              "id": "",
+              "text": "刷新世界书列表",
+              "title": "",
+              "bounds": {
+                "x": 46,
+                "y": 757.515625,
+                "width": 205,
+                "height": 42.390625
+              }
+            },
+            {
+              "id": "creation-prev-btn",
+              "text": "返回主菜单",
+              "title": "",
+              "bounds": {
+                "x": 15,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            },
+            {
+              "id": "creation-next-btn",
+              "text": "下一步",
+              "title": "",
+              "bounds": {
+                "x": 158.5,
+                "y": 873,
+                "width": 133.5,
+                "height": 44
+              }
+            }
+          ]
+        }
+      ],
+      "screenshot": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-splash-start.png",
+      "settingsInteraction": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本",
+      "settingsReopened": true,
+      "creationInteraction": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步",
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "iframeHeartbeat": true
+    }
+  ],
+  "host": {
+    "version": "1.19.1"
+  },
+  "processCleanup": true,
+  "browser": "159.0.8154.6",
+  "helper": "4.13.0",
+  "finishedAt": "2026-12-11T20:31:04.435Z"
+}

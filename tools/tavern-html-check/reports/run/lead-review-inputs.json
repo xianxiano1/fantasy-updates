@@ -1,0 +1,1305 @@
+{
+  "passed": true,
+  "host": {
+    "version": "1.19.1"
+  },
+  "helper": "4.13.0",
+  "browser": "159.0.8154.6",
+  "processCleanup": true,
+  "startedAt": "2026-12-11T20:25:24.347Z",
+  "finishedAt": "2026-12-11T20:31:04.435Z",
+  "offlinePassed": true,
+  "automatedPassed": true,
+  "cases": [
+    {
+      "inputSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+      "mode": "srcdoc",
+      "passed": true,
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 634.8000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 16.900000005960464,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 1018.4000000059605,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 974.3000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "[Story String Validation] Story String is missing a field: anchorBefore. Adding it at the start."
+        },
+        {
+          "type": "warning",
+          "text": "[Story String Validation] Story String is missing a field: anchorAfter. Adding it at the end."
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "iframeCount": 1,
+      "settingsReopened": true,
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "heartbeat": true,
+      "iframeHeartbeat": true,
+      "input": "异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 8.2.2.9exp\n\n开始新人生\n继续人生 (无)\n选择存档\nNPC 花名册"
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本"
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步"
+        }
+      ],
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-srcdoc-creation-end.png"
+        }
+      ]
+    },
+    {
+      "inputSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+      "mode": "blob",
+      "passed": true,
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 649.3000000119209,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 9.099999994039536,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 678.5,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 798.3999999761581,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "errors": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:37833/684b2790-1635-41e8-ba25-c8ac0442975e",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "blob:http://127.0.0.1:37833/161b6af4-bf22-4465-87e4-5cfe5f374a76",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "iframeCount": 1,
+      "settingsReopened": true,
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "heartbeat": true,
+      "iframeHeartbeat": true,
+      "input": "异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 8.2.2.9exp\n\n开始新人生\n继续人生 (无)\n选择存档\nNPC 花名册"
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本与更新\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本"
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步"
+        }
+      ],
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-0-blob-creation-end.png"
+        }
+      ]
+    },
+    {
+      "inputSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+      "mode": "srcdoc",
+      "passed": true,
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": false
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 1141.5,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 10.300000011920929,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 862.1999999880791,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 818.3000000119209,
+          "autoFix": true,
+          "helperMode": false,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "errors": [],
+      "failedRequests": [],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "iframeCount": 1,
+      "settingsReopened": true,
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "heartbeat": true,
+      "iframeHeartbeat": true,
+      "input": "异界幻想-8.2.2.9exp-lab.1-无编码封装修复前端.json",
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 秘境试验版\n\n开始新人生\n自定义数据与规则\n继续人生 (无)\n选择存档\nNPC 花名册"
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本"
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步"
+        }
+      ],
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-srcdoc-creation-end.png"
+        }
+      ]
+    },
+    {
+      "inputSha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+      "mode": "blob",
+      "passed": true,
+      "hostReadiness": [
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        },
+        {
+          "settingsReady": true,
+          "appReady": true,
+          "helperEnabled": true,
+          "helperMode": true
+        }
+      ],
+      "renderings": [
+        {
+          "action": "initial",
+          "formattingMs": 843.2999999821186,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "other-message",
+          "formattingMs": 13.299999982118607,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        },
+        {
+          "action": "rerender",
+          "formattingMs": 1221.5,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": true
+        },
+        {
+          "action": "refresh",
+          "formattingMs": 733.9000000059605,
+          "autoFix": true,
+          "helperMode": true,
+          "regexId": "05bb6c6f-fcb1-5d20-85b2-fb0f5d59fe33",
+          "codeBlocks": 1,
+          "heartbeat": true,
+          "performanceWarning": false
+        }
+      ],
+      "errors": [],
+      "failedRequests": [
+        {
+          "url": "blob:http://127.0.0.1:37833/5ab8a207-06b4-4f10-96f2-d88c7b07b85a",
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "blob:http://127.0.0.1:37833/6081f980-8fe5-48a0-84f5-01f94355f0cb",
+          "error": "net::ERR_ABORTED"
+        }
+      ],
+      "consoleMessages": [
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "Settings not ready, scheduling another save"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "初始化已完成，阻止重复调用。"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [userAvatarPath, ]"
+        },
+        {
+          "type": "warning",
+          "text": "[DEPRECATED] MacrosParser.registerMacro is deprecated and will be removed in a future version. Use macros.registry.registerMacro (from scripts/macros/macro-system.js) or substituteParams({ dynamicMacros }) instead. Arguments: [charAvatarPath, ]"
+        }
+      ],
+      "iframeCount": 1,
+      "settingsReopened": true,
+      "creationReopened": true,
+      "rerenderInteractive": true,
+      "refreshedInteractive": true,
+      "heartbeat": true,
+      "iframeHeartbeat": true,
+      "input": "异界幻想-8.2.2.9exp-lab.1-无编码封装修复前端.json",
+      "views": [
+        {
+          "label": "splash",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界幻想\n\n原作者:YouYuJun233 · 二创:xianxiano | 秘境试验版\n\n开始新人生\n自定义数据与规则\n继续人生 (无)\n选择存档\nNPC 花名册"
+        },
+        {
+          "label": "settings",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "×\n系统设置\n清空\n界面与体验\n正文与正则设置\n聊天背景设置\n趣味设置\n性能与防烧屏\n文生图与头像\n游玩时间统计\n游戏与世界\n游戏设置\n世界推演设置\n战斗推演设置\n领地设置\n多主角管理\nAI 与记忆\n一键设置 LLM API\n内置提示词管理\n分步变量设置\nNPC 更新设置\n正文润色设置\n记忆与总结\n技能升级与队列\n主世界书管理\n存档与数据\n备份与全部数据\n聚合数据管理\n一键整理\n存档体积分析\n存档兼容检查\n版本信息\n高级与诊断\n数据健康检查\n调用消耗统计\n提示词查看器\n管理员诊断\n前端脚本\n脚本管理器\n自定义前端脚本"
+        },
+        {
+          "label": "creation",
+          "viewport": {
+            "width": 307,
+            "height": 932
+          },
+          "root": {
+            "x": 0,
+            "y": 0,
+            "width": 307,
+            "height": 932
+          },
+          "scrollWidth": 307,
+          "text": "异界新生\n\n选择你的宿命\n\n起点\n难度\n种族\n职业\n出身背景\n外观形象\n属性\n天赋\n开局技能\n初始能力\n灵魂印记\n出生地\n全局设定\n游玩模式\n默认世界观 (启用前缀: 🍊)\n沙盒模式\n规则方案\n默认方案\n沙盒补充世界书\n\n按前缀读取世界书；也可勾选整本外部世界书。\n\nEldoria\n未选整本外部世界书，仅按前缀读取。\n刷新世界书列表\n选择开局方案\n从零开始\n\n体验完整的创角流程。\n\n延续上次配置\n\n无上次记录\n\n选择开局方案\n\n从你已保存的开局方案中选择一个，快速开始新的冒险。\n\n剩余宿命点数: 0\n返回主菜单\n下一步"
+        }
+      ],
+      "screenshots": [
+        {
+          "label": "splash-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-splash-start.png"
+        },
+        {
+          "label": "splash-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-splash-end.png"
+        },
+        {
+          "label": "settings-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-settings-start.png"
+        },
+        {
+          "label": "settings-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-settings-end.png"
+        },
+        {
+          "label": "creation-start",
+          "scope": "actual-host-viewport",
+          "position": "start",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": 35.359375,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 37,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-creation-start.png"
+        },
+        {
+          "label": "creation-end",
+          "scope": "actual-host-viewport",
+          "position": "end",
+          "geometry": {
+            "hostViewport": {
+              "width": 430,
+              "height": 932
+            },
+            "chat": {
+              "x": 0,
+              "y": 35,
+              "width": 430,
+              "height": 856.5
+            },
+            "iframe": {
+              "x": 71,
+              "y": -41.640625,
+              "width": 307,
+              "height": 932
+            },
+            "scrollTop": 114,
+            "scrollHeight": 1003
+          },
+          "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/acceptance-readable-fast-final-20261212/live-1-blob-creation-end.png"
+        }
+      ]
+    }
+  ]
+}

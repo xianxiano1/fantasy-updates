@@ -1,0 +1,87 @@
+{
+  "generatedAt": "2026-12-11T19:22:10.097Z",
+  "offlinePassed": false,
+  "automatedPassed": false,
+  "finalAccepted": false,
+  "manualReview": {
+    "status": "not-applicable"
+  },
+  "mode": "offline-only",
+  "inputs": [
+    {
+      "passed": false,
+      "input": "/sdcard/Download/DSH-Go/异界幻想-8.2.2.9exp-无编码封装前端.json",
+      "failedStage": "default-markdown-auto-repair",
+      "timeoutMs": 3000,
+      "stages": [
+        {
+          "name": "load-host-source",
+          "passed": true,
+          "milliseconds": 628
+        },
+        {
+          "name": "regex-replacement-and-macros",
+          "passed": true,
+          "milliseconds": 16,
+          "bytes": 5431888,
+          "sha256": "71bba3ab84ec885e36706b7893d5d7610d895bfed2e0812e445a6667af2f812e"
+        }
+      ],
+      "error": "Stage timed out and its isolated worker was terminated",
+      "tail": "",
+      "requestedSettings": {
+        "auto_fix_generated_markdown": true
+      }
+    },
+    {
+      "passed": false,
+      "input": "/sdcard/Download/DSH-Go/异界幻想-8.2.2.9exp-无编码封装前端.json",
+      "failedStage": "insert-message-and-code-highlighting",
+      "timeoutMs": 3000,
+      "stages": [
+        {
+          "name": "load-host-source",
+          "passed": true,
+          "milliseconds": 1016
+        },
+        {
+          "name": "regex-replacement-and-macros",
+          "passed": true,
+          "milliseconds": 35,
+          "bytes": 5431888,
+          "sha256": "71bba3ab84ec885e36706b7893d5d7610d895bfed2e0812e445a6667af2f812e"
+        },
+        {
+          "name": "showdown-markdown",
+          "passed": true,
+          "milliseconds": 2003,
+          "bytes": 5559115,
+          "sha256": "50d9fa895cb75da4cdf061a41dacfbb123afbe748686bf0752bb7147ed1380eb"
+        },
+        {
+          "name": "dompurify-with-host-hooks",
+          "passed": true,
+          "milliseconds": 1748,
+          "bytes": 5558510,
+          "sha256": "568f1ba3bf81c602c5dc95d8177e810a515b5d0eef374c260c17ad48ec354020"
+        },
+        {
+          "name": "actual-messageFormatting",
+          "passed": true,
+          "milliseconds": 4496,
+          "bytes": 5558510,
+          "sha256": "568f1ba3bf81c602c5dc95d8177e810a515b5d0eef374c260c17ad48ec354020"
+        }
+      ],
+      "error": "Stage timed out and its isolated worker was terminated",
+      "tail": "",
+      "requestedSettings": {
+        "auto_fix_generated_markdown": false
+      }
+    }
+  ],
+  "live": {
+    "passed": false,
+    "status": "not-run"
+  }
+}

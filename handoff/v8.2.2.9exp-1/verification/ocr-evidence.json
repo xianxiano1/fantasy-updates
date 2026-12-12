@@ -1,0 +1,7625 @@
+{
+  "method": "Tesseract chi_sim+eng, original PNG pixels; word and line coordinates retained. Final judgment is recorded separately by lead.",
+  "images": [
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "splash-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-splash-start.png",
+      "imageSha256": "4125f71b5789cb2f5465346526409d7c66f350a961fc2b23fe88d85caffdcd0a",
+      "width": 430,
+      "height": 932,
+      "wordCount": 30,
+      "meanConfidence": 58.1,
+      "text": "这 mA O 2 四 员 @ 国\noy\nFRA)\n原作 者 :YouYulun233 ,二\n‘4h xianxiano | 8.2.2,9exp-1\na]\nNPC 花 名 册\nJ]\n三 党\nNot connected to API!",
+      "lines": [
+        {
+          "text": "这 mA O 2 四 员 @ 国",
+          "left": 9,
+          "top": 3,
+          "right": 424,
+          "bottom": 52
+        },
+        {
+          "text": "oy",
+          "left": 337,
+          "top": 63,
+          "right": 349,
+          "bottom": 76
+        },
+        {
+          "text": "FRA)",
+          "left": 155,
+          "top": 273,
+          "right": 294,
+          "bottom": 328
+        },
+        {
+          "text": "原作 者 :YouYulun233 ,二",
+          "left": 153,
+          "top": 424,
+          "right": 296,
+          "bottom": 436
+        },
+        {
+          "text": "‘4h xianxiano | 8.2.2,9exp-1",
+          "left": 143,
+          "top": 434,
+          "right": 301,
+          "bottom": 464
+        },
+        {
+          "text": "a]",
+          "left": 163,
+          "top": 643,
+          "right": 289,
+          "bottom": 695
+        },
+        {
+          "text": "NPC 花 名 册",
+          "left": 188,
+          "top": 720,
+          "right": 265,
+          "bottom": 747
+        },
+        {
+          "text": "J]",
+          "left": 359,
+          "top": 801,
+          "right": 375,
+          "bottom": 810
+        },
+        {
+          "text": "三 党",
+          "left": 8,
+          "top": 893,
+          "right": 73,
+          "bottom": 932
+        },
+        {
+          "text": "Not connected to API!",
+          "left": 176,
+          "top": 908,
+          "right": 324,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "这",
+          "confidence": 31.8,
+          "left": 9,
+          "top": 4,
+          "width": 39,
+          "height": 48
+        },
+        {
+          "text": "mA",
+          "confidence": 9.2,
+          "left": 78,
+          "top": 5,
+          "width": 54,
+          "height": 28
+        },
+        {
+          "text": "O",
+          "confidence": 73.7,
+          "left": 154,
+          "top": 3,
+          "width": 26,
+          "height": 30
+        },
+        {
+          "text": "2",
+          "confidence": 90.0,
+          "left": 210,
+          "top": 3,
+          "width": 25,
+          "height": 30
+        },
+        {
+          "text": "四",
+          "confidence": 73.3,
+          "left": 247,
+          "top": 5,
+          "width": 37,
+          "height": 26
+        },
+        {
+          "text": "员",
+          "confidence": 3.1,
+          "left": 299,
+          "top": 3,
+          "width": 30,
+          "height": 30
+        },
+        {
+          "text": "@",
+          "confidence": 18.4,
+          "left": 343,
+          "top": 3,
+          "width": 30,
+          "height": 29
+        },
+        {
+          "text": "国",
+          "confidence": 10.1,
+          "left": 390,
+          "top": 5,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "oy",
+          "confidence": 28.7,
+          "left": 337,
+          "top": 63,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "FRA)",
+          "confidence": 5.6,
+          "left": 155,
+          "top": 273,
+          "width": 139,
+          "height": 55
+        },
+        {
+          "text": "原作",
+          "confidence": 86.1,
+          "left": 153,
+          "top": 424,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "者",
+          "confidence": 96.8,
+          "left": 182,
+          "top": 424,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": ":YouYulun233",
+          "confidence": 52.1,
+          "left": 191,
+          "top": 424,
+          "width": 81,
+          "height": 12
+        },
+        {
+          "text": ",二",
+          "confidence": 57.7,
+          "left": 278,
+          "top": 425,
+          "width": 18,
+          "height": 9
+        },
+        {
+          "text": "‘4h",
+          "confidence": 17.3,
+          "left": 143,
+          "top": 434,
+          "width": 15,
+          "height": 30
+        },
+        {
+          "text": "xianxiano",
+          "confidence": 41.5,
+          "left": 161,
+          "top": 443,
+          "width": 57,
+          "height": 12
+        },
+        {
+          "text": "|",
+          "confidence": 94.3,
+          "left": 223,
+          "top": 443,
+          "width": 1,
+          "height": 14
+        },
+        {
+          "text": "8.2.2,9exp-1",
+          "confidence": 53.9,
+          "left": 229,
+          "top": 444,
+          "width": 72,
+          "height": 13
+        },
+        {
+          "text": "a]",
+          "confidence": 17.6,
+          "left": 163,
+          "top": 643,
+          "width": 126,
+          "height": 52
+        },
+        {
+          "text": "NPC",
+          "confidence": 87.3,
+          "left": 188,
+          "top": 724,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "花",
+          "confidence": 61.1,
+          "left": 224,
+          "top": 720,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "名",
+          "confidence": 91.1,
+          "left": 239,
+          "top": 720,
+          "width": 13,
+          "height": 27
+        },
+        {
+          "text": "册",
+          "confidence": 87.3,
+          "left": 251,
+          "top": 720,
+          "width": 14,
+          "height": 27
+        },
+        {
+          "text": "J]",
+          "confidence": 42.8,
+          "left": 359,
+          "top": 801,
+          "width": 16,
+          "height": 9
+        },
+        {
+          "text": "三",
+          "confidence": 96.4,
+          "left": 8,
+          "top": 897,
+          "width": 61,
+          "height": 29
+        },
+        {
+          "text": "党",
+          "confidence": 46.7,
+          "left": 50,
+          "top": 893,
+          "width": 23,
+          "height": 39
+        },
+        {
+          "text": "Not",
+          "confidence": 89.1,
+          "left": 176,
+          "top": 908,
+          "width": 24,
+          "height": 11
+        },
+        {
+          "text": "connected",
+          "confidence": 89.9,
+          "left": 205,
+          "top": 908,
+          "width": 69,
+          "height": 11
+        },
+        {
+          "text": "to",
+          "confidence": 96.3,
+          "left": 279,
+          "top": 909,
+          "width": 13,
+          "height": 10
+        },
+        {
+          "text": "API!",
+          "confidence": 94.6,
+          "left": 297,
+          "top": 908,
+          "width": 27,
+          "height": 11
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "splash-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-splash-end.png",
+      "imageSha256": "6407fe2f94d076d16ce3637c63d3c6651e9956bcb242f99ca9b184bc62694f8f",
+      "width": 430,
+      "height": 932,
+      "wordCount": 28,
+      "meanConfidence": 64.9,
+      "text": "= vo AE 2 Fi & © &\nFRA)\n想\n原作 者 :YouYulun233 ,二\n‘:xianxiano | 8.2.2,9exp-1\n=\nNPC 464\nA\nww.\n三 党\nNot connected to API!",
+      "lines": [
+        {
+          "text": "= vo AE 2 Fi & © &",
+          "left": 9,
+          "top": 0,
+          "right": 424,
+          "bottom": 61
+        },
+        {
+          "text": "FRA)",
+          "left": 155,
+          "top": 198,
+          "right": 288,
+          "bottom": 245
+        },
+        {
+          "text": "想",
+          "left": 198,
+          "top": 264,
+          "right": 248,
+          "bottom": 317
+        },
+        {
+          "text": "原作 者 :YouYulun233 ,二",
+          "left": 153,
+          "top": 347,
+          "right": 296,
+          "bottom": 359
+        },
+        {
+          "text": "‘:xianxiano | 8.2.2,9exp-1",
+          "left": 147,
+          "top": 366,
+          "right": 301,
+          "bottom": 380
+        },
+        {
+          "text": "=",
+          "left": 163,
+          "top": 566,
+          "right": 289,
+          "bottom": 618
+        },
+        {
+          "text": "NPC 464",
+          "left": 185,
+          "top": 643,
+          "right": 244,
+          "bottom": 670
+        },
+        {
+          "text": "A",
+          "left": 330,
+          "top": 842,
+          "right": 356,
+          "bottom": 848
+        },
+        {
+          "text": "ww.",
+          "left": 330,
+          "top": 862,
+          "right": 356,
+          "bottom": 868
+        },
+        {
+          "text": "三 党",
+          "left": 8,
+          "top": 893,
+          "right": 73,
+          "bottom": 932
+        },
+        {
+          "text": "Not connected to API!",
+          "left": 176,
+          "top": 907,
+          "right": 324,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "=",
+          "confidence": 87.8,
+          "left": 9,
+          "top": 4,
+          "width": 27,
+          "height": 28
+        },
+        {
+          "text": "vo",
+          "confidence": 66.5,
+          "left": 56,
+          "top": 12,
+          "width": 41,
+          "height": 45
+        },
+        {
+          "text": "AE",
+          "confidence": 59.3,
+          "left": 116,
+          "top": 3,
+          "width": 62,
+          "height": 39
+        },
+        {
+          "text": "2",
+          "confidence": 33.4,
+          "left": 203,
+          "top": 3,
+          "width": 26,
+          "height": 30
+        },
+        {
+          "text": "Fi",
+          "confidence": 40.4,
+          "left": 248,
+          "top": 0,
+          "width": 42,
+          "height": 61
+        },
+        {
+          "text": "&",
+          "confidence": 31.1,
+          "left": 304,
+          "top": 3,
+          "width": 22,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 55.4,
+          "left": 350,
+          "top": 3,
+          "width": 16,
+          "height": 29
+        },
+        {
+          "text": "&",
+          "confidence": 81.9,
+          "left": 391,
+          "top": 5,
+          "width": 33,
+          "height": 26
+        },
+        {
+          "text": "FRA)",
+          "confidence": 63.5,
+          "left": 155,
+          "top": 198,
+          "width": 133,
+          "height": 47
+        },
+        {
+          "text": "想",
+          "confidence": 92.5,
+          "left": 198,
+          "top": 264,
+          "width": 50,
+          "height": 53
+        },
+        {
+          "text": "原作",
+          "confidence": 90.3,
+          "left": 153,
+          "top": 347,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "者",
+          "confidence": 96.5,
+          "left": 182,
+          "top": 347,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": ":YouYulun233",
+          "confidence": 31.5,
+          "left": 191,
+          "top": 347,
+          "width": 82,
+          "height": 12
+        },
+        {
+          "text": ",二",
+          "confidence": 65.9,
+          "left": 284,
+          "top": 348,
+          "width": 12,
+          "height": 9
+        },
+        {
+          "text": "‘:xianxiano",
+          "confidence": 33.8,
+          "left": 147,
+          "top": 366,
+          "width": 71,
+          "height": 12
+        },
+        {
+          "text": "|",
+          "confidence": 68.4,
+          "left": 223,
+          "top": 366,
+          "width": 1,
+          "height": 14
+        },
+        {
+          "text": "8.2.2,9exp-1",
+          "confidence": 57.1,
+          "left": 229,
+          "top": 367,
+          "width": 72,
+          "height": 13
+        },
+        {
+          "text": "=",
+          "confidence": 51.0,
+          "left": 163,
+          "top": 566,
+          "width": 126,
+          "height": 52
+        },
+        {
+          "text": "NPC",
+          "confidence": 90.9,
+          "left": 185,
+          "top": 643,
+          "width": 30,
+          "height": 27
+        },
+        {
+          "text": "464",
+          "confidence": 42.2,
+          "left": 221,
+          "top": 643,
+          "width": 23,
+          "height": 27
+        },
+        {
+          "text": "A",
+          "confidence": 44.9,
+          "left": 330,
+          "top": 842,
+          "width": 26,
+          "height": 6
+        },
+        {
+          "text": "ww.",
+          "confidence": 21.2,
+          "left": 330,
+          "top": 862,
+          "width": 26,
+          "height": 6
+        },
+        {
+          "text": "三",
+          "confidence": 96.4,
+          "left": 8,
+          "top": 897,
+          "width": 61,
+          "height": 29
+        },
+        {
+          "text": "党",
+          "confidence": 46.7,
+          "left": 50,
+          "top": 893,
+          "width": 23,
+          "height": 39
+        },
+        {
+          "text": "Not",
+          "confidence": 89.6,
+          "left": 176,
+          "top": 908,
+          "width": 24,
+          "height": 11
+        },
+        {
+          "text": "connected",
+          "confidence": 89.1,
+          "left": 205,
+          "top": 907,
+          "width": 69,
+          "height": 12
+        },
+        {
+          "text": "to",
+          "confidence": 95.9,
+          "left": 279,
+          "top": 909,
+          "width": 13,
+          "height": 10
+        },
+        {
+          "text": "API!",
+          "confidence": 92.9,
+          "left": 297,
+          "top": 908,
+          "width": 27,
+          "height": 11
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "settings-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-settings-start.png",
+      "imageSha256": "dc9e9074516d35de005f25f4f6a20d2406168a477da679af7cd227670d76ae40",
+      "width": 430,
+      "height": 932,
+      "wordCount": 55,
+      "meanConfidence": 72.4,
+      "text": "这 9ABa 四 品 @ 国\na\n0\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\neu\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= ee\n战斗 推演\nY meee\n多 主角 管\n从 理\n一 +\nNot connected to API!",
+      "lines": [
+        {
+          "text": "这 9ABa 四 品 @ 国",
+          "left": 9,
+          "top": 3,
+          "right": 424,
+          "bottom": 52
+        },
+        {
+          "text": "a",
+          "left": 337,
+          "top": 64,
+          "right": 349,
+          "bottom": 67
+        },
+        {
+          "text": "0",
+          "left": 337,
+          "top": 72,
+          "right": 349,
+          "bottom": 76
+        },
+        {
+          "text": "系统 设置",
+          "left": 170,
+          "top": 193,
+          "right": 243,
+          "bottom": 211
+        },
+        {
+          "text": "区 : 字体 、API、",
+          "left": 95,
+          "top": 250,
+          "right": 265,
+          "bottom": 296
+        },
+        {
+          "text": "清空",
+          "left": 321,
+          "top": 267,
+          "right": 345,
+          "bottom": 279
+        },
+        {
+          "text": "界面 与 体验",
+          "left": 108,
+          "top": 324,
+          "right": 182,
+          "bottom": 352
+        },
+        {
+          "text": "正文 与 正",
+          "left": 148,
+          "top": 377,
+          "right": 204,
+          "bottom": 402
+        },
+        {
+          "text": "eu",
+          "left": 233,
+          "top": 381,
+          "right": 313,
+          "bottom": 411
+        },
+        {
+          "text": "A 则 设置",
+          "left": 120,
+          "top": 388,
+          "right": 191,
+          "bottom": 419
+        },
+        {
+          "text": "on",
+          "left": 233,
+          "top": 447,
+          "right": 313,
+          "bottom": 477
+        },
+        {
+          "text": "© ane",
+          "left": 120,
+          "top": 454,
+          "right": 200,
+          "bottom": 470
+        },
+        {
+          "text": "游玩 时 间",
+          "left": 261,
+          "top": 509,
+          "right": 316,
+          "bottom": 535
+        },
+        {
+          "text": "on™",
+          "left": 120,
+          "top": 513,
+          "right": 200,
+          "bottom": 543
+        },
+        {
+          "text": "©",
+          "left": 233,
+          "top": 520,
+          "right": 251,
+          "bottom": 536
+        },
+        {
+          "text": "统计",
+          "left": 261,
+          "top": 530,
+          "right": 287,
+          "bottom": 543
+        },
+        {
+          "text": "游戏 与 世界",
+          "left": 108,
+          "top": 598,
+          "right": 182,
+          "bottom": 626
+        },
+        {
+          "text": "ou",
+          "left": 233,
+          "top": 655,
+          "right": 313,
+          "bottom": 686
+        },
+        {
+          "text": "= ee",
+          "left": 120,
+          "top": 663,
+          "right": 200,
+          "bottom": 679
+        },
+        {
+          "text": "战斗 推演",
+          "left": 144,
+          "top": 717,
+          "right": 200,
+          "bottom": 743
+        },
+        {
+          "text": "Y meee",
+          "left": 235,
+          "top": 728,
+          "right": 313,
+          "bottom": 746
+        },
+        {
+          "text": "多 主角 管",
+          "left": 149,
+          "top": 787,
+          "right": 199,
+          "bottom": 800
+        },
+        {
+          "text": "从 理",
+          "left": 121,
+          "top": 796,
+          "right": 161,
+          "bottom": 818
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Not connected to API!",
+          "left": 176,
+          "top": 908,
+          "right": 324,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "这",
+          "confidence": 50.3,
+          "left": 9,
+          "top": 13,
+          "width": 39,
+          "height": 39
+        },
+        {
+          "text": "9ABa",
+          "confidence": 0.0,
+          "left": 64,
+          "top": 3,
+          "width": 171,
+          "height": 30
+        },
+        {
+          "text": "四",
+          "confidence": 38.2,
+          "left": 247,
+          "top": 5,
+          "width": 37,
+          "height": 26
+        },
+        {
+          "text": "品",
+          "confidence": 63.0,
+          "left": 309,
+          "top": 3,
+          "width": 20,
+          "height": 30
+        },
+        {
+          "text": "@",
+          "confidence": 80.7,
+          "left": 351,
+          "top": 3,
+          "width": 22,
+          "height": 29
+        },
+        {
+          "text": "国",
+          "confidence": 78.5,
+          "left": 390,
+          "top": 5,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "0",
+          "confidence": 46.6,
+          "left": 337,
+          "top": 72,
+          "width": 12,
+          "height": 4
+        },
+        {
+          "text": "a",
+          "confidence": 77.8,
+          "left": 337,
+          "top": 64,
+          "width": 12,
+          "height": 3
+        },
+        {
+          "text": "系统",
+          "confidence": 94.9,
+          "left": 170,
+          "top": 193,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "设置",
+          "confidence": 96.5,
+          "left": 214,
+          "top": 193,
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "清空",
+          "confidence": 93.4,
+          "left": 321,
+          "top": 267,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "区",
+          "confidence": 26.2,
+          "left": 95,
+          "top": 250,
+          "width": 75,
+          "height": 46
+        },
+        {
+          "text": ":",
+          "confidence": 77.2,
+          "left": 178,
+          "top": 271,
+          "width": 2,
+          "height": 8
+        },
+        {
+          "text": "字体",
+          "confidence": 93.2,
+          "left": 188,
+          "top": 266,
+          "width": 36,
+          "height": 15
+        },
+        {
+          "text": "、API、",
+          "confidence": 86.4,
+          "left": 235,
+          "top": 268,
+          "width": 30,
+          "height": 13
+        },
+        {
+          "text": "界面",
+          "confidence": 94.8,
+          "left": 108,
+          "top": 329,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 146,
+          "top": 324,
+          "width": 14,
+          "height": 28
+        },
+        {
+          "text": "体验",
+          "confidence": 94.9,
+          "left": 160,
+          "top": 329,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "正文",
+          "confidence": 96.8,
+          "left": 148,
+          "top": 377,
+          "width": 32,
+          "height": 25
+        },
+        {
+          "text": "与",
+          "confidence": 96.8,
+          "left": 179,
+          "top": 381,
+          "width": 14,
+          "height": 13
+        },
+        {
+          "text": "正",
+          "confidence": 92.7,
+          "left": 192,
+          "top": 377,
+          "width": 12,
+          "height": 25
+        },
+        {
+          "text": "A",
+          "confidence": 96.3,
+          "left": 120,
+          "top": 388,
+          "width": 18,
+          "height": 17
+        },
+        {
+          "text": "则",
+          "confidence": 91.7,
+          "left": 148,
+          "top": 398,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "设置",
+          "confidence": 92.1,
+          "left": 164,
+          "top": 394,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "eu",
+          "confidence": 38.7,
+          "left": 233,
+          "top": 381,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 49.2,
+          "left": 120,
+          "top": 454,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "ane",
+          "confidence": 12.7,
+          "left": 148,
+          "top": 455,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "on",
+          "confidence": 65.0,
+          "left": 233,
+          "top": 447,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.8,
+          "left": 233,
+          "top": 520,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.7,
+          "left": 261,
+          "top": 513,
+          "width": 51,
+          "height": 13
+        },
+        {
+          "text": "时",
+          "confidence": 89.7,
+          "left": 292,
+          "top": 509,
+          "width": 11,
+          "height": 26
+        },
+        {
+          "text": "间",
+          "confidence": 77.0,
+          "left": 302,
+          "top": 509,
+          "width": 14,
+          "height": 26
+        },
+        {
+          "text": "on™",
+          "confidence": 23.3,
+          "left": 120,
+          "top": 513,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "统计",
+          "confidence": 96.4,
+          "left": 261,
+          "top": 530,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "游戏",
+          "confidence": 96.2,
+          "left": 108,
+          "top": 602,
+          "width": 74,
+          "height": 15
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 144,
+          "top": 598,
+          "width": 16,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.1,
+          "left": 160,
+          "top": 602,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "text": "=",
+          "confidence": 89.8,
+          "left": 120,
+          "top": 663,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "ee",
+          "confidence": 32.6,
+          "left": 148,
+          "top": 664,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "ou",
+          "confidence": 40.9,
+          "left": 233,
+          "top": 655,
+          "width": 80,
+          "height": 31
+        },
+        {
+          "text": "战斗",
+          "confidence": 91.2,
+          "left": 144,
+          "top": 717,
+          "width": 38,
+          "height": 26
+        },
+        {
+          "text": "推演",
+          "confidence": 94.9,
+          "left": 181,
+          "top": 717,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "Y",
+          "confidence": 33.4,
+          "left": 235,
+          "top": 728,
+          "width": 14,
+          "height": 18
+        },
+        {
+          "text": "meee",
+          "confidence": 0.0,
+          "left": 261,
+          "top": 730,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "多",
+          "confidence": 97.0,
+          "left": 149,
+          "top": 787,
+          "width": 11,
+          "height": 13
+        },
+        {
+          "text": "主角",
+          "confidence": 93.1,
+          "left": 164,
+          "top": 787,
+          "width": 21,
+          "height": 13
+        },
+        {
+          "text": "管",
+          "confidence": 92.8,
+          "left": 192,
+          "top": 787,
+          "width": 7,
+          "height": 13
+        },
+        {
+          "text": "从",
+          "confidence": 13.4,
+          "left": 121,
+          "top": 796,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "text": "理",
+          "confidence": 69.1,
+          "left": 148,
+          "top": 805,
+          "width": 13,
+          "height": 13
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Not",
+          "confidence": 89.1,
+          "left": 176,
+          "top": 908,
+          "width": 24,
+          "height": 11
+        },
+        {
+          "text": "connected",
+          "confidence": 89.9,
+          "left": 205,
+          "top": 908,
+          "width": 69,
+          "height": 11
+        },
+        {
+          "text": "to",
+          "confidence": 96.3,
+          "left": 279,
+          "top": 909,
+          "width": 13,
+          "height": 10
+        },
+        {
+          "text": "API!",
+          "confidence": 94.6,
+          "left": 297,
+          "top": 908,
+          "width": 27,
+          "height": 11
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "settings-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-settings-end.png",
+      "imageSha256": "10c60ef1ee06a95b7f520f0710eea39c6a75e2b9b402a472f8fe2d1159b2c473",
+      "width": 430,
+      "height": 932,
+      "wordCount": 61,
+      "meanConfidence": 68.5,
+      "text": "关 mA 上 ao 四 品 @ 国\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\nconan)\n战斗 推演\nY Ab 于\no\n设置\niii\n多 主角 管\n从 理\n2\n一 +\nNot connected to API!",
+      "lines": [
+        {
+          "text": "关 mA 上 ao 四 品 @ 国",
+          "left": 9,
+          "top": 0,
+          "right": 424,
+          "bottom": 43
+        },
+        {
+          "text": "系统 设置",
+          "left": 170,
+          "top": 116,
+          "right": 243,
+          "bottom": 134
+        },
+        {
+          "text": "区 : 字体 、API、",
+          "left": 95,
+          "top": 173,
+          "right": 265,
+          "bottom": 219
+        },
+        {
+          "text": "清空",
+          "left": 321,
+          "top": 190,
+          "right": 345,
+          "bottom": 202
+        },
+        {
+          "text": "界面 与 体验",
+          "left": 108,
+          "top": 247,
+          "right": 182,
+          "bottom": 275
+        },
+        {
+          "text": "正文 与 正",
+          "left": 148,
+          "top": 300,
+          "right": 204,
+          "bottom": 325
+        },
+        {
+          "text": "ent",
+          "left": 233,
+          "top": 304,
+          "right": 313,
+          "bottom": 334
+        },
+        {
+          "text": "A 则 设置",
+          "left": 120,
+          "top": 311,
+          "right": 191,
+          "bottom": 342
+        },
+        {
+          "text": "on",
+          "left": 233,
+          "top": 370,
+          "right": 313,
+          "bottom": 400
+        },
+        {
+          "text": "© ane",
+          "left": 120,
+          "top": 377,
+          "right": 200,
+          "bottom": 393
+        },
+        {
+          "text": "游玩 时 间",
+          "left": 261,
+          "top": 432,
+          "right": 316,
+          "bottom": 458
+        },
+        {
+          "text": "on™",
+          "left": 120,
+          "top": 436,
+          "right": 200,
+          "bottom": 466
+        },
+        {
+          "text": "©",
+          "left": 233,
+          "top": 443,
+          "right": 251,
+          "bottom": 459
+        },
+        {
+          "text": "统计",
+          "left": 261,
+          "top": 453,
+          "right": 287,
+          "bottom": 466
+        },
+        {
+          "text": "游戏 与 世界",
+          "left": 108,
+          "top": 521,
+          "right": 182,
+          "bottom": 549
+        },
+        {
+          "text": "ou",
+          "left": 233,
+          "top": 578,
+          "right": 313,
+          "bottom": 609
+        },
+        {
+          "text": "= Ree",
+          "left": 120,
+          "top": 586,
+          "right": 200,
+          "bottom": 602
+        },
+        {
+          "text": "conan)",
+          "left": 229,
+          "top": 615,
+          "right": 326,
+          "bottom": 623
+        },
+        {
+          "text": "战斗 推演",
+          "left": 144,
+          "top": 640,
+          "right": 200,
+          "bottom": 666
+        },
+        {
+          "text": "Y Ab 于",
+          "left": 235,
+          "top": 651,
+          "right": 313,
+          "bottom": 669
+        },
+        {
+          "text": "o",
+          "left": 121,
+          "top": 652,
+          "right": 137,
+          "bottom": 669
+        },
+        {
+          "text": "设置",
+          "left": 148,
+          "top": 662,
+          "right": 174,
+          "bottom": 675
+        },
+        {
+          "text": "iii",
+          "left": 229,
+          "top": 681,
+          "right": 326,
+          "bottom": 689
+        },
+        {
+          "text": "多 主角 管",
+          "left": 149,
+          "top": 710,
+          "right": 199,
+          "bottom": 723
+        },
+        {
+          "text": "从 理",
+          "left": 121,
+          "top": 719,
+          "right": 161,
+          "bottom": 741
+        },
+        {
+          "text": "2",
+          "left": 337,
+          "top": 848,
+          "right": 349,
+          "bottom": 861
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Not connected to API!",
+          "left": 176,
+          "top": 908,
+          "right": 324,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "关",
+          "confidence": 12.7,
+          "left": 9,
+          "top": 13,
+          "width": 30,
+          "height": 19
+        },
+        {
+          "text": "mA",
+          "confidence": 19.4,
+          "left": 56,
+          "top": 5,
+          "width": 76,
+          "height": 28
+        },
+        {
+          "text": "上",
+          "confidence": 21.7,
+          "left": 154,
+          "top": 3,
+          "width": 26,
+          "height": 30
+        },
+        {
+          "text": "ao",
+          "confidence": 45.6,
+          "left": 199,
+          "top": 3,
+          "width": 70,
+          "height": 30
+        },
+        {
+          "text": "四",
+          "confidence": 46.4,
+          "left": 268,
+          "top": 0,
+          "width": 41,
+          "height": 43
+        },
+        {
+          "text": "品",
+          "confidence": 82.7,
+          "left": 308,
+          "top": 3,
+          "width": 21,
+          "height": 30
+        },
+        {
+          "text": "@",
+          "confidence": 89.0,
+          "left": 351,
+          "top": 3,
+          "width": 22,
+          "height": 29
+        },
+        {
+          "text": "国",
+          "confidence": 79.6,
+          "left": 390,
+          "top": 5,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "系统",
+          "confidence": 95.3,
+          "left": 170,
+          "top": 116,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "设置",
+          "confidence": 96.5,
+          "left": 214,
+          "top": 116,
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "清空",
+          "confidence": 93.4,
+          "left": 321,
+          "top": 190,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "区",
+          "confidence": 26.2,
+          "left": 95,
+          "top": 173,
+          "width": 75,
+          "height": 46
+        },
+        {
+          "text": ":",
+          "confidence": 78.0,
+          "left": 178,
+          "top": 194,
+          "width": 2,
+          "height": 8
+        },
+        {
+          "text": "字体",
+          "confidence": 93.2,
+          "left": 188,
+          "top": 189,
+          "width": 36,
+          "height": 15
+        },
+        {
+          "text": "、API、",
+          "confidence": 86.8,
+          "left": 235,
+          "top": 191,
+          "width": 30,
+          "height": 13
+        },
+        {
+          "text": "界面",
+          "confidence": 94.8,
+          "left": 108,
+          "top": 252,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 146,
+          "top": 247,
+          "width": 14,
+          "height": 28
+        },
+        {
+          "text": "体验",
+          "confidence": 94.9,
+          "left": 160,
+          "top": 252,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "正文",
+          "confidence": 96.8,
+          "left": 148,
+          "top": 300,
+          "width": 32,
+          "height": 25
+        },
+        {
+          "text": "与",
+          "confidence": 96.8,
+          "left": 179,
+          "top": 304,
+          "width": 14,
+          "height": 13
+        },
+        {
+          "text": "正",
+          "confidence": 92.7,
+          "left": 192,
+          "top": 300,
+          "width": 12,
+          "height": 25
+        },
+        {
+          "text": "A",
+          "confidence": 96.3,
+          "left": 120,
+          "top": 311,
+          "width": 18,
+          "height": 17
+        },
+        {
+          "text": "则",
+          "confidence": 91.7,
+          "left": 148,
+          "top": 321,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "设置",
+          "confidence": 92.1,
+          "left": 164,
+          "top": 317,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "ent",
+          "confidence": 38.2,
+          "left": 233,
+          "top": 304,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 48.5,
+          "left": 120,
+          "top": 377,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "ane",
+          "confidence": 13.3,
+          "left": 148,
+          "top": 378,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "on",
+          "confidence": 65.0,
+          "left": 233,
+          "top": 370,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.7,
+          "left": 261,
+          "top": 436,
+          "width": 51,
+          "height": 13
+        },
+        {
+          "text": "时",
+          "confidence": 89.7,
+          "left": 292,
+          "top": 432,
+          "width": 11,
+          "height": 26
+        },
+        {
+          "text": "间",
+          "confidence": 77.0,
+          "left": 302,
+          "top": 432,
+          "width": 14,
+          "height": 26
+        },
+        {
+          "text": "on™",
+          "confidence": 23.3,
+          "left": 120,
+          "top": 436,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.8,
+          "left": 233,
+          "top": 443,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "统计",
+          "confidence": 96.4,
+          "left": 261,
+          "top": 453,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "游戏",
+          "confidence": 96.2,
+          "left": 108,
+          "top": 525,
+          "width": 74,
+          "height": 15
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 144,
+          "top": 521,
+          "width": 16,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.1,
+          "left": 160,
+          "top": 525,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "text": "=",
+          "confidence": 90.5,
+          "left": 120,
+          "top": 586,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "Ree",
+          "confidence": 25.7,
+          "left": 148,
+          "top": 587,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "ou",
+          "confidence": 40.9,
+          "left": 233,
+          "top": 578,
+          "width": 80,
+          "height": 31
+        },
+        {
+          "text": "conan)",
+          "confidence": 0.0,
+          "left": 229,
+          "top": 615,
+          "width": 97,
+          "height": 8
+        },
+        {
+          "text": "战斗",
+          "confidence": 91.2,
+          "left": 144,
+          "top": 640,
+          "width": 38,
+          "height": 26
+        },
+        {
+          "text": "推演",
+          "confidence": 94.9,
+          "left": 181,
+          "top": 640,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "o",
+          "confidence": 37.4,
+          "left": 121,
+          "top": 652,
+          "width": 16,
+          "height": 17
+        },
+        {
+          "text": "设置",
+          "confidence": 96.2,
+          "left": 148,
+          "top": 662,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "Y",
+          "confidence": 41.0,
+          "left": 235,
+          "top": 651,
+          "width": 14,
+          "height": 18
+        },
+        {
+          "text": "Ab",
+          "confidence": 16.7,
+          "left": 262,
+          "top": 653,
+          "width": 25,
+          "height": 13
+        },
+        {
+          "text": "于",
+          "confidence": 0.0,
+          "left": 294,
+          "top": 653,
+          "width": 19,
+          "height": 13
+        },
+        {
+          "text": "iii",
+          "confidence": 36.1,
+          "left": 229,
+          "top": 681,
+          "width": 97,
+          "height": 8
+        },
+        {
+          "text": "多",
+          "confidence": 97.0,
+          "left": 149,
+          "top": 710,
+          "width": 11,
+          "height": 13
+        },
+        {
+          "text": "主角",
+          "confidence": 93.1,
+          "left": 164,
+          "top": 710,
+          "width": 21,
+          "height": 13
+        },
+        {
+          "text": "管",
+          "confidence": 92.8,
+          "left": 192,
+          "top": 710,
+          "width": 7,
+          "height": 13
+        },
+        {
+          "text": "从",
+          "confidence": 13.4,
+          "left": 121,
+          "top": 719,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "text": "理",
+          "confidence": 69.1,
+          "left": 148,
+          "top": 728,
+          "width": 13,
+          "height": 13
+        },
+        {
+          "text": "2",
+          "confidence": 44.4,
+          "left": 337,
+          "top": 848,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Not",
+          "confidence": 89.1,
+          "left": 176,
+          "top": 908,
+          "width": 24,
+          "height": 11
+        },
+        {
+          "text": "connected",
+          "confidence": 89.9,
+          "left": 205,
+          "top": 908,
+          "width": 69,
+          "height": 11
+        },
+        {
+          "text": "to",
+          "confidence": 96.3,
+          "left": 279,
+          "top": 909,
+          "width": 13,
+          "height": 10
+        },
+        {
+          "text": "API!",
+          "confidence": 94.6,
+          "left": 297,
+          "top": 908,
+          "width": 27,
+          "height": 11
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "creation-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-creation-start.png",
+      "imageSha256": "6ef6e46117b2560230b475aebff6ad69459fb043161a7797187ec92d4cb8215b",
+      "width": 430,
+      "height": 932,
+      "wordCount": 94,
+      "meanConfidence": 77.6,
+      "text": "ST\nLIVING WORLD - 8.2.2.9exp-1\nfa\n异 界 新 生\n选择 你 的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\nAMAR\n默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 .\n搜索 世界 书 名 称\n\\\n国 Eldoria\n未 选 整 本 外 部 世界 书 ， 仅 按\n刷新 世界 书 列表\nBL ie 0\n一 +\nNot connected to API",
+      "lines": [
+        {
+          "text": "ST",
+          "left": 26,
+          "top": 40,
+          "right": 45,
+          "bottom": 52
+        },
+        {
+          "text": "LIVING WORLD - 8.2.2.9exp-1",
+          "left": 107,
+          "top": 46,
+          "right": 294,
+          "bottom": 74
+        },
+        {
+          "text": "fa",
+          "left": 336,
+          "top": 64,
+          "right": 348,
+          "bottom": 69
+        },
+        {
+          "text": "异 界 新 生",
+          "left": 158,
+          "top": 82,
+          "right": 245,
+          "bottom": 104
+        },
+        {
+          "text": "选择 你 的 宿命",
+          "left": 160,
+          "top": 115,
+          "right": 247,
+          "bottom": 140
+        },
+        {
+          "text": "@",
+          "left": 88,
+          "top": 172,
+          "right": 134,
+          "bottom": 204
+        },
+        {
+          "text": "全 局 设 定",
+          "left": 86,
+          "top": 251,
+          "right": 149,
+          "bottom": 266
+        },
+        {
+          "text": "游玩 模式",
+          "left": 97,
+          "top": 310,
+          "right": 160,
+          "bottom": 338
+        },
+        {
+          "text": "@ 默认 世界 观 (启用 前 缀 : @)",
+          "left": 101,
+          "top": 352,
+          "right": 284,
+          "bottom": 379
+        },
+        {
+          "text": "© 沙 使 模式",
+          "left": 101,
+          "top": 401,
+          "right": 178,
+          "bottom": 429
+        },
+        {
+          "text": "AMAR",
+          "left": 101,
+          "top": 502,
+          "right": 157,
+          "bottom": 517
+        },
+        {
+          "text": "默认 方案",
+          "left": 114,
+          "top": 539,
+          "right": 169,
+          "bottom": 553
+        },
+        {
+          "text": "沙 盒 补 充 世界 书",
+          "left": 117,
+          "top": 582,
+          "right": 225,
+          "bottom": 610
+        },
+        {
+          "text": "按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部",
+          "left": 117,
+          "top": 626,
+          "right": 323,
+          "bottom": 650
+        },
+        {
+          "text": "世界 书 .",
+          "left": 117,
+          "top": 646,
+          "right": 161,
+          "bottom": 674
+        },
+        {
+          "text": "搜索 世界 书 名 称",
+          "left": 126,
+          "top": 680,
+          "right": 223,
+          "bottom": 693
+        },
+        {
+          "text": "\\",
+          "left": 118,
+          "top": 700,
+          "right": 122,
+          "bottom": 705
+        },
+        {
+          "text": "国 Eldoria",
+          "left": 117,
+          "top": 728,
+          "right": 196,
+          "bottom": 746
+        },
+        {
+          "text": "未 选 整 本 外 部 世界 书 ， 仅 按",
+          "left": 117,
+          "top": 770,
+          "right": 253,
+          "bottom": 798
+        },
+        {
+          "text": "刷新 世界 书 列表",
+          "left": 171,
+          "top": 807,
+          "right": 268,
+          "bottom": 821
+        },
+        {
+          "text": "BL ie 0",
+          "left": 175,
+          "top": 883,
+          "right": 274,
+          "bottom": 891
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Not connected to API",
+          "left": 177,
+          "top": 908,
+          "right": 320,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "ST",
+          "confidence": 84.0,
+          "left": 26,
+          "top": 40,
+          "width": 19,
+          "height": 12
+        },
+        {
+          "text": "LIVING",
+          "confidence": 95.2,
+          "left": 107,
+          "top": 58,
+          "width": 42,
+          "height": 7
+        },
+        {
+          "text": "WORLD",
+          "confidence": 92.9,
+          "left": 156,
+          "top": 58,
+          "width": 46,
+          "height": 7
+        },
+        {
+          "text": "-",
+          "confidence": 78.2,
+          "left": 205,
+          "top": 46,
+          "width": 6,
+          "height": 28
+        },
+        {
+          "text": "8.2.2.9exp-1",
+          "confidence": 47.5,
+          "left": 219,
+          "top": 58,
+          "width": 75,
+          "height": 10
+        },
+        {
+          "text": "fa",
+          "confidence": 46.6,
+          "left": 336,
+          "top": 64,
+          "width": 12,
+          "height": 5
+        },
+        {
+          "text": "异",
+          "confidence": 75.5,
+          "left": 158,
+          "top": 82,
+          "width": 21,
+          "height": 22
+        },
+        {
+          "text": "界",
+          "confidence": 89.6,
+          "left": 190,
+          "top": 83,
+          "width": 11,
+          "height": 20
+        },
+        {
+          "text": "新",
+          "confidence": 93.0,
+          "left": 212,
+          "top": 82,
+          "width": 11,
+          "height": 21
+        },
+        {
+          "text": "生",
+          "confidence": 92.4,
+          "left": 230,
+          "top": 82,
+          "width": 15,
+          "height": 19
+        },
+        {
+          "text": "选择",
+          "confidence": 95.6,
+          "left": 160,
+          "top": 119,
+          "width": 83,
+          "height": 14
+        },
+        {
+          "text": "你",
+          "confidence": 96.3,
+          "left": 195,
+          "top": 115,
+          "width": 13,
+          "height": 25
+        },
+        {
+          "text": "的",
+          "confidence": 96.9,
+          "left": 207,
+          "top": 115,
+          "width": 17,
+          "height": 25
+        },
+        {
+          "text": "宿命",
+          "confidence": 96.6,
+          "left": 223,
+          "top": 115,
+          "width": 24,
+          "height": 25
+        },
+        {
+          "text": "@",
+          "confidence": 39.8,
+          "left": 88,
+          "top": 172,
+          "width": 46,
+          "height": 32
+        },
+        {
+          "text": "全",
+          "confidence": 96.9,
+          "left": 86,
+          "top": 251,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "局",
+          "confidence": 93.2,
+          "left": 106,
+          "top": 251,
+          "width": 11,
+          "height": 15
+        },
+        {
+          "text": "设",
+          "confidence": 92.3,
+          "left": 124,
+          "top": 251,
+          "width": 9,
+          "height": 15
+        },
+        {
+          "text": "定",
+          "confidence": 93.1,
+          "left": 139,
+          "top": 251,
+          "width": 10,
+          "height": 15
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.9,
+          "left": 97,
+          "top": 310,
+          "width": 39,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 95.8,
+          "left": 135,
+          "top": 310,
+          "width": 25,
+          "height": 28
+        },
+        {
+          "text": "@",
+          "confidence": 73.8,
+          "left": 101,
+          "top": 356,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "默认",
+          "confidence": 77.8,
+          "left": 129,
+          "top": 357,
+          "width": 20,
+          "height": 13
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 154,
+          "top": 356,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "观",
+          "confidence": 93.3,
+          "left": 184,
+          "top": 357,
+          "width": 8,
+          "height": 13
+        },
+        {
+          "text": "(启用",
+          "confidence": 96.2,
+          "left": 196,
+          "top": 356,
+          "width": 63,
+          "height": 16
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 232,
+          "top": 352,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "缀",
+          "confidence": 0.0,
+          "left": 247,
+          "top": 352,
+          "width": 11,
+          "height": 27
+        },
+        {
+          "text": ":",
+          "confidence": 91.7,
+          "left": 257,
+          "top": 352,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "@)",
+          "confidence": 67.4,
+          "left": 264,
+          "top": 357,
+          "width": 20,
+          "height": 15
+        },
+        {
+          "text": "©",
+          "confidence": 79.0,
+          "left": 101,
+          "top": 406,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 91.2,
+          "left": 122,
+          "top": 406,
+          "width": 56,
+          "height": 14
+        },
+        {
+          "text": "使",
+          "confidence": 26.1,
+          "left": 144,
+          "top": 401,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 96.8,
+          "left": 156,
+          "top": 406,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "AMAR",
+          "confidence": 55.3,
+          "left": 101,
+          "top": 502,
+          "width": 56,
+          "height": 15
+        },
+        {
+          "text": "默认",
+          "confidence": 90.9,
+          "left": 114,
+          "top": 540,
+          "width": 27,
+          "height": 13
+        },
+        {
+          "text": "方案",
+          "confidence": 95.6,
+          "left": 146,
+          "top": 539,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 92.4,
+          "left": 117,
+          "top": 587,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "盒",
+          "confidence": 14.7,
+          "left": 147,
+          "top": 586,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "补",
+          "confidence": 92.2,
+          "left": 157,
+          "top": 587,
+          "width": 5,
+          "height": 14
+        },
+        {
+          "text": "充",
+          "confidence": 93.3,
+          "left": 169,
+          "top": 586,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 177,
+          "top": 586,
+          "width": 44,
+          "height": 15
+        },
+        {
+          "text": "书",
+          "confidence": 91.1,
+          "left": 212,
+          "top": 582,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "按",
+          "confidence": 87.5,
+          "left": 117,
+          "top": 630,
+          "width": 12,
+          "height": 12
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 134,
+          "top": 630,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "邹",
+          "confidence": 0.0,
+          "left": 146,
+          "top": 631,
+          "width": 11,
+          "height": 10
+        },
+        {
+          "text": "读",
+          "confidence": 83.2,
+          "left": 157,
+          "top": 630,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "取",
+          "confidence": 91.3,
+          "left": 168,
+          "top": 630,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": "世界",
+          "confidence": 89.9,
+          "left": 177,
+          "top": 630,
+          "width": 35,
+          "height": 12
+        },
+        {
+          "text": "书",
+          "confidence": 92.4,
+          "left": 206,
+          "top": 626,
+          "width": 9,
+          "height": 24
+        },
+        {
+          "text": ";",
+          "confidence": 92.4,
+          "left": 219,
+          "top": 638,
+          "width": 1,
+          "height": 3
+        },
+        {
+          "text": "也",
+          "confidence": 96.9,
+          "left": 230,
+          "top": 630,
+          "width": 7,
+          "height": 11
+        },
+        {
+          "text": "可",
+          "confidence": 93.2,
+          "left": 240,
+          "top": 631,
+          "width": 9,
+          "height": 11
+        },
+        {
+          "text": "匀",
+          "confidence": 41.5,
+          "left": 251,
+          "top": 630,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "选",
+          "confidence": 24.9,
+          "left": 264,
+          "top": 630,
+          "width": 16,
+          "height": 12
+        },
+        {
+          "text": "整",
+          "confidence": 92.0,
+          "left": 279,
+          "top": 626,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 290,
+          "top": 630,
+          "width": 6,
+          "height": 12
+        },
+        {
+          "text": "外",
+          "confidence": 96.8,
+          "left": 300,
+          "top": 630,
+          "width": 13,
+          "height": 12
+        },
+        {
+          "text": "部",
+          "confidence": 92.6,
+          "left": 312,
+          "top": 626,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "世界",
+          "confidence": 93.0,
+          "left": 117,
+          "top": 650,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "书",
+          "confidence": 88.8,
+          "left": 146,
+          "top": 646,
+          "width": 9,
+          "height": 28
+        },
+        {
+          "text": ".",
+          "confidence": 0.0,
+          "left": 155,
+          "top": 646,
+          "width": 6,
+          "height": 28
+        },
+        {
+          "text": "搜索",
+          "confidence": 95.1,
+          "left": 126,
+          "top": 680,
+          "width": 27,
+          "height": 13
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 157,
+          "top": 680,
+          "width": 24,
+          "height": 13
+        },
+        {
+          "text": "书",
+          "confidence": 93.0,
+          "left": 187,
+          "top": 680,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": "名",
+          "confidence": 92.6,
+          "left": 201,
+          "top": 680,
+          "width": 14,
+          "height": 13
+        },
+        {
+          "text": "称",
+          "confidence": 89.3,
+          "left": 218,
+          "top": 683,
+          "width": 5,
+          "height": 10
+        },
+        {
+          "text": "\\",
+          "confidence": 42.5,
+          "left": 118,
+          "top": 700,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "text": "国",
+          "confidence": 42.3,
+          "left": 117,
+          "top": 728,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "text": "Eldoria",
+          "confidence": 66.7,
+          "left": 152,
+          "top": 732,
+          "width": 44,
+          "height": 10
+        },
+        {
+          "text": "未",
+          "confidence": 77.6,
+          "left": 117,
+          "top": 778,
+          "width": 10,
+          "height": 10
+        },
+        {
+          "text": "选",
+          "confidence": 55.3,
+          "left": 134,
+          "top": 778,
+          "width": 13,
+          "height": 11
+        },
+        {
+          "text": "整",
+          "confidence": 55.9,
+          "left": 146,
+          "top": 770,
+          "width": 9,
+          "height": 28
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 155,
+          "top": 778,
+          "width": 6,
+          "height": 10
+        },
+        {
+          "text": "外",
+          "confidence": 96.6,
+          "left": 163,
+          "top": 778,
+          "width": 13,
+          "height": 11
+        },
+        {
+          "text": "部",
+          "confidence": 76.7,
+          "left": 176,
+          "top": 770,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.5,
+          "left": 186,
+          "top": 778,
+          "width": 18,
+          "height": 11
+        },
+        {
+          "text": "书",
+          "confidence": 93.1,
+          "left": 209,
+          "top": 778,
+          "width": 6,
+          "height": 10
+        },
+        {
+          "text": "，",
+          "confidence": 50.0,
+          "left": 221,
+          "top": 785,
+          "width": 1,
+          "height": 4
+        },
+        {
+          "text": "仅",
+          "confidence": 86.0,
+          "left": 227,
+          "top": 778,
+          "width": 22,
+          "height": 11
+        },
+        {
+          "text": "按",
+          "confidence": 32.4,
+          "left": 242,
+          "top": 770,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "刷新",
+          "confidence": 94.9,
+          "left": 171,
+          "top": 807,
+          "width": 27,
+          "height": 14
+        },
+        {
+          "text": "世界",
+          "confidence": 93.3,
+          "left": 204,
+          "top": 807,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "书",
+          "confidence": 92.8,
+          "left": 232,
+          "top": 807,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "列表",
+          "confidence": 94.9,
+          "left": 250,
+          "top": 807,
+          "width": 18,
+          "height": 14
+        },
+        {
+          "text": "BL",
+          "confidence": 8.6,
+          "left": 175,
+          "top": 883,
+          "width": 55,
+          "height": 8
+        },
+        {
+          "text": "ie",
+          "confidence": 31.4,
+          "left": 233,
+          "top": 883,
+          "width": 29,
+          "height": 8
+        },
+        {
+          "text": "0",
+          "confidence": 32.1,
+          "left": 267,
+          "top": 885,
+          "width": 7,
+          "height": 6
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Not",
+          "confidence": 92.9,
+          "left": 177,
+          "top": 909,
+          "width": 23,
+          "height": 10
+        },
+        {
+          "text": "connected",
+          "confidence": 92.2,
+          "left": 205,
+          "top": 908,
+          "width": 69,
+          "height": 11
+        },
+        {
+          "text": "to",
+          "confidence": 96.3,
+          "left": 280,
+          "top": 911,
+          "width": 12,
+          "height": 8
+        },
+        {
+          "text": "API",
+          "confidence": 85.4,
+          "left": 297,
+          "top": 909,
+          "width": 23,
+          "height": 10
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "creation-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-creation-end.png",
+      "imageSha256": "a3073a4f0a05afcff54789c8387181ec2520d5ed8ed6f755fa4676ed0776d613",
+      "width": 430,
+      "height": 932,
+      "wordCount": 81,
+      "meanConfidence": 79.5,
+      "text": "的 宿命\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n|\nAMAR\n( 默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\nFEARS CATT\n刷新 世界 书 列表\n剩余 宿命 点 数 : 0\n返回 主 菜 单\n一 +\nNot connected to API",
+      "lines": [
+        {
+          "text": "的 宿命",
+          "left": 203,
+          "top": 38,
+          "right": 247,
+          "bottom": 65
+        },
+        {
+          "text": "全 局 设 定",
+          "left": 86,
+          "top": 174,
+          "right": 149,
+          "bottom": 189
+        },
+        {
+          "text": "游玩 模式",
+          "left": 97,
+          "top": 233,
+          "right": 160,
+          "bottom": 261
+        },
+        {
+          "text": "@ 默认 世界 观 (启用 前 缀 : @)",
+          "left": 101,
+          "top": 275,
+          "right": 284,
+          "bottom": 302
+        },
+        {
+          "text": "© 沙 使 模式",
+          "left": 101,
+          "top": 324,
+          "right": 178,
+          "bottom": 352
+        },
+        {
+          "text": "|",
+          "left": 101,
+          "top": 374,
+          "right": 102,
+          "bottom": 398
+        },
+        {
+          "text": "AMAR",
+          "left": 101,
+          "top": 425,
+          "right": 157,
+          "bottom": 440
+        },
+        {
+          "text": "( 默认 方案",
+          "left": 101,
+          "top": 450,
+          "right": 169,
+          "bottom": 488
+        },
+        {
+          "text": "沙 盒 补 充 世界 书",
+          "left": 117,
+          "top": 505,
+          "right": 225,
+          "bottom": 533
+        },
+        {
+          "text": "按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部",
+          "left": 117,
+          "top": 549,
+          "right": 323,
+          "bottom": 573
+        },
+        {
+          "text": "世界 书 ，",
+          "left": 117,
+          "top": 566,
+          "right": 160,
+          "bottom": 597
+        },
+        {
+          "text": "索 世 界 书 名 称",
+          "left": 142,
+          "top": 603,
+          "right": 223,
+          "bottom": 616
+        },
+        {
+          "text": "WE Eldoria",
+          "left": 117,
+          "top": 651,
+          "right": 196,
+          "bottom": 669
+        },
+        {
+          "text": "FEARS CATT",
+          "left": 117,
+          "top": 701,
+          "right": 297,
+          "bottom": 712
+        },
+        {
+          "text": "刷新 世界 书 列表",
+          "left": 171,
+          "top": 730,
+          "right": 268,
+          "bottom": 744
+        },
+        {
+          "text": "剩余 宿命 点 数 : 0",
+          "left": 175,
+          "top": 802,
+          "right": 274,
+          "bottom": 829
+        },
+        {
+          "text": "返回 主 菜 单",
+          "left": 118,
+          "top": 841,
+          "right": 191,
+          "bottom": 869
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Not connected to API",
+          "left": 177,
+          "top": 908,
+          "right": 320,
+          "bottom": 919
+        }
+      ],
+      "words": [
+        {
+          "text": "的",
+          "confidence": 95.5,
+          "left": 203,
+          "top": 42,
+          "width": 20,
+          "height": 14
+        },
+        {
+          "text": "宿命",
+          "confidence": 79.6,
+          "left": 230,
+          "top": 38,
+          "width": 17,
+          "height": 27
+        },
+        {
+          "text": "全",
+          "confidence": 96.9,
+          "left": 86,
+          "top": 174,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "局",
+          "confidence": 93.2,
+          "left": 106,
+          "top": 174,
+          "width": 11,
+          "height": 15
+        },
+        {
+          "text": "设",
+          "confidence": 92.3,
+          "left": 124,
+          "top": 174,
+          "width": 9,
+          "height": 15
+        },
+        {
+          "text": "定",
+          "confidence": 93.1,
+          "left": 139,
+          "top": 174,
+          "width": 10,
+          "height": 15
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.9,
+          "left": 97,
+          "top": 233,
+          "width": 39,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 95.8,
+          "left": 135,
+          "top": 233,
+          "width": 25,
+          "height": 28
+        },
+        {
+          "text": "@",
+          "confidence": 73.8,
+          "left": 101,
+          "top": 279,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "默认",
+          "confidence": 77.8,
+          "left": 129,
+          "top": 280,
+          "width": 20,
+          "height": 13
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 154,
+          "top": 279,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "观",
+          "confidence": 93.3,
+          "left": 184,
+          "top": 280,
+          "width": 8,
+          "height": 13
+        },
+        {
+          "text": "(启用",
+          "confidence": 96.2,
+          "left": 196,
+          "top": 279,
+          "width": 63,
+          "height": 16
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 232,
+          "top": 275,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "缀",
+          "confidence": 0.0,
+          "left": 247,
+          "top": 275,
+          "width": 11,
+          "height": 27
+        },
+        {
+          "text": ":",
+          "confidence": 91.7,
+          "left": 257,
+          "top": 275,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "@)",
+          "confidence": 67.4,
+          "left": 264,
+          "top": 279,
+          "width": 20,
+          "height": 16
+        },
+        {
+          "text": "©",
+          "confidence": 79.0,
+          "left": 101,
+          "top": 329,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 91.2,
+          "left": 122,
+          "top": 329,
+          "width": 56,
+          "height": 14
+        },
+        {
+          "text": "使",
+          "confidence": 26.1,
+          "left": 144,
+          "top": 324,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 96.8,
+          "left": 156,
+          "top": 329,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "|",
+          "confidence": 69.6,
+          "left": 101,
+          "top": 374,
+          "width": 1,
+          "height": 24
+        },
+        {
+          "text": "AMAR",
+          "confidence": 55.3,
+          "left": 101,
+          "top": 425,
+          "width": 56,
+          "height": 15
+        },
+        {
+          "text": "(",
+          "confidence": 67.6,
+          "left": 101,
+          "top": 450,
+          "width": 5,
+          "height": 38
+        },
+        {
+          "text": "默认",
+          "confidence": 90.9,
+          "left": 114,
+          "top": 463,
+          "width": 27,
+          "height": 13
+        },
+        {
+          "text": "方案",
+          "confidence": 95.6,
+          "left": 146,
+          "top": 462,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 92.4,
+          "left": 117,
+          "top": 510,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "盒",
+          "confidence": 14.7,
+          "left": 147,
+          "top": 509,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "补",
+          "confidence": 92.2,
+          "left": 157,
+          "top": 510,
+          "width": 5,
+          "height": 14
+        },
+        {
+          "text": "充",
+          "confidence": 93.3,
+          "left": 169,
+          "top": 509,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 177,
+          "top": 509,
+          "width": 44,
+          "height": 15
+        },
+        {
+          "text": "书",
+          "confidence": 91.1,
+          "left": 212,
+          "top": 505,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "按",
+          "confidence": 87.5,
+          "left": 117,
+          "top": 553,
+          "width": 12,
+          "height": 12
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 134,
+          "top": 553,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "邹",
+          "confidence": 0.0,
+          "left": 146,
+          "top": 554,
+          "width": 11,
+          "height": 10
+        },
+        {
+          "text": "读",
+          "confidence": 83.2,
+          "left": 157,
+          "top": 553,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "取",
+          "confidence": 91.3,
+          "left": 168,
+          "top": 553,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": "世界",
+          "confidence": 89.9,
+          "left": 177,
+          "top": 553,
+          "width": 35,
+          "height": 12
+        },
+        {
+          "text": "书",
+          "confidence": 92.4,
+          "left": 206,
+          "top": 549,
+          "width": 9,
+          "height": 24
+        },
+        {
+          "text": ";",
+          "confidence": 92.4,
+          "left": 219,
+          "top": 561,
+          "width": 1,
+          "height": 3
+        },
+        {
+          "text": "也",
+          "confidence": 96.9,
+          "left": 230,
+          "top": 553,
+          "width": 7,
+          "height": 11
+        },
+        {
+          "text": "可",
+          "confidence": 93.2,
+          "left": 240,
+          "top": 554,
+          "width": 9,
+          "height": 11
+        },
+        {
+          "text": "匀",
+          "confidence": 41.5,
+          "left": 251,
+          "top": 553,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "选",
+          "confidence": 24.9,
+          "left": 264,
+          "top": 553,
+          "width": 16,
+          "height": 12
+        },
+        {
+          "text": "整",
+          "confidence": 92.0,
+          "left": 279,
+          "top": 549,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 290,
+          "top": 553,
+          "width": 6,
+          "height": 11
+        },
+        {
+          "text": "外",
+          "confidence": 96.8,
+          "left": 300,
+          "top": 553,
+          "width": 13,
+          "height": 12
+        },
+        {
+          "text": "部",
+          "confidence": 92.6,
+          "left": 312,
+          "top": 549,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "世界",
+          "confidence": 62.2,
+          "left": 117,
+          "top": 573,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "书",
+          "confidence": 85.9,
+          "left": 145,
+          "top": 566,
+          "width": 9,
+          "height": 31
+        },
+        {
+          "text": "，",
+          "confidence": 0.0,
+          "left": 153,
+          "top": 566,
+          "width": 7,
+          "height": 31
+        },
+        {
+          "text": "索",
+          "confidence": 91.0,
+          "left": 142,
+          "top": 607,
+          "width": 11,
+          "height": 9
+        },
+        {
+          "text": "世",
+          "confidence": 93.1,
+          "left": 158,
+          "top": 603,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "界",
+          "confidence": 93.3,
+          "left": 172,
+          "top": 603,
+          "width": 9,
+          "height": 13
+        },
+        {
+          "text": "书",
+          "confidence": 93.3,
+          "left": 188,
+          "top": 603,
+          "width": 15,
+          "height": 13
+        },
+        {
+          "text": "名",
+          "confidence": 91.8,
+          "left": 210,
+          "top": 603,
+          "width": 5,
+          "height": 12
+        },
+        {
+          "text": "称",
+          "confidence": 91.6,
+          "left": 218,
+          "top": 607,
+          "width": 5,
+          "height": 9
+        },
+        {
+          "text": "WE",
+          "confidence": 34.9,
+          "left": 117,
+          "top": 651,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "text": "Eldoria",
+          "confidence": 66.7,
+          "left": 152,
+          "top": 655,
+          "width": 44,
+          "height": 10
+        },
+        {
+          "text": "FEARS",
+          "confidence": 14.0,
+          "left": 117,
+          "top": 701,
+          "width": 98,
+          "height": 11
+        },
+        {
+          "text": "CATT",
+          "confidence": 2.3,
+          "left": 227,
+          "top": 701,
+          "width": 70,
+          "height": 11
+        },
+        {
+          "text": "刷新",
+          "confidence": 94.9,
+          "left": 171,
+          "top": 730,
+          "width": 27,
+          "height": 14
+        },
+        {
+          "text": "世界",
+          "confidence": 93.3,
+          "left": 204,
+          "top": 730,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "书",
+          "confidence": 92.8,
+          "left": 232,
+          "top": 730,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "列表",
+          "confidence": 94.9,
+          "left": 250,
+          "top": 730,
+          "width": 18,
+          "height": 14
+        },
+        {
+          "text": "剩余",
+          "confidence": 86.8,
+          "left": 175,
+          "top": 806,
+          "width": 35,
+          "height": 14
+        },
+        {
+          "text": "宿命",
+          "confidence": 96.8,
+          "left": 217,
+          "top": 802,
+          "width": 20,
+          "height": 27
+        },
+        {
+          "text": "点",
+          "confidence": 93.3,
+          "left": 236,
+          "top": 806,
+          "width": 8,
+          "height": 14
+        },
+        {
+          "text": "数",
+          "confidence": 90.2,
+          "left": 250,
+          "top": 807,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": ":",
+          "confidence": 88.6,
+          "left": 262,
+          "top": 802,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "0",
+          "confidence": 88.6,
+          "left": 267,
+          "top": 808,
+          "width": 7,
+          "height": 10
+        },
+        {
+          "text": "返回",
+          "confidence": 93.0,
+          "left": 118,
+          "top": 846,
+          "width": 70,
+          "height": 14
+        },
+        {
+          "text": "主",
+          "confidence": 92.3,
+          "left": 152,
+          "top": 841,
+          "width": 15,
+          "height": 28
+        },
+        {
+          "text": "菜",
+          "confidence": 84.4,
+          "left": 166,
+          "top": 841,
+          "width": 15,
+          "height": 28
+        },
+        {
+          "text": "单",
+          "confidence": 91.6,
+          "left": 180,
+          "top": 841,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Not",
+          "confidence": 96.8,
+          "left": 177,
+          "top": 909,
+          "width": 23,
+          "height": 10
+        },
+        {
+          "text": "connected",
+          "confidence": 93.7,
+          "left": 205,
+          "top": 908,
+          "width": 69,
+          "height": 11
+        },
+        {
+          "text": "to",
+          "confidence": 97.0,
+          "left": 280,
+          "top": 911,
+          "width": 12,
+          "height": 8
+        },
+        {
+          "text": "API",
+          "confidence": 90.6,
+          "left": 297,
+          "top": 909,
+          "width": 23,
+          "height": 10
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "splash-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-splash-start.png",
+      "imageSha256": "467c6b98cb7c1e1a7900a9756542c396b42a9eafaecbcba3f1667f963921e5c6",
+      "width": 430,
+      "height": 932,
+      "wordCount": 36,
+      "meanConfidence": 65.7,
+      "text": "兰 间 人 A 目 2 四 品 @ 国\noy\nFRA)\n想\n原作 者 :YouYulun233 ,二\n创 xianxiano | 82.2.9exp-1\naa]\nNPC 464\n~\nv\n三 党\n可\nType a message, or /? for help",
+      "lines": [
+        {
+          "text": "兰 间 人 A 目 2 四 品 @ 国",
+          "left": 9,
+          "top": 0,
+          "right": 424,
+          "bottom": 46
+        },
+        {
+          "text": "oy",
+          "left": 337,
+          "top": 63,
+          "right": 349,
+          "bottom": 76
+        },
+        {
+          "text": "FRA)",
+          "left": 155,
+          "top": 275,
+          "right": 288,
+          "bottom": 322
+        },
+        {
+          "text": "想",
+          "left": 200,
+          "top": 342,
+          "right": 246,
+          "bottom": 387
+        },
+        {
+          "text": "原作 者 :YouYulun233 ,二",
+          "left": 153,
+          "top": 424,
+          "right": 296,
+          "bottom": 436
+        },
+        {
+          "text": "创 xianxiano | 82.2.9exp-1",
+          "left": 147,
+          "top": 443,
+          "right": 301,
+          "bottom": 457
+        },
+        {
+          "text": "aa]",
+          "left": 163,
+          "top": 643,
+          "right": 289,
+          "bottom": 695
+        },
+        {
+          "text": "NPC 464",
+          "left": 185,
+          "top": 720,
+          "right": 244,
+          "bottom": 747
+        },
+        {
+          "text": "~",
+          "left": 350,
+          "top": 797,
+          "right": 374,
+          "bottom": 807
+        },
+        {
+          "text": "v",
+          "left": 100,
+          "top": 799,
+          "right": 108,
+          "bottom": 804
+        },
+        {
+          "text": "三 党",
+          "left": 8,
+          "top": 893,
+          "right": 73,
+          "bottom": 932
+        },
+        {
+          "text": "可",
+          "left": 395,
+          "top": 897,
+          "right": 424,
+          "bottom": 926
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 128,
+          "top": 907,
+          "right": 335,
+          "bottom": 923
+        }
+      ],
+      "words": [
+        {
+          "text": "兰",
+          "confidence": 5.3,
+          "left": 9,
+          "top": 4,
+          "width": 39,
+          "height": 36
+        },
+        {
+          "text": "间",
+          "confidence": 0.0,
+          "left": 65,
+          "top": 3,
+          "width": 17,
+          "height": 30
+        },
+        {
+          "text": "人",
+          "confidence": 27.5,
+          "left": 106,
+          "top": 4,
+          "width": 17,
+          "height": 27
+        },
+        {
+          "text": "A",
+          "confidence": 87.9,
+          "left": 122,
+          "top": 0,
+          "width": 36,
+          "height": 46
+        },
+        {
+          "text": "目",
+          "confidence": 75.3,
+          "left": 157,
+          "top": 3,
+          "width": 23,
+          "height": 30
+        },
+        {
+          "text": "2",
+          "confidence": 69.0,
+          "left": 200,
+          "top": 3,
+          "width": 36,
+          "height": 30
+        },
+        {
+          "text": "四",
+          "confidence": 51.9,
+          "left": 247,
+          "top": 5,
+          "width": 37,
+          "height": 26
+        },
+        {
+          "text": "品",
+          "confidence": 28.0,
+          "left": 309,
+          "top": 3,
+          "width": 20,
+          "height": 30
+        },
+        {
+          "text": "@",
+          "confidence": 75.3,
+          "left": 347,
+          "top": 3,
+          "width": 26,
+          "height": 29
+        },
+        {
+          "text": "国",
+          "confidence": 52.2,
+          "left": 390,
+          "top": 5,
+          "width": 34,
+          "height": 26
+        },
+        {
+          "text": "oy",
+          "confidence": 40.1,
+          "left": 337,
+          "top": 63,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "FRA)",
+          "confidence": 64.9,
+          "left": 155,
+          "top": 275,
+          "width": 133,
+          "height": 47
+        },
+        {
+          "text": "想",
+          "confidence": 91.2,
+          "left": 200,
+          "top": 342,
+          "width": 46,
+          "height": 45
+        },
+        {
+          "text": "原作",
+          "confidence": 89.0,
+          "left": 153,
+          "top": 424,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "者",
+          "confidence": 96.4,
+          "left": 182,
+          "top": 424,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": ":YouYulun233",
+          "confidence": 55.1,
+          "left": 191,
+          "top": 424,
+          "width": 81,
+          "height": 12
+        },
+        {
+          "text": ",二",
+          "confidence": 63.6,
+          "left": 278,
+          "top": 425,
+          "width": 18,
+          "height": 9
+        },
+        {
+          "text": "创",
+          "confidence": 83.3,
+          "left": 147,
+          "top": 443,
+          "width": 11,
+          "height": 12
+        },
+        {
+          "text": "xianxiano",
+          "confidence": 90.1,
+          "left": 163,
+          "top": 444,
+          "width": 55,
+          "height": 10
+        },
+        {
+          "text": "|",
+          "confidence": 88.8,
+          "left": 224,
+          "top": 443,
+          "width": 1,
+          "height": 14
+        },
+        {
+          "text": "82.2.9exp-1",
+          "confidence": 44.5,
+          "left": 229,
+          "top": 444,
+          "width": 72,
+          "height": 13
+        },
+        {
+          "text": "aa]",
+          "confidence": 20.5,
+          "left": 163,
+          "top": 643,
+          "width": 126,
+          "height": 52
+        },
+        {
+          "text": "NPC",
+          "confidence": 91.5,
+          "left": 185,
+          "top": 720,
+          "width": 27,
+          "height": 27
+        },
+        {
+          "text": "464",
+          "confidence": 53.3,
+          "left": 221,
+          "top": 720,
+          "width": 23,
+          "height": 27
+        },
+        {
+          "text": "v",
+          "confidence": 0.0,
+          "left": 100,
+          "top": 799,
+          "width": 8,
+          "height": 5
+        },
+        {
+          "text": "~",
+          "confidence": 33.8,
+          "left": 350,
+          "top": 797,
+          "width": 24,
+          "height": 10
+        },
+        {
+          "text": "三",
+          "confidence": 96.4,
+          "left": 8,
+          "top": 897,
+          "width": 61,
+          "height": 29
+        },
+        {
+          "text": "党",
+          "confidence": 46.7,
+          "left": 50,
+          "top": 893,
+          "width": 23,
+          "height": 39
+        },
+        {
+          "text": "Type",
+          "confidence": 89.7,
+          "left": 128,
+          "top": 908,
+          "width": 33,
+          "height": 15
+        },
+        {
+          "text": "a",
+          "confidence": 89.7,
+          "left": 166,
+          "top": 911,
+          "width": 6,
+          "height": 8
+        },
+        {
+          "text": "message,",
+          "confidence": 91.3,
+          "left": 178,
+          "top": 911,
+          "width": 63,
+          "height": 12
+        },
+        {
+          "text": "or",
+          "confidence": 93.2,
+          "left": 248,
+          "top": 911,
+          "width": 11,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 93.2,
+          "left": 266,
+          "top": 908,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "for",
+          "confidence": 96.6,
+          "left": 282,
+          "top": 907,
+          "width": 20,
+          "height": 12
+        },
+        {
+          "text": "help",
+          "confidence": 96.8,
+          "left": 307,
+          "top": 908,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "text": "可",
+          "confidence": 94.6,
+          "left": 395,
+          "top": 897,
+          "width": 29,
+          "height": 29
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "splash-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-splash-end.png",
+      "imageSha256": "0488f18321e3013f7a76509477d6a18a587b6630112ff280a5545b8cd201261a",
+      "width": 430,
+      "height": 932,
+      "wordCount": 29,
+      "meanConfidence": 72.6,
+      "text": "=VAARAROB\nFR)\n想\n原作 者 :YouYulun233 ,二\n创 xianxiano | 8.2.2,9exp-1\n=\nNPC 花 名 册\n4\nFS\n名\nYU\n=y\n可\nType a message, or /? for help",
+      "lines": [
+        {
+          "text": "=VAARAROB",
+          "left": 9,
+          "top": 3,
+          "right": 424,
+          "bottom": 33
+        },
+        {
+          "text": "FR)",
+          "left": 155,
+          "top": 182,
+          "right": 295,
+          "bottom": 246
+        },
+        {
+          "text": "想",
+          "left": 196,
+          "top": 262,
+          "right": 250,
+          "bottom": 318
+        },
+        {
+          "text": "原作 者 :YouYulun233 ,二",
+          "left": 153,
+          "top": 347,
+          "right": 296,
+          "bottom": 359
+        },
+        {
+          "text": "创 xianxiano | 8.2.2,9exp-1",
+          "left": 147,
+          "top": 366,
+          "right": 301,
+          "bottom": 380
+        },
+        {
+          "text": "=",
+          "left": 163,
+          "top": 566,
+          "right": 289,
+          "bottom": 618
+        },
+        {
+          "text": "NPC 花 名 册",
+          "left": 188,
+          "top": 643,
+          "right": 265,
+          "bottom": 670
+        },
+        {
+          "text": "4",
+          "left": 359,
+          "top": 722,
+          "right": 375,
+          "bottom": 732
+        },
+        {
+          "text": "FS",
+          "left": 93,
+          "top": 842,
+          "right": 119,
+          "bottom": 848
+        },
+        {
+          "text": "名",
+          "left": 100,
+          "top": 847,
+          "right": 113,
+          "bottom": 862
+        },
+        {
+          "text": "YU",
+          "left": 93,
+          "top": 862,
+          "right": 119,
+          "bottom": 868
+        },
+        {
+          "text": "=y",
+          "left": 8,
+          "top": 882,
+          "right": 75,
+          "bottom": 926
+        },
+        {
+          "text": "可",
+          "left": 395,
+          "top": 897,
+          "right": 424,
+          "bottom": 926
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 128,
+          "top": 908,
+          "right": 335,
+          "bottom": 923
+        }
+      ],
+      "words": [
+        {
+          "text": "=VAARAROB",
+          "confidence": 8.8,
+          "left": 9,
+          "top": 3,
+          "width": 415,
+          "height": 30
+        },
+        {
+          "text": "FR)",
+          "confidence": 44.6,
+          "left": 155,
+          "top": 182,
+          "width": 140,
+          "height": 64
+        },
+        {
+          "text": "想",
+          "confidence": 89.8,
+          "left": 196,
+          "top": 262,
+          "width": 54,
+          "height": 56
+        },
+        {
+          "text": "原作",
+          "confidence": 89.4,
+          "left": 153,
+          "top": 347,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "者",
+          "confidence": 96.8,
+          "left": 182,
+          "top": 347,
+          "width": 11,
+          "height": 12
+        },
+        {
+          "text": ":YouYulun233",
+          "confidence": 43.4,
+          "left": 192,
+          "top": 347,
+          "width": 81,
+          "height": 12
+        },
+        {
+          "text": ",二",
+          "confidence": 72.5,
+          "left": 277,
+          "top": 348,
+          "width": 19,
+          "height": 9
+        },
+        {
+          "text": "创",
+          "confidence": 84.4,
+          "left": 147,
+          "top": 366,
+          "width": 11,
+          "height": 12
+        },
+        {
+          "text": "xianxiano",
+          "confidence": 41.3,
+          "left": 161,
+          "top": 367,
+          "width": 57,
+          "height": 10
+        },
+        {
+          "text": "|",
+          "confidence": 95.8,
+          "left": 223,
+          "top": 366,
+          "width": 1,
+          "height": 14
+        },
+        {
+          "text": "8.2.2,9exp-1",
+          "confidence": 60.5,
+          "left": 229,
+          "top": 367,
+          "width": 72,
+          "height": 13
+        },
+        {
+          "text": "=",
+          "confidence": 59.6,
+          "left": 163,
+          "top": 566,
+          "width": 126,
+          "height": 52
+        },
+        {
+          "text": "NPC",
+          "confidence": 88.8,
+          "left": 188,
+          "top": 647,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "花",
+          "confidence": 62.9,
+          "left": 224,
+          "top": 643,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "名",
+          "confidence": 91.9,
+          "left": 239,
+          "top": 643,
+          "width": 13,
+          "height": 27
+        },
+        {
+          "text": "册",
+          "confidence": 88.6,
+          "left": 251,
+          "top": 643,
+          "width": 14,
+          "height": 27
+        },
+        {
+          "text": "4",
+          "confidence": 50.4,
+          "left": 359,
+          "top": 722,
+          "width": 16,
+          "height": 10
+        },
+        {
+          "text": "FS",
+          "confidence": 32.8,
+          "left": 93,
+          "top": 842,
+          "width": 26,
+          "height": 6
+        },
+        {
+          "text": "YU",
+          "confidence": 48.8,
+          "left": 93,
+          "top": 862,
+          "width": 26,
+          "height": 6
+        },
+        {
+          "text": "名",
+          "confidence": 38.5,
+          "left": 100,
+          "top": 847,
+          "width": 13,
+          "height": 15
+        },
+        {
+          "text": "=y",
+          "confidence": 74.5,
+          "left": 8,
+          "top": 882,
+          "width": 67,
+          "height": 44
+        },
+        {
+          "text": "Type",
+          "confidence": 88.0,
+          "left": 128,
+          "top": 908,
+          "width": 33,
+          "height": 15
+        },
+        {
+          "text": "a",
+          "confidence": 88.0,
+          "left": 166,
+          "top": 911,
+          "width": 6,
+          "height": 8
+        },
+        {
+          "text": "message,",
+          "confidence": 90.0,
+          "left": 178,
+          "top": 911,
+          "width": 63,
+          "height": 12
+        },
+        {
+          "text": "or",
+          "confidence": 93.2,
+          "left": 248,
+          "top": 911,
+          "width": 11,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 93.2,
+          "left": 266,
+          "top": 908,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "for",
+          "confidence": 96.9,
+          "left": 282,
+          "top": 908,
+          "width": 20,
+          "height": 11
+        },
+        {
+          "text": "help",
+          "confidence": 96.8,
+          "left": 307,
+          "top": 908,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "text": "可",
+          "confidence": 94.6,
+          "left": 395,
+          "top": 897,
+          "width": 29,
+          "height": 29
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "settings-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-settings-start.png",
+      "imageSha256": "88461dc08ba8b463f7b02c45b163a22aab7e0218a0fbd833c74b843abe0e3f9d",
+      "width": 430,
+      "height": 932,
+      "wordCount": 57,
+      "meanConfidence": 71.9,
+      "text": "= YAO DMS OB\na\n0\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\n战斗 推演\nY weee\n多 主角 管\n从 理\n|\n一 +\nType a message, or /? for help",
+      "lines": [
+        {
+          "text": "= YAO DMS OB",
+          "left": 9,
+          "top": 3,
+          "right": 424,
+          "bottom": 52
+        },
+        {
+          "text": "a",
+          "left": 337,
+          "top": 64,
+          "right": 349,
+          "bottom": 67
+        },
+        {
+          "text": "0",
+          "left": 337,
+          "top": 72,
+          "right": 349,
+          "bottom": 76
+        },
+        {
+          "text": "系统 设置",
+          "left": 170,
+          "top": 193,
+          "right": 243,
+          "bottom": 211
+        },
+        {
+          "text": "区 : 字体 、API、",
+          "left": 95,
+          "top": 250,
+          "right": 265,
+          "bottom": 296
+        },
+        {
+          "text": "清空",
+          "left": 321,
+          "top": 267,
+          "right": 345,
+          "bottom": 279
+        },
+        {
+          "text": "界面 与 体验",
+          "left": 108,
+          "top": 324,
+          "right": 182,
+          "bottom": 352
+        },
+        {
+          "text": "正文 与 正",
+          "left": 148,
+          "top": 377,
+          "right": 204,
+          "bottom": 402
+        },
+        {
+          "text": "ent",
+          "left": 233,
+          "top": 381,
+          "right": 313,
+          "bottom": 411
+        },
+        {
+          "text": "A 则 设置",
+          "left": 120,
+          "top": 388,
+          "right": 191,
+          "bottom": 419
+        },
+        {
+          "text": "on",
+          "left": 233,
+          "top": 447,
+          "right": 313,
+          "bottom": 477
+        },
+        {
+          "text": "© ane",
+          "left": 120,
+          "top": 454,
+          "right": 200,
+          "bottom": 470
+        },
+        {
+          "text": "游玩 时 间",
+          "left": 261,
+          "top": 509,
+          "right": 316,
+          "bottom": 535
+        },
+        {
+          "text": "on™",
+          "left": 120,
+          "top": 513,
+          "right": 200,
+          "bottom": 543
+        },
+        {
+          "text": "©",
+          "left": 233,
+          "top": 520,
+          "right": 251,
+          "bottom": 536
+        },
+        {
+          "text": "统计",
+          "left": 261,
+          "top": 530,
+          "right": 287,
+          "bottom": 543
+        },
+        {
+          "text": "游戏 与 世界",
+          "left": 108,
+          "top": 598,
+          "right": 182,
+          "bottom": 626
+        },
+        {
+          "text": "ou",
+          "left": 233,
+          "top": 655,
+          "right": 313,
+          "bottom": 686
+        },
+        {
+          "text": "= Ree",
+          "left": 120,
+          "top": 663,
+          "right": 200,
+          "bottom": 679
+        },
+        {
+          "text": "战斗 推演",
+          "left": 144,
+          "top": 717,
+          "right": 200,
+          "bottom": 743
+        },
+        {
+          "text": "Y weee",
+          "left": 235,
+          "top": 728,
+          "right": 313,
+          "bottom": 746
+        },
+        {
+          "text": "多 主角 管",
+          "left": 149,
+          "top": 787,
+          "right": 199,
+          "bottom": 800
+        },
+        {
+          "text": "从 理",
+          "left": 121,
+          "top": 796,
+          "right": 161,
+          "bottom": 818
+        },
+        {
+          "text": "|",
+          "left": 380,
+          "top": 897,
+          "right": 424,
+          "bottom": 928
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 128,
+          "top": 907,
+          "right": 335,
+          "bottom": 923
+        }
+      ],
+      "words": [
+        {
+          "text": "=",
+          "confidence": 11.5,
+          "left": 9,
+          "top": 3,
+          "width": 73,
+          "height": 49
+        },
+        {
+          "text": "YAO",
+          "confidence": 11.5,
+          "left": 106,
+          "top": 5,
+          "width": 26,
+          "height": 26
+        },
+        {
+          "text": "DMS",
+          "confidence": 10.3,
+          "left": 215,
+          "top": 3,
+          "width": 108,
+          "height": 30
+        },
+        {
+          "text": "OB",
+          "confidence": 52.9,
+          "left": 350,
+          "top": 3,
+          "width": 74,
+          "height": 29
+        },
+        {
+          "text": "0",
+          "confidence": 43.8,
+          "left": 337,
+          "top": 72,
+          "width": 12,
+          "height": 4
+        },
+        {
+          "text": "a",
+          "confidence": 75.4,
+          "left": 337,
+          "top": 64,
+          "width": 12,
+          "height": 3
+        },
+        {
+          "text": "系统",
+          "confidence": 95.5,
+          "left": 170,
+          "top": 193,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "设置",
+          "confidence": 96.5,
+          "left": 214,
+          "top": 193,
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "清空",
+          "confidence": 93.4,
+          "left": 321,
+          "top": 267,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "区",
+          "confidence": 26.2,
+          "left": 95,
+          "top": 250,
+          "width": 75,
+          "height": 46
+        },
+        {
+          "text": ":",
+          "confidence": 78.0,
+          "left": 178,
+          "top": 271,
+          "width": 2,
+          "height": 8
+        },
+        {
+          "text": "字体",
+          "confidence": 93.2,
+          "left": 188,
+          "top": 266,
+          "width": 36,
+          "height": 15
+        },
+        {
+          "text": "、API、",
+          "confidence": 86.8,
+          "left": 235,
+          "top": 268,
+          "width": 30,
+          "height": 13
+        },
+        {
+          "text": "界面",
+          "confidence": 94.8,
+          "left": 108,
+          "top": 329,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 146,
+          "top": 324,
+          "width": 14,
+          "height": 28
+        },
+        {
+          "text": "体验",
+          "confidence": 94.9,
+          "left": 160,
+          "top": 329,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "正文",
+          "confidence": 96.8,
+          "left": 148,
+          "top": 377,
+          "width": 32,
+          "height": 25
+        },
+        {
+          "text": "与",
+          "confidence": 96.8,
+          "left": 179,
+          "top": 381,
+          "width": 14,
+          "height": 13
+        },
+        {
+          "text": "正",
+          "confidence": 92.7,
+          "left": 192,
+          "top": 377,
+          "width": 12,
+          "height": 25
+        },
+        {
+          "text": "A",
+          "confidence": 96.3,
+          "left": 120,
+          "top": 388,
+          "width": 18,
+          "height": 17
+        },
+        {
+          "text": "则",
+          "confidence": 91.7,
+          "left": 148,
+          "top": 398,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "设置",
+          "confidence": 92.1,
+          "left": 164,
+          "top": 394,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "ent",
+          "confidence": 38.0,
+          "left": 233,
+          "top": 381,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.1,
+          "left": 120,
+          "top": 454,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "ane",
+          "confidence": 20.5,
+          "left": 148,
+          "top": 455,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "on",
+          "confidence": 57.2,
+          "left": 233,
+          "top": 447,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.8,
+          "left": 233,
+          "top": 520,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.7,
+          "left": 261,
+          "top": 513,
+          "width": 51,
+          "height": 13
+        },
+        {
+          "text": "时",
+          "confidence": 89.7,
+          "left": 292,
+          "top": 509,
+          "width": 11,
+          "height": 26
+        },
+        {
+          "text": "间",
+          "confidence": 77.0,
+          "left": 302,
+          "top": 509,
+          "width": 14,
+          "height": 26
+        },
+        {
+          "text": "on™",
+          "confidence": 23.3,
+          "left": 120,
+          "top": 513,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "统计",
+          "confidence": 96.4,
+          "left": 261,
+          "top": 530,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "游戏",
+          "confidence": 96.2,
+          "left": 108,
+          "top": 602,
+          "width": 74,
+          "height": 15
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 144,
+          "top": 598,
+          "width": 16,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.1,
+          "left": 160,
+          "top": 602,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "text": "=",
+          "confidence": 90.5,
+          "left": 120,
+          "top": 663,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "Ree",
+          "confidence": 25.7,
+          "left": 148,
+          "top": 664,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "ou",
+          "confidence": 40.9,
+          "left": 233,
+          "top": 655,
+          "width": 80,
+          "height": 31
+        },
+        {
+          "text": "战斗",
+          "confidence": 91.9,
+          "left": 144,
+          "top": 717,
+          "width": 38,
+          "height": 26
+        },
+        {
+          "text": "推演",
+          "confidence": 95.3,
+          "left": 181,
+          "top": 717,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "Y",
+          "confidence": 38.8,
+          "left": 235,
+          "top": 728,
+          "width": 14,
+          "height": 18
+        },
+        {
+          "text": "weee",
+          "confidence": 0.2,
+          "left": 261,
+          "top": 730,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "多",
+          "confidence": 97.0,
+          "left": 149,
+          "top": 787,
+          "width": 11,
+          "height": 13
+        },
+        {
+          "text": "主角",
+          "confidence": 93.1,
+          "left": 164,
+          "top": 787,
+          "width": 21,
+          "height": 13
+        },
+        {
+          "text": "管",
+          "confidence": 92.8,
+          "left": 192,
+          "top": 787,
+          "width": 7,
+          "height": 13
+        },
+        {
+          "text": "从",
+          "confidence": 13.4,
+          "left": 121,
+          "top": 796,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "text": "理",
+          "confidence": 69.1,
+          "left": 148,
+          "top": 805,
+          "width": 13,
+          "height": 13
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Type",
+          "confidence": 89.7,
+          "left": 128,
+          "top": 908,
+          "width": 33,
+          "height": 15
+        },
+        {
+          "text": "a",
+          "confidence": 89.7,
+          "left": 166,
+          "top": 911,
+          "width": 6,
+          "height": 8
+        },
+        {
+          "text": "message,",
+          "confidence": 91.3,
+          "left": 178,
+          "top": 911,
+          "width": 63,
+          "height": 12
+        },
+        {
+          "text": "or",
+          "confidence": 93.2,
+          "left": 248,
+          "top": 911,
+          "width": 11,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 93.2,
+          "left": 266,
+          "top": 908,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "for",
+          "confidence": 96.6,
+          "left": 282,
+          "top": 907,
+          "width": 20,
+          "height": 12
+        },
+        {
+          "text": "help",
+          "confidence": 96.8,
+          "left": 307,
+          "top": 908,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "text": "|",
+          "confidence": 59.3,
+          "left": 380,
+          "top": 897,
+          "width": 44,
+          "height": 31
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "settings-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-settings-end.png",
+      "imageSha256": "99fb5bbce0dadd54c7d0c51a3acf78c7b231c19e42d190e2da07c3b0b2fa481c",
+      "width": 430,
+      "height": 932,
+      "wordCount": 57,
+      "meanConfidence": 72.9,
+      "text": "=VAARASOB\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\nconan)\n战斗 推演\nY weee\no\n设置\niii\n多 主角 管\n从 理\n2\n可\n一 +\nType a message, or /? for help",
+      "lines": [
+        {
+          "text": "=VAARASOB",
+          "left": 9,
+          "top": 3,
+          "right": 424,
+          "bottom": 33
+        },
+        {
+          "text": "系统 设置",
+          "left": 170,
+          "top": 116,
+          "right": 243,
+          "bottom": 134
+        },
+        {
+          "text": "区 : 字体 、API、",
+          "left": 95,
+          "top": 173,
+          "right": 265,
+          "bottom": 219
+        },
+        {
+          "text": "清空",
+          "left": 321,
+          "top": 190,
+          "right": 345,
+          "bottom": 202
+        },
+        {
+          "text": "界面 与 体验",
+          "left": 108,
+          "top": 247,
+          "right": 182,
+          "bottom": 275
+        },
+        {
+          "text": "正文 与 正",
+          "left": 148,
+          "top": 300,
+          "right": 204,
+          "bottom": 325
+        },
+        {
+          "text": "ent",
+          "left": 233,
+          "top": 304,
+          "right": 313,
+          "bottom": 334
+        },
+        {
+          "text": "A 则 设置",
+          "left": 120,
+          "top": 311,
+          "right": 191,
+          "bottom": 342
+        },
+        {
+          "text": "on",
+          "left": 233,
+          "top": 370,
+          "right": 313,
+          "bottom": 400
+        },
+        {
+          "text": "© ane",
+          "left": 120,
+          "top": 377,
+          "right": 200,
+          "bottom": 393
+        },
+        {
+          "text": "游玩 时 间",
+          "left": 261,
+          "top": 432,
+          "right": 316,
+          "bottom": 458
+        },
+        {
+          "text": "on™",
+          "left": 120,
+          "top": 436,
+          "right": 200,
+          "bottom": 466
+        },
+        {
+          "text": "©",
+          "left": 233,
+          "top": 443,
+          "right": 251,
+          "bottom": 459
+        },
+        {
+          "text": "统计",
+          "left": 261,
+          "top": 453,
+          "right": 287,
+          "bottom": 466
+        },
+        {
+          "text": "游戏 与 世界",
+          "left": 108,
+          "top": 521,
+          "right": 182,
+          "bottom": 549
+        },
+        {
+          "text": "ou",
+          "left": 233,
+          "top": 578,
+          "right": 313,
+          "bottom": 609
+        },
+        {
+          "text": "= Ree",
+          "left": 120,
+          "top": 586,
+          "right": 200,
+          "bottom": 602
+        },
+        {
+          "text": "conan)",
+          "left": 229,
+          "top": 615,
+          "right": 326,
+          "bottom": 623
+        },
+        {
+          "text": "战斗 推演",
+          "left": 144,
+          "top": 640,
+          "right": 200,
+          "bottom": 666
+        },
+        {
+          "text": "Y weee",
+          "left": 235,
+          "top": 651,
+          "right": 313,
+          "bottom": 669
+        },
+        {
+          "text": "o",
+          "left": 121,
+          "top": 652,
+          "right": 137,
+          "bottom": 669
+        },
+        {
+          "text": "设置",
+          "left": 148,
+          "top": 662,
+          "right": 174,
+          "bottom": 675
+        },
+        {
+          "text": "iii",
+          "left": 229,
+          "top": 681,
+          "right": 326,
+          "bottom": 689
+        },
+        {
+          "text": "多 主角 管",
+          "left": 149,
+          "top": 710,
+          "right": 199,
+          "bottom": 723
+        },
+        {
+          "text": "从 理",
+          "left": 121,
+          "top": 719,
+          "right": 161,
+          "bottom": 741
+        },
+        {
+          "text": "2",
+          "left": 337,
+          "top": 848,
+          "right": 349,
+          "bottom": 861
+        },
+        {
+          "text": "可",
+          "left": 395,
+          "top": 897,
+          "right": 424,
+          "bottom": 926
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 128,
+          "top": 907,
+          "right": 335,
+          "bottom": 923
+        }
+      ],
+      "words": [
+        {
+          "text": "=VAARASOB",
+          "confidence": 2.4,
+          "left": 9,
+          "top": 3,
+          "width": 415,
+          "height": 30
+        },
+        {
+          "text": "系统",
+          "confidence": 95.3,
+          "left": 170,
+          "top": 116,
+          "width": 37,
+          "height": 18
+        },
+        {
+          "text": "设置",
+          "confidence": 96.5,
+          "left": 214,
+          "top": 116,
+          "width": 29,
+          "height": 17
+        },
+        {
+          "text": "清空",
+          "confidence": 93.4,
+          "left": 321,
+          "top": 190,
+          "width": 24,
+          "height": 12
+        },
+        {
+          "text": "区",
+          "confidence": 26.2,
+          "left": 95,
+          "top": 173,
+          "width": 75,
+          "height": 46
+        },
+        {
+          "text": ":",
+          "confidence": 78.0,
+          "left": 178,
+          "top": 194,
+          "width": 2,
+          "height": 8
+        },
+        {
+          "text": "字体",
+          "confidence": 93.2,
+          "left": 188,
+          "top": 189,
+          "width": 36,
+          "height": 15
+        },
+        {
+          "text": "、API、",
+          "confidence": 86.8,
+          "left": 235,
+          "top": 191,
+          "width": 30,
+          "height": 13
+        },
+        {
+          "text": "界面",
+          "confidence": 94.8,
+          "left": 108,
+          "top": 252,
+          "width": 74,
+          "height": 14
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 146,
+          "top": 247,
+          "width": 14,
+          "height": 28
+        },
+        {
+          "text": "体验",
+          "confidence": 94.9,
+          "left": 160,
+          "top": 252,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "正文",
+          "confidence": 96.8,
+          "left": 148,
+          "top": 300,
+          "width": 32,
+          "height": 25
+        },
+        {
+          "text": "与",
+          "confidence": 96.8,
+          "left": 179,
+          "top": 304,
+          "width": 14,
+          "height": 13
+        },
+        {
+          "text": "正",
+          "confidence": 92.7,
+          "left": 192,
+          "top": 300,
+          "width": 12,
+          "height": 25
+        },
+        {
+          "text": "A",
+          "confidence": 96.3,
+          "left": 120,
+          "top": 311,
+          "width": 18,
+          "height": 17
+        },
+        {
+          "text": "则",
+          "confidence": 91.7,
+          "left": 148,
+          "top": 321,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "设置",
+          "confidence": 92.1,
+          "left": 164,
+          "top": 317,
+          "width": 27,
+          "height": 25
+        },
+        {
+          "text": "ent",
+          "confidence": 38.0,
+          "left": 233,
+          "top": 304,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.3,
+          "left": 120,
+          "top": 377,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "ane",
+          "confidence": 33.6,
+          "left": 148,
+          "top": 378,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "on",
+          "confidence": 57.2,
+          "left": 233,
+          "top": 370,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.7,
+          "left": 261,
+          "top": 436,
+          "width": 51,
+          "height": 13
+        },
+        {
+          "text": "时",
+          "confidence": 89.7,
+          "left": 292,
+          "top": 432,
+          "width": 11,
+          "height": 26
+        },
+        {
+          "text": "间",
+          "confidence": 77.0,
+          "left": 302,
+          "top": 432,
+          "width": 14,
+          "height": 26
+        },
+        {
+          "text": "on™",
+          "confidence": 23.3,
+          "left": 120,
+          "top": 436,
+          "width": 80,
+          "height": 30
+        },
+        {
+          "text": "©",
+          "confidence": 53.8,
+          "left": 233,
+          "top": 443,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "统计",
+          "confidence": 96.4,
+          "left": 261,
+          "top": 453,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "游戏",
+          "confidence": 96.2,
+          "left": 108,
+          "top": 525,
+          "width": 74,
+          "height": 15
+        },
+        {
+          "text": "与",
+          "confidence": 96.9,
+          "left": 144,
+          "top": 521,
+          "width": 16,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.1,
+          "left": 160,
+          "top": 525,
+          "width": 22,
+          "height": 15
+        },
+        {
+          "text": "=",
+          "confidence": 90.5,
+          "left": 120,
+          "top": 586,
+          "width": 18,
+          "height": 16
+        },
+        {
+          "text": "Ree",
+          "confidence": 25.7,
+          "left": 148,
+          "top": 587,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "ou",
+          "confidence": 40.9,
+          "left": 233,
+          "top": 578,
+          "width": 80,
+          "height": 31
+        },
+        {
+          "text": "conan)",
+          "confidence": 0.0,
+          "left": 229,
+          "top": 615,
+          "width": 97,
+          "height": 8
+        },
+        {
+          "text": "战斗",
+          "confidence": 91.9,
+          "left": 144,
+          "top": 640,
+          "width": 38,
+          "height": 26
+        },
+        {
+          "text": "推演",
+          "confidence": 95.3,
+          "left": 181,
+          "top": 640,
+          "width": 19,
+          "height": 26
+        },
+        {
+          "text": "o",
+          "confidence": 37.4,
+          "left": 121,
+          "top": 652,
+          "width": 16,
+          "height": 17
+        },
+        {
+          "text": "设置",
+          "confidence": 96.2,
+          "left": 148,
+          "top": 662,
+          "width": 26,
+          "height": 13
+        },
+        {
+          "text": "Y",
+          "confidence": 38.8,
+          "left": 235,
+          "top": 651,
+          "width": 14,
+          "height": 18
+        },
+        {
+          "text": "weee",
+          "confidence": 0.2,
+          "left": 261,
+          "top": 653,
+          "width": 52,
+          "height": 13
+        },
+        {
+          "text": "iii",
+          "confidence": 36.1,
+          "left": 229,
+          "top": 681,
+          "width": 97,
+          "height": 8
+        },
+        {
+          "text": "多",
+          "confidence": 97.0,
+          "left": 149,
+          "top": 710,
+          "width": 11,
+          "height": 13
+        },
+        {
+          "text": "主角",
+          "confidence": 93.1,
+          "left": 164,
+          "top": 710,
+          "width": 21,
+          "height": 13
+        },
+        {
+          "text": "管",
+          "confidence": 92.8,
+          "left": 192,
+          "top": 710,
+          "width": 7,
+          "height": 13
+        },
+        {
+          "text": "从",
+          "confidence": 13.4,
+          "left": 121,
+          "top": 719,
+          "width": 16,
+          "height": 14
+        },
+        {
+          "text": "理",
+          "confidence": 69.1,
+          "left": 148,
+          "top": 728,
+          "width": 13,
+          "height": 13
+        },
+        {
+          "text": "2",
+          "confidence": 45.6,
+          "left": 337,
+          "top": 848,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Type",
+          "confidence": 88.0,
+          "left": 128,
+          "top": 908,
+          "width": 33,
+          "height": 15
+        },
+        {
+          "text": "a",
+          "confidence": 88.0,
+          "left": 166,
+          "top": 911,
+          "width": 6,
+          "height": 8
+        },
+        {
+          "text": "message,",
+          "confidence": 90.0,
+          "left": 178,
+          "top": 911,
+          "width": 63,
+          "height": 12
+        },
+        {
+          "text": "or",
+          "confidence": 93.2,
+          "left": 248,
+          "top": 911,
+          "width": 11,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 93.2,
+          "left": 266,
+          "top": 908,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "for",
+          "confidence": 96.9,
+          "left": 282,
+          "top": 907,
+          "width": 20,
+          "height": 12
+        },
+        {
+          "text": "help",
+          "confidence": 96.8,
+          "left": 307,
+          "top": 908,
+          "width": 28,
+          "height": 14
+        },
+        {
+          "text": "可",
+          "confidence": 94.6,
+          "left": 395,
+          "top": 897,
+          "width": 29,
+          "height": 29
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "creation-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-creation-start.png",
+      "imageSha256": "89af043b38fdeeb6b6c5f35641622d41a923dbbc2518a26ec497049fa41a3a2d",
+      "width": 430,
+      "height": 932,
+      "wordCount": 101,
+      "meanConfidence": 77.0,
+      "text": "ST\nLIVING WORLD - 8.2.2.9exp-1\nfa\n异 界 新 生\n选择 你 的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n\\\nAMAR\n| 默认 方案\nN\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\n未 选 整 本 外 部 世界 书 ， 仅 按\n刷新 世界 书 列表\nBL ie 0\n|\nType a message, or /? for help\n一 +",
+      "lines": [
+        {
+          "text": "ST",
+          "left": 26,
+          "top": 40,
+          "right": 45,
+          "bottom": 52
+        },
+        {
+          "text": "LIVING WORLD - 8.2.2.9exp-1",
+          "left": 107,
+          "top": 46,
+          "right": 294,
+          "bottom": 74
+        },
+        {
+          "text": "fa",
+          "left": 336,
+          "top": 64,
+          "right": 348,
+          "bottom": 69
+        },
+        {
+          "text": "异 界 新 生",
+          "left": 158,
+          "top": 82,
+          "right": 245,
+          "bottom": 104
+        },
+        {
+          "text": "选择 你 的 宿命",
+          "left": 160,
+          "top": 115,
+          "right": 248,
+          "bottom": 142
+        },
+        {
+          "text": "@",
+          "left": 88,
+          "top": 172,
+          "right": 134,
+          "bottom": 204
+        },
+        {
+          "text": "全 局 设 定",
+          "left": 86,
+          "top": 251,
+          "right": 149,
+          "bottom": 266
+        },
+        {
+          "text": "游玩 模式",
+          "left": 97,
+          "top": 310,
+          "right": 160,
+          "bottom": 338
+        },
+        {
+          "text": "@ 默认 世界 观 (启用 前 缀 : @)",
+          "left": 101,
+          "top": 352,
+          "right": 284,
+          "bottom": 379
+        },
+        {
+          "text": "© 沙 使 模式",
+          "left": 101,
+          "top": 401,
+          "right": 178,
+          "bottom": 429
+        },
+        {
+          "text": "\\",
+          "left": 102,
+          "top": 477,
+          "right": 106,
+          "bottom": 482
+        },
+        {
+          "text": "AMAR",
+          "left": 101,
+          "top": 502,
+          "right": 157,
+          "bottom": 517
+        },
+        {
+          "text": "| 默认 方案",
+          "left": 103,
+          "top": 527,
+          "right": 169,
+          "bottom": 553
+        },
+        {
+          "text": "N",
+          "left": 102,
+          "top": 560,
+          "right": 106,
+          "bottom": 565
+        },
+        {
+          "text": "沙 盒 补 充 世界 书",
+          "left": 117,
+          "top": 582,
+          "right": 225,
+          "bottom": 610
+        },
+        {
+          "text": "按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部",
+          "left": 117,
+          "top": 626,
+          "right": 323,
+          "bottom": 650
+        },
+        {
+          "text": "世界 书 ，",
+          "left": 117,
+          "top": 643,
+          "right": 160,
+          "bottom": 674
+        },
+        {
+          "text": "索 世 界 书 名 称",
+          "left": 142,
+          "top": 680,
+          "right": 223,
+          "bottom": 693
+        },
+        {
+          "text": "WE Eldoria",
+          "left": 117,
+          "top": 728,
+          "right": 196,
+          "bottom": 746
+        },
+        {
+          "text": "未 选 整 本 外 部 世界 书 ， 仅 按",
+          "left": 117,
+          "top": 770,
+          "right": 253,
+          "bottom": 798
+        },
+        {
+          "text": "刷新 世界 书 列表",
+          "left": 171,
+          "top": 807,
+          "right": 268,
+          "bottom": 821
+        },
+        {
+          "text": "BL ie 0",
+          "left": 175,
+          "top": 883,
+          "right": 274,
+          "bottom": 891
+        },
+        {
+          "text": "|",
+          "left": 380,
+          "top": 897,
+          "right": 424,
+          "bottom": 928
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 132,
+          "top": 898,
+          "right": 335,
+          "bottom": 930
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        }
+      ],
+      "words": [
+        {
+          "text": "ST",
+          "confidence": 84.0,
+          "left": 26,
+          "top": 40,
+          "width": 19,
+          "height": 12
+        },
+        {
+          "text": "LIVING",
+          "confidence": 95.2,
+          "left": 107,
+          "top": 58,
+          "width": 42,
+          "height": 7
+        },
+        {
+          "text": "WORLD",
+          "confidence": 92.9,
+          "left": 156,
+          "top": 58,
+          "width": 46,
+          "height": 7
+        },
+        {
+          "text": "-",
+          "confidence": 78.2,
+          "left": 205,
+          "top": 46,
+          "width": 6,
+          "height": 28
+        },
+        {
+          "text": "8.2.2.9exp-1",
+          "confidence": 47.5,
+          "left": 219,
+          "top": 58,
+          "width": 75,
+          "height": 10
+        },
+        {
+          "text": "fa",
+          "confidence": 46.6,
+          "left": 336,
+          "top": 64,
+          "width": 12,
+          "height": 5
+        },
+        {
+          "text": "异",
+          "confidence": 75.5,
+          "left": 158,
+          "top": 82,
+          "width": 21,
+          "height": 22
+        },
+        {
+          "text": "界",
+          "confidence": 89.6,
+          "left": 190,
+          "top": 83,
+          "width": 11,
+          "height": 20
+        },
+        {
+          "text": "新",
+          "confidence": 93.0,
+          "left": 212,
+          "top": 82,
+          "width": 11,
+          "height": 21
+        },
+        {
+          "text": "生",
+          "confidence": 92.4,
+          "left": 230,
+          "top": 82,
+          "width": 15,
+          "height": 19
+        },
+        {
+          "text": "选择",
+          "confidence": 95.5,
+          "left": 160,
+          "top": 119,
+          "width": 83,
+          "height": 14
+        },
+        {
+          "text": "你",
+          "confidence": 96.7,
+          "left": 194,
+          "top": 115,
+          "width": 15,
+          "height": 27
+        },
+        {
+          "text": "的",
+          "confidence": 96.8,
+          "left": 208,
+          "top": 115,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "宿命",
+          "confidence": 96.7,
+          "left": 223,
+          "top": 115,
+          "width": 25,
+          "height": 27
+        },
+        {
+          "text": "@",
+          "confidence": 39.8,
+          "left": 88,
+          "top": 172,
+          "width": 46,
+          "height": 32
+        },
+        {
+          "text": "全",
+          "confidence": 96.9,
+          "left": 86,
+          "top": 251,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "局",
+          "confidence": 93.2,
+          "left": 106,
+          "top": 251,
+          "width": 11,
+          "height": 15
+        },
+        {
+          "text": "设",
+          "confidence": 92.3,
+          "left": 124,
+          "top": 251,
+          "width": 9,
+          "height": 15
+        },
+        {
+          "text": "定",
+          "confidence": 93.1,
+          "left": 139,
+          "top": 251,
+          "width": 10,
+          "height": 15
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.9,
+          "left": 97,
+          "top": 310,
+          "width": 39,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 95.8,
+          "left": 135,
+          "top": 310,
+          "width": 25,
+          "height": 28
+        },
+        {
+          "text": "@",
+          "confidence": 73.8,
+          "left": 101,
+          "top": 356,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "默认",
+          "confidence": 77.8,
+          "left": 129,
+          "top": 357,
+          "width": 20,
+          "height": 13
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 154,
+          "top": 356,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "观",
+          "confidence": 93.3,
+          "left": 184,
+          "top": 357,
+          "width": 8,
+          "height": 13
+        },
+        {
+          "text": "(启用",
+          "confidence": 96.2,
+          "left": 196,
+          "top": 356,
+          "width": 63,
+          "height": 16
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 232,
+          "top": 352,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "缀",
+          "confidence": 0.0,
+          "left": 247,
+          "top": 352,
+          "width": 11,
+          "height": 27
+        },
+        {
+          "text": ":",
+          "confidence": 91.7,
+          "left": 257,
+          "top": 352,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "@)",
+          "confidence": 67.4,
+          "left": 264,
+          "top": 357,
+          "width": 20,
+          "height": 15
+        },
+        {
+          "text": "©",
+          "confidence": 79.0,
+          "left": 101,
+          "top": 406,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 91.2,
+          "left": 122,
+          "top": 406,
+          "width": 56,
+          "height": 14
+        },
+        {
+          "text": "使",
+          "confidence": 26.1,
+          "left": 144,
+          "top": 401,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 96.8,
+          "left": 156,
+          "top": 406,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "\\",
+          "confidence": 66.1,
+          "left": 102,
+          "top": 477,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "text": "AMAR",
+          "confidence": 55.3,
+          "left": 101,
+          "top": 502,
+          "width": 56,
+          "height": 15
+        },
+        {
+          "text": "|",
+          "confidence": 74.5,
+          "left": 103,
+          "top": 527,
+          "width": 3,
+          "height": 3
+        },
+        {
+          "text": "默认",
+          "confidence": 90.9,
+          "left": 114,
+          "top": 540,
+          "width": 27,
+          "height": 13
+        },
+        {
+          "text": "方案",
+          "confidence": 95.6,
+          "left": 146,
+          "top": 539,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "N",
+          "confidence": 17.3,
+          "left": 102,
+          "top": 560,
+          "width": 4,
+          "height": 5
+        },
+        {
+          "text": "沙",
+          "confidence": 92.4,
+          "left": 117,
+          "top": 587,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "盒",
+          "confidence": 14.7,
+          "left": 147,
+          "top": 586,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "补",
+          "confidence": 92.2,
+          "left": 157,
+          "top": 587,
+          "width": 5,
+          "height": 14
+        },
+        {
+          "text": "充",
+          "confidence": 93.3,
+          "left": 169,
+          "top": 586,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 177,
+          "top": 586,
+          "width": 44,
+          "height": 15
+        },
+        {
+          "text": "书",
+          "confidence": 91.1,
+          "left": 212,
+          "top": 582,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "按",
+          "confidence": 87.5,
+          "left": 117,
+          "top": 630,
+          "width": 12,
+          "height": 12
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 134,
+          "top": 630,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "邹",
+          "confidence": 0.0,
+          "left": 146,
+          "top": 631,
+          "width": 11,
+          "height": 10
+        },
+        {
+          "text": "读",
+          "confidence": 83.2,
+          "left": 157,
+          "top": 630,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "取",
+          "confidence": 91.3,
+          "left": 168,
+          "top": 630,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": "世界",
+          "confidence": 89.9,
+          "left": 177,
+          "top": 630,
+          "width": 35,
+          "height": 12
+        },
+        {
+          "text": "书",
+          "confidence": 92.4,
+          "left": 206,
+          "top": 626,
+          "width": 9,
+          "height": 24
+        },
+        {
+          "text": ";",
+          "confidence": 92.4,
+          "left": 219,
+          "top": 638,
+          "width": 1,
+          "height": 3
+        },
+        {
+          "text": "也",
+          "confidence": 96.9,
+          "left": 230,
+          "top": 630,
+          "width": 7,
+          "height": 11
+        },
+        {
+          "text": "可",
+          "confidence": 93.2,
+          "left": 240,
+          "top": 631,
+          "width": 9,
+          "height": 11
+        },
+        {
+          "text": "匀",
+          "confidence": 41.5,
+          "left": 251,
+          "top": 630,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "选",
+          "confidence": 24.9,
+          "left": 264,
+          "top": 630,
+          "width": 16,
+          "height": 12
+        },
+        {
+          "text": "整",
+          "confidence": 92.0,
+          "left": 279,
+          "top": 626,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 290,
+          "top": 630,
+          "width": 6,
+          "height": 11
+        },
+        {
+          "text": "外",
+          "confidence": 96.8,
+          "left": 300,
+          "top": 630,
+          "width": 13,
+          "height": 12
+        },
+        {
+          "text": "部",
+          "confidence": 92.6,
+          "left": 312,
+          "top": 626,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "世界",
+          "confidence": 62.2,
+          "left": 117,
+          "top": 650,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "书",
+          "confidence": 85.9,
+          "left": 145,
+          "top": 643,
+          "width": 9,
+          "height": 31
+        },
+        {
+          "text": "，",
+          "confidence": 0.0,
+          "left": 153,
+          "top": 643,
+          "width": 7,
+          "height": 31
+        },
+        {
+          "text": "索",
+          "confidence": 91.0,
+          "left": 142,
+          "top": 684,
+          "width": 11,
+          "height": 9
+        },
+        {
+          "text": "世",
+          "confidence": 93.1,
+          "left": 158,
+          "top": 680,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "界",
+          "confidence": 93.3,
+          "left": 172,
+          "top": 680,
+          "width": 9,
+          "height": 13
+        },
+        {
+          "text": "书",
+          "confidence": 93.3,
+          "left": 188,
+          "top": 680,
+          "width": 15,
+          "height": 13
+        },
+        {
+          "text": "名",
+          "confidence": 91.8,
+          "left": 210,
+          "top": 680,
+          "width": 5,
+          "height": 12
+        },
+        {
+          "text": "称",
+          "confidence": 91.6,
+          "left": 218,
+          "top": 684,
+          "width": 5,
+          "height": 9
+        },
+        {
+          "text": "WE",
+          "confidence": 34.9,
+          "left": 117,
+          "top": 728,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "text": "Eldoria",
+          "confidence": 66.7,
+          "left": 152,
+          "top": 732,
+          "width": 44,
+          "height": 10
+        },
+        {
+          "text": "未",
+          "confidence": 77.6,
+          "left": 117,
+          "top": 778,
+          "width": 10,
+          "height": 10
+        },
+        {
+          "text": "选",
+          "confidence": 55.3,
+          "left": 134,
+          "top": 778,
+          "width": 13,
+          "height": 11
+        },
+        {
+          "text": "整",
+          "confidence": 55.9,
+          "left": 146,
+          "top": 770,
+          "width": 9,
+          "height": 28
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 155,
+          "top": 778,
+          "width": 6,
+          "height": 10
+        },
+        {
+          "text": "外",
+          "confidence": 96.6,
+          "left": 163,
+          "top": 778,
+          "width": 13,
+          "height": 11
+        },
+        {
+          "text": "部",
+          "confidence": 76.7,
+          "left": 176,
+          "top": 770,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "世界",
+          "confidence": 95.5,
+          "left": 186,
+          "top": 778,
+          "width": 18,
+          "height": 11
+        },
+        {
+          "text": "书",
+          "confidence": 93.1,
+          "left": 209,
+          "top": 778,
+          "width": 6,
+          "height": 10
+        },
+        {
+          "text": "，",
+          "confidence": 50.0,
+          "left": 221,
+          "top": 785,
+          "width": 1,
+          "height": 4
+        },
+        {
+          "text": "仅",
+          "confidence": 86.0,
+          "left": 227,
+          "top": 778,
+          "width": 22,
+          "height": 11
+        },
+        {
+          "text": "按",
+          "confidence": 32.4,
+          "left": 242,
+          "top": 770,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "刷新",
+          "confidence": 94.9,
+          "left": 171,
+          "top": 807,
+          "width": 27,
+          "height": 14
+        },
+        {
+          "text": "世界",
+          "confidence": 93.3,
+          "left": 204,
+          "top": 807,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "书",
+          "confidence": 92.8,
+          "left": 232,
+          "top": 807,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "列表",
+          "confidence": 94.9,
+          "left": 250,
+          "top": 807,
+          "width": 18,
+          "height": 14
+        },
+        {
+          "text": "BL",
+          "confidence": 8.6,
+          "left": 175,
+          "top": 883,
+          "width": 55,
+          "height": 8
+        },
+        {
+          "text": "ie",
+          "confidence": 31.4,
+          "left": 233,
+          "top": 883,
+          "width": 29,
+          "height": 8
+        },
+        {
+          "text": "0",
+          "confidence": 32.1,
+          "left": 267,
+          "top": 885,
+          "width": 7,
+          "height": 6
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Type",
+          "confidence": 95.3,
+          "left": 132,
+          "top": 909,
+          "width": 40,
+          "height": 13
+        },
+        {
+          "text": "a",
+          "confidence": 73.8,
+          "left": 168,
+          "top": 898,
+          "width": 8,
+          "height": 32
+        },
+        {
+          "text": "message,",
+          "confidence": 73.8,
+          "left": 181,
+          "top": 911,
+          "width": 59,
+          "height": 10
+        },
+        {
+          "text": "or",
+          "confidence": 90.9,
+          "left": 247,
+          "top": 911,
+          "width": 7,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 92.3,
+          "left": 267,
+          "top": 898,
+          "width": 8,
+          "height": 32
+        },
+        {
+          "text": "for",
+          "confidence": 96.9,
+          "left": 274,
+          "top": 908,
+          "width": 21,
+          "height": 11
+        },
+        {
+          "text": "help",
+          "confidence": 96.2,
+          "left": 310,
+          "top": 911,
+          "width": 25,
+          "height": 8
+        },
+        {
+          "text": "|",
+          "confidence": 59.3,
+          "left": 380,
+          "top": 897,
+          "width": 44,
+          "height": 31
+        }
+      ]
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "creation-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-creation-end.png",
+      "imageSha256": "977ec7a6babb5b08bf997203df5cd1f1753a3ebc3458b3e76f92333b13e56586",
+      "width": 430,
+      "height": 932,
+      "wordCount": 86,
+      "meanConfidence": 78.9,
+      "text": "的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n|\nAMAR\n( 默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\nFEARS CATT\n刷新 世界 书 列表\n剩余 宿命 点 数 : 0\n返回 主 菜 单\n|\nType a message, or /? for help\n一 +",
+      "lines": [
+        {
+          "text": "的 宿命",
+          "left": 203,
+          "top": 38,
+          "right": 247,
+          "bottom": 65
+        },
+        {
+          "text": "@",
+          "left": 88,
+          "top": 95,
+          "right": 134,
+          "bottom": 127
+        },
+        {
+          "text": "全 局 设 定",
+          "left": 86,
+          "top": 174,
+          "right": 149,
+          "bottom": 189
+        },
+        {
+          "text": "游玩 模式",
+          "left": 97,
+          "top": 233,
+          "right": 160,
+          "bottom": 261
+        },
+        {
+          "text": "@ 默认 世界 观 (启用 前 缀 : @)",
+          "left": 101,
+          "top": 275,
+          "right": 284,
+          "bottom": 302
+        },
+        {
+          "text": "© 沙 使 模式",
+          "left": 101,
+          "top": 324,
+          "right": 178,
+          "bottom": 352
+        },
+        {
+          "text": "|",
+          "left": 101,
+          "top": 374,
+          "right": 102,
+          "bottom": 398
+        },
+        {
+          "text": "AMAR",
+          "left": 101,
+          "top": 425,
+          "right": 157,
+          "bottom": 440
+        },
+        {
+          "text": "( 默认 方案",
+          "left": 101,
+          "top": 450,
+          "right": 169,
+          "bottom": 488
+        },
+        {
+          "text": "沙 盒 补 充 世界 书",
+          "left": 117,
+          "top": 505,
+          "right": 225,
+          "bottom": 533
+        },
+        {
+          "text": "按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部",
+          "left": 117,
+          "top": 549,
+          "right": 323,
+          "bottom": 573
+        },
+        {
+          "text": "世界 书 ，",
+          "left": 117,
+          "top": 566,
+          "right": 160,
+          "bottom": 597
+        },
+        {
+          "text": "索 世 界 书 名 称",
+          "left": 142,
+          "top": 603,
+          "right": 223,
+          "bottom": 616
+        },
+        {
+          "text": "WE Eldoria",
+          "left": 117,
+          "top": 651,
+          "right": 196,
+          "bottom": 669
+        },
+        {
+          "text": "FEARS CATT",
+          "left": 117,
+          "top": 701,
+          "right": 297,
+          "bottom": 712
+        },
+        {
+          "text": "刷新 世界 书 列表",
+          "left": 171,
+          "top": 730,
+          "right": 268,
+          "bottom": 744
+        },
+        {
+          "text": "剩余 宿命 点 数 : 0",
+          "left": 175,
+          "top": 802,
+          "right": 274,
+          "bottom": 829
+        },
+        {
+          "text": "返回 主 菜 单",
+          "left": 118,
+          "top": 841,
+          "right": 191,
+          "bottom": 869
+        },
+        {
+          "text": "|",
+          "left": 380,
+          "top": 897,
+          "right": 424,
+          "bottom": 928
+        },
+        {
+          "text": "Type a message, or /? for help",
+          "left": 132,
+          "top": 898,
+          "right": 335,
+          "bottom": 930
+        },
+        {
+          "text": "一 +",
+          "left": 8,
+          "top": 899,
+          "right": 50,
+          "bottom": 910
+        }
+      ],
+      "words": [
+        {
+          "text": "的",
+          "confidence": 95.5,
+          "left": 203,
+          "top": 42,
+          "width": 20,
+          "height": 14
+        },
+        {
+          "text": "宿命",
+          "confidence": 79.6,
+          "left": 230,
+          "top": 38,
+          "width": 17,
+          "height": 27
+        },
+        {
+          "text": "@",
+          "confidence": 39.8,
+          "left": 88,
+          "top": 95,
+          "width": 46,
+          "height": 32
+        },
+        {
+          "text": "全",
+          "confidence": 96.9,
+          "left": 86,
+          "top": 174,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "局",
+          "confidence": 93.2,
+          "left": 106,
+          "top": 174,
+          "width": 11,
+          "height": 15
+        },
+        {
+          "text": "设",
+          "confidence": 92.3,
+          "left": 124,
+          "top": 174,
+          "width": 9,
+          "height": 15
+        },
+        {
+          "text": "定",
+          "confidence": 93.1,
+          "left": 139,
+          "top": 174,
+          "width": 10,
+          "height": 15
+        },
+        {
+          "text": "游玩",
+          "confidence": 95.9,
+          "left": 97,
+          "top": 233,
+          "width": 39,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 95.8,
+          "left": 135,
+          "top": 233,
+          "width": 25,
+          "height": 28
+        },
+        {
+          "text": "@",
+          "confidence": 73.8,
+          "left": 101,
+          "top": 279,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "默认",
+          "confidence": 77.8,
+          "left": 129,
+          "top": 280,
+          "width": 20,
+          "height": 13
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 154,
+          "top": 279,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "观",
+          "confidence": 93.3,
+          "left": 184,
+          "top": 280,
+          "width": 8,
+          "height": 13
+        },
+        {
+          "text": "(启用",
+          "confidence": 96.2,
+          "left": 196,
+          "top": 279,
+          "width": 63,
+          "height": 16
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 232,
+          "top": 275,
+          "width": 16,
+          "height": 27
+        },
+        {
+          "text": "缀",
+          "confidence": 0.0,
+          "left": 247,
+          "top": 275,
+          "width": 11,
+          "height": 27
+        },
+        {
+          "text": ":",
+          "confidence": 91.7,
+          "left": 257,
+          "top": 275,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "@)",
+          "confidence": 67.4,
+          "left": 264,
+          "top": 279,
+          "width": 20,
+          "height": 16
+        },
+        {
+          "text": "©",
+          "confidence": 79.0,
+          "left": 101,
+          "top": 329,
+          "width": 13,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 91.2,
+          "left": 122,
+          "top": 329,
+          "width": 56,
+          "height": 14
+        },
+        {
+          "text": "使",
+          "confidence": 26.1,
+          "left": 144,
+          "top": 324,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "模式",
+          "confidence": 96.8,
+          "left": 156,
+          "top": 329,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "|",
+          "confidence": 69.6,
+          "left": 101,
+          "top": 374,
+          "width": 1,
+          "height": 24
+        },
+        {
+          "text": "AMAR",
+          "confidence": 55.3,
+          "left": 101,
+          "top": 425,
+          "width": 56,
+          "height": 15
+        },
+        {
+          "text": "(",
+          "confidence": 67.6,
+          "left": 101,
+          "top": 450,
+          "width": 5,
+          "height": 38
+        },
+        {
+          "text": "默认",
+          "confidence": 90.9,
+          "left": 114,
+          "top": 463,
+          "width": 27,
+          "height": 13
+        },
+        {
+          "text": "方案",
+          "confidence": 95.6,
+          "left": 146,
+          "top": 462,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "沙",
+          "confidence": 92.4,
+          "left": 117,
+          "top": 510,
+          "width": 23,
+          "height": 14
+        },
+        {
+          "text": "盒",
+          "confidence": 14.7,
+          "left": 147,
+          "top": 509,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "补",
+          "confidence": 92.2,
+          "left": 157,
+          "top": 510,
+          "width": 5,
+          "height": 14
+        },
+        {
+          "text": "充",
+          "confidence": 93.3,
+          "left": 169,
+          "top": 509,
+          "width": 8,
+          "height": 15
+        },
+        {
+          "text": "世界",
+          "confidence": 93.2,
+          "left": 177,
+          "top": 509,
+          "width": 44,
+          "height": 15
+        },
+        {
+          "text": "书",
+          "confidence": 91.1,
+          "left": 212,
+          "top": 505,
+          "width": 13,
+          "height": 28
+        },
+        {
+          "text": "按",
+          "confidence": 87.5,
+          "left": 117,
+          "top": 553,
+          "width": 12,
+          "height": 12
+        },
+        {
+          "text": "前",
+          "confidence": 93.2,
+          "left": 134,
+          "top": 553,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "邹",
+          "confidence": 0.0,
+          "left": 146,
+          "top": 554,
+          "width": 11,
+          "height": 10
+        },
+        {
+          "text": "读",
+          "confidence": 83.2,
+          "left": 157,
+          "top": 553,
+          "width": 7,
+          "height": 12
+        },
+        {
+          "text": "取",
+          "confidence": 91.3,
+          "left": 168,
+          "top": 553,
+          "width": 8,
+          "height": 12
+        },
+        {
+          "text": "世界",
+          "confidence": 89.9,
+          "left": 177,
+          "top": 553,
+          "width": 35,
+          "height": 12
+        },
+        {
+          "text": "书",
+          "confidence": 92.4,
+          "left": 206,
+          "top": 549,
+          "width": 9,
+          "height": 24
+        },
+        {
+          "text": ";",
+          "confidence": 92.4,
+          "left": 219,
+          "top": 561,
+          "width": 1,
+          "height": 3
+        },
+        {
+          "text": "也",
+          "confidence": 96.9,
+          "left": 230,
+          "top": 553,
+          "width": 7,
+          "height": 11
+        },
+        {
+          "text": "可",
+          "confidence": 93.2,
+          "left": 240,
+          "top": 554,
+          "width": 9,
+          "height": 11
+        },
+        {
+          "text": "匀",
+          "confidence": 41.5,
+          "left": 251,
+          "top": 553,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "选",
+          "confidence": 24.9,
+          "left": 264,
+          "top": 553,
+          "width": 16,
+          "height": 12
+        },
+        {
+          "text": "整",
+          "confidence": 92.0,
+          "left": 279,
+          "top": 549,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "本",
+          "confidence": 96.7,
+          "left": 290,
+          "top": 553,
+          "width": 6,
+          "height": 11
+        },
+        {
+          "text": "外",
+          "confidence": 96.8,
+          "left": 300,
+          "top": 553,
+          "width": 13,
+          "height": 12
+        },
+        {
+          "text": "部",
+          "confidence": 92.6,
+          "left": 312,
+          "top": 549,
+          "width": 11,
+          "height": 24
+        },
+        {
+          "text": "世界",
+          "confidence": 62.2,
+          "left": 117,
+          "top": 573,
+          "width": 40,
+          "height": 20
+        },
+        {
+          "text": "书",
+          "confidence": 85.9,
+          "left": 145,
+          "top": 566,
+          "width": 9,
+          "height": 31
+        },
+        {
+          "text": "，",
+          "confidence": 0.0,
+          "left": 153,
+          "top": 566,
+          "width": 7,
+          "height": 31
+        },
+        {
+          "text": "索",
+          "confidence": 91.0,
+          "left": 142,
+          "top": 607,
+          "width": 11,
+          "height": 9
+        },
+        {
+          "text": "世",
+          "confidence": 93.1,
+          "left": 158,
+          "top": 603,
+          "width": 9,
+          "height": 12
+        },
+        {
+          "text": "界",
+          "confidence": 93.3,
+          "left": 172,
+          "top": 603,
+          "width": 9,
+          "height": 13
+        },
+        {
+          "text": "书",
+          "confidence": 93.3,
+          "left": 188,
+          "top": 603,
+          "width": 15,
+          "height": 13
+        },
+        {
+          "text": "名",
+          "confidence": 91.8,
+          "left": 210,
+          "top": 603,
+          "width": 5,
+          "height": 12
+        },
+        {
+          "text": "称",
+          "confidence": 91.6,
+          "left": 218,
+          "top": 607,
+          "width": 5,
+          "height": 9
+        },
+        {
+          "text": "WE",
+          "confidence": 34.9,
+          "left": 117,
+          "top": 651,
+          "width": 18,
+          "height": 18
+        },
+        {
+          "text": "Eldoria",
+          "confidence": 66.7,
+          "left": 152,
+          "top": 655,
+          "width": 44,
+          "height": 10
+        },
+        {
+          "text": "FEARS",
+          "confidence": 14.0,
+          "left": 117,
+          "top": 701,
+          "width": 98,
+          "height": 11
+        },
+        {
+          "text": "CATT",
+          "confidence": 2.3,
+          "left": 227,
+          "top": 701,
+          "width": 70,
+          "height": 11
+        },
+        {
+          "text": "刷新",
+          "confidence": 94.9,
+          "left": 171,
+          "top": 730,
+          "width": 27,
+          "height": 14
+        },
+        {
+          "text": "世界",
+          "confidence": 93.3,
+          "left": 204,
+          "top": 730,
+          "width": 22,
+          "height": 14
+        },
+        {
+          "text": "书",
+          "confidence": 92.8,
+          "left": 232,
+          "top": 730,
+          "width": 15,
+          "height": 14
+        },
+        {
+          "text": "列表",
+          "confidence": 94.9,
+          "left": 250,
+          "top": 730,
+          "width": 18,
+          "height": 14
+        },
+        {
+          "text": "剩余",
+          "confidence": 86.8,
+          "left": 175,
+          "top": 806,
+          "width": 35,
+          "height": 14
+        },
+        {
+          "text": "宿命",
+          "confidence": 96.8,
+          "left": 217,
+          "top": 802,
+          "width": 20,
+          "height": 27
+        },
+        {
+          "text": "点",
+          "confidence": 93.3,
+          "left": 236,
+          "top": 806,
+          "width": 8,
+          "height": 14
+        },
+        {
+          "text": "数",
+          "confidence": 90.2,
+          "left": 250,
+          "top": 807,
+          "width": 12,
+          "height": 13
+        },
+        {
+          "text": ":",
+          "confidence": 88.6,
+          "left": 262,
+          "top": 802,
+          "width": 6,
+          "height": 27
+        },
+        {
+          "text": "0",
+          "confidence": 88.6,
+          "left": 267,
+          "top": 808,
+          "width": 7,
+          "height": 10
+        },
+        {
+          "text": "返回",
+          "confidence": 93.0,
+          "left": 118,
+          "top": 846,
+          "width": 70,
+          "height": 14
+        },
+        {
+          "text": "主",
+          "confidence": 92.3,
+          "left": 152,
+          "top": 841,
+          "width": 15,
+          "height": 28
+        },
+        {
+          "text": "菜",
+          "confidence": 84.4,
+          "left": 166,
+          "top": 841,
+          "width": 15,
+          "height": 28
+        },
+        {
+          "text": "单",
+          "confidence": 91.6,
+          "left": 180,
+          "top": 841,
+          "width": 11,
+          "height": 28
+        },
+        {
+          "text": "一",
+          "confidence": 92.5,
+          "left": 8,
+          "top": 900,
+          "width": 25,
+          "height": 4
+        },
+        {
+          "text": "+",
+          "confidence": 25.9,
+          "left": 39,
+          "top": 899,
+          "width": 11,
+          "height": 11
+        },
+        {
+          "text": "Type",
+          "confidence": 95.4,
+          "left": 132,
+          "top": 909,
+          "width": 40,
+          "height": 13
+        },
+        {
+          "text": "a",
+          "confidence": 77.6,
+          "left": 168,
+          "top": 898,
+          "width": 8,
+          "height": 32
+        },
+        {
+          "text": "message,",
+          "confidence": 77.6,
+          "left": 181,
+          "top": 911,
+          "width": 59,
+          "height": 10
+        },
+        {
+          "text": "or",
+          "confidence": 86.8,
+          "left": 247,
+          "top": 911,
+          "width": 7,
+          "height": 8
+        },
+        {
+          "text": "/?",
+          "confidence": 92.5,
+          "left": 267,
+          "top": 898,
+          "width": 8,
+          "height": 32
+        },
+        {
+          "text": "for",
+          "confidence": 96.9,
+          "left": 274,
+          "top": 908,
+          "width": 21,
+          "height": 11
+        },
+        {
+          "text": "help",
+          "confidence": 95.8,
+          "left": 310,
+          "top": 911,
+          "width": 25,
+          "height": 8
+        },
+        {
+          "text": "|",
+          "confidence": 59.3,
+          "left": 380,
+          "top": 897,
+          "width": 44,
+          "height": 31
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "passed": true,
+  "input": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+  "inputSha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+  "scriptCount": 28,
+  "stages": [
+    {
+      "name": "load-host-source",
+      "passed": true,
+      "milliseconds": 201
+    },
+    {
+      "name": "regex-replacement-and-macros",
+      "passed": true,
+      "milliseconds": 9,
+      "bytes": 5528675,
+      "sha256": "008bf714e381988d673dd97e83b721b834f1f1627aaaacf3ea812acbc2eb49b7"
+    },
+    {
+      "name": "default-markdown-auto-repair",
+      "passed": true,
+      "milliseconds": 25,
+      "bytes": 5528675,
+      "sha256": "008bf714e381988d673dd97e83b721b834f1f1627aaaacf3ea812acbc2eb49b7"
+    },
+    {
+      "name": "showdown-markdown",
+      "passed": true,
+      "milliseconds": 338,
+      "bytes": 5660281,
+      "sha256": "f027db9c294c56842baef2548940ada06404563adc09c49147085b30a87f1479"
+    },
+    {
+      "name": "dompurify-with-host-hooks",
+      "passed": true,
+      "milliseconds": 573,
+      "bytes": 5650932,
+      "sha256": "82d4ef9ad09f454acecd026c67de0e7a7c4fb00cbc6e4d68804db4d13ed65b47"
+    },
+    {
+      "name": "actual-messageFormatting",
+      "passed": true,
+      "milliseconds": 1107,
+      "bytes": 5650932,
+      "sha256": "82d4ef9ad09f454acecd026c67de0e7a7c4fb00cbc6e4d68804db4d13ed65b47"
+    },
+    {
+      "name": "insert-message-and-code-highlighting",
+      "passed": true,
+      "milliseconds": 463
+    },
+    {
+      "name": "helper-code-text-extraction",
+      "passed": true,
+      "milliseconds": 14,
+      "bytes": 5508705,
+      "sha256": "3898d3181265b6224f210ad96d4abbc9e66a5828401b34f5069bb67783aa67c4"
+    },
+    {
+      "name": "script-integrity-after-host-formatting",
+      "passed": true,
+      "milliseconds": 4030
+    },
+    {
+      "name": "helper-build-srcdoc",
+      "passed": true,
+      "milliseconds": 28,
+      "bytes": 5510285,
+      "sha256": "157b73c0235b0e9d6c15b209cbf566781136a3a22aabcdf907f6ef548729a00a"
+    },
+    {
+      "name": "helper-integrity-srcdoc",
+      "passed": true,
+      "milliseconds": 5384
+    },
+    {
+      "name": "helper-build-blob",
+      "passed": true,
+      "milliseconds": 25,
+      "bytes": 5510318,
+      "sha256": "d6270ce39dd80fdfb7f281f618542c5e645ed32fa74ded2d62077fd6ae3b4ac2"
+    },
+    {
+      "name": "helper-integrity-blob",
+      "passed": true,
+      "milliseconds": 2794
+    }
+  ],
+  "helper": {
+    "name": "酒馆助手",
+    "version": "4.13.0",
+    "files": [
+      {
+        "file": "src/panel/render/iframe.ts",
+        "sha256": "72761309d94e5720aa67df9360a245bb98d8a939121b254ba9a8ff6e7a47d0aa"
+      },
+      {
+        "file": "src/panel/render/Iframe.vue",
+        "sha256": "2059a1628efd1bc9530cd423ed4fa5c20fd0dc6bfcab14cf79eb2f082f683491"
+      },
+      {
+        "file": "src/util/is_frontend.ts",
+        "sha256": "10ef22d196e9d3cab8c63e2388a63ef074bf532ece096ae8b3f11befd9a0229f"
+      },
+      {
+        "file": "src/iframe/third_party_message.html",
+        "sha256": "d8a046b00e41c8c2fb6cddfba58142b17e7d240ff3c07cf11cd9b768545df368"
+      }
+    ],
+    "implementation": "Actual helper source; checked extraction is jQuery pre.find(code).text(); srcdoc and Blob share createSrcContent.",
+    "environmentStubs": [
+      "origin",
+      "avatar URLs",
+      "three helper generated script URLs"
+    ],
+    "notExecuted": [
+      "iframe resources",
+      "frontend application JavaScript",
+      "Vue event lifecycle"
+    ]
+  },
+  "modes": [
+    {
+      "mode": "srcdoc",
+      "bytes": 5510285,
+      "sha256": "157b73c0235b0e9d6c15b209cbf566781136a3a22aabcdf907f6ef548729a00a"
+    },
+    {
+      "mode": "blob",
+      "bytes": 5510318,
+      "sha256": "d6270ce39dd80fdfb7f281f618542c5e645ed32fa74ded2d62077fd6ae3b4ac2"
+    }
+  ],
+  "host": {
+    "version": "1.19.1",
+    "files": [
+      {
+        "file": "script.js",
+        "sha256": "955c603d0bad84bac5a716f0818d85c2543e44d4c43878e0d63ef1e55ca91855"
+      },
+      {
+        "file": "scripts/extensions/regex/engine.js",
+        "sha256": "091bb3402a12552cf1754d6e4d2b44df38d3553aa374539896c716e78905d350"
+      },
+      {
+        "file": "scripts/power-user.js",
+        "sha256": "bb62dd0116183cdc2a06a0cf98dd18496da1619c48254053bcf2c69ef97bcb7f"
+      },
+      {
+        "file": "scripts/chats.js",
+        "sha256": "4ca68968def0015f47f0b1663f7c62ba3fc593a2e9da8d5bb9351f6ce5eeb5b3"
+      },
+      {
+        "file": "scripts/showdown-underscore.js",
+        "sha256": "ffbb3fd54f7a0d3c973c8bf839188c767ed200948f00393875242bbce01e4835"
+      }
+    ]
+  },
+  "settings": {
+    "auto_fix_generated_markdown": true,
+    "encode_tags": false,
+    "externalMedia": true
+  },
+  "limits": [
+    "Custom extension stage hooks and macro values require the live gate.",
+    "Offline checks do not execute application scripts. Live acceptance is required for the final gate."
+  ],
+  "requestedSettings": {
+    "auto_fix_generated_markdown": true
+  }
+}

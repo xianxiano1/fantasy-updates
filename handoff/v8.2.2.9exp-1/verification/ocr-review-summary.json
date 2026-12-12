@@ -1,0 +1,149 @@
+{
+  "method": "Local OCR of the final original PNGs; inspect this text together with real-host geometry and click outcomes.",
+  "images": [
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "splash-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-splash-start.png",
+      "imageSha256": "4125f71b5789cb2f5465346526409d7c66f350a961fc2b23fe88d85caffdcd0a",
+      "width": 430,
+      "height": 932,
+      "wordCount": 30,
+      "meanConfidence": 58.1,
+      "text": "这 mA O 2 四 员 @ 国\noy\nFRA)\n原作 者 :YouYulun233 ,二\n‘4h xianxiano | 8.2.2,9exp-1\na]\nNPC 花 名 册\nJ]\n三 党\nNot connected to API!"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "splash-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-splash-end.png",
+      "imageSha256": "6407fe2f94d076d16ce3637c63d3c6651e9956bcb242f99ca9b184bc62694f8f",
+      "width": 430,
+      "height": 932,
+      "wordCount": 28,
+      "meanConfidence": 64.9,
+      "text": "= vo AE 2 Fi & © &\nFRA)\n想\n原作 者 :YouYulun233 ,二\n‘:xianxiano | 8.2.2,9exp-1\n=\nNPC 464\nA\nww.\n三 党\nNot connected to API!"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "settings-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-settings-start.png",
+      "imageSha256": "dc9e9074516d35de005f25f4f6a20d2406168a477da679af7cd227670d76ae40",
+      "width": 430,
+      "height": 932,
+      "wordCount": 55,
+      "meanConfidence": 72.4,
+      "text": "这 9ABa 四 品 @ 国\na\n0\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\neu\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= ee\n战斗 推演\nY meee\n多 主角 管\n从 理\n一 +\nNot connected to API!"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "settings-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-settings-end.png",
+      "imageSha256": "10c60ef1ee06a95b7f520f0710eea39c6a75e2b9b402a472f8fe2d1159b2c473",
+      "width": 430,
+      "height": 932,
+      "wordCount": 61,
+      "meanConfidence": 68.5,
+      "text": "关 mA 上 ao 四 品 @ 国\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\nconan)\n战斗 推演\nY Ab 于\no\n设置\niii\n多 主角 管\n从 理\n2\n一 +\nNot connected to API!"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "creation-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-creation-start.png",
+      "imageSha256": "6ef6e46117b2560230b475aebff6ad69459fb043161a7797187ec92d4cb8215b",
+      "width": 430,
+      "height": 932,
+      "wordCount": 94,
+      "meanConfidence": 77.6,
+      "text": "ST\nLIVING WORLD - 8.2.2.9exp-1\nfa\n异 界 新 生\n选择 你 的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\nAMAR\n默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 .\n搜索 世界 书 名 称\n\\\n国 Eldoria\n未 选 整 本 外 部 世界 书 ， 仅 按\n刷新 世界 书 列表\nBL ie 0\n一 +\nNot connected to API"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "srcdoc",
+      "label": "creation-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-srcdoc-creation-end.png",
+      "imageSha256": "a3073a4f0a05afcff54789c8387181ec2520d5ed8ed6f755fa4676ed0776d613",
+      "width": 430,
+      "height": 932,
+      "wordCount": 81,
+      "meanConfidence": 79.5,
+      "text": "的 宿命\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n|\nAMAR\n( 默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\nFEARS CATT\n刷新 世界 书 列表\n剩余 宿命 点 数 : 0\n返回 主 菜 单\n一 +\nNot connected to API"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "splash-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-splash-start.png",
+      "imageSha256": "467c6b98cb7c1e1a7900a9756542c396b42a9eafaecbcba3f1667f963921e5c6",
+      "width": 430,
+      "height": 932,
+      "wordCount": 36,
+      "meanConfidence": 65.7,
+      "text": "兰 间 人 A 目 2 四 品 @ 国\noy\nFRA)\n想\n原作 者 :YouYulun233 ,二\n创 xianxiano | 82.2.9exp-1\naa]\nNPC 464\n~\nv\n三 党\n可\nType a message, or /? for help"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "splash-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-splash-end.png",
+      "imageSha256": "0488f18321e3013f7a76509477d6a18a587b6630112ff280a5545b8cd201261a",
+      "width": 430,
+      "height": 932,
+      "wordCount": 29,
+      "meanConfidence": 72.6,
+      "text": "=VAARAROB\nFR)\n想\n原作 者 :YouYulun233 ,二\n创 xianxiano | 8.2.2,9exp-1\n=\nNPC 花 名 册\n4\nFS\n名\nYU\n=y\n可\nType a message, or /? for help"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "settings-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-settings-start.png",
+      "imageSha256": "88461dc08ba8b463f7b02c45b163a22aab7e0218a0fbd833c74b843abe0e3f9d",
+      "width": 430,
+      "height": 932,
+      "wordCount": 57,
+      "meanConfidence": 71.9,
+      "text": "= YAO DMS OB\na\n0\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\n战斗 推演\nY weee\n多 主角 管\n从 理\n|\n一 +\nType a message, or /? for help"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "settings-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-settings-end.png",
+      "imageSha256": "99fb5bbce0dadd54c7d0c51a3acf78c7b231c19e42d190e2da07c3b0b2fa481c",
+      "width": 430,
+      "height": 932,
+      "wordCount": 57,
+      "meanConfidence": 72.9,
+      "text": "=VAARASOB\n系统 设置\n区 : 字体 、API、\n清空\n界面 与 体验\n正文 与 正\nent\nA 则 设置\non\n© ane\n游玩 时 间\non™\n©\n统计\n游戏 与 世界\nou\n= Ree\nconan)\n战斗 推演\nY weee\no\n设置\niii\n多 主角 管\n从 理\n2\n可\n一 +\nType a message, or /? for help"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "creation-start",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-creation-start.png",
+      "imageSha256": "89af043b38fdeeb6b6c5f35641622d41a923dbbc2518a26ec497049fa41a3a2d",
+      "width": 430,
+      "height": 932,
+      "wordCount": 101,
+      "meanConfidence": 77.0,
+      "text": "ST\nLIVING WORLD - 8.2.2.9exp-1\nfa\n异 界 新 生\n选择 你 的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n\\\nAMAR\n| 默认 方案\nN\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\n未 选 整 本 外 部 世界 书 ， 仅 按\n刷新 世界 书 列表\nBL ie 0\n|\nType a message, or /? for help\n一 +"
+    },
+    {
+      "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+      "mode": "blob",
+      "label": "creation-end",
+      "path": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/exp9-1-final-acceptance-20261213/live-0-blob-creation-end.png",
+      "imageSha256": "977ec7a6babb5b08bf997203df5cd1f1753a3ebc3458b3e76f92333b13e56586",
+      "width": 430,
+      "height": 932,
+      "wordCount": 86,
+      "meanConfidence": 78.9,
+      "text": "的 宿命\n@\n全 局 设 定\n游玩 模式\n@ 默认 世界 观 (启用 前 缀 : @)\n© 沙 使 模式\n|\nAMAR\n( 默认 方案\n沙 盒 补 充 世界 书\n按 前 邹 读 取 世界 书 ; 也 可 匀 选 整 本 外 部\n世界 书 ，\n索 世 界 书 名 称\nWE Eldoria\nFEARS CATT\n刷新 世界 书 列表\n剩余 宿命 点 数 : 0\n返回 主 菜 单\n|\nType a message, or /? for help\n一 +"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "reviewer": "lead",
+  "inputSha256": "19fd366071f311865d4f4cf73a89105669bc2e72c3f16f8316eecc2e415ca901",
+  "method": "Tesseract chi_sim+eng on all 12 original PNGs, cross-checked against real-host DOM geometry and successful ordinary clicks. Vision bridge unavailable; no visual-model review claimed.",
+  "sourceComparison": "Only 8.2.2.9exp -> 8.2.2.9exp-1 version markers and scriptName changed from accepted 2026-12-12 exp.",
+  "screenshotEvidenceSha256": "bcddfa77fd2cd36ab7e389ca1b25128caa5b1e3def456a5d55a5eb889304b928",
+  "observations": [
+    "Both modes display 8.2.2.9exp-1 in startup/creation OCR; original credits present.",
+    "Settings heading and category text readable in both modes; DOM content width stays 307 px.",
+    "Creation end screenshots show remaining points 0 and return-to-main-menu button; ordinary return and reopen clicks succeed.",
+    "Uncaught page errors zero. Rerender/refresh, one iframe, host and iframe frame callbacks pass.",
+    "Formatting measurements remain below 5000 ms; warning measurements above 1000 ms retained in original report."
+  ],
+  "limitations": [
+    "Decorative text and some icon/button OCR is incomplete; corroborated using DOM and click outcomes.",
+    "Scope is readable frontend rendering and the recorded interactions, not full gameplay or live model output."
+  ]
+}

@@ -10,6 +10,7 @@ on:
       - '.github/workflows/verify-release-handoff.yml'
       - 'scripts/verify-delivery-handoff.py'
       - 'scripts/verify-exp8-1.py'
+      - 'scripts/verify-readable-release.py'
   pull_request:
     paths:
       - 'channels/**'
@@ -18,6 +19,7 @@ on:
       - '.github/workflows/verify-release-handoff.yml'
       - 'scripts/verify-delivery-handoff.py'
       - 'scripts/verify-exp8-1.py'
+      - 'scripts/verify-readable-release.py'
   workflow_dispatch:
 
 permissions:
@@ -49,6 +51,10 @@ jobs:
                   continue
               version = release['version']
               assert re.fullmatch(r'[0-9][a-zA-Z0-9.\-]{1,70}', version), 'Invalid version'
+              if version == '8.2.2.9exp-1':
+                  import runpy
+                  runpy.run_path('scripts/verify-readable-release.py')['verify'](root, channel, release)
+                  continue
               if version in ('8.2.2.8exp-1', '8.2.2.9exp'):
                   import runpy
                   runpy.run_path('scripts/verify-exp8-1.py')['verify'](root, channel, release)

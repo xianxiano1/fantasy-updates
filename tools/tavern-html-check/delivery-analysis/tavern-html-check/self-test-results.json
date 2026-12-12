@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "generatedAt": "2026-12-11T20:23:28.821Z",
+  "cases": 19,
+  "results": [
+    {
+      "name": "special-symbols-protected",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "code-block-punctuation-entities-restored",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "code-block-punctuation-entities-repair-off",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "inline-comments-preserve-asi",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "multiline-comments-preserve-asi",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "valid-default-pipeline",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "valid-repair-disabled",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "capture-substitution-corruption",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "script-integrity-after-host-formatting"
+    },
+    {
+      "name": "unresolved-macro",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "regex-replacement-and-macros"
+    },
+    {
+      "name": "entity-double-decoding",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "script-integrity-after-host-formatting"
+    },
+    {
+      "name": "inline-code-fence-preserved",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "inner-code-fence-corruption",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "script-integrity-after-host-formatting"
+    },
+    {
+      "name": "javascript-semantic-change",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "script-integrity-after-host-formatting"
+    },
+    {
+      "name": "css-descendant-selector-change",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "helper-integrity-srcdoc"
+    },
+    {
+      "name": "html-id-change",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "helper-integrity-srcdoc"
+    },
+    {
+      "name": "css-math-whitespace-preserved",
+      "expected": "pass",
+      "actual": "pass"
+    },
+    {
+      "name": "css-string-whitespace-change",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "helper-integrity-srcdoc"
+    },
+    {
+      "name": "css-math-value-change",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "helper-integrity-srcdoc"
+    },
+    {
+      "name": "regex-backtracking-timeout",
+      "expected": "reject",
+      "actual": "reject",
+      "failedStage": "regex-replacement-and-macros"
+    }
+  ]
+}

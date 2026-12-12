@@ -1,0 +1,16 @@
+{
+  "name": "fantasy-tavern-html-acceptance",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tavern regex HTML transport, timeout and real-host acceptance checks",
+  "scripts": {
+    "check": "node check.cjs",
+    "test": "node self-test.cjs"
+  },
+  "dependencies": {
+    "postcss": "8.5.6",
+    "postcss-selector-parser": "7.1.0",
+    "postcss-value-parser": "4.2.0"
+  },
+  "engines": { "node": ">=20" }
+}

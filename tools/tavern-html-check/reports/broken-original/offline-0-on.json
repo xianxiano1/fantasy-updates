@@ -1,0 +1,25 @@
+{
+  "passed": false,
+  "input": "/sdcard/Download/DSH-Go/异界幻想-8.2.2.9exp-无编码封装前端.json",
+  "failedStage": "default-markdown-auto-repair",
+  "timeoutMs": 3000,
+  "stages": [
+    {
+      "name": "load-host-source",
+      "passed": true,
+      "milliseconds": 628
+    },
+    {
+      "name": "regex-replacement-and-macros",
+      "passed": true,
+      "milliseconds": 16,
+      "bytes": 5431888,
+      "sha256": "71bba3ab84ec885e36706b7893d5d7610d895bfed2e0812e445a6667af2f812e"
+    }
+  ],
+  "error": "Stage timed out and its isolated worker was terminated",
+  "tail": "",
+  "requestedSettings": {
+    "auto_fix_generated_markdown": true
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "method": "Published source checksum; JavaScript AST equivalence, exact RegExp pattern and String.raw value preservation; actual default Markdown repair; Tavern formatting simulation. Live acceptance is a separate gate.",
+  "results": [
+    {
+      "version": "8.2.2.9exp",
+      "originalSha256": "75fa4c620b4354ee8437ce92fca83716f36c003709b35ca4f4cee1277ca2ef01",
+      "decodedSourceSha256": "7652384e96d8ad129b3c9ee8f9a19fae941037dbcd49d752f37c24a42a33e14a",
+      "output": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-无编码封装修复前端.json",
+      "bytes": 5645862,
+      "sha256": "6c94cc686b8a7b504090403bf3e664f376151d7646a3a3b2b1bd616527d6e2e8",
+      "originalBytes": 7169560,
+      "reductionPercent": 21.3,
+      "scriptsDecoded": 28,
+      "scriptsSyntaxPassed": 28,
+      "scriptSemanticsPreserved": true,
+      "tavernFormattingSimulationPassed": true,
+      "metadataPreserved": true
+    },
+    {
+      "version": "8.2.2.9exp-lab.1",
+      "originalSha256": "59038d2e2877a6de253f2fe125029decf98027624e4b412bd6392de0d3a159e5",
+      "decodedSourceSha256": "5597c45404bc72f4bef0afeff3a499b3249f46bac274ee0ddf3312c4d1f79279",
+      "output": "/root/workspace/fantasy-updater-json-fix/delivery-analysis/readable-fast-20261212/异界幻想-8.2.2.9exp-lab.1-无编码封装修复前端.json",
+      "bytes": 5766172,
+      "sha256": "41b3f32fa49365c882df17da544e1b028f71f59ad34dc6c48655b97f2c390b6e",
+      "originalBytes": 7283072,
+      "reductionPercent": 20.8,
+      "scriptsDecoded": 27,
+      "scriptsSyntaxPassed": 27,
+      "scriptSemanticsPreserved": true,
+      "tavernFormattingSimulationPassed": true,
+      "metadataPreserved": true
+    }
+  ]
+}

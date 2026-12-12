@@ -1,8 +1,8 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.8exp-1**。
+当前预览包：**异界幻想 8.2.2.9exp-1**。
 
-8.2.2.8exp 已撤回；当前修复版为 8.2.2.8exp-1。
+换为非编码版。
 
 ## 许可证
 
@@ -67,13 +67,13 @@
 
 ## 下载
 
-
-- [完整前端正则 JSON](releases/v8.2.2.8exp-1/frontend.json)
-- [配套世界书](releases/v8.2.2.8exp-1/worldbook.json)
-- [版本信息](releases/v8.2.2.8exp-1/manifest.json)
-- [源码与验证](handoff/v8.2.2.8exp-1/README.md)
-- [完整源码 ZIP](handoff/v8.2.2.8exp-1/source-8.2.2.8exp-1.zip)
-- [当前验证](handoff/v8.2.2.8exp-1/verification.json)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-1/frontend.json)
+- [配套世界书](releases/v8.2.2.9exp-1/worldbook.json)
+- [版本信息](releases/v8.2.2.9exp-1/manifest.json)
+- [源码与验证](handoff/v8.2.2.9exp-1/README.md)
+- [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-1)
+- [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
+- [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
 ## 历史版本
 
