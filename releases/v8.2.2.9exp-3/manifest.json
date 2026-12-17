@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.9exp-3",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.9exp-3",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-3",
+  "notes": [
+    "修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题，正则 id 变了也能找到。",
+    "修复成就证据校验：只认本轮、本人、AI 正文的连续原文（至少8字）；修复 update 直接完成成就、改奖励提前发放、旧成就进度报错。",
+    "修复主线写档时 achievements 顶层镜像漏同步；修复成就导入/管理的越权与脚本注入问题。",
+    "手机端首屏改为异步加载：gzip 加载壳 + IndexedDB 缓存，不访问 GitHub；同时修复提示词、存档迁移和内联 Dexie 问题。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 1927708,
+    "sha256": "db75f52d1b9030fa396b83809df1c12f2897f9432849e8c14915fb43b092febd",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.9exp-3"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
