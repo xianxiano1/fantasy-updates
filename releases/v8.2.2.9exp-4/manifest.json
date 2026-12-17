@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.9exp-4",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.9exp-4",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-4",
+  "notes": [
+    "修复进入存档后右侧紫色竖条：去掉打包时残留在 HTML 末尾的 Markdown 围栏，避免它变成 iframe body 的文本节点，把游戏面板挤窄约 10px。",
+    "修复手机/全屏下加载壳高度只有 150px、内容被裁切：保留 TavernHelper 的 overflow:hidden、iframe 高度和视口变量，恢复 --TH-viewport-height。",
+    "修复变量 AI 看不到现有自定义成就数据：提示词附带当前玩家可管理的自定义成就（id、名称、owner、品质、描述、条件、奖励、完成状态、进度 key），补读请求也携带。",
+    "修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题，正则 id 变了也能找到。",
+    "保留成就证据校验、写档镜像和导入安全修复；手机端使用 gzip 加载壳 + IndexedDB 缓存，不访问 GitHub。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 1930608,
+    "sha256": "17aadcf4677fbd1969c18fd1b5cab3dee033a91cb0d8075967680b6d54dd3991",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.9exp-4"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
