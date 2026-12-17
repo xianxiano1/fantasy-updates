@@ -2,7 +2,7 @@
 
 卡来自类脑社区。原作 youyujun233，二创 xianxiano。
 
-本文件是事后补齐的交接说明：exp-3 发布时没有带 handoff。源码包由发布文件反推重建，并已实测可逐字节重建出与发布一致的 `frontend.json`。
+本文件是事后补齐的交接说明：exp-3 发布时没有带 handoff。源码包由发布文件反推重建，并已实测可重建出与发布一致的 `frontend.json`（本机 Windows 逐字节一致）。
 
 ## 本版改动
 
@@ -29,11 +29,11 @@
     cd source-8.2.2.9exp-3
     python -X utf8 build_release.py
 
-重建出的 `frontend.json` 与发布的 `frontend.json` 逐字节一致。
+本机（Windows，zlib 1.3.1）重建出的 `frontend.json` 与发布文件逐字节一致。不同 zlib 版本下 gzip 压缩流字节可能不同；校验会比较除载荷外的字段与加载壳文本，并确认载荷解压出的 HTML 一致。
 
 ## 验证
 
-- 2026-12-17 补齐时验证：源码包干净重建出的 `frontend.json` 与发布文件逐字节一致；通道 / manifest / 产物哈希一致；加载壳 gzip 载荷解压后与 `frontend.html` 一致。
+- 2026-12-17 补齐时验证：源码包干净重建出的 `frontend.json` 与发布文件一致（本机 Windows 逐字节一致，跨 zlib 版本按内容比对）；通道 / manifest / 产物哈希一致；加载壳 gzip 载荷解压后与 `frontend.html` 一致。
 - 本版发布时的功能验证记录见 Release 页面与仓库提交历史。
 - 已知问题：exp-3 手机全屏下加载壳高度只有 150px，进入存档后右侧有紫色竖条；这两项在 exp-4 修复。
 

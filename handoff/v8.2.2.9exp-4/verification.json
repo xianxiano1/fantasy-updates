@@ -154,6 +154,7 @@
   "notes": [
     "源码包内的 build_release.py 可从 game-exp.html 重建出与发布逐字节一致的 frontend.json。",
     "用户导出存档仅用于测试，仓库只保留统计摘要，不含存档正文。",
-    "exp-2 的 handoff 是旧格式，本版起使用 fantasy-handoff-v2。"
+    "exp-2 的 handoff 是旧格式，本版起使用 fantasy-handoff-v2。",
+    "跨平台重建按内容等价校验：不同 zlib 版本 gzip 压缩流字节可能不同，除 payload 外的字段、加载壳文本与解压后的 HTML 必须一致。"
   ]
 }

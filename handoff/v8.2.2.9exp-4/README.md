@@ -28,7 +28,7 @@
     cd source-8.2.2.9exp-4
     python -X utf8 build_release.py
 
-重建出的 `frontend.json` 与发布的 `frontend.json` 逐字节一致。
+本机（Windows，zlib 1.3.1）重建出的 `frontend.json` 与发布文件逐字节一致。不同 zlib 版本下 gzip 压缩流字节可能不同；校验会比较除载荷外的字段与加载壳文本，并确认载荷解压出的 HTML 一致。
 
 ## 验证
 

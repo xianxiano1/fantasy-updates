@@ -20,6 +20,7 @@ import zipfile
 
 HEX64 = re.compile(r'[0-9a-f]{64}')
 REQUIRED_FILES = ('README.md', 'verification.json', 'SHA256SUMS')
+PAYLOAD_RE = re.compile(r'(<textarea id="fantasy-payload" hidden>)([A-Za-z0-9+/=]+)(</textarea>)')
 
 
 def sha(data):
@@ -29,6 +30,28 @@ def sha(data):
 def require(ok, message):
     if not ok:
         raise ValueError(message)
+
+
+def loader_without_payload(replace_string):
+    match = PAYLOAD_RE.search(replace_string)
+    require(match is not None, 'Loader payload not found in replaceString')
+    return replace_string[:match.start(2)] + '{{PAYLOAD}}' + replace_string[match.end(2):]
+
+
+def assert_rebuilt_frontend(rebuilt_bytes, released_bytes, html_bytes):
+    """The rebuild must match the release; gzip stream bytes may differ across zlib versions."""
+    if rebuilt_bytes == released_bytes:
+        return
+    rebuilt = json.loads(rebuilt_bytes)
+    released = json.loads(released_bytes)
+    require({k: v for k, v in rebuilt.items() if k != 'replaceString'} ==
+            {k: v for k, v in released.items() if k != 'replaceString'},
+            'Clean rebuild changed frontend metadata')
+    require(loader_without_payload(rebuilt['replaceString']) == loader_without_payload(released['replaceString']),
+            'Clean rebuild changed the loader outside the gzip payload')
+    match = PAYLOAD_RE.search(rebuilt['replaceString'])
+    require(gzip.decompress(base64.b64decode(match.group(2))) == html_bytes,
+            'Clean rebuild payload does not decompress to the released frontend.html')
 
 
 def verify(root, channel, release):
@@ -113,8 +136,8 @@ def verify(root, channel, release):
         result = subprocess.run([sys.executable, '-X', 'utf8', 'build_release.py'], cwd=project,
                                 capture_output=True, text=True, timeout=600)
         require(result.returncode == 0, 'Clean rebuild failed: ' + (result.stderr or '')[-500:])
-        require((project / 'frontend.json').read_bytes() == front_bytes,
-                'Clean rebuild does not reproduce the released frontend.json')
+        assert_rebuilt_frontend((project / 'frontend.json').read_bytes(), front_bytes, html_bytes)
+        require((project / 'frontend.html').read_bytes() == html_bytes, 'Clean rebuild changed frontend.html')
 
     # Recorded functional checks (readable-era releases list their required checks).
     tests = evidence.get('tests', {})
