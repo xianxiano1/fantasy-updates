@@ -1,0 +1,348 @@
+{
+  "version": "8.2.2.9exp-2",
+  "sourceSha256": "ea8e6e4bbbc8306dc98f4d99ce6b1ccaff5da332f1000674aa4e6a2fc4e668ab",
+  "testedAt": "2026-12-17T07:58:52.548031+00:00",
+  "allPassed": false,
+  "syntax": {
+    "inlineScriptsChecked": 28,
+    "externalScripts": 0
+  },
+  "counts": {
+    "total": 485,
+    "passed": 479,
+    "failed": 6
+  },
+  "suites": [
+    {
+      "suite": "playtime-focus-tests.cjs",
+      "suiteSha256": "c731b29ff9ca69d955061d3ff7929afc81e101b7a624e0c5a8af35c76404d249",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "variable-repair-flow-tests.cjs",
+      "suiteSha256": "1f47bd20ff713c2ee63f9707802b77e7703473a537098642ccc33922670a1167",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "variable-safety-tests.cjs",
+      "suiteSha256": "d1325d588994a53f37f3d4f7d3db01142c2073835a22832004f4a7f1ec99440b",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "mail-context-tests.cjs",
+      "suiteSha256": "a01b9c96a907cfdfa5c6e172ff9169dd2b4e3a582740c6ff70d802c632eef365",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 30,
+        "passed": 30,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "feature-tests.cjs",
+      "suiteSha256": "8f008b2a2b99b552c40d6d8e5ff62cb00975583e8a0c4f7a2b10281cf8a88517",
+      "exitCode": 1,
+      "passed": false,
+      "counts": {
+        "total": 52,
+        "passed": 51,
+        "failed": 1
+      },
+      "failureOutput": "PASS 聚合：预览显示实际前后值，确认前不落盘\nPASS 聚合：取消预览保留整个存档和内存\nPASS 聚合：关闭按钮等于取消\nPASS 聚合：Escape 等于取消\nPASS 聚合：移除预览窗口也取消\nPASS 聚合：描述弹窗取消零请求\nPASS 聚合：空要求零请求\nPASS 聚合：实际输入弹窗和预览衔接\nPASS 聚合技能：新增并持久化拥有者\nPASS 聚合物品：新增、更新、删除\nPASS 聚合人物：修改状态与动机\nPASS 聚合任务：新增、更新、删除\nPASS 聚合领地：创建、指标设置、增减、资料更新\nPASS 聚合领地：职位、住宅、房间、家具、领地事件\nPASS 聚合关系：单向描述态度更新与解除\nPASS 聚合地图与图鉴：专用指令可落盘\nPASS 聚合日历：新增、删除\nFAIL 错误回包：混合有效非法指令整块拒绝 AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n... Skipped lines\n\n  {\n    data: {\n      frontendConfig: {\n        playerMemo: {\n          aiReminderEnabled: false,\n...\n              '2': '人类|旅人',\n+             '20': 'isPresent:true|mapId:AT_71299978ff6448f2bc3f67f4dda413bc',\n-             '20': 'isPresent:true',\n              '22': '[]',\n              '25': '[]',\n              '26': '蓝发',\n              '27': '[]',\n              '28': '0',\n              '3': '冷静',\n+             '4': '不应保存',\n-             '4': '正常',\n              '5': '20',\n              '6': '100|100',\n              '7': '100|100',\n              '8': '旅人',\n              '9': '1'\n...\n              '9': '背包',\n+             _acquiredOrder: 14\n            }\n          },\n          '10': {},\n          '2': {},\n          '3': {},\n...\n          ],\n+         '40': {\n+           AT_71299978ff6448f2bc3f67f4dda413bc: {\n+             '0': 'AT_71299978ff6448f2bc3f67f4dda413bc',\n+             '1': '测试镇',\n+             '2': [\n+               {\n+                 description: '',\n+                 name: '旅馆',\n+                 parent: ''\n+               }\n+             ]\n+           }\n+         },\n-         '40': {},\n          '41': {},\n          '5': [\n            {\n              '0': '1年1月2日',\n              '1': '测试镇',\n...\n          '8': {},\n+         _abilitiesV82: {},\n+         _abilityLibraryV82: {\n+           definitions: {},\n+           next: 1,\n+           version: 1\n+         },\n+         _relationsV82: {\n+           edges: {},\n+           history: [],\n+           legacy: {\n+             B1: '0:2166136261',\n+             C1: '0:2166136261'\n+           },\n+           naming: '15:3434812030',\n+           version: 1\n+         },\n+         v660MapId: 'AT_71299978ff6448f2bc3f67f4dda413bc'\n        },\n        largeCount: 0\n      }\n    },\n    name: 'qa-A'\n\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\feature-tests.cjs:25:148\n    at async test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\feature-tests.cjs:3:63)\n    at async C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\feature-tests.cjs:25:1\nPASS 错误回包：小总结越界整块拒绝\nPASS 错误回包：执行失败整块拒绝\nPASS API 异常：释放任务后可以重试\nPASS 切档：等聚合回包时切换，两个存档都保持原值\nPASS 切档：聚合预览时切换会关闭预览并取消\nPASS 切档：填写聚合要求时切换，零请求\nPASS 并发：预览期间有数据改动则拒绝旧确认\nPASS 并发：等待回包期间同字段更改被保留\nPASS 防重复：预览待确认时再次提交不产生新请求\nPASS 提示词：含任务、领地、关系及日历协议和已有日历\nPASS 聚合保留日历与记录 ID，不发送世界或领地推演正文\nPASS 提示词：关系当前独立态度可读，历史不入模\nPASS 重生：默认弹窗、取消零请求\nPASS 重生：有补充则先预览，确认前正文及 Store 均不写入\nPASS 重生：取消预览保留正文、快照、Store\nPASS 重生：留空补充直接完成，无第二次弹窗\nPASS 重生：仅空格按留空处理\nPASS 重生：关闭开关直接处理，无补充和预览弹窗\nPASS 开关：保存后重新读取保持关闭\nPASS 重生上下文：当前与前一轮正文、补充优先且无旧指令思考\nPASS 自动结算：开启开关也不弹补充或确认窗口\nPASS 重新应用变量：无模型请求、无补充或确认窗口\nPASS 重生切档：等回包期间切换，拒绝旧结果\nPASS 重生切档：预览期间切换会关闭并取消\nPASS 重生并发：预览期间正文编辑使确认失效\nPASS 预览安全：AI 文本作为纯文本，不执行 HTML\nPASS 预览取消：新增 NPC 不提前授予可见性\nPASS 预览确认：新增 NPC 可见性与数据共同保存\nPASS 开关刷新：重建网页后仍保留关闭值\nPASS 历史楼层：确认仅更新该楼层快照和指令\nPASS 重生预览：取消时设置库与属性点也保持原值\nPASS 确认写入：复用已计算结果，不重新执行指令\nPASS 切换角色：预览期间换人后旧确认失效\nPASS 空回包：不写入且给出无指令提示\nRESULT {\"total\":52,\"passed\":51,\"failed\":1}\n\n"
+    },
+    {
+      "suite": "task-settlement-tests.cjs",
+      "suiteSha256": "ff161bfa5d274377865f0294c5150365d6dbe6a1917bfb307b3c7d5367cc3533",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "review-v4-tests.cjs",
+      "suiteSha256": "6f471f32a9c4a75556af2526a5b60be1d588a9f3a74ea08d86d82749bd551633",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "boundary-tests.cjs",
+      "suiteSha256": "7b62ebc76695b85963c89d4ca3f3dea821a115cecd8a115a52e071cecf4a67e1",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 16,
+        "passed": 16,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "robustness-tests.cjs",
+      "suiteSha256": "a204e61437594962892e6a91260f9063eb12664a2dfee2a28873df4230c2454a",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "updater-startup-tests.cjs",
+      "suiteSha256": "e17dfe7663e84f90dab9fd0692a23176c8740754ad4fd74a5dfefffbe6349878",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 22,
+        "passed": 22,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "playtime-statistics-tests.cjs",
+      "suiteSha256": "e63666e034b96fd35bb30ab5d8fbfe65d519e7ad8adb6b1017ce65281bae982a",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "updater-core-tests.cjs",
+      "suiteSha256": "19b8d0b2aca6dd7c64f11c4c9adafc5cf28b9eb0cc3436493574e2b117516387",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 44,
+        "passed": 44,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "updater-tavern-tests.cjs",
+      "suiteSha256": "cdc5ec46b87ff71ec67a29820fa7f407c9767ab41419a2198d13f22b3aa0eb07",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "chapter-summary-tests.cjs",
+      "suiteSha256": "44b67fb4d9ed9d3eb8555ae34fae087bd801a9077fa35875d24994103a3e4838",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "passed": 7,
+        "failed": 0,
+        "total": 7
+      }
+    },
+    {
+      "suite": "chapter-summary-flow-tests.cjs",
+      "suiteSha256": "68d2122241e3f04fbc2e8c20987f531ceb193e9255df63680b7f8465902457eb",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "history-preparation-tests.cjs",
+      "suiteSha256": "5fb781d63b81eab85933705aded14cf107fdbeab96c49bcbfdab50cd04db592b",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 5,
+        "passed": 5,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "leaderboard-tests.cjs",
+      "suiteSha256": "4c6cbe0d28019fb06cece6ea66a72145fef1f390fec50526c08825b0d63c876c",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 10,
+        "passed": 10,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "runtime-performance-tests.cjs",
+      "suiteSha256": "cc0fe88840c22c25f6886c8499a190c3fa2c26b3494a45339adb648c2b87c84d",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 29,
+        "passed": 29,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "performance-diagnosis-tests.cjs",
+      "suiteSha256": "e46f5a9c25af3b8b09793d8ca166a9400bbde3991a99d531a76ed8dc59e5dc4a",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 13,
+        "passed": 13,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "diagnostic-audit-tests.cjs",
+      "suiteSha256": "8345ac0b121b9d5f786b5fa80d59ca9644f49df09735d78a543bf33b64a9a6a6",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 25,
+        "passed": 25,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "diagnostic-measure-tests.cjs",
+      "suiteSha256": "ca030b4c33a8ae21f7da2eafe68a94ac0068d75746d7833299f79674bff183a4",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "diagnostic-collector-tests.cjs",
+      "suiteSha256": "12e005bb2561ada247fca4a453872a2e148afbbb032c0178e644171da81043c1",
+      "exitCode": 1,
+      "passed": false,
+      "counts": {
+        "total": 25,
+        "passed": 21,
+        "failed": 4
+      },
+      "failureOutput": "PASS triage_distinguishes_request_errors_text_removal_and_wait_from_main_thread_work\nPASS newest_snapshot_is_checked_first_and_keeps_specific_code\nPASS snapshot_valid_and_invalid_json_are_reported\nPASS large_snapshots_are_explicitly_skipped\nPASS snapshot_validation_is_bounded_for_long_history\nPASS snapshot_deadline_reports_partial_coverage\nPASS worker_bounds_deep_wide_and_cyclic_metadata\nPASS local_projection_skips_getters_and_yields\nPASS safe_error_logging_does_not_stringify_unbounded_objects\nPASS client_uses_one_worker_for_concurrent_collection\nPASS closing_cancels_worker_and_releases_resources\nPASS unresponsive_worker_times_out_and_terminates\nPASS local_evidence_timeout_covers_pre_worker_phase\nPASS cancellation_releases_stalled_local_evidence\nPASS diagnostic_config_summary_never_reads_large_prompt_fields\nPASS worker_error_returns_structured_coverage_failure\nPASS unsupported_worker_never_reads_archive_on_main_thread\nPASS inline_worker_source_survives_regex_replacement_transport\nPASS common_credentials_and_url_passwords_are_redacted\nPASS cancellation_interrupts_local_projection\nPASS prototype_names_are_counted_as_literal_log_categories\nRESULT {\"total\":25,\"passed\":21,\"failed\":4}\n\nFAIL compiled_worker_decodes_and_checks_existing_snapshot_codec SyntaxError: Bad escaped character in JSON at position 3 (line 1 column 4)\n    at JSON.parse (<anonymous>)\n    at compiled (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:6:196)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:45:556\n    at test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:4:39)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:45:8\nFAIL decoder_aborts_forged_small_header_before_large_output_join SyntaxError: Bad escaped character in JSON at position 3 (line 1 column 4)\n    at JSON.parse (<anonymous>)\n    at compiled (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:6:196)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:46:469\n    at test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:4:39)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:46:8\nFAIL worker_reads_actual_indexeddb_without_writes SyntaxError: Bad escaped character in JSON at position 3 (line 1 column 4)\n    at JSON.parse (<anonymous>)\n    at compiled (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:6:196)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:58:785\n    at async test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:4:33)\n    at async C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:58:2\nFAIL prefixed_credential_fields_are_redacted_without_losing_usage_counts SyntaxError: Bad escaped character in JSON at position 3 (line 1 column 4)\n    at JSON.parse (<anonymous>)\n    at compiled (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:6:196)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:61:342\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:61:448\n    at async test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:4:33)\n    at async C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\diagnostic-collector-tests.cjs:61:2\n"
+    },
+    {
+      "suite": "exp-integration-tests.cjs",
+      "suiteSha256": "4f760331fe8aebec8c00129d6e109ca8c1e3c699e5f63ceb61b20e1f31c94572",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 15,
+        "passed": 15,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "fix-updater-tests.cjs",
+      "suiteSha256": "2bff1085358898278e13a63891ac552429ad013ee6117c56b34ee5b73bf509bd",
+      "exitCode": 1,
+      "passed": false,
+      "counts": {
+        "total": 18,
+        "passed": 17,
+        "failed": 1
+      },
+      "failureOutput": "-   \"    const abortError = () => Object.assign(new Error('操作已取消'), {name: 'AbortError'});\\r\\n\" +\n-   '    const assert = (condition, message) => { if (!condition) throw new Error(message); };\\r\\n' +\n-   '    const replacement = row => text(row?.replace_string ?? row?.replaceString);\\r\\n' +\n-   '    const regexName = row => text(row?.script_name ?? row?.scriptName);\\r\\n' +\n-   '\\r\\n' +\n-   '    function fields(value, allowed, required = allowed) {\\r\\n' +\n-   \"        return !!value && typeof value === 'object' && !Array.isArray(value) &&\\r\\n\" +\n-   '            [Object.prototype, null].includes(Object.getPrototypeOf(value)) &&\\r\\n' +\n-   '            Object.keys(value).every(key => allowed.includes(key)) &&\\r\\n' +\n-   '            required.every(key => Object.prototype.hasOwnProperty.call(value, key));\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function publicNickname(value) {\\r\\n' +\n-   \"        const error = '公开昵称包含敏感或可疑内容，请换一个昵称';\\r\\n\" +\n-   \"        assert(typeof value === 'string' && value.length <= 256 && !/[\\\\p{Cc}\\\\p{Cf}]/u.test(value), error);\\r\\n\" +\n-   \"        const result = value.normalize('NFC').trim().replace(/\\\\s+/g, ' ');\\r\\n\" +\n-   '        assert(/^[\\\\p{L}\\\\p{N}_· -]{1,24}$/u.test(result), error);\\r\\n' +\n-   \"        const folded = result.normalize('NFKC').toLowerCase(), compact = folded.replace(/[ _·-]/g, '');\\r\\n\" +\n-   \"        assert(!/^\\\\p{N}{6,}$/u.test(result.replace(/[ _·-]/g, '')) && !/^\\\\p{N}{6,}$/u.test(compact) &&\\r\\n\" +\n-   '            !/http|www|javascript|apikey|apitoken|accesstoken|refreshtoken|privatekey|clientsecret|secret|password|passwd|authorization|bearer|credential|密钥|令牌|密码|授权/.test(compact) &&\\r\\n' +\n-   '            !/(?:(?:sk|pk|rk|ghp|gho|ghu|ghs|ghr|github_pat|xox[baprs])[_-][a-z0-9_-]{4,}|(?:aiza|akia|asia)[a-z0-9]{8,})/.test(folded) &&\\r\\n' +\n-   '            !/[a-f0-9]{12,}|[a-z0-9]{16,}/.test(compact), error);\\r\\n' +\n-   '        return result;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function parseJsonData(source) {\\r\\n' +\n-   '        const value = JSON.parse(source), stack = [];\\r\\n' +\n-   '        for (let i = 0; i < source.length; i++) {\\r\\n' +\n-   '            const char = source[i], parent = stack[stack.length - 1];\\r\\n' +\n-   `            if (char === '\"') {\\r\\n` +\n-   '                const start = i++;\\r\\n' +\n-   `                while (i < source.length) { if (source[i] === '\\\\\\\\') i += 2; else if (source[i++] === '\"') break; }\\r\\n` +\n-   '                if (parent?.key) {\\r\\n' +\n-   \"                    assert(i - start <= 512, '联网数据字段名过长');\\r\\n\" +\n-   '                    const key = JSON.parse(source.slice(start, i));\\r\\n' +\n-   \"                    assert(!['__proto__', 'constructor', 'prototype'].includes(key) && !parent.keys.has(key), '联网数据字段重复或不安全');\\r\\n\" +\n-   '                    parent.keys.add(key); parent.key = false;\\r\\n' +\n-   '                }\\r\\n' +\n-   '                i--;\\r\\n' +\n-   \"            } else if (char === '{' || char === '[') {\\r\\n\" +\n-   \"                assert(stack.length < 64, '联网数据嵌套超过上限');\\r\\n\" +\n-   \"                stack.push({object: char === '{', key: char === '{', keys: new Set()});\\r\\n\" +\n-   \"            } else if (char === '}' || char === ']') stack.pop();\\r\\n\" +\n-   \"            else if (char === ',' && parent?.object) parent.key = true;\\r\\n\" +\n-   \"            else if (char === ':' && parent?.object) parent.key = false;\\r\\n\" +\n-   '        }\\r\\n' +\n-   '        return value;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    async function readJsonData(response, limit, signal) {\\r\\n' +\n-   \"        assert(response.ok && !response.redirected, '联网服务响应异常');\\r\\n\" +\n-   \"        assert(/^application\\\\/json(?:\\\\s*;|$)/i.test(response.headers?.get('content-type') || ''), '联网服务必须返回 JSON 数据');\\r\\n\" +\n-   \"        const length = response.headers.get('content-length');\\r\\n\" +\n-   \"        assert(length === null || (/^\\\\d+$/.test(length) && Number(length) <= limit), '联网数据超过读取上限');\\r\\n\" +\n-   '        const reader = response.body?.getReader();\\r\\n' +\n-   \"        assert(reader, '联网数据读取失败');\\r\\n\" +\n-   '        const chunks = []; let size = 0;\\r\\n' +\n-   '        try {\\r\\n' +\n-   '            while (true) {\\r\\n' +\n-   '                if (signal?.aborted) throw abortError();\\r\\n' +\n-   '                const next = await reader.read(); if (next.done) break;\\r\\n' +\n-   '                size += next.value.byteLength;\\r\\n' +\n-   \"                if (size > limit) { await reader.cancel(); throw new Error('联网数据超过读取上限'); }\\r\\n\" +\n-   '                chunks.push(next.value);\\r\\n' +\n-   '            }\\r\\n' +\n-   '        } finally { reader.releaseLock(); }\\r\\n' +\n-   '        if (signal?.aborted) throw abortError();\\r\\n' +\n-   '        const bytes = new Uint8Array(size); let offset = 0;\\r\\n' +\n-   '        for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }\\r\\n' +\n-   \"        try { return parseJsonData(new TextDecoder('utf-8', {fatal: true}).decode(bytes)); }\\r\\n\" +\n-   \"        catch (_) { throw new Error('联网服务返回了无效的 JSON 数据'); }\\r\\n\" +\n-   '    }\\r\\n' +\n-   '    function trustedUrl(value, base = SOURCE_BASE) {\\r\\n' +\n-   '        const url = new URL(value, base);\\r\\n' +\n-   \"        assert(url.protocol === 'https:' && !url.username && !url.password && !url.search && !url.hash,\\r\\n\" +\n-   \"            '更新文件地址无效');\\r\\n\" +\n-   \"        assert(url.origin === 'https://raw.githubusercontent.com' && url.pathname.startsWith('/xianxiano1/fantasy-updates/main/') &&\\r\\n\" +\n-   '            !/%|\\\\\\\\/.test(url.pathname),\\r\\n' +\n-   \"            '更新文件不属于当前发布源');\\r\\n\" +\n-   '        return url.href;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function releasePage(value) {\\r\\n' +\n-   \"        if (!value) return 'https://github.com/xianxiano1/fantasy-updates/releases';\\r\\n\" +\n-   '        const url = new URL(value);\\r\\n' +\n-   \"        assert(url.origin === 'https://github.com' && !url.username && !url.password && !url.search && !url.hash &&\\r\\n\" +\n-   \"            /^\\\\/xianxiano1\\\\/fantasy-updates\\\\/releases(?:\\\\/tag\\\\/v?[0-9][a-z0-9.-]{1,70})?\\\\/?$/.test(url.pathname), '发布页地址无效');\\r\\n\" +\n-   '        return url.href;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function compareVersions(left, right) {\\r\\n' +\n-   '        const parse = version => {\\r\\n' +\n-   '            const match = /^v?(\\\\d+(?:\\\\.\\\\d+){1,4})(?:-?(stable|preview|exp)(?:-v?(\\\\d+))?)?$/.exec(version);\\r\\n' +\n-   \"            assert(typeof version === 'string' && version.length <= 32 && match && match[0] === version, '版本号格式无效');\\r\\n\" +\n-   \"            return {numbers: match[1].split('.').map(Number), kind: match[2] || 'stable', revision: Number(match[3] || 0)};\\r\\n\" +\n-   '        };\\r\\n' +\n-   '        const a = parse(left), b = parse(right);\\r\\n' +\n-   '        for (let i = 0; i < Math.max(a.numbers.length, b.numbers.length); i++) {\\r\\n' +\n-   '            const diff = (a.numbers[i] || 0) - (b.numbers[i] || 0);\\r\\n' +\n-   '            if (diff) return Math.sign(diff);\\r\\n' +\n-   '        }\\r\\n' +\n-   \"        if (a.kind === 'stable' && b.kind !== 'stable') return 1;\\r\\n\" +\n-   \"        if (a.kind !== 'stable' && b.kind === 'stable') return -1;\\r\\n\" +\n-   '        return Math.sign(a.revision - b.revision);\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function validateFile(spec, expectedName) {\\r\\n' +\n-   \"        assert(spec && spec.file === expectedName && typeof spec.sha256 === 'string' && /^[a-f0-9]{64}$/i.test(spec.sha256) && spec.sha256.length === 64 &&\\r\\n\" +\n-   \"            Number.isSafeInteger(spec.bytes) && spec.bytes > 0 && spec.bytes <= MAX_FILE, '发布文件校验信息不完整');\\r\\n\" +\n-   '        return spec;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function validateManifest(manifest, channel, version) {\\r\\n' +\n-   \"        assert(fields(manifest, ['schemaVersion', 'channel', 'version', 'title', 'page', 'notes', 'frontend', 'worldbook'],\\r\\n\" +\n-   \"            ['schemaVersion', 'channel', 'version', 'frontend', 'worldbook']) &&\\r\\n\" +\n-   \"            fields(manifest.frontend, ['file', 'bytes', 'sha256', 'scriptId', 'scriptName'], ['file', 'bytes', 'sha256', 'scriptId']) &&\\r\\n\" +\n-   \"            fields(manifest.worldbook, ['file', 'bytes', 'sha256', 'name', 'entries']) &&\\r\\n\" +\n-   \"            (manifest.title === undefined || (typeof manifest.title === 'string' && manifest.title.length <= 160)) &&\\r\\n\" +\n-   \"            (manifest.notes === undefined || (Array.isArray(manifest.notes) && manifest.notes.length <= 30 && manifest.notes.every(note => typeof note === 'string' && note.length <= 3000))) &&\\r\\n\" +\n-   '            manifest.schemaVersion === 1 && manifest.channel === channel && manifest.version === version,\\r\\n' +\n-   \"            '版本清单与所选更新通道不一致');\\r\\n\" +\n-   '        compareVersions(version, BUILD.version);\\r\\n' +\n-   \"        validateFile(manifest.frontend, 'frontend.json');\\r\\n\" +\n-   \"        validateFile(manifest.worldbook, 'worldbook.json');\\r\\n\" +\n-   \"        assert(manifest.frontend.scriptId === SCRIPT_ID, '此版本不属于异界幻想前端');\\r\\n\" +\n-   \"        assert(typeof manifest.worldbook.name === 'string' && /异界幻想/.test(manifest.worldbook.name) &&\\r\\n\" +\n-   \"            manifest.worldbook.name.length <= 160, '配套世界书名称无效');\\r\\n\" +\n-   '        assert(Number.isSafeInteger(manifest.worldbook.entries) && manifest.worldbook.entries > 0 &&\\r\\n' +\n-   \"            manifest.worldbook.entries <= 50000, '世界书条目信息无效');\\r\\n\" +\n-   '        return manifest;\\r\\n' +\n-   '    }\\r\\n' +\n-   '    function validateFrontend(data) {\\r\\n' +\n-   \"        assert(fields(data, ['id', 'scriptName', 'replaceString', 'disabled', 'runOnEdit', 'findRegex', 'trimStrings',\\r\\n\" +\n-   \"            'placement', 'substituteRegex', \"... 33577 more characters\n\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-updater-tests.cjs:206:50\n    at test (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-updater-tests.cjs:23:17)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-updater-tests.cjs:205:11\n    at Object.<anonymous> (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-updater-tests.cjs:534:3)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5) {\n  generatedMessage: false,\n  code: 'ERR_ASSERTION',\n  actual: '// Fantasy GitHub updater: network, verification and recoverable installation. \\n' +\n    '(function (root, factory) {\\n' +\n    \"    'use strict';\\n\" +\n    '    const api = factory();\\n' +\n    \"    if (typeof module === 'object' && module.exports) module.exports = api;\\n\" +\n    '    else root.FantasyUpdateCore = api;\\n' +\n    \"})(typeof globalThis === 'object' ? globalThis : this, function () {\\n\" +\n    \"    'use strict';\\n\" +\n    \"    const BUILD = Object.freeze({version: '8.2.2.9exp-2', title: '异界幻想 8.2.2.9exp-2', channel: 'exp'});\\n\" +\n    \"    const SOURCE\\\\u005fBASE = 'https://raw.githubusercontent.com/xianxiano1/fantasy-updates/main/';\\n\" +\n    '...',\n  expected: '/* Fantasy GitHub updater: network, verification and recoverable installation. */\\r\\n' +\n    '(function (root, factory) {\\r\\n' +\n    \"    'use strict';\\r\\n\" +\n    '    const api = factory();\\r\\n' +\n    \"    if (typeof module === 'object' && module.exports) module.exports = api;\\r\\n\" +\n    '    else root.FantasyUpdateCore = api;\\r\\n' +\n    \"})(typeof globalThis === 'object' ? globalThis : this, function () {\\r\\n\" +\n    \"    'use strict';\\r\\n\" +\n    \"    const BUILD = Object.freeze({version: '8.2.2.9exp-2', title: '异界幻想 8.2.2.9exp-2', channel: 'exp'});\\r\\n\" +\n    \"    const SOURCE_BASE = 'https://raw.githubusercontent.com/xianxiano1/fantasy-updates/main/';\\r\\n\" +\n    '...',\n  operator: 'strictEqual',\n  diff: 'simple'\n}\n"
+    },
+    {
+      "suite": "fix-variable-tests.cjs",
+      "suiteSha256": "930ea5c91d0fb048618120b13c8e9c4e6c00453cacf9c8f1570f6cdeaea5e0ab",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 14,
+        "passed": 14,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "fix-diagnostics-tests.cjs",
+      "suiteSha256": "2ae7a6782f7c9925e8ca6a5a14f0b82f3b19e82cdd49bc7b5bc6bdfef489f65f",
+      "exitCode": 1,
+      "passed": false,
+      "counts": null,
+      "failureOutput": "d = rows.get(key);\\n            if (!old) rows.set(key, row);\\n            else if (stageTotal(row) > stageTotal(old)) rows.set(key, {...old, ...row});\\n        }\\n        return [...rows.values()].sort((a, b) => (Number(b.startedAt) || 0) - (Number(a.startedAt) || 0)).slice(0, 5);\\n    }\\n    function summarizeEvidence(report) {\\n        const pipeline=report.textPipeline||{}, runtime=report.runtimeEvidence||{}, performance=report.performance||{};\\n        const failedCollections=report.collectionSteps.filter(row=>row.status==='failed').map(row=>({\\n            step:row.id, durationMs:row.durationMs, ...row.error\\n        }));\\n        const turns=recent(pipeline.recentPipeline,12).map(row=>({\\n            at:row.updatedAt,playerId:row.playerId,logId:row.logId,status:row.overall,steps:row.steps,\\n            error:row.error||undefined\\n        }));\\n        const requests=(Array.isArray(pipeline.requests)?[...pipeline.requests]:[]).sort((a,b)=>b.startedAt-a.startedAt).slice(0,4).map(row=>{\\n            const stages=row.stages||[];\\n            const failure=stages.find(stage=>stage.threw);\\n            const removed=stages.find(stage=>stage.before?.characters>0&&stage.after?.characters===0);\\n            return {requestId:row.requestId,logId:row.logId,playerId:row.player,startedAt:row.startedAt,\\n                durationMs:row.completedAt&&row.startedAt?row.completedAt-row.startedAt:null,\\n                outcome:row.outcome||null,lastObservedStage:stages.at(-1)?.stage,lastStartedStage:row.lastStartedStage,\\n                error:failure?{stage:failure.stage,message:failure.error,name:failure.errorName}:undefined,\\n                emptiedAt:removed?.stage,stageCount:stages.length};\\n        });\\n        const issues=[...latest((Array.isArray(report.errors)?report.errors:[]).filter(row=>row?.level==='error'||row?.source==='error\\x5fcenter'||row?.severity==='error'),12),\\n            ...recent(report.scriptErrors,6),...recent(report.startup?.errors,6)].map(row=>({\\n            at:row.at||row.lastAt||row.lastSeen, component:row.stage||row.source||row.type,\\n            message:row.message||row.error, count:row.count, logId:row.logId??row.meta?.logId,\\n            requestId:row.requestId??row.meta?.requestId,stack:typeof row.stack==='string'?row.stack.slice(0,650):undefined\\n        })).sort((a,b)=>String(b.at??'').localeCompare(String(a.at??''))).slice(0,12);\\n        const pool=[...recent(runtime.operations,30)];\\n        const slowOperations=pool.filter(row=>row.durationMs>=200).sort((a,b)=>b.durationMs-a.durationMs).slice(0,4)\\n            .map(({name,durationMs,outcome,startMs,id})=>({name,elapsedMs:durationMs,outcome,startMs,id}));\\n        const longTasks=recent(runtime.longTasks,20).sort((a,b)=>b.durationMs-a.durationMs).slice(0,3)\\n            .map(({kind,startMs,durationMs,attribution,operations})=>({kind,startMs,durationMs,attribution,operations:operations?.slice(0,4)}));\\n        const events=(performance.retained?.events?.length?performance.retained.events:recent(performance.anomalies,6)).slice(0,5)\\n            .map(row=>({id:row.id,at:row.at,kind:row.kind,frameGapMs:row.frameGapMs,\\n                contextRelation:row.contextRelation,visibility:row.context?.visibility,\\n                operations:(row.context?.activeOperations||[]).slice(0,4).map(op=>op.name),\\n                longTaskMs:Math.max(0,...(row.context?.recentLongTasks||[]).map(task=>task.durationMs||0))}));\\n        return {archiveFound:report.database?.archiveFound,logCount:report.database?.logCount,\\n            collectionFailures:failedCollections,issues,turns,requests,slowOperations,longTasks,performanceEvents:events,\\n            invalidSnapshots:report.snapshotStorage?.invalid?.slice(0,5),\\n            evidencePaths:{issues:['errors','scriptErrors','startup.errors'],turns:'textPipeline.recentPipeline',requests:'textPipeline.requests',\\n                slowOperations:'runtimeEvidence.operations',longTasks:'runtimeEvidence.longTasks',performanceEvents:'performance.retained.events'}};\\n    }\\n    function coverageGaps(report) {\\n        const gaps=[], snapshot=report.snapshotStorage, coverage=report.coverage;\\n        if(!report.database?.ok)gaps.push({section:'database',reason:'read\\x5ffailed'});\\n        if(report.collectionContextChanged)gaps.push({section:'runtime',reason:'scope\\x5fchanged'});\\n        if(report.dom?.scanComplete===false)gaps.push({section:'dom',reason:report.dom.scanStopCode,scanned:report.dom.scannedElements});\\n        if(snapshot&&!snapshot.validationComplete&&report.database.archiveFound)gaps.push({section:'snapshotStorage',\\n            total:snapshot.count,validated:snapshot.validated,invalid:snapshot.invalid.length,skipped:snapshot.skipped,scanComplete:snapshot.scanComplete});\\n        if(report.worldbook?.entryInspection?.status==='skipped')gaps.push({section:'worldbook.entries',reason:report.worldbook.entryInspection.code});\\n        if(report.performance?.retained?.truncated)gaps.push({section:'performance.retained',total:report.performance.retained.total,selected:report.performance.retained.selected});\\n        for(const [section,detail] of Object.entries(coverage?.localProjection?.sections||{}))if(detail.omitted)gaps.push({section,reason:'local\\x5fprojection',omitted:detail.omitted});\\n        for(const [section,detail] of Object.entries(coverage?.sections||{}))if(detail.truncated)gaps.push({section,reason:'worker\\x5fprojection',paths:detail.truncatedPaths.slice(0,5)});\\n        return gaps;\\n    }\\n    async function collect(message,progress=()=>{}) {\\n        const report=message.local||{},steps=report.collectionSteps||[];let db;\\n        const step=async(id,fn)=>{const row={id,status:'running',durationMs:0};steps.push(row);progress(id);const start=clock();try{const value=await fn();row.status='passed';return value;}catch(error){row.status='failed';row.error=errorInfo(error);return null;}finally{row.durationMs=round(clock()-start);}};\\n        report.collectionSteps=steps;\\n        try{\\n            db=await step('database\\x5fopen',()=>openDatabase(message.dbName));\\n            if(db){\\n                const archive=message.archiveName?await step('archive\\x5fread\\x5fworker',()=>read(db,'archives',message.archiveName)):null;\\n                Object.assign(report,await step('archive\\x5fsummary\\x5fworker',()=>summarizeArchive(archive))||{database:{ok:false}});\\n                if(steps.some(row=>row.id==='archive\\x5fread\\x5fworker'&&row.status==='failed'))report.database.ok=false;\\n                const keys=message.archiveName?['V64\\x5fTURN\\x5fSTATUS\\x5f'+message.archiveName,'V821\\x5fTEXT\\x5fTRACE:'+message.archiveName,'V821\\x5fREQUEST\\x5fTRACES:'+message.archiveName+':'+message.owner,'V821\\x5fOUTPUT\\x5fRECOVERY:'+message.archiveName+':'+message.owner]:[];\\n                const values=await step('retained\\x5fevidence\\x5fworker',async()=>{const out={};for(const key of keys){if(key.includes('OUTPUT\\x5fRECOVERY')){const rows=(await read(db,'settings',key))?.value||[];out.retainedOutputs=Array.isArray(rows)?rows.slice(0,3).map(row=>({id:row.id,at:row.at,final:fingerprint(row.final),helperText:fingerprint(row.helperText),stream:fingerprint(row.stream),error:row.error})):[];}else if(key.startsWith('V821\\x5fREQUEST'))out.requests=mergeRequests((await read(db,'settings',key))?.value,report.textPipeline?.requests);else out[key.startsWith('V64\\x5f')?'recentPipeline':'savedChanges']=(await read(db,'settings',key))?.value??null;}return out;});\\n                report.textPipeline={...report.textPipeline,...values};\\n                report.worldbook={...report.worldbook,config:(await step('worldbook\\x5fconfig\\x5fworker',()=>read(db,'settings','FANTASY\\x5fMAIN\\x5fLOREBOOK\\x5fCONFIG\\x5fV1')))?.value??null};\\n                const saved=(await step('settings\\x5fworker',()=>read(db,'settings','FANTASY\\x5fV660\\x5fSETTINGS')))?.value;report.settings={saved:saved??null};\\n                if(report.performance)report.performance.retained=await step('performance\\x5fhistory\\x5fworker',recentPerformance);\\n            }else report.database={ok:false,error:{code:'DATABASE\\x5fUNAVAILABLE'}};\\n        }finally{db?.close();}\\n        report.findings=[];\\n        if(report.database?.ok===false)report.findings.push({code:'DATABASE\\x5fREAD\\x5fFAILED',severity:'error',sourcePaths:['database','collectionSteps']});\\n        if(report.snapshotStorage?.invalid?.length)report.findings.push({code:'INVALID\\x5fSNAPSHOTS',severity:'error',count:report.snapshotStorage.invalid.length,sourcePaths:['snapshotStorage.invalid']});\\n        if(report.dom?.missing?.length)report.findings.push({code:'MISSING\\x5fDOM\\x5fNODES',severity:'warning',sourcePaths:['dom.missing']});\\n        const diagnosis=summarizeEvidence(report);\\n        const sections={};for(const key of ['runtimeEvidence','performance','textPipeline','errors','scriptErrors','startup','systems','settings']){if(report[key]===undefined)continue;const part=bounded(report[key],{maxNodes:500,maxReportCharacters:12288,maxDepth:8});report[key]=part.value;sections[key]=part.coverage;}\\n        report.coverage={...report.coverage,sections};\\n        diagnosis.coverageGaps=coverageGaps(report);\\n        const projection=bounded({schema:report.schema,schemaVersion:report.schemaVersion,version:report.version,generatedAt:report.generatedAt,diagnosis,runtime:report.runtime,coverage:report.coverage,database:report.database,snapshotStorage:report.snapshotStorage,collectionSteps:steps,findings:report.findings,errors:report.errors,...report},{maxNodes:6500});\\n        const result=projection.value;result.coverage={...result.coverage,serialization:projection.coverage,snapshotValidationComplete:report.snapshotStorage?.validationComplete??false};\\n        result.status=steps.some(row=>row.status==='failed')||Object.values(sections).some(section=>section.truncated)||projection.coverage.truncated||report.coverage?.localProjection?.omitted>0||report.collectionContextChanged||report.performance?.retained?.truncated||report.worldbook?.entryInspection?.status==='skipped'||report.dom?.scanComplete===false||!report.snapshotStorage?.validationComplete&&!!message.archiveName?'partial':'complete';\\n        if(projection.coverage.truncated)result.diagnosis.coverageGaps.push({section:'report',reason:'serialization',paths:projection.coverage.truncatedPaths.slice(0,8)});\\n        result.limits=limits;return result;\\n    }\\n    const api={bounded,redact,fingerprint,summarizeArchive,summarizeEvidence,collect,limits,errorInfo};\\n    if(typeof module==='object'&&module.exports)module.exports=api;\\n    if(typeof self==='object'&&typeof self.postMessage==='function'&&typeof document==='undefined')self.onmessage=async event=>{\\n        const message=event.data;if(message.type!=='collect')return;\\n        try{const report=await collect(message,id=>self.postMessage({type:'progress',id}));self.postMessage({type:'result',json:JSON.stringify(report,null,2)});}\\n        catch(error){self.postMessage({type:'result',json:JSON.stringify({schema:'fantasy.admin.diagnostics',schemaVersion:3,status:'failed',error:errorInfo(error)},null,2)});}\\n    };\\n})();\\n\"\n   ^\n\nSyntaxError: Bad escaped character in JSON at position 3 (line 1 column 4)\n    at JSON.parse (<anonymous>)\n    at C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-diagnostics-tests.cjs:10:189\n    at Object.<anonymous> (C:\\Users\\sonwy\\Documents\\deepseek-harness\\default-workspace\\build-8.2.2.9exp-2\\tests\\fix-diagnostics-tests.cjs:10:241)\n    at Module._compile (node:internal/modules/cjs/loader:1929:14)\n    at Object..js (node:internal/modules/cjs/loader:2060:10)\n    at Module.load (node:internal/modules/cjs/loader:1651:32)\n    at Module._load (node:internal/modules/cjs/loader:1443:12)\n    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19)\n    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)\n    at node:internal/main/run_main_module:33:47\n\nNode.js v24.22.3\n"
+    },
+    {
+      "suite": "fix-base-tests.cjs",
+      "suiteSha256": "4979db80f68337bdf1ffd9a8ce933ef88979a5f1f003c9622397b843714204de",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "fix-chapter-tests.cjs",
+      "suiteSha256": "cd89e4793238bb186d9176d7f2924e084f05254eed766fb8c96ae6611f159bd1",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 11,
+        "passed": 11,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "fix-performance-tests.cjs",
+      "suiteSha256": "f00fa5da0c6ce00b4fc20ded85f41b58045d19790b7793bae1b6cc80fc5090a8",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      }
+    },
+    {
+      "suite": "fix-mail-tests.cjs",
+      "suiteSha256": "60ca8d55e549ba1d7ec83230c653898861b4fbb41531deab92cef9455724584c",
+      "exitCode": 0,
+      "passed": true,
+      "counts": {
+        "total": 12,
+        "passed": 12,
+        "failed": 0
+      }
+    }
+  ],
+  "scope": "public synthetic fixtures"
+}
