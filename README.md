@@ -1,8 +1,16 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-1**。
+当前预览包：**异界幻想 8.2.2.9exp-4**。
 
-换为非编码版。
+## 更新公告
+
+- 修复进入存档后右侧紫色竖条：去掉打包时残留在 HTML 末尾的 Markdown 围栏，避免它变成 iframe body 的文本节点，把游戏面板挤窄约 10px。
+- 修复手机/全屏下加载壳高度只有 150px、内容被裁切：保留 TavernHelper 的 overflow:hidden、iframe 高度和视口变量，恢复 --TH-viewport-height。
+- 修复变量 AI 看不到现有自定义成就数据：提示词附带当前玩家可管理的自定义成就（id、名称、owner、品质、描述、条件、奖励、完成状态、进度 key），补读请求也携带。
+- 修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题，正则 id 变了也能找到。
+- 保留成就证据校验、写档镜像和导入安全修复；手机端使用 gzip 加载壳 + IndexedDB 缓存，不访问 GitHub。
+
+升级说明：已装 exp-2/exp-3 的可直接走更新器；更早版本请手动导入一次 frontend.json。
 
 ## 许可证
 
@@ -67,15 +75,32 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-1/frontend.json)
-- [配套世界书](releases/v8.2.2.9exp-1/worldbook.json)
-- [版本信息](releases/v8.2.2.9exp-1/manifest.json)
-- [源码与验证](handoff/v8.2.2.9exp-1/README.md)
-- [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-1)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-4/frontend.json)
+- [配套世界书](releases/v8.2.2.9exp-4/worldbook.json)
+- [版本信息](releases/v8.2.2.9exp-4/manifest.json)
+- [源码与验证](handoff/v8.2.2.9exp-4/README.md)
+- [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-4)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
 ## 历史版本
+
+### 8.2.2.9exp-3
+
+- 修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题。
+- 修复成就证据校验与成就导入/管理的越权与脚本注入问题；修复主线写档时 achievements 顶层镜像漏同步。
+- 手机端首屏改为异步加载：gzip 加载壳 + IndexedDB 缓存，不访问 GitHub；修复提示词、存档迁移和内联 Dexie 问题。
+
+### 8.2.2.9exp-2
+
+- 修复成就证据校验：只认本轮、本人、AI 正文的连续原文（至少 8 字）；修复 update 直接完成成就、改奖励提前发放、旧成就进度报错。
+- 修复主线写档时 achievements 顶层镜像漏同步；修复成就导入/管理的越权与脚本注入问题。
+- 手机端首屏改为异步加载：正则里只放 gzip 压缩的加载壳，完整界面解压后注入同一个 iframe，不访问 GitHub；解压结果缓存到 IndexedDB。
+- 修复世界推演提示词中的未求值表达式、存档技能迁移标志写错变量、内联 Dexie 缺少 microtask 函数。
+
+### 8.2.2.9exp-1
+
+- 换为非编码版。
 
 ### 8.2.2.8exp-1
 
@@ -121,12 +146,14 @@
 
 ## 本版内容
 
-- 换为非编码版。
+见上方 [更新公告](#更新公告)。
 
 ## 源码与交接
 
 每个新版本均在 `handoff/v版本号/` 保存对应源码包、接手说明、验证记录和 SHA-256 校验文件；发布检查会核对当前通道的接手材料。
 
+- [8.2.2.9exp-4 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-4/)
+- [8.2.2.9exp-3 源码包与补齐的交接说明](handoff/v8.2.2.9exp-3/)
 - [8.2.2.7exp 源码包、构建步骤和验证记录](handoff/v8.2.2.7exp/)
 - [8.2.2.6exp 源码包、构建步骤和验证记录](handoff/v8.2.2.6exp/)
 - [8.2.2.5exp 源码包、构建步骤和常见问题](handoff/v8.2.2.5exp/)

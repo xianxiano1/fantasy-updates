@@ -1,0 +1,159 @@
+{
+  "schema": "fantasy-handoff-v2",
+  "version": "8.2.2.9exp-4",
+  "channel": "exp",
+  "passed": true,
+  "checkedAt": "2026-12-17T12:26:13Z",
+  "scope": "gzip 加载壳可读版：手机全屏、存档布局、真实存档副本、成就提示词、更新器识别、源码重建",
+  "releaseManifestSha256": "35662a2497c198a61ef7ad44fe68ad207027708c03344e55ecb740400c83f9b8",
+  "frontendSha256": "17aadcf4677fbd1969c18fd1b5cab3dee033a91cb0d8075967680b6d54dd3991",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "htmlSha256": "8a4feda3145000601b2db491ba78ca483ff82da7a699b121fb88dc38906c8866",
+  "sourceArchiveSha256": "0382f70cdc46a7c0a4ace434d79f931b55f38508c6bec8ca9e31cc375ddc331e",
+  "sourceFiles": {
+    "source-8.2.2.9exp-4/build_release.py": "b46cd81daf24b1b2d0eb2626053fbbe50496a6f33c87e01bc573305abafca3f0",
+    "source-8.2.2.9exp-4/channels-exp.json": "4dfce11b577dadd22b512ae4bd9fb02c9ba4576ee25c01bf244d3fc41184f79d",
+    "source-8.2.2.9exp-4/evidence/achievement-prompt.log": "4d550409de0b9335d8dac88caf42b4227bc4268155ae4ea1fe4c082e183d2512",
+    "source-8.2.2.9exp-4/evidence/exp4-test.js": "fa73cfbfc67dd178204968d8ef97332824787e8bd08d0de6627d3482a275a09a",
+    "source-8.2.2.9exp-4/evidence/fake-archive-test.js": "cf8ad64280b907f65ef1505f2968ddc001c224111c3ca7d8c928bf323d9a6c09",
+    "source-8.2.2.9exp-4/evidence/fake-archive.log": "bfdd24b7b62845917c3a7b953c54ba977bc222f19477ac75a67e1471762435c1",
+    "source-8.2.2.9exp-4/evidence/mobile-fullscreen.log": "7f2cc8cbbad0590c7f4ff886d287cccaa4cf1531de95e8c23b0bfabbe21cdb7a",
+    "source-8.2.2.9exp-4/evidence/qa-support.cjs": "09ed3d7e5a01f69fb3ffb36df402a7a3db562e59540bf73bfdee8585e72277b3",
+    "source-8.2.2.9exp-4/evidence/README.md": "92ad3b04b3589f68732533181e654ffd8b900899101de197d91c16e541ed874c",
+    "source-8.2.2.9exp-4/evidence/screenshots/exp4-mobile-before.png": "1d43d24c70ddb3760c50c1fd7c456a45c4704f00f8b76bd5cc4262357d411d03",
+    "source-8.2.2.9exp-4/evidence/screenshots/exp4-mobile-fullscreen.png": "0f4ce5c7a2c59c63990389cab248727712fe7e60bb884cb9d7f0db2c615e6b25",
+    "source-8.2.2.9exp-4/evidence/screenshots/fake-archive-exp4ache2e.png": "85cb759ac3e62fdad269bca548284b7bd61415aea7113372a746c0787e1e2e66",
+    "source-8.2.2.9exp-4/evidence/updater-regex-check.cjs": "609eb4ca6eac58e76868c83071dece09d17760c8c7f69c09df2db596fe8b2163",
+    "source-8.2.2.9exp-4/evidence/updater-regex-result.json": "21c5458b79b2bd151e6c80cc500a99f447be988935a5ce4264aef38f096b0e9b",
+    "source-8.2.2.9exp-4/evidence/user-archive-summary.json": "b83911d635bf8487e02b20dd8bd0e46a48c40b3e3e1ea197862fa159182c7bbb",
+    "source-8.2.2.9exp-4/evidence/user-archive-test.js": "bd22e6c9cc0a3d09ab100548d709d2937b60cd4f84307ae45d43820c03a6dc89",
+    "source-8.2.2.9exp-4/frontend-build-manifest.json": "4fb5b7c19243ca64cf359dd94ccb746efd358c3bf67e62ad93a7e8dee7e99972",
+    "source-8.2.2.9exp-4/frontend-loader-source.html": "f3d78d95e32af9465474099af0519182c41fe454bd78ea1ff6be5aba07cf5328",
+    "source-8.2.2.9exp-4/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-8.2.2.9exp-4/frontend.html": "8a4feda3145000601b2db491ba78ca483ff82da7a699b121fb88dc38906c8866",
+    "source-8.2.2.9exp-4/frontend.json": "17aadcf4677fbd1969c18fd1b5cab3dee033a91cb0d8075967680b6d54dd3991",
+    "source-8.2.2.9exp-4/game-exp.html": "8a4feda3145000601b2db491ba78ca483ff82da7a699b121fb88dc38906c8866",
+    "source-8.2.2.9exp-4/manifest.json": "35662a2497c198a61ef7ad44fe68ad207027708c03344e55ecb740400c83f9b8",
+    "source-8.2.2.9exp-4/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-8.2.2.9exp-4/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-8.2.2.9exp-4/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-8.2.2.9exp-4/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-8.2.2.9exp-4/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-8.2.2.9exp-4/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-8.2.2.9exp-4/readable-regex-metadata.json": "635c765fd9ce1be01a2fabf6f350e1770f814470a001eb749181ee158c9d231e",
+    "source-8.2.2.9exp-4/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "rebuild": {
+    "command": "python -X utf8 build_release.py",
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "17aadcf4677fbd1969c18fd1b5cab3dee033a91cb0d8075967680b6d54dd3991",
+    "htmlSha256": "8a4feda3145000601b2db491ba78ca483ff82da7a699b121fb88dc38906c8866"
+  },
+  "tests": {
+    "mobile-fullscreen": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-4/evidence/mobile-fullscreen.log",
+      "viewport": [
+        390,
+        844
+      ],
+      "inner": [
+        278,
+        844
+      ],
+      "frameHeight": "844px",
+      "overflow": [
+        "hidden",
+        "hidden"
+      ],
+      "viewportVar": "844px"
+    },
+    "archive-layout": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-4/evidence/fake-archive.log",
+      "inner": [
+        278,
+        844
+      ],
+      "gamePanel": [
+        0,
+        0,
+        278,
+        844
+      ],
+      "bodyTextNodes": [],
+      "scrollbarWidth": 0
+    },
+    "achievement-prompt": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-4/evidence/achievement-prompt.log",
+      "stubbed": true,
+      "seenCount": 1,
+      "promptLength": 45746,
+      "hasHeading": true,
+      "hasDone": true,
+      "hasOpen": true,
+      "hasOther": false
+    },
+    "user-archive": {
+      "passed": true,
+      "exitCode": 0,
+      "summary": "source-8.2.2.9exp-4/evidence/user-archive-summary.json",
+      "inner": [
+        278,
+        844
+      ],
+      "gamePanel": [
+        0,
+        0,
+        278,
+        844
+      ],
+      "diagnostics": {
+        "schema": "fantasy.admin.diagnostics",
+        "status": "partial",
+        "version": "8.2.2.9exp-4",
+        "collectionSteps": 7,
+        "passedSteps": 7,
+        "errors": 0,
+        "scriptErrors": 0,
+        "findings": 0,
+        "logCount": 7200,
+        "characters": 99,
+        "items": 432,
+        "skills": 374
+      }
+    },
+    "updater-regex": {
+      "passed": true,
+      "exitCode": 0,
+      "result": "source-8.2.2.9exp-4/evidence/updater-regex-result.json",
+      "cases": 7,
+      "passedCases": 7
+    }
+  },
+  "requiredTests": [
+    "mobile-fullscreen",
+    "archive-layout",
+    "achievement-prompt",
+    "user-archive",
+    "updater-regex"
+  ],
+  "notes": [
+    "源码包内的 build_release.py 可从 game-exp.html 重建出与发布逐字节一致的 frontend.json。",
+    "用户导出存档仅用于测试，仓库只保留统计摘要，不含存档正文。",
+    "exp-2 的 handoff 是旧格式，本版起使用 fantasy-handoff-v2。"
+  ]
+}
