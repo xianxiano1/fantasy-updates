@@ -1,0 +1,135 @@
+{
+  "schema": "fantasy-handoff-v2",
+  "version": "8.2.2.9exp-5",
+  "channel": "exp",
+  "passed": true,
+  "checkedAt": "2026-12-18T10:28:57Z",
+  "scope": "正则语义对齐酒馆：引擎单元测试、两份预设的显示/提示词浏览器回归、源码重建",
+  "releaseManifestSha256": "f5d6db55e4d9523ed7c9cba18ca718afce7dabe7a12b3c4d4a94512aac48fa28",
+  "frontendSha256": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "htmlSha256": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
+  "sourceArchiveSha256": "04e220cbcdcc20f53cde13baa124cbed4167f3c207b8dd9fb6476efeb9e57fd4",
+  "sourceFiles": {
+    "source-8.2.2.9exp-5/build_release.py": "df6f908f7d2c3a6367bba74fc4876d35f489ef90c74d9c8d51313b9b7a0ab084",
+    "source-8.2.2.9exp-5/channels-exp.json": "20797aa93eda96965f36ec4fcb54f653031a15e9ba3a5a602aa6413e480f0ec1",
+    "source-8.2.2.9exp-5/evidence/prompt-contamination-meow.log": "376b31d63632553b73615a251075e05902dba451ccb8571b6832610e8348b21e",
+    "source-8.2.2.9exp-5/evidence/prompt-contamination-test.js": "82bc39c2030306a21426d1dc8c2cf856198c96a8714cd6211d2eb185fcb8a8c7",
+    "source-8.2.2.9exp-5/evidence/prompt-contamination-v086.log": "938afef543c3a2b6b79ec3049706bd3ba579bf7df73aaee3249b5bb131de513d",
+    "source-8.2.2.9exp-5/evidence/qa-support.cjs": "09ed3d7e5a01f69fb3ffb36df402a7a3db562e59540bf73bfdee8585e72277b3",
+    "source-8.2.2.9exp-5/evidence/README.md": "e45487efa98820307f9645b4cc1bf2e037c5448039968705170af520fc7f3fc5",
+    "source-8.2.2.9exp-5/evidence/regex-import-meow.log": "07706cf5aab2cf154ac43e1b640dfd446b36adea01cf59fea5b4711dfc5a1f95",
+    "source-8.2.2.9exp-5/evidence/regex-import-test.js": "4e15123d2d2d72178493c337d10336f585a8a0570254910295bd13eb4af8d19a",
+    "source-8.2.2.9exp-5/evidence/regex-import-v086.log": "e1e3e1aee1e5ef618928e8b68639605475aad32ce89569e6aea4ba8373092cb8",
+    "source-8.2.2.9exp-5/evidence/regex-regression-check.cjs": "8651f8944398d8cc7b0ba33b013576f2e7a7453410c6fe7fbaa3d7a322d46988",
+    "source-8.2.2.9exp-5/evidence/regex-regression-check.log": "b73c0cec409173506efc392a123ab4f767712afa49e68590e593afeb8ffcefd8",
+    "source-8.2.2.9exp-5/evidence/regex-regression-result.json": "2e01e4fd45e5b2607daa3e3fcfb6574bcf5827737052c5108a48627edffb6ad9",
+    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-meow.png": "b53f211a8435627cc162cd3c6b62e81a6669fbeb1c49a529b88ff72fe8b892e1",
+    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-v086.png": "c6649ed4a3b605a598a5eb1480a07b8f068739b0cc80a2b2502034152afadd70",
+    "source-8.2.2.9exp-5/evidence/syntax-check.log": "f4d343ee55cc2b9d0b8af00c08dc590a725422aa5d44dd0616102bb515167ceb",
+    "source-8.2.2.9exp-5/evidence/syntax_check.cjs": "0e1e0789fe6ca029b7579ffc5a5757c719355b977d2e49e44b5541b41065b19f",
+    "source-8.2.2.9exp-5/evidence/unit-test-engine.log": "fff25f052861bbddeb77bd3b35dc17ab44070dbdc062346aed5a223466f139aa",
+    "source-8.2.2.9exp-5/evidence/unit_test_engine.cjs": "9373f3c19c59b8831fb023fc2dbef583e21069a676541fa0c064771bffcc9234",
+    "source-8.2.2.9exp-5/frontend-build-manifest.json": "c195d9bf2da42cedd2c518ec3b8ac06260ee0f19d190ab570a90bc3e02019d73",
+    "source-8.2.2.9exp-5/frontend-loader-source.html": "134b6dbe2470b865f3f6f73abf8ab47d5042b4b7eacfc4759e35d5c028e14ebe",
+    "source-8.2.2.9exp-5/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-8.2.2.9exp-5/frontend.html": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
+    "source-8.2.2.9exp-5/frontend.json": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
+    "source-8.2.2.9exp-5/game-exp.html": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
+    "source-8.2.2.9exp-5/manifest.json": "f5d6db55e4d9523ed7c9cba18ca718afce7dabe7a12b3c4d4a94512aac48fa28",
+    "source-8.2.2.9exp-5/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-8.2.2.9exp-5/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-8.2.2.9exp-5/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-8.2.2.9exp-5/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-8.2.2.9exp-5/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-8.2.2.9exp-5/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-8.2.2.9exp-5/readable-regex-metadata.json": "4e08ad2d7716295e8ec20fa6f77cbbdd2f4978f5791ac08a6f28384b0f6e0bb4",
+    "source-8.2.2.9exp-5/SHA256SUMS": "b6a169ff4fd14e0a17d4c799bec42acd76e753758373515987d3093a7568a969",
+    "source-8.2.2.9exp-5/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "rebuild": {
+    "command": "python -X utf8 build_release.py",
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
+    "htmlSha256": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594"
+  },
+  "tests": {
+    "syntax-check": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/syntax-check.log",
+      "scripts": 28,
+      "errors": 0
+    },
+    "regex-engine-unit": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/unit-test-engine.log",
+      "tests": 52
+    },
+    "regex-import-v086": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/regex-import-v086.log",
+      "iframes": 2,
+      "iframeHeights": [
+        "446px",
+        "68px"
+      ],
+      "screenshot": "source-8.2.2.9exp-5/evidence/screenshots/regex-import-v086.png"
+    },
+    "regex-import-meow": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/regex-import-meow.log",
+      "iframes": 2,
+      "iframeHeights": [
+        "59px",
+        "479px"
+      ],
+      "screenshot": "source-8.2.2.9exp-5/evidence/screenshots/regex-import-meow.png"
+    },
+    "prompt-v086": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/prompt-contamination-v086.log",
+      "promptLength": 8092
+    },
+    "prompt-meow": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/prompt-contamination-meow.log",
+      "promptLength": 8135
+    },
+    "regression-assertions": {
+      "passed": true,
+      "exitCode": 0,
+      "result": "source-8.2.2.9exp-5/evidence/regex-regression-result.json",
+      "total": 26,
+      "passedCount": 26
+    }
+  },
+  "requiredTests": [
+    "syntax-check",
+    "regex-engine-unit",
+    "regex-import-v086",
+    "regex-import-meow",
+    "prompt-v086",
+    "prompt-meow",
+    "regression-assertions"
+  ],
+  "notes": [
+    "回归测试用用户提供的两份预设（v0.86、Meowssiah 2.1.9）在无头 Chrome + 本地 SillyTavern 1.19.1 测试酒馆里跑；预设与样例不随包分发。",
+    "测试存档与状态为合成数据。",
+    "回归断言另外检查 iframe 自动高度收敛（含 2px 边框）和游戏 iframe 能调到酒馆 substituteParams。"
+  ]
+}

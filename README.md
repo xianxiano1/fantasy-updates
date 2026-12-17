@@ -1,16 +1,18 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-4**。
+当前预览包：**异界幻想 8.2.2.9exp-5**。
 
 ## 更新公告
 
-- 修复进入存档后右侧紫色竖条：去掉打包时残留在 HTML 末尾的 Markdown 围栏，避免它变成 iframe body 的文本节点，把游戏面板挤窄约 10px。
-- 修复手机/全屏下加载壳高度只有 150px、内容被裁切：保留 TavernHelper 的 overflow:hidden、iframe 高度和视口变量，恢复 --TH-viewport-height。
-- 修复变量 AI 看不到现有自定义成就数据：提示词附带当前玩家可管理的自定义成就（id、名称、owner、品质、描述、条件、奖励、完成状态、进度 key），补读请求也携带。
-- 修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题，正则 id 变了也能找到。
-- 保留成就证据校验、写档镜像和导入安全修复；手机端使用 gzip 加载壳 + IndexedDB 缓存，不访问 GitHub。
+- 修复导入酒馆正则后格式丢失：与酒馆对齐——裸正则不再强制全局；替换串只认 $n、$<name> 和 {{match}}，$'、$` 等按原样保留；补上 trimStrings。
+- 修复显示规则和提示词规则混用：显示只跑 markdownOnly，拼提示词只跑 promptOnly。Meowssiah 的「思维链对AI隐藏」恢复生效，AI 历史不再被塞进折叠栏 HTML 的 CSS/JS 文本。
+- 对齐深度和 placement 编号：显示深度改成最新一条为 0；placement 改用酒馆的 1/2/5/6，旧配置加载时自动迁移。
+- HTML 代码围栏按行首识别，正文里的 ``` 不再把界面截成碎块。
+- 正则编辑器保存时保留原有 trimStrings；placement 勾选项和酒馆编号一致。
+- 补齐酒馆正则语义：查找表达式支持 substituteRegex 宏替换（RAW / ESCAPED）；替换结果和 trimStrings 也过宏替换；编辑消息保存时按「在编辑时运行」开关处理；用户消息显示也套用 markdownOnly 规则。
+- 修复正文嵌入块（iframe）偶尔停在 150px 占位或被裁一半：外部字体、图片拖住加载时也先按内容量高度，随高度变化的内容（如 68vh）会一直量到稳定，并补上边框 2px。
 
-升级说明：已装 exp-2/exp-3 的可直接走更新器；更早版本请手动导入一次 frontend.json。
+升级说明：已装 exp-2/exp-3/exp-4 的可直接走更新器；更早版本请手动导入一次 frontend.json。
 
 ## 许可证
 
@@ -75,15 +77,23 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-4/frontend.json)
-- [配套世界书](releases/v8.2.2.9exp-4/worldbook.json)
-- [版本信息](releases/v8.2.2.9exp-4/manifest.json)
-- [源码与验证](handoff/v8.2.2.9exp-4/README.md)
-- [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-4)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-5/frontend.json)
+- [配套世界书](releases/v8.2.2.9exp-5/worldbook.json)
+- [版本信息](releases/v8.2.2.9exp-5/manifest.json)
+- [源码与验证](handoff/v8.2.2.9exp-5/README.md)
+- [Release](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-5)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
 ## 历史版本
+
+### 8.2.2.9exp-4
+
+- 修复进入存档后右侧紫色竖条：去掉打包时残留在 HTML 末尾的 Markdown 围栏，避免它变成 iframe body 的文本节点，把游戏面板挤窄约 10px。
+- 修复手机/全屏下加载壳高度只有 150px、内容被裁切：保留 TavernHelper 的 overflow:hidden、iframe 高度和视口变量，恢复 --TH-viewport-height。
+- 修复变量 AI 看不到现有自定义成就数据：提示词附带当前玩家可管理的自定义成就（id、名称、owner、品质、描述、条件、奖励、完成状态、进度 key），补读请求也携带。
+- 修复手动导入后更新器找不到前端正则：识别 nohighlight 代码围栏和带 -N 的版本标题，正则 id 变了也能找到。
+- 保留成就证据校验、写档镜像和导入安全修复；手机端使用 gzip 加载壳 + IndexedDB 缓存，不访问 GitHub。
 
 ### 8.2.2.9exp-3
 
@@ -152,6 +162,7 @@
 
 每个新版本均在 `handoff/v版本号/` 保存对应源码包、接手说明、验证记录和 SHA-256 校验文件；发布检查会核对当前通道的接手材料。
 
+- [8.2.2.9exp-5 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-5/)
 - [8.2.2.9exp-4 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-4/)
 - [8.2.2.9exp-3 源码包与补齐的交接说明](handoff/v8.2.2.9exp-3/)
 - [8.2.2.7exp 源码包、构建步骤和验证记录](handoff/v8.2.2.7exp/)

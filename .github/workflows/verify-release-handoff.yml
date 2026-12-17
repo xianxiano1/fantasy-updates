@@ -61,7 +61,7 @@ jobs:
                   import runpy
                   runpy.run_path('scripts/verify-exp8-1.py')['verify'](root, channel, release)
                   continue
-              if version in ('8.2.2.9exp-3', '8.2.2.9exp-4'):
+              if version in ('8.2.2.9exp-3', '8.2.2.9exp-4', '8.2.2.9exp-5'):
                   import runpy
                   runpy.run_path('scripts/verify-readable-handoff.py')['verify'](root, channel, release)
                   continue

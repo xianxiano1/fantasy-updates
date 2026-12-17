@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "version": "8.2.2.9exp-5",
+  "channel": "exp",
+  "title": "异界幻想 8.2.2.9exp-5",
+  "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-5",
+  "notes": [
+    "修复导入酒馆正则后格式丢失：与酒馆对齐——裸正则不再强制全局；替换串只认 $n、$<name> 和 {{match}}，$'、$` 等按原样保留；补上 trimStrings。",
+    "修复显示规则和提示词规则混用：显示只跑 markdownOnly，拼提示词只跑 promptOnly。Meowssiah 的「思维链对AI隐藏」恢复生效，AI 历史不再被塞进折叠栏 HTML 的 CSS/JS 文本。",
+    "对齐深度和 placement 编号：显示深度改成最新一条为 0；placement 改用酒馆的 1/2/5/6，旧配置加载时自动迁移。",
+    "HTML 代码围栏按行首识别，正文里的 ``` 不再把界面截成碎块。",
+    "正则编辑器保存时保留原有 trimStrings；placement 勾选项和酒馆编号一致。",
+    "补齐酒馆正则语义：查找表达式支持 substituteRegex 宏替换（RAW / ESCAPED）；替换结果和 trimStrings 也过宏替换；编辑消息保存时按「在编辑时运行」开关处理；用户消息显示也套用 markdownOnly 规则。",
+    "修复正文嵌入块（iframe）偶尔停在 150px 占位或被裁一半：外部字体、图片拖住加载时也先按内容量高度，随高度变化的内容（如 68vh）会一直量到稳定，并补上边框 2px。"
+  ],
+  "frontend": {
+    "file": "frontend.json",
+    "bytes": 1933792,
+    "sha256": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
+    "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
+    "scriptName": "异界幻想 8.2.2.9exp-5"
+  },
+  "worldbook": {
+    "file": "worldbook.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "name": "异界幻想世界书 V8.2.1exp",
+    "entries": 51
+  }
+}
