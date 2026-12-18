@@ -10699,7 +10699,6 @@ return {create};
                     let lastHeight = 0;
                     let measuredWidth = 0;
                     let measuredViewportHeight = 0;
-                    let feedbackRounds = 0;
                     let appliedHeights = [];
                     const measure = () => v822AdminRuntime.sync('测量内嵌块高度',{logId:iframe.closest('.log-entry')?.dataset.logId},()=>{
                         resizeFrame = 0;
@@ -10707,37 +10706,43 @@ return {create};
                             observer.disconnect();
                             return;
                         }
-                        const origin = body.getBoundingClientRect().top;
                         const viewport = doc.documentElement;
-                        measuredWidth = viewport.clientWidth;
+                        const win = doc.defaultView;
+                        const width = viewport.clientWidth;
+                        if (width !== measuredWidth) { measuredWidth = width; appliedHeights = []; } // 宽度变了会重新排版，旧的“出现过的高度”不再算数
                         measuredViewportHeight = viewport.clientHeight;
+                        // 从文档顶端（而不是 body 顶边）量：body 自己的上边距、下内边距/边框和底部外边距都算进高度。
+                        const docTop = viewport.getBoundingClientRect().top;
+                        const px = (v) => parseFloat(v) || 0;
                         let bottom = 0;
                         let hasVisibleChild = false;
                         for (const node of body.children) {
                             if (['SCRIPT','STYLE','LINK','META','TITLE'].includes(node.tagName) ||
-                                doc.defaultView.getComputedStyle(node).display === 'none') continue;
+                                win.getComputedStyle(node).display === 'none') continue;
                             hasVisibleChild = true;
-                            bottom = Math.max(bottom, node.getBoundingClientRect().bottom - origin);
+                            bottom = Math.max(bottom, node.getBoundingClientRect().bottom + px(win.getComputedStyle(node).marginBottom));
                         }
                         if (!hasVisibleChild) {
                             const range = doc.createRange();
                             range.selectNodeContents(body);
-                            bottom = range.getBoundingClientRect().bottom - origin;
+                            bottom = range.getBoundingClientRect().bottom;
                         }
-                        const height = Math.max(32, Math.min(1600, Math.ceil(bottom)));
+                        // body 的 border-box 底边已经含内边距和边框，再加底部外边距。
+                        bottom = Math.max(bottom, body.getBoundingClientRect().bottom + px(win.getComputedStyle(body).marginBottom));
+                        const height = Math.max(32, Math.min(1600, Math.ceil(bottom - docTop)));
                         // style.height 是外框高度（border-box），要补上边框才等于内容高度，否则底部会被裁掉 2px。
                         const frameChrome = Math.max(0, iframe.offsetHeight - iframe.clientHeight);
-                        if (Math.abs(height - lastHeight) <= 1) { feedbackRounds = 0; appliedHeights = []; return; }
+                        if (Math.abs(height - lastHeight) <= 1) { appliedHeights = []; return; }
                         // 写 iframe 高度会让视口尺寸变化，vh 相关的内容（例如 max-height: 68vh）会跟着变，
-                        // 所以内容尺寸变了要再量一次直到稳定；算回之前出现过的高度或调整太多次就停手，避免病态 CSS 来回振荡。
-                        if (appliedHeights.includes(height) || feedbackRounds >= 60) return;
+                        // 所以内容尺寸变了要再量一次直到稳定。只有“回到已经设过的高度”（来回振荡）才停手；
+                        // 不再限制调整次数：持续长高的动画内容也会一直跟到底。高度是 [32,1600] 的整数，重复即停，必然收敛。
+                        if (appliedHeights.includes(height)) return;
                         appliedHeights.push(height);
-                        feedbackRounds++;
                         lastHeight = height;
                         iframe.style.height = (height + frameChrome) + 'px';
                     });
                     const updateHeight = (external) => {
-                        if (external) { feedbackRounds = 0; appliedHeights = []; }
+                        if (external) { appliedHeights = []; }
                         if (!resizeFrame) resizeFrame = requestAnimationFrame(measure);
                     };
                     const observer = new ResizeObserver(() => {
@@ -10812,8 +10817,8 @@ return {create};
             let originalContent = typeof logData==='string'?logData:typeof logData.content==='string'?logData.content:typeof logData.fullContent==='string'?logData.fullContent:'';if(type==='ai'&& v81Settings.fcEnabled){const decoded=v821ToolOutput.final(originalContent,true);if(typeof decoded==='string')originalContent=decoded;}let v82InlineImages=[];if(type==='ai'){const parsedImages=v82ImageInline.prepare(originalContent,String(logData?.originalContent||originalContent));originalContent=parsedImages.html;v82InlineImages=parsedImages.blocks;}
             
             const filterAiBody=type==='ai'&&!(typeof logData==='object'&& logData.id!=null&& Number(logData.id)===0);
-            // 与酒馆 messageFormatting 一致：用户消息显示时同样跑 markdownOnly 规则（USER_INPUT 位置，display 深度）。
-            const displayContent=filterAiBody?formatDisplayedReply(originalContent,depth,{logId:logData?.id}):(type==='user'?processTextWithRules(originalContent,PLACEMENT\u005fMAP.USER\u005fINPUT,'regular',{tracePhase:'display',isMarkdown:true,traceContext:{logId:logData?.id}},depth):originalContent);
+            // 与酒馆 messageFormatting 一致：用户消息显示时同样跑 markdownOnly 规则（USER_INPUT 位置，display 深度），并按消息作者名覆盖 {{char}}。
+            const displayContent=filterAiBody?formatDisplayedReply(originalContent,depth,{logId:logData?.id},false,stCharacterOverrideForMessage('ai')):(type==='user'?processTextWithRules(originalContent,PLACEMENT\u005fMAP.USER\u005fINPUT,'regular',{tracePhase:'display',isMarkdown:true,characterOverride:stCharacterOverrideForMessage('user'),traceContext:{logId:logData?.id}},depth):originalContent);
 
             if(type==='ai'&& typeof logData==='object'&& logData.id!=null)v821TextTrace.compare('界面显示过滤',logData.content,displayContent,{phase:'display',origin:'builtin-display',logId:logData.id});
             const isSummary = (typeof logData !== 'string' && (originalContent.startsWith('[过往篇章:') || originalContent.includes('<h4>命运初动 星辰回响</h4>')));
@@ -14423,11 +14428,11 @@ ${summarySourceText}`;
             const {start,end}=readBranchChoices(text);
             return start<0?text:text.slice(0,start)+text.slice(end);
         }
-        function formatDisplayedReply(raw, depth = -1, traceContext, preview = false) {
+        function formatDisplayedReply(raw, depth = -1, traceContext, preview = false, characterOverride = undefined) {
             const source=preview?processTextWithRules(raw,PLACEMENT\u005fMAP.AI\u005fOUTPUT,'regular',{tracePhase:'stream'},depth):raw;
             const displayed=window.v82?.displayFilter(source)??source;
             return hideReplyProtocols(processTextWithRules(displayed,PLACEMENT\u005fMAP.AI\u005fOUTPUT,'regular',
-                {tracePhase:'display',isMarkdown:true,traceContext},depth));
+                {tracePhase:'display',isMarkdown:true,characterOverride,traceContext},depth));
         }
         function branchChoicesForLog(log) {
             const raw = typeof log?.content === 'string' ? log.content : '';
@@ -14476,13 +14481,21 @@ ${summarySourceText}`;
                 }
             });
         }
-        // 调酒馆的 substituteParams（游戏在酒馆 iframe 里时用父窗口的 SillyTavern 上下文）；没有就原样返回。
+        // 取父窗口酒馆的 getContext()（游戏在酒馆 iframe 里时用父窗口的 SillyTavern 上下文）；没有就返回 null。
+        function getSTContext() {
+            try {
+                const host = (typeof window !== 'undefined' && window.parent && window.parent !== window) ? window.parent : (typeof window !== 'undefined' ? window : null);
+                const st = host?.SillyTavern ?? (typeof window !== 'undefined' ? window.SillyTavern : null);
+                return st?.getContext?.() ?? null;
+            } catch (e) {
+                return null;
+            }
+        }
+        // 调酒馆的 substituteParams；没有酒馆环境就原样返回。
         function substituteSTParams(text, stOptions) {
             try {
                 if (typeof text !== 'string' || !text) return text;
-                const host = (typeof window !== 'undefined' && window.parent && window.parent !== window) ? window.parent : (typeof window !== 'undefined' ? window : null);
-                const st = host?.SillyTavern ?? (typeof window !== 'undefined' ? window.SillyTavern : null);
-                const sp = st?.getContext?.()?.substituteParams;
+                const sp = getSTContext()?.substituteParams;
                 if (typeof sp === 'function') {
                     const out = stOptions ? sp(text, stOptions) : sp(text);
                     if (typeof out === 'string') return out;
@@ -14492,23 +14505,34 @@ ${summarySourceText}`;
             }
             return text;
         }
+        // 酒馆 messageFormatting / updateMessage 会给正则传 characterOverride（消息作者名），
+        // 引擎里只在 trimStrings 的宏替换上用它（ST filterString: name2Override）。
+        // 游戏日志没存作者名：玩家消息取酒馆用户名（name1），AI 消息取当前角色名（name2），其它类型不覆盖。
+        function stCharacterOverrideForMessage(type) {
+            if (type !== 'user' && type !== 'ai') return undefined;
+            const ctx = getSTContext();
+            const name = type === 'user' ? ctx?.name1 : ctx?.name2;
+            return typeof name === 'string' && name ? name : undefined;
+        }
         // 酒馆 runRegexScript：substituteRegex 0=不替换，1=RAW 直接替换，2=ESCAPED 转义后再替换。
         function substituteRegexSource(findRegex, mode) {
             const kind = Number(mode) || 0;
             if (kind !== 1 && kind !== 2) return findRegex;
             return substituteSTParams(String(findRegex ?? ''), kind === 2 ? { postProcessFn: sanitizeRegexMacro } : undefined);
         }
-        function filterRegexMatch(rawString, trimStrings) {
+        function filterRegexMatch(rawString, trimStrings, characterOverride) {
             let finalString = rawString;
             if (!Array.isArray(trimStrings)) return finalString;
+            // 与酒馆 filterString 一致：trimStrings 的宏替换带 name2Override: characterOverride；其它地方不带。
+            const trimOptions = (typeof characterOverride === 'string' && characterOverride) ? { name2Override: characterOverride } : undefined;
             trimStrings.forEach(trimString => {
                 if (trimString === null || trimString === undefined) return;
-                const subTrimString = substituteSTParams(String(trimString));
+                const subTrimString = substituteSTParams(String(trimString), trimOptions);
                 if (subTrimString) finalString = finalString.split(subTrimString).join('');
             });
             return finalString;
         }
-        function runRegexRule(text, rule) {
+        function runRegexRule(text, rule, characterOverride) {
             const regex = regexFromString(substituteRegexSource(rule.findRegex, rule.substituteRegex));
             if (!regex) return text;
             const replaceString = String(rule.replaceString ?? '').replace(/\{\{match\}\}/gi, '$0');
@@ -14523,7 +14547,7 @@ ${summarySourceText}`;
                         match = groups && typeof groups === 'object' ? groups[groupName] : undefined;
                     }
                     if (!match) return '';
-                    return filterRegexMatch(match, rule.trimStrings);
+                    return filterRegexMatch(match, rule.trimStrings, characterOverride);
                 });
                 // 酒馆在每次替换末尾再过一遍 substituteParams。
                 return substituteSTParams(replaced);
@@ -14540,6 +14564,7 @@ ${summarySourceText}`;
             const isMarkdown = !!options.isMarkdown || !!options.displayOnly;
             const isPrompt = !!options.isPrompt;
             const isEdit = !!options.isEdit;
+            const characterOverride = options.characterOverride;
             const rules = regexConfig.rules || [];
 
             rules.forEach(rule => {
@@ -14565,7 +14590,7 @@ ${summarySourceText}`;
 
                 try {
                     const beforeRule = processedText;
-                    processedText = runRegexRule(processedText, rule);
+                    processedText = runRegexRule(processedText, rule, characterOverride);
                     if(beforeRule!==processedText)v821TextTrace.compare(options.auditPersistence?'保存正则替换':'用户正则执行',beforeRule,processedText,{...options.traceContext,phase:options.tracePhase||(options.auditPersistence?'persist':options.ignorePromptOnly?'display':'parse'),origin:'user-rule',ruleId:rule.id||null,rule:rule.scriptName||'',regex:String(rule.findRegex||''),replaceCharacters:String(rule.replaceString||'').length,markdownOnly:!!rule.markdownOnly,promptOnly:!!rule.promptOnly,scope,type,depth});
 
                 } catch (e) {
@@ -24443,10 +24468,12 @@ async function handleDeleteMapScheme(selectorId = 'map-scheme-selector') {
             let content = session.content.startsWith('> ') ? '> ' + text : text;
             button.disabled = true;
             try {
-                // 与酒馆 updateMessage 一致：编辑保存时带 isEdit 过一遍正则（只跑勾了「在编辑时运行」的全局规则）。
+                // 与酒馆 updateMessage 一致：编辑保存时带 isEdit 过一遍正则（只跑勾了「在编辑时运行」的全局规则），characterOverride 取消息作者名。
                 if (content !== session.content) {
                     const editScope = session.type === 'user' ? PLACEMENT_MAP.USER_INPUT : PLACEMENT_MAP.AI_OUTPUT;
-                    content = processTextWithRules(content, editScope, 'regular', {isEdit: true, tracePhase: 'edit'});
+                    content = processTextWithRules(content, editScope, 'regular', {isEdit: true, tracePhase: 'edit', characterOverride: stCharacterOverrideForMessage(session.type)});
+                    // 酒馆保存编辑后还会对整段再做一遍 substituteParams（宏替换）；这里的 {{char}} 用酒馆全局名，不带覆盖。
+                    content = substituteSTParams(content);
                 }
                 const saved = content === session.content ? {...session, content} : await v821TextEdits.commit(session, row => {
                     row.content = content;

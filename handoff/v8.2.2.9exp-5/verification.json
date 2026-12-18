@@ -3,40 +3,43 @@
   "version": "8.2.2.9exp-5",
   "channel": "exp",
   "passed": true,
-  "checkedAt": "2026-12-18T10:28:57Z",
-  "scope": "正则语义对齐酒馆：引擎单元测试、两份预设的显示/提示词浏览器回归、源码重建",
-  "releaseManifestSha256": "f5d6db55e4d9523ed7c9cba18ca718afce7dabe7a12b3c4d4a94512aac48fa28",
-  "frontendSha256": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
+  "checkedAt": "2026-12-18T11:14:46Z",
+  "scope": "正则语义对齐酒馆（含 characterOverride、编辑保存宏替换）与 iframe 自动高度：引擎单元测试、两份预设的显示/提示词浏览器回归、第三轮 extras 检查、源码重建",
+  "releaseManifestSha256": "602f60a540b452c45c0b6aec9f89356adaacf5f5c57dea54b690d5c8171d4466",
+  "frontendSha256": "a48bead1c319f6bff5c5a656d249e1b4221365b73ce8cc6275e829376fc0954f",
   "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
-  "htmlSha256": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
-  "sourceArchiveSha256": "04e220cbcdcc20f53cde13baa124cbed4167f3c207b8dd9fb6476efeb9e57fd4",
+  "htmlSha256": "377b6530110c132ea435e9ba90f7f0b1b861dcb584a3e144a3b8b21559e8bb53",
+  "sourceArchiveSha256": "b2cb16f18bfc9cf1a80db0c39d8b29d3f4ce1bb0305f7336fcd04ddf39d61701",
   "sourceFiles": {
     "source-8.2.2.9exp-5/build_release.py": "df6f908f7d2c3a6367bba74fc4876d35f489ef90c74d9c8d51313b9b7a0ab084",
-    "source-8.2.2.9exp-5/channels-exp.json": "20797aa93eda96965f36ec4fcb54f653031a15e9ba3a5a602aa6413e480f0ec1",
-    "source-8.2.2.9exp-5/evidence/prompt-contamination-meow.log": "376b31d63632553b73615a251075e05902dba451ccb8571b6832610e8348b21e",
+    "source-8.2.2.9exp-5/channels-exp.json": "73836633776d6a06c17b458303a1dd74cd5de611b008e26a1a61eb3a491cc328",
+    "source-8.2.2.9exp-5/evidence/exp5-extras-result.json": "b18701b691b42e6a1f5a4f8b49d9ea06449a91d8eeb1e319fd38ab9fc3365314",
+    "source-8.2.2.9exp-5/evidence/exp5-extras-test.js": "6034d00d633f1d6a4c5ea66600cdae521485906ada1d2194a44fa042a73b0d11",
+    "source-8.2.2.9exp-5/evidence/exp5-extras.log": "624411ee3a347d81fb552a57dd94164a0cece6cf6aef10997c734fae9e6f745b",
+    "source-8.2.2.9exp-5/evidence/prompt-contamination-meow.log": "00404972e85ad9547aa8d8ef95d61b3615c663375a7b4e28213c66fbd0130287",
     "source-8.2.2.9exp-5/evidence/prompt-contamination-test.js": "82bc39c2030306a21426d1dc8c2cf856198c96a8714cd6211d2eb185fcb8a8c7",
-    "source-8.2.2.9exp-5/evidence/prompt-contamination-v086.log": "938afef543c3a2b6b79ec3049706bd3ba579bf7df73aaee3249b5bb131de513d",
+    "source-8.2.2.9exp-5/evidence/prompt-contamination-v086.log": "718b3bc233811d3efdac6d135a6d5093bd383533866310e3151c406b35085468",
     "source-8.2.2.9exp-5/evidence/qa-support.cjs": "09ed3d7e5a01f69fb3ffb36df402a7a3db562e59540bf73bfdee8585e72277b3",
-    "source-8.2.2.9exp-5/evidence/README.md": "e45487efa98820307f9645b4cc1bf2e037c5448039968705170af520fc7f3fc5",
-    "source-8.2.2.9exp-5/evidence/regex-import-meow.log": "07706cf5aab2cf154ac43e1b640dfd446b36adea01cf59fea5b4711dfc5a1f95",
-    "source-8.2.2.9exp-5/evidence/regex-import-test.js": "4e15123d2d2d72178493c337d10336f585a8a0570254910295bd13eb4af8d19a",
-    "source-8.2.2.9exp-5/evidence/regex-import-v086.log": "e1e3e1aee1e5ef618928e8b68639605475aad32ce89569e6aea4ba8373092cb8",
-    "source-8.2.2.9exp-5/evidence/regex-regression-check.cjs": "8651f8944398d8cc7b0ba33b013576f2e7a7453410c6fe7fbaa3d7a322d46988",
-    "source-8.2.2.9exp-5/evidence/regex-regression-check.log": "b73c0cec409173506efc392a123ab4f767712afa49e68590e593afeb8ffcefd8",
-    "source-8.2.2.9exp-5/evidence/regex-regression-result.json": "2e01e4fd45e5b2607daa3e3fcfb6574bcf5827737052c5108a48627edffb6ad9",
-    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-meow.png": "b53f211a8435627cc162cd3c6b62e81a6669fbeb1c49a529b88ff72fe8b892e1",
-    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-v086.png": "c6649ed4a3b605a598a5eb1480a07b8f068739b0cc80a2b2502034152afadd70",
-    "source-8.2.2.9exp-5/evidence/syntax-check.log": "f4d343ee55cc2b9d0b8af00c08dc590a725422aa5d44dd0616102bb515167ceb",
+    "source-8.2.2.9exp-5/evidence/README.md": "ff0239cfab3c13a84ff74ba6711a2ea11e8ed1649574f08c12af039cf8a6b3a4",
+    "source-8.2.2.9exp-5/evidence/regex-import-meow.log": "a78309f320114c9fd5b95b2a9cd2200415e6ef0b67e0816dd02f0ad7dc7b8137",
+    "source-8.2.2.9exp-5/evidence/regex-import-test.js": "96f6eaf649ac4747d9496f3440c4c34c9e7e586c614bfbb942f97436359fe5ca",
+    "source-8.2.2.9exp-5/evidence/regex-import-v086.log": "cdf5853be6c6d7ea99740b1e40a110f41275413a80e0810535c399fddd4936ff",
+    "source-8.2.2.9exp-5/evidence/regex-regression-check.cjs": "a41ffc049f3f4985c67ff9d583ebc52f9fce1130ff8bb322b002f38b284f5e5f",
+    "source-8.2.2.9exp-5/evidence/regex-regression-check.log": "0dc998ce68082772a7031a17c84ee2e549f598d4f41f16775e1aa2edabc1c821",
+    "source-8.2.2.9exp-5/evidence/regex-regression-result.json": "bd46052c67f64819b5b0f7237441812d5f3ffc252f114fef5c225b2ae39b87c6",
+    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-meow.png": "c0d17edfb344e4d2d12987b546f54b8d00ccc770cb664a0c8e8a0e66006ca4a8",
+    "source-8.2.2.9exp-5/evidence/screenshots/regex-import-v086.png": "5fff6f676a2ef39f9100ab95750f2e92cfab42ad758154645a844ea454db5f77",
+    "source-8.2.2.9exp-5/evidence/syntax-check.log": "cd1d47c1b8330af3358ef14e86361e1b04bb356d51dc132f5ec1e4c11d41cba3",
     "source-8.2.2.9exp-5/evidence/syntax_check.cjs": "0e1e0789fe6ca029b7579ffc5a5757c719355b977d2e49e44b5541b41065b19f",
-    "source-8.2.2.9exp-5/evidence/unit-test-engine.log": "fff25f052861bbddeb77bd3b35dc17ab44070dbdc062346aed5a223466f139aa",
-    "source-8.2.2.9exp-5/evidence/unit_test_engine.cjs": "9373f3c19c59b8831fb023fc2dbef583e21069a676541fa0c064771bffcc9234",
-    "source-8.2.2.9exp-5/frontend-build-manifest.json": "c195d9bf2da42cedd2c518ec3b8ac06260ee0f19d190ab570a90bc3e02019d73",
-    "source-8.2.2.9exp-5/frontend-loader-source.html": "134b6dbe2470b865f3f6f73abf8ab47d5042b4b7eacfc4759e35d5c028e14ebe",
+    "source-8.2.2.9exp-5/evidence/unit-test-engine.log": "27e61f81cb62a34593f7396749e911a6f7c5e9cd4a75114cfa0158a8a2771398",
+    "source-8.2.2.9exp-5/evidence/unit_test_engine.cjs": "68617c3bdf82f450be7bd8c6d5be480bf1feb6dbe3eb2d8816fe9194adf9c17d",
+    "source-8.2.2.9exp-5/frontend-build-manifest.json": "95f22c0306923fae2a02d1064da87a5556dcb590d361540bc0157e3d1cd1e962",
+    "source-8.2.2.9exp-5/frontend-loader-source.html": "2aa855e44d16cff38ab3f4843e865538ee5872e14debc9b27f47cbff47d7dcb3",
     "source-8.2.2.9exp-5/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
-    "source-8.2.2.9exp-5/frontend.html": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
-    "source-8.2.2.9exp-5/frontend.json": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
-    "source-8.2.2.9exp-5/game-exp.html": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594",
-    "source-8.2.2.9exp-5/manifest.json": "f5d6db55e4d9523ed7c9cba18ca718afce7dabe7a12b3c4d4a94512aac48fa28",
+    "source-8.2.2.9exp-5/frontend.html": "377b6530110c132ea435e9ba90f7f0b1b861dcb584a3e144a3b8b21559e8bb53",
+    "source-8.2.2.9exp-5/frontend.json": "a48bead1c319f6bff5c5a656d249e1b4221365b73ce8cc6275e829376fc0954f",
+    "source-8.2.2.9exp-5/game-exp.html": "377b6530110c132ea435e9ba90f7f0b1b861dcb584a3e144a3b8b21559e8bb53",
+    "source-8.2.2.9exp-5/manifest.json": "602f60a540b452c45c0b6aec9f89356adaacf5f5c57dea54b690d5c8171d4466",
     "source-8.2.2.9exp-5/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
     "source-8.2.2.9exp-5/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
     "source-8.2.2.9exp-5/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
@@ -52,15 +55,15 @@
     "source-8.2.2.9exp-5/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
     "source-8.2.2.9exp-5/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
     "source-8.2.2.9exp-5/readable-regex-metadata.json": "4e08ad2d7716295e8ec20fa6f77cbbdd2f4978f5791ac08a6f28384b0f6e0bb4",
-    "source-8.2.2.9exp-5/SHA256SUMS": "b6a169ff4fd14e0a17d4c799bec42acd76e753758373515987d3093a7568a969",
+    "source-8.2.2.9exp-5/SHA256SUMS": "7e3fe630a9dc865602928e6d3f3adad2fb567ff480b771c4d67d178bf47bc021",
     "source-8.2.2.9exp-5/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
   },
   "rebuild": {
     "command": "python -X utf8 build_release.py",
     "passed": true,
     "frontendByteIdentical": true,
-    "frontendSha256": "1c1f606015602127af5f5730c73ec334a592e45ec5a3f97a8ca5617363e4b5fd",
-    "htmlSha256": "b4e3cc8ec00e3f98c07015e1f93efd55829ab3e09f3dc10c0361bede1e0c2594"
+    "frontendSha256": "a48bead1c319f6bff5c5a656d249e1b4221365b73ce8cc6275e829376fc0954f",
+    "htmlSha256": "377b6530110c132ea435e9ba90f7f0b1b861dcb584a3e144a3b8b21559e8bb53"
   },
   "tests": {
     "syntax-check": {
@@ -74,7 +77,7 @@
       "passed": true,
       "exitCode": 0,
       "log": "source-8.2.2.9exp-5/evidence/unit-test-engine.log",
-      "tests": 52
+      "tests": 60
     },
     "regex-import-v086": {
       "passed": true,
@@ -82,8 +85,8 @@
       "log": "source-8.2.2.9exp-5/evidence/regex-import-v086.log",
       "iframes": 2,
       "iframeHeights": [
-        "446px",
-        "68px"
+        "482px",
+        "116px"
       ],
       "screenshot": "source-8.2.2.9exp-5/evidence/screenshots/regex-import-v086.png"
     },
@@ -93,8 +96,8 @@
       "log": "source-8.2.2.9exp-5/evidence/regex-import-meow.log",
       "iframes": 2,
       "iframeHeights": [
-        "59px",
-        "479px"
+        "61px",
+        "482px"
       ],
       "screenshot": "source-8.2.2.9exp-5/evidence/screenshots/regex-import-meow.png"
     },
@@ -102,20 +105,35 @@
       "passed": true,
       "exitCode": 0,
       "log": "source-8.2.2.9exp-5/evidence/prompt-contamination-v086.log",
-      "promptLength": 8092
+      "promptLength": 8086
     },
     "prompt-meow": {
       "passed": true,
       "exitCode": 0,
       "log": "source-8.2.2.9exp-5/evidence/prompt-contamination-meow.log",
-      "promptLength": 8135
+      "promptLength": 8140
     },
     "regression-assertions": {
       "passed": true,
       "exitCode": 0,
       "result": "source-8.2.2.9exp-5/evidence/regex-regression-result.json",
-      "total": 26,
-      "passedCount": 26
+      "total": 40,
+      "passedCount": 40
+    },
+    "exp5-extras": {
+      "passed": true,
+      "exitCode": 0,
+      "log": "source-8.2.2.9exp-5/evidence/exp5-extras.log",
+      "result": "source-8.2.2.9exp-5/evidence/exp5-extras-result.json",
+      "total": 12,
+      "passedCount": 12,
+      "checks": [
+        "用户消息显示：trimStrings {{char}}: 用酒馆用户名 name1",
+        "用户消息显示：替换结果里的 {{char}}/{{user}} 仍是全局名",
+        "AI 消息编辑保存：runOnEdit 规则执行 + 整段 substituteParams；未勾选的规则不跑",
+        "用户消息编辑保存：trimStrings {{char}}: 用 name1，之后 substituteParams",
+        "iframe 高度：动画块 100→320px 持续长高（约 110 次调整，超过旧 60 次上限）仍跟到 352px"
+      ]
     }
   },
   "requiredTests": [
@@ -125,11 +143,12 @@
     "regex-import-meow",
     "prompt-v086",
     "prompt-meow",
-    "regression-assertions"
+    "regression-assertions",
+    "exp5-extras"
   ],
   "notes": [
     "回归测试用用户提供的两份预设（v0.86、Meowssiah 2.1.9）在无头 Chrome + 本地 SillyTavern 1.19.1 测试酒馆里跑；预设与样例不随包分发。",
     "测试存档与状态为合成数据。",
-    "回归断言另外检查 iframe 自动高度收敛（含 2px 边框）和游戏 iframe 能调到酒馆 substituteParams。"
+    "回归断言另外检查 iframe 自动高度收敛（含 2px 边框与 body 自身外边距/内边距）、游戏 iframe 能调到酒馆 substituteParams；exp5-extras 用测试规则在真实酒馆上下文里验证 characterOverride（name1/name2）、编辑保存的宏替换和持续长高动画块的 iframe 高度。"
   ]
 }
