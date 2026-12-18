@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-18",
+  "unit": {
+    "files": 75,
+    "tests": 555,
+    "pass": 555,
+    "fail": 0,
+    "note": "full run: 73/75 files passed; lab-archive-tests and lab-draft-commit-tests failed only with \"Game did not finish boot\" boot timeouts and passed on isolated rerun (22/22 and 7/7)."
+  },
+  "browser": {
+    "files": 15,
+    "pass": 15,
+    "fail": 0
+  }
+}

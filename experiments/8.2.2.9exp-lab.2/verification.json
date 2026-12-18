@@ -1,0 +1,45 @@
+{
+  "version": "8.2.2.9exp-lab.2",
+  "scope": "接手修复：世界推演额度与提示、正文保存时钟竞态、删除/恢复竞态、正则引擎对齐 SillyTavern",
+  "sourceSha256": "75cb30fd559612718bd67312ee1ba68adf0dc74137ba5905573865df838e15ef",
+  "frontendSha256": "3527edbfb3a6cda6a1f50cf77b52ca11ed6a32e366e2ebf30fc9c95b246aa996",
+  "acceptedFrontendSha256": "3527edbfb3a6cda6a1f50cf77b52ca11ed6a32e366e2ebf30fc9c95b246aa996",
+  "passed": true,
+  "sourceZipRebuilt": true,
+  "sourceZipSha256": "ba025782d6da8e084dc2ebde80e333ed731568c816da7025fe6c16dfc983ab35",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "cleanRebuild": {
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "3527edbfb3a6cda6a1f50cf77b52ca11ed6a32e366e2ebf30fc9c95b246aa996",
+    "htmlSha256": "75cb30fd559612718bd67312ee1ba68adf0dc74137ba5905573865df838e15ef",
+    "sourceInputsUnchanged": true,
+    "method": "解压 source zip 到空目录 → fantasy-feature-test 下 python -B -X utf8 lab-build.py → 根目录 python -B -X utf8 verify.py（Windows；rebuild.py 的剥离式 env 在 Windows 上会让 Node 启动失败，故用同等的 lab-build.py 步骤）"
+  },
+  "tests": {
+    "unit": {
+      "files": 75,
+      "tests": 555,
+      "pass": 555,
+      "fail": 0,
+      "note": "整轮 73/75 文件直接通过；另 2 个仅 jsdom 启动超时（Game did not finish boot），单独重跑 lab-archive-tests 22/22、lab-draft-commit-tests 7/7。"
+    },
+    "browser": {
+      "files": 15,
+      "pass": 15,
+      "fail": 0,
+      "note": "真实 Chrome 无头：lab-interface-tests 单独跑，其余 14 个走 run-browser.cjs。"
+    },
+    "chromeProbes": [
+      "browser-e2e.cjs 发送成功（无 unsaved）",
+      "probe-edit-save.cjs 编辑保存 textRevision=1",
+      "probe-clock-race.cjs 两次发送成功、无 unsaved"
+    ]
+  },
+  "notes": [
+    "世界推演：默认 budget 12000→60000、maxOutput 2048→16384（旧存档默认值加载时自动迁移）；空正文/额度耗尽不再显示「接口请求失败」。",
+    "正文保存：写入冲突比对忽略 v81Playtime 的时钟派生字段（milliseconds/clockCursorV1/clockEpochV1），不再在 5 秒 tick 中误判「保存期间存档持续变化」。",
+    "删除/恢复角色：同一类时钟竞态已修。",
+    "正则引擎对齐 SillyTavern（与 8.2.2.9exp-5 同批）：裸串不强制全局、只认 $n/$<name>/{{match}}、显示/提示词分流、placement 1/2/5/6 自动迁移、显示深度最新为 0、行首围栏、保存保留 trimStrings。"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "envelopeSha256": "925e53916179d325fe788bf08122f910db2f47b4541bea25ea1f2634424db215",
+  "version": "8.2.2.9exp-lab.2",
+  "channel": "local-experiment",
+  "updater": false,
+  "frontend": {
+    "file": "frontend-8.2.2.9exp-lab.2.json",
+    "bytes": 6732483,
+    "sha256": "3527edbfb3a6cda6a1f50cf77b52ca11ed6a32e366e2ebf30fc9c95b246aa996",
+    "scriptId": "b9217336-a987-4143-b379-f033e5ccbf51",
+    "scriptName": "异界幻想 · 秘境试验版 8.2.2.9exp-lab.2 修订 2"
+  },
+  "html": {
+    "file": "game-lab.html",
+    "bytes": 6479819,
+    "sha256": "75cb30fd559612718bd67312ee1ba68adf0dc74137ba5905573865df838e15ef"
+  },
+  "title": "异界幻想 · 秘境试验版 8.2.2.9exp-lab.2 修订 2",
+  "notes": [
+    "接手修复：世界推演输出额度与错误提示、正文保存/删除恢复的时钟竞态、正则引擎对齐 SillyTavern（同 8.2.2.9exp-5）。",
+    "基于 8.2.2.9exp-lab.2 修订 2 源码；界面仍标「修订 2」。"
+  ],
+  "transport": "readable-nohighlight",
+  "worldbook": {
+    "file": "worldbook-8.2.2.9exp-lab.2.json",
+    "bytes": 224660,
+    "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  }
+}
