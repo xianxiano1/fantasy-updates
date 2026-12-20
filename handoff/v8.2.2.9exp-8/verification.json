@@ -1,0 +1,171 @@
+{
+  "schema": "fantasy-handoff-v2",
+  "version": "8.2.2.9exp-8",
+  "channel": "exp",
+  "passed": true,
+  "checkedAt": "2026-12-20T01:55:33Z",
+  "scope": "世界推演省调用：最终构建完整性、39 项纯规则回归、8 个隔离浏览器场景、源码包独立干净重建",
+  "releaseManifestSha256": "746d3fb4d1b76e9efa64815b3ea9310779c78d0c2de0e6f748fe7a19d0b933d1",
+  "frontendSha256": "3b246d4d379361d1214192cad5ea529df41d64efca054299248fdfb9778095c1",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "htmlSha256": "940a111d744b55109d29e664491d520ded059dcd5ea6888dc948eba65c284991",
+  "sourceArchiveSha256": "f784cf9ae777400ddb4bf9368f66e8c7c0fa1da2c084370805305c7fcb6dbcdf",
+  "sourceFiles": {
+    "source-8.2.2.9exp-8/README.md": "80a1504e85fd9f62ed8007a85ca7feccd528eed2bd9ecab97a442a852f408d0c",
+    "source-8.2.2.9exp-8/SHA256SUMS": "4ea9a13abb12fb6b96a3ef8d3462d193952d2712e7f265285fae4d98ff4a3fb8",
+    "source-8.2.2.9exp-8/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-8.2.2.9exp-8/build_release.py": "1cd5851331172d437cc08b5038f81f0c331cb8102ace6ef35d087ae528d8f7cb",
+    "source-8.2.2.9exp-8/channels-exp.json": "fdc4e9b8ff9df07bb7c08138df6039b451ca9bb1842abc888be5f48fdab0d002",
+    "source-8.2.2.9exp-8/evidence/README.md": "7f1e9b55f97f7f12779a4bded3a7ff0ce0b9dec49d63c6b365624809e951590c",
+    "source-8.2.2.9exp-8/evidence/REPORT.md": "847d2410adc64aea205ee8971b41b4098c4126ca8efca8cc7d58263f65357845",
+    "source-8.2.2.9exp-8/evidence/browser-combined.json": "da79c99685ea73f6b25ea4d2a08da8d19d19d28ebdce7274171ef282a45a2007",
+    "source-8.2.2.9exp-8/frontend-build-manifest.json": "0e9da1b9c38136169cb014c92f38f2cb599b8daf87739bf5b0536d2c2f732fc4",
+    "source-8.2.2.9exp-8/frontend-loader-source.html": "ab0e88455302355309148817deba112e72b0b913aec5b98a50fe4cb098b5ae6f",
+    "source-8.2.2.9exp-8/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-8.2.2.9exp-8/frontend.html": "940a111d744b55109d29e664491d520ded059dcd5ea6888dc948eba65c284991",
+    "source-8.2.2.9exp-8/frontend.json": "3b246d4d379361d1214192cad5ea529df41d64efca054299248fdfb9778095c1",
+    "source-8.2.2.9exp-8/game-exp.html": "940a111d744b55109d29e664491d520ded059dcd5ea6888dc948eba65c284991",
+    "source-8.2.2.9exp-8/manifest.json": "746d3fb4d1b76e9efa64815b3ea9310779c78d0c2de0e6f748fe7a19d0b933d1",
+    "source-8.2.2.9exp-8/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-8.2.2.9exp-8/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-8.2.2.9exp-8/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-8.2.2.9exp-8/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-8.2.2.9exp-8/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-8.2.2.9exp-8/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-8.2.2.9exp-8/readable-regex-metadata.json": "adf3889112c64b47842411de106755c029b10bbb6a7fee5e9f5bd5fbe56c8c39",
+    "source-8.2.2.9exp-8/source/README.md": "c7660d0c5b9ddb44365fb89ccbd8440de27c772c68cc369116c7071b2b03abb9",
+    "source-8.2.2.9exp-8/source/head.html": "08cef54fa3d940117be9f8be7b6788c8642caf6de0606e456e295ab45583e2de",
+    "source-8.2.2.9exp-8/source/main/01-bootstrap-prompts-and-storage.js": "fc05197efe33cab3a590e7b2eb5091bac3d0bd2c19abf8fe0ea21e9c3a62838e",
+    "source-8.2.2.9exp-8/source/main/02-diagnostics-render-stats.js": "6993779ef6737ad290cc6cd95f8e2db340587cecdaec8daa226d0f2784a60790",
+    "source-8.2.2.9exp-8/source/main/03-command-engine-api.js": "d13d2fd5c8571a7cb7009c9dbc2e082f8465c7288a3b4409cdd0c9b9c54db52e",
+    "source-8.2.2.9exp-8/source/main/04-generation-settlement-logic-config.js": "8fa734a4c8147c50f7a18ac6c3423ff217bf1a06c664f8cf6344603137109256",
+    "source-8.2.2.9exp-8/source/main/05-variable-logic-review.js": "61a47bb8bb4787ba811dde42ef4a99d03afa9c33de8845c0ebe9b2f77be7f8a6",
+    "source-8.2.2.9exp-8/source/main/06-listeners-details-regex.js": "efb2385f0b38b0b85595232211fd03085ac1df7df533a610a0fb9c5594ec86ce",
+    "source-8.2.2.9exp-8/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-8.2.2.9exp-8/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-8.2.2.9exp-8/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-8.2.2.9exp-8/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-8.2.2.9exp-8/source/main/11-dialogue-multiplayer-custom-data.js": "22bf08d6e0862df01ef3b737a51f1e5c144586ed7fd96b9652b1cbf5107a297d",
+    "source-8.2.2.9exp-8/source/main/12-combat-world-documents.js": "98ace90dd00f6c5f7cf5ea2826e3dde4b9163c77ef00f3c3323fba100c84aa6c",
+    "source-8.2.2.9exp-8/source/main/13-module-boot-ui-survival.js": "425362899b609df8b859c9abb933a1bd1b2d589403ec4b6eeae8e9a8ffdf37f1",
+    "source-8.2.2.9exp-8/source/main/14-codex-map-settings-network.js": "1feef9e2656fcb21577327c4b6bde80c9c68fc8eba17f7d062c56e7eef8badf1",
+    "source-8.2.2.9exp-8/source/main/15-v81-ui-achievements-abilities.js": "7c26031790ef24e37e2d7147e003bb23c7b185444d28624e4fb11aa6b43aaf5b",
+    "source-8.2.2.9exp-8/source/main/16-v82-maps-import-scripts-music.js": "5095d28cafb54d15db811cdb213170e21d1f72d67c9029308c981ece10189d1d",
+    "source-8.2.2.9exp-8/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-8.2.2.9exp-8/source/main/18-npc-images-relations.js": "f138e0c8022df3be1593bffe2c409de13b365718e5ad8e1ecd1cef8fdb9f1413",
+    "source-8.2.2.9exp-8/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-8.2.2.9exp-8/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-8.2.2.9exp-8/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-8.2.2.9exp-8/source/main/22-world-dual-v831.js": "40d5b3c7d7bc3c56c4ee6148326b2ceb2b35089b95e348dcda56379153ef3104",
+    "source-8.2.2.9exp-8/source/main/23-world-events-v832.js": "a97c9faa64904ddc3fb639f153bbb9540c2d7466ef3d7dd3a09aabda3bf0cce3",
+    "source-8.2.2.9exp-8/source/main/24-world-center-v832.js": "87d261e97ea393b5c5a58110a676dd337c73ec6f66ecbb54848fc1189d96feca",
+    "source-8.2.2.9exp-8/source/main/25-world-layers-v833.js": "dcacdd814b7dc0ce81cf84a5612a9cefe18c3f4844181de10a9e3ebd2b703c20",
+    "source-8.2.2.9exp-8/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-8.2.2.9exp-8/source/main/27-world-powers-v836.js": "19bc03e132f70084c4ea635cf11fcff671be7da32e92870eed8b1ac80eb29226",
+    "source-8.2.2.9exp-8/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-8.2.2.9exp-8/source/parts.json": "60bc0ac99b528b1ba7c7460e6410629033eac8f2af836f2154ee81332b5cb884",
+    "source-8.2.2.9exp-8/source/tail.html": "ef2c1defaae243bef91800e854078ae63cd9f00ad9fbed064b51536ef535104f",
+    "source-8.2.2.9exp-8/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "rebuild": {
+    "command": "python -X utf8 build_release.py",
+    "passed": true,
+    "frontendByteIdentical": true,
+    "frontendSha256": "3b246d4d379361d1214192cad5ea529df41d64efca054299248fdfb9778095c1",
+    "htmlSha256": "940a111d744b55109d29e664491d520ded059dcd5ea6888dc948eba65c284991",
+    "comparedFiles": [
+      "frontend.json",
+      "frontend.html",
+      "manifest.json",
+      "channels-exp.json",
+      "frontend-loader-source.html",
+      "frontend-build-manifest.json",
+      "SHA256SUMS"
+    ],
+    "temporaryDirectoryRemoved": true
+  },
+  "tests": {
+    "combined-core": {
+      "passed": true,
+      "passedCount": 7,
+      "total": 7,
+      "scope": "writer 块级硬软预算、严格合并信封、概率边界、重掷运势并沿用等级时长、无事件封存四骰、tick 不可改"
+    },
+    "events-core": {
+      "passed": true,
+      "passedCount": 15,
+      "total": 15,
+      "scope": "旧命数事件规则全部保留通过"
+    },
+    "dual-core": {
+      "passed": true,
+      "passedCount": 17,
+      "total": 17,
+      "scope": "旧双路白名单、预算、人物生活与公共账本回归全部保留通过"
+    },
+    "rule-core-total": {
+      "passed": true,
+      "passedCount": 39,
+      "total": 39
+    },
+    "browser-isolated": {
+      "passed": true,
+      "scenarios": [
+        "noEvent",
+        "event",
+        "invalid",
+        "softTrim",
+        "hardReject",
+        "legacy",
+        "retryReuse",
+        "dueWithoutNew"
+      ],
+      "scenarioCount": 8,
+      "pageErrors": 0,
+      "realApiCalls": 0,
+      "result": "source-8.2.2.9exp-8/evidence/browser-combined.json",
+      "scope": "真实原档只读隔离副本、独立临时 profile、本地假模型响应"
+    },
+    "settings-save": {
+      "passed": true,
+      "values": {
+        "worldInputTokenLimit": 120000,
+        "worldSoftInputTokens": 40000,
+        "worldProseTokenLimit": 4500,
+        "worldEventPresenceChance": 65
+      }
+    },
+    "release-integrity": {
+      "passed": true,
+      "scope": "SHA256SUMS 逐项、前端 JSON 脚本 ID/名称、频道指向、gzip+base64 生成与源码检查"
+    },
+    "source-rebuild": {
+      "passed": true,
+      "result": "独立临时目录解压后重建，七个生成文件与最终构建逐字节一致"
+    }
+  },
+  "requiredTests": [
+    "combined-core",
+    "events-core",
+    "dual-core",
+    "browser-isolated",
+    "settings-save",
+    "release-integrity",
+    "source-rebuild"
+  ],
+  "notes": [
+    "最终 game-exp.html 与 frontend.html 均为 6119242 字节，SHA-256 940a111d744b55109d29e664491d520ded059dcd5ea6888dc948eba65c284991；frontend.json 2121244 字节，SHA-256 3b246d4d379361d1214192cad5ea529df41d64efca054299248fdfb9778095c1。",
+    "仅世界推演发生变化：事件与公共世界合并、人物独立、每路硬上限默认 100000、软目标默认 30000、共享精简证据、可设概率的四骰与封存、失败不自动重试和人工重试复用。",
+    "预算为本地保护性启发式 token 估算，不是供应商 tokenizer 或真实账单计量。浏览器使用合成回复，未调用真实模型，未在真实宿主内联网安装。",
+    "正常一轮最多发送两路；失败后的手动重试会消耗新的模型回复。无新事件且无到期项时不发送任何事件专属输入或输出契约。",
+    "源码包不包含用户存档、IndexedDB、profile、真实模型输出、私密正文或临时探索脚本；世界书未改。"
+  ]
+}

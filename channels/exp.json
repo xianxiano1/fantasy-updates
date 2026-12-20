@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "channel": "exp",
   "release": {
-    "version": "8.2.2.9exp-7",
-    "manifest": "releases/v8.2.2.9exp-7/manifest.json",
-    "manifestSha256": "aed2acbf644d1915fe62dcdd3d4d45b92adce098cec86385691093718ede57df",
-    "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-7"
+    "version": "8.2.2.9exp-8",
+    "manifest": "releases/v8.2.2.9exp-8/manifest.json",
+    "manifestSha256": "746d3fb4d1b76e9efa64815b3ea9310779c78d0c2de0e6f748fe7a19d0b933d1",
+    "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-8"
   }
 }
