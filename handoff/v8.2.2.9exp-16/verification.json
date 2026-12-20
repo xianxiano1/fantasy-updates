@@ -1,0 +1,1934 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-16",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-20T23:51:39.819Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp16 最终发布候选：真实变量预算算法、NPC 自主行动搜索、世界事件数字设置修复；隔离 Chromium/离线夹具与有限授权真实 API 样本。",
+  "releaseManifestSha256": "6866a868fc70acd1863739514a7629101868fc164741658cdc57ae1a7ca825a1",
+  "frontendSha256": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+  "htmlSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "sourceArchiveSha256": "886045ab9b9f9fddedb3e7470a72fdb894e08dd539015942acbcd80e492e4c17",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-16/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-16/build_release.py": "9c8564094a8d4cc54469df231ab8c679b6441a32121ed09fb9df4e60663f574c",
+    "source-v8.2.2.9exp-16/channels-exp.json": "c4406f45af8f57f3bd2cca47a830cb148a98d3a44fc8fedab6127d9063a4619d",
+    "source-v8.2.2.9exp-16/evidence/browser-exp16-budget.json": "eb602f51c42d8caa9f799356c69f7b21e28e30c4cadef64d21a7422fd2d358ae",
+    "source-v8.2.2.9exp-16/evidence/browser-exp16-ui.json": "2e09dc39d50a72e741d453ba479f1ce475f8e5cda29514cc23d1e6c9ebca9c72",
+    "source-v8.2.2.9exp-16/evidence/browser-living-history.json": "5c6d46bfc14bb7436003c71b10d10746f384e61e235cde660512124a92191d66",
+    "source-v8.2.2.9exp-16/evidence/browser-summary-backfill.json": "21e328cd90976e4103d17971fada26f8daeccf9320f66e6a5c8175151f613828",
+    "source-v8.2.2.9exp-16/evidence/browser-world-repair.json": "ee89c43916c56454eed694e42211a34c301d05e0a489897227a2fd92439c9b7b",
+    "source-v8.2.2.9exp-16/evidence/clean-rebuild.json": "bb42d42b308cd8879c9b05430ca940663002046e8da91de7eab5ac0ac5a55c4d",
+    "source-v8.2.2.9exp-16/evidence/exp16-after-delete.png": "69b63b769feaa9692de3a41517d0d82ec41d6106d5341f8f4c315db16474330b",
+    "source-v8.2.2.9exp-16/evidence/exp16-budget-mobile.png": "886c51f64b60f638cd618c6edf2199da03018b29f0a5f6420a1b101426058cb7",
+    "source-v8.2.2.9exp-16/evidence/exp16-extra-npcs-mobile.png": "a7c75533ac02877b2d2bd6be0b74310f37def7712812285b20591a8123991c28",
+    "source-v8.2.2.9exp-16/evidence/exp16-people-desktop.png": "9bcc02fc63381845d0bc34e9d4d32bc3b03879df5dc085e768e7ac40154f34da",
+    "source-v8.2.2.9exp-16/evidence/final-gates.json": "7e6d6d627f182264a7ac2254bd70448dcbb592d027c9b3449a5add590a8d587f",
+    "source-v8.2.2.9exp-16/evidence/living-history-desktop.png": "e2043b6ca7cef4c3c5e8b4fb7b903c1f39a8bb3ed6f97ee22c9a629274896999",
+    "source-v8.2.2.9exp-16/evidence/living-history-mobile.png": "1e5835a6982da179f5ce9e432dc3345927f522b1206e70818aff7ce84a6e44ef",
+    "source-v8.2.2.9exp-16/evidence/pure-regression-exp16.log": "58de3eb1712a160ed0ae9912a0a12e7d026ed7c5cc34922d40bb4a6fcc4cc342",
+    "source-v8.2.2.9exp-16/evidence/real-api-death-exp16.json": "a29df6bacb9908d9ba326718737ea7e84f01dd55433a1adc8788428e21ac89c0",
+    "source-v8.2.2.9exp-16/evidence/real-api-exp16.json": "d7154c9bb4f99b790706ad14f6534716462493ea0cbb6b8706d921c3fcedd07e",
+    "source-v8.2.2.9exp-16/evidence/release-loader-cold.png": "65df90c39e628b86fb75f9ddd2554adffec48a87167c9b353cd0d26f741635b8",
+    "source-v8.2.2.9exp-16/evidence/release-loader-hot.png": "f17a7a133f06c503818cd7da2318e44cd849d46321f434f472b9e1fc60123638",
+    "source-v8.2.2.9exp-16/evidence/release-loader.json": "d1bc184ae0c5fcf6f8e4224cd3bffb6374cb91ddc3b07bce4af92bfaf0ddcc07",
+    "source-v8.2.2.9exp-16/evidence/summary-backfill-result-mobile.png": "0d9c31f04139731bb42375876a3e9b9979420a66a5af4864ac0ab82e1b533742",
+    "source-v8.2.2.9exp-16/evidence/summary-backfill-settings-mobile.png": "10d1870a594ef9a5cd72d8183801ab8749df38e6743a821db587704d56adc69c",
+    "source-v8.2.2.9exp-16/evidence/ui-fixes-after-search-noresult-mobile.png": "1b0367e1d9bd1b552fb11af0c4fce91c57e49c5c2031f9bd34825772a71a3868",
+    "source-v8.2.2.9exp-16/evidence/ui-fixes-after-search-zhao-mobile.png": "4d80ffaf6d59aeb72860e21b8e700b0330a3e36c58eb71e83fcac55d4d53a740",
+    "source-v8.2.2.9exp-16/evidence/ui-fixes-after-settings-actions-mobile.png": "718f4af67795267540216f78e092cc47a64bb2452dddd6d9ab91a5cb82ef9136",
+    "source-v8.2.2.9exp-16/evidence/ui-fixes-after.json": "cc9b53923f892f41466fe83a8e3ac6847ecf3a5ce9dcb567a5259f05e8117d6f",
+    "source-v8.2.2.9exp-16/evidence/updater-exp16-details.json": "e65f854a1a8b18d29be5f1c214e8e56b62dbb47db812ba88fd7c64039ff7a3c1",
+    "source-v8.2.2.9exp-16/evidence/updater-exp16-installed.png": "41cc927962361c70091f0603246cea36dc6a1addb62eef8aedcfaee8fd8727c3",
+    "source-v8.2.2.9exp-16/evidence/updater-exp16-reopened.png": "2cdb90ce65907f129e6ae2fe718e33d6be5ae8a869eb1728ed6e2455004c8185",
+    "source-v8.2.2.9exp-16/evidence/updater-exp16-tampered.png": "a10466b8ffa87d3f02d0752fd1e169f305146ad76aac58af72243b5bdccf2eb2",
+    "source-v8.2.2.9exp-16/evidence/updater-exp16.json": "b179f365425a6b3573163b5bad795d676d2e31dbccf22ec4c364281d5261b498",
+    "source-v8.2.2.9exp-16/frontend-build-manifest.json": "e9a93122a5fc6f3821b08fb8d07d3fe7369729e83ce0347590e089198bfe35cd",
+    "source-v8.2.2.9exp-16/frontend-loader-source.html": "3d61630dc0dd3c4136d2b98859ef3d700a4aae27f406bca6460be0233d6f6b1e",
+    "source-v8.2.2.9exp-16/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-16/frontend.html": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+    "source-v8.2.2.9exp-16/frontend.json": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+    "source-v8.2.2.9exp-16/game-exp.html": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+    "source-v8.2.2.9exp-16/manifest.json": "6866a868fc70acd1863739514a7629101868fc164741658cdc57ae1a7ca825a1",
+    "source-v8.2.2.9exp-16/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-16/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-16/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-16/readable-regex-metadata.json": "675387a518620ede24ca0d2afd8c56a256610ea405fd174ca3589fc39aa21142",
+    "source-v8.2.2.9exp-16/README.md": "0d7517441d310cc203a98ab9160a9244876246f904caa0bb9256f55882c1e9c3",
+    "source-v8.2.2.9exp-16/SHA256SUMS": "4fe546cf7ed31a41006c9f3b65320e6d93d50162c08d663aca30807b7412211b",
+    "source-v8.2.2.9exp-16/source/head.html": "569c8454741f6c6314de49ab0492404b38ef6b4cf137bdafb9201e56df45c6e6",
+    "source-v8.2.2.9exp-16/source/main/01-bootstrap-prompts-and-storage.js": "ac295d30b0ad1adc308956cb686a0c32379127cfe4807d9c844484afeeb00bfd",
+    "source-v8.2.2.9exp-16/source/main/02-diagnostics-render-stats.js": "6993779ef6737ad290cc6cd95f8e2db340587cecdaec8daa226d0f2784a60790",
+    "source-v8.2.2.9exp-16/source/main/03-command-engine-api.js": "d13d2fd5c8571a7cb7009c9dbc2e082f8465c7288a3b4409cdd0c9b9c54db52e",
+    "source-v8.2.2.9exp-16/source/main/04-generation-settlement-logic-config.js": "8fa734a4c8147c50f7a18ac6c3423ff217bf1a06c664f8cf6344603137109256",
+    "source-v8.2.2.9exp-16/source/main/04b-lab-budget.js": "c293aa94f52c4eea27bdafbbcdacfe816767e0bed2d46ef1cd8c817b38c7b87f",
+    "source-v8.2.2.9exp-16/source/main/05-variable-logic-review.js": "2175a73d5a60184155ca121ae15f94bf21bc2450eb29f514dfc83a44e9f9fa55",
+    "source-v8.2.2.9exp-16/source/main/06-listeners-details-regex.js": "efb2385f0b38b0b85595232211fd03085ac1df7df533a610a0fb9c5594ec86ce",
+    "source-v8.2.2.9exp-16/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-16/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-16/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-16/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-16/source/main/11-dialogue-multiplayer-custom-data.js": "22bf08d6e0862df01ef3b737a51f1e5c144586ed7fd96b9652b1cbf5107a297d",
+    "source-v8.2.2.9exp-16/source/main/12-combat-world-documents.js": "b604e86e7414400ab4a66aa6c68d9c0d942bf29e8f6de27ea25a0d3c6c377faa",
+    "source-v8.2.2.9exp-16/source/main/13-module-boot-ui-survival.js": "17dccb8ae7e624b8128cbedd523553db89ab6d910492fd3957ae729bae7aba69",
+    "source-v8.2.2.9exp-16/source/main/14-codex-map-settings-network.js": "1feef9e2656fcb21577327c4b6bde80c9c68fc8eba17f7d062c56e7eef8badf1",
+    "source-v8.2.2.9exp-16/source/main/15-v81-ui-achievements-abilities.js": "7c26031790ef24e37e2d7147e003bb23c7b185444d28624e4fb11aa6b43aaf5b",
+    "source-v8.2.2.9exp-16/source/main/16-v82-maps-import-scripts-music.js": "5095d28cafb54d15db811cdb213170e21d1f72d67c9029308c981ece10189d1d",
+    "source-v8.2.2.9exp-16/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-16/source/main/18-npc-images-relations.js": "24233f4db69dcf281deaf8f3778c2247b4c7cd13e97d0fc7e196ffda865c877e",
+    "source-v8.2.2.9exp-16/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-16/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-16/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-16/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-16/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-16/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-16/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-16/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-16/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-16/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-16/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-16/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-16/source/parts.json": "5d3ad33fbb64be395df841701e0264e9e68144ad8fb569697db64fdf3d68666b",
+    "source-v8.2.2.9exp-16/source/README.md": "ac3e02804b0968cd9e789afb5a8d2c4f175ddf2d88d7d03b140163a4690af044",
+    "source-v8.2.2.9exp-16/source/tail.html": "4fe60662429e9f648cd80631fc3e1c153d72c32f1670c5b32a1e35fdfa307905",
+    "source-v8.2.2.9exp-16/verification/regression/test-combined-core.cjs": "6a1871f488607b745fab1d801011ed98beb18e5fdbcd26a78e125267c2459fe5",
+    "source-v8.2.2.9exp-16/verification/regression/test-dual-core.cjs": "53d83e746889d99d0188f06af72a70fddf13ee81a2e9730339a41529736463b5",
+    "source-v8.2.2.9exp-16/verification/regression/test-events-core.cjs": "67ec9a329e6d56b6e2ceb48ebe4143767406de62b0d7d6295c95bf51a3b5f264",
+    "source-v8.2.2.9exp-16/verification/release-loader-gate.cjs": "d5e738b163cbdd326aeefd9df14bfeedfd50e1515e01618ecee4447a3584e751",
+    "source-v8.2.2.9exp-16/verification/release-updater-gate.cjs": "057b7e5f8fd8f81fe0a6c4d6fc2228831e96cc4e09af0f821aeb50d965f7363b",
+    "source-v8.2.2.9exp-16/verification/test-browser-exp15-ui.cjs": "49b17e95b3b88ac6f4ca874578751179c28aa1d4c9afccf948fe2dcf13c10352",
+    "source-v8.2.2.9exp-16/verification/test-browser-exp16-budget.cjs": "925ece9d2943c8f6e96ef5710422b9375db80ba0536bcc4132a6e0eeb6f548ff",
+    "source-v8.2.2.9exp-16/verification/test-browser-living-history.cjs": "59bcb3cc8fa4496b47232910dab119f832fd6e91786772dac2ee7e2599134017",
+    "source-v8.2.2.9exp-16/verification/test-browser-summary-backfill.cjs": "d89c2734b57bdf6503578313356b56eb5011e579008652f68b201be5a946adb0",
+    "source-v8.2.2.9exp-16/verification/test-browser-ui-fixes.cjs": "f0a8d538f706a0623bc9578d34f2d902ce33e9296deabbab8731ded3c15c1c1c",
+    "source-v8.2.2.9exp-16/verification/test-browser-world-repair.cjs": "9cc9b62b8ce2c874ce2d197f1da4525ebe8d81aa58f8b6b6d97bb7b8e6641c71",
+    "source-v8.2.2.9exp-16/verification/test-exp15-commitments.cjs": "c15e576c4f4b51740b13ef1f7b5a8f60a655eb2ff314caceb7edbbf6c5d576b2",
+    "source-v8.2.2.9exp-16/verification/test-living-history.cjs": "0921abadb8a6890937ccf739979ceaa3c20d750361b21ce1583f8a992d05c966",
+    "source-v8.2.2.9exp-16/verification/test-real-api-death-exp16.cjs": "70186af052228adf6f9b16076ae3092befa426d642566812188a53cedd920a15",
+    "source-v8.2.2.9exp-16/verification/test-real-api-exp16.cjs": "5b59476e33cc5b2c338aa3b87d1098f030a7101a6f3f6a993d7fb90e9905f89f",
+    "source-v8.2.2.9exp-16/verification/test-world-json-repair.cjs": "8967cabde4fb98812fb5aad128759df727f1bedb5de6408e833a246b3dad3531",
+    "source-v8.2.2.9exp-16/verification/ui-fixes-patch.cjs": "b8b43a25301bbbe70a2d1b66ee786b114d96fe4af96f82ed691ccd6debe4eb6f",
+    "source-v8.2.2.9exp-16/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "releaseNotesCount": 30,
+  "scriptName": "异界幻想 8.2.2.9exp-16",
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "publisherInformedAndAuthorizedPush": true,
+  "unverified": [
+    "未在真实 SillyTavern／TavernHelper 中导入或升级签收；加载器与更新器均用隔离 Chromium 和本地路由/模拟宿主验证。",
+    "未用实体手机；390×844 手机宽度回归使用 Chromium 设备参数与真实 CDP 中文输入法事件。",
+    "原报告的世界事件数值保存后回跳未在真实点保存→确认→重开→整页刷新路径复现；已修复并验证的是空值默认回落、归一化后的即时回显及运行时数值链路。",
+    "真实供应商仅做了两次有限样本调用，且运行于同一预算引擎的 exp16 候选；其后仅修正世界事件数字设置与 NPC 检索界面，最终冻结哈希产物未再次调用真实供应商，补读多轮由实验原版与本地脚本模型夹具覆盖。"
+  ],
+  "previousRelease": {
+    "version": "8.2.2.9exp-15",
+    "channel": "exp",
+    "channelSha256": "afd71a63677dde2042311baa9e613d7db28265f531985ce0532131d2592d0871",
+    "manifest": "releases/v8.2.2.9exp-15/manifest.json",
+    "manifestSha256": "0e673ec9348e90b2e03c543aa3123ab7b64fd6281fcbc8c6d5893d1426f634bf",
+    "frontendSha256": "6975616d0e25a60ca6705f0ce698978c169d3d147b3e28a79226c5cc37bdcdd1",
+    "replaceStringSha256": "f34f3b0f5999fed22d320e6dc4542142989d88df86b85c7190331330f4a6252e"
+  },
+  "rollback": "旧 exp15 包、清单及频道提交保留在 git 历史；stable 未改。本次不改变存档结构，变量结算沿用原生回合日志/状态写入，不改世界书。",
+  "legacySave": {
+    "archiveLogs": 7200,
+    "originalFileReadOnly": true,
+    "testedCopiesOnly": true,
+    "userFormalArchiveWritten": false
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-15",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "pureRules": {
+      "passed": true,
+      "passedChecks": 100,
+      "totalChecks": 100,
+      "groups": {
+        "worldJsonRepair": 27,
+        "livingWorldAndBackfill": 13,
+        "exp15Commitments": 21,
+        "worldDualRegression": 17,
+        "worldEventsRegression": 15,
+        "worldCombinedRegression": 7
+      },
+      "report": "evidence/pure-regression-exp16.log",
+      "reportSha256": "58de3eb1712a160ed0ae9912a0a12e7d026ed7c5cc34922d40bb4a6fcc4cc342"
+    },
+    "featureBrowser": {
+      "passed": true,
+      "isolatedChromium": true,
+      "realModelCalls": 0,
+      "pageErrors": 0,
+      "archiveLogs": 7200,
+      "suites": [
+        {
+          "name": "worldRepairAndActorBaseline",
+          "report": "evidence/browser-world-repair.json",
+          "reportSha256": "ee89c43916c56454eed694e42211a34c301d05e0a489897227a2fd92439c9b7b"
+        },
+        {
+          "name": "livingHistoryAndTabs",
+          "report": "evidence/browser-living-history.json",
+          "reportSha256": "5c6d46bfc14bb7436003c71b10d10746f384e61e235cde660512124a92191d66"
+        },
+        {
+          "name": "summaryBackfill",
+          "report": "evidence/browser-summary-backfill.json",
+          "reportSha256": "21e328cd90976e4103d17971fada26f8daeccf9320f66e6a5c8175151f613828"
+        },
+        {
+          "name": "exp15ExtraNpcsAndHardDelete",
+          "report": "evidence/browser-exp16-ui.json",
+          "reportSha256": "2e09dc39d50a72e741d453ba479f1ce475f8e5cda29514cc23d1e6c9ebca9c72"
+        },
+        {
+          "name": "exp16VariableBudget",
+          "report": "evidence/browser-exp16-budget.json",
+          "reportSha256": "eb602f51c42d8caa9f799356c69f7b21e28e30c4cadef64d21a7422fd2d358ae"
+        },
+        {
+          "name": "exp16UiSearchAndNumeric",
+          "report": "evidence/ui-fixes-after.json",
+          "reportSha256": "cc9b53923f892f41466fe83a8e3ac6847ecf3a5ce9dcb567a5259f05e8117d6f"
+        }
+      ],
+      "exp15Ui": {
+        "originalQuotaAfterSave": 1,
+        "extraChosen": "C231",
+        "effectiveCount": 2,
+        "beyondQuota": 1,
+        "rawAfterSingle": [
+          "T91",
+          "T92",
+          "T93"
+        ],
+        "rawAfterBulk": [
+          "T93"
+        ],
+        "deletedTextAbsentFromArchiveEntry": true
+      },
+      "exp16Budget": {
+        "defaultRun": {
+          "settings": {
+            "enabled": true,
+            "maxTokens": 48000,
+            "historyTokens": 3200,
+            "maxRounds": 2,
+            "batchSize": 12
+          },
+          "labBudget": {
+            "maxTokens": 48000,
+            "historyTokens": 3200,
+            "maxRounds": 2,
+            "batchSize": 12
+          },
+          "compact": true,
+          "result": true,
+          "logId": 7188,
+          "calls": [
+            145654
+          ],
+          "latest": {
+            "estimated": true,
+            "before": {
+              "chars": 385337,
+              "tokens": 246277,
+              "categories": {
+                "rules": {
+                  "chars": 21439,
+                  "tokens": 12727
+                },
+                "extra": {
+                  "chars": 14,
+                  "tokens": 6
+                },
+                "evidence": {
+                  "chars": 10135,
+                  "tokens": 7449
+                },
+                "store": {
+                  "chars": 346844,
+                  "tokens": 221088
+                },
+                "history": {
+                  "chars": 5854,
+                  "tokens": 4227
+                },
+                "output": {
+                  "chars": 1051,
+                  "tokens": 780
+                }
+              }
+            },
+            "after": {
+              "chars": 145654,
+              "tokens": 94066,
+              "categories": {
+                "rules": {
+                  "chars": 21439,
+                  "tokens": 12727
+                },
+                "extra": {
+                  "chars": 36,
+                  "tokens": 18
+                },
+                "evidence": {
+                  "chars": 10135,
+                  "tokens": 7449
+                },
+                "actors": {
+                  "chars": 41065,
+                  "tokens": 25975
+                },
+                "items": {
+                  "chars": 12160,
+                  "tokens": 9192
+                },
+                "store": {
+                  "chars": 34320,
+                  "tokens": 21154
+                },
+                "tasks": {
+                  "chars": 1013,
+                  "tokens": 694
+                },
+                "skills": {
+                  "chars": 19904,
+                  "tokens": 14298
+                },
+                "combat": {
+                  "chars": 4531,
+                  "tokens": 1780
+                },
+                "output": {
+                  "chars": 1051,
+                  "tokens": 779
+                }
+              }
+            },
+            "rows": {
+              "total": 953,
+              "full": 105,
+              "indexed": 848,
+              "byTable": {
+                "0": {
+                  "full": 20,
+                  "indexed": 79
+                },
+                "1": {
+                  "full": 47,
+                  "indexed": 385
+                },
+                "8": {
+                  "full": 36,
+                  "indexed": 338
+                },
+                "35": {
+                  "full": 2,
+                  "indexed": 46
+                }
+              }
+            },
+            "savedTokens": 152211,
+            "savedPercent": 61.8,
+            "maxTokens": 48000,
+            "overBudget": true,
+            "requests": [
+              {
+                "chars": 145654,
+                "tokens": 94066,
+                "categories": {
+                  "rules": {
+                    "chars": 21439,
+                    "tokens": 12727
+                  },
+                  "extra": {
+                    "chars": 36,
+                    "tokens": 18
+                  },
+                  "evidence": {
+                    "chars": 10135,
+                    "tokens": 7449
+                  },
+                  "actors": {
+                    "chars": 41065,
+                    "tokens": 25975
+                  },
+                  "items": {
+                    "chars": 12160,
+                    "tokens": 9192
+                  },
+                  "store": {
+                    "chars": 34320,
+                    "tokens": 21154
+                  },
+                  "tasks": {
+                    "chars": 1013,
+                    "tokens": 694
+                  },
+                  "skills": {
+                    "chars": 19904,
+                    "tokens": 14298
+                  },
+                  "combat": {
+                    "chars": 4531,
+                    "tokens": 1780
+                  },
+                  "output": {
+                    "chars": 1051,
+                    "tokens": 779
+                  }
+                },
+                "round": 0,
+                "reason": "首轮"
+              }
+            ],
+            "totalTokens": 94066
+          },
+          "notice": "变量输入约 94066 token，超出预算 48000。本轮保留完整必要资料，可在变量预算中查看分类。",
+          "statsText": "第 1 次 · 首轮 · 约 94066 token / 145654 字符 · 超预算\n规则与提示词约 12727 token，其他与分隔约 18 token，本轮证据约 7449 token，人物与关系约 25975 token，物品约 9192 token，其余状态约 21154 token，任务与文书约 694 token，技能与能力约 14298 token，裁决与战斗约 1780 token，输出与总结约 779 token\n\n本次变量输入合计 · 约 94066 token\n原生首轮约 246277，本次首轮约 94066。首轮展开 105 条，索引 848 条。"
+        },
+        "onDemandExpansion": {
+          "result": true,
+          "picked": {
+            "id": "C2",
+            "catalogKeys": [
+              "0",
+              "35",
+              "owned",
+              "counts"
+            ],
+            "catalogChars": 8612
+          },
+          "calls": [
+            {
+              "chars": 176975,
+              "hasIndex": true,
+              "hasProtocol": true,
+              "hasLoaded": false,
+              "hasMerged": false
+            },
+            {
+              "chars": 179387,
+              "hasIndex": true,
+              "hasProtocol": true,
+              "hasLoaded": true,
+              "hasMerged": true
+            }
+          ],
+          "latest": {
+            "estimated": true,
+            "before": {
+              "chars": 385337,
+              "tokens": 246277,
+              "categories": {
+                "rules": {
+                  "chars": 21439,
+                  "tokens": 12727
+                },
+                "extra": {
+                  "chars": 14,
+                  "tokens": 6
+                },
+                "evidence": {
+                  "chars": 10135,
+                  "tokens": 7449
+                },
+                "store": {
+                  "chars": 346844,
+                  "tokens": 221088
+                },
+                "history": {
+                  "chars": 5854,
+                  "tokens": 4227
+                },
+                "output": {
+                  "chars": 1051,
+                  "tokens": 780
+                }
+              }
+            },
+            "after": {
+              "chars": 176975,
+              "tokens": 115217,
+              "categories": {
+                "rules": {
+                  "chars": 21439,
+                  "tokens": 12727
+                },
+                "extra": {
+                  "chars": 40,
+                  "tokens": 16
+                },
+                "evidence": {
+                  "chars": 10135,
+                  "tokens": 7449
+                },
+                "actors": {
+                  "chars": 41065,
+                  "tokens": 25977
+                },
+                "items": {
+                  "chars": 12160,
+                  "tokens": 9192
+                },
+                "store": {
+                  "chars": 34320,
+                  "tokens": 21155
+                },
+                "tasks": {
+                  "chars": 23308,
+                  "tokens": 16543
+                },
+                "skills": {
+                  "chars": 19904,
+                  "tokens": 14299
+                },
+                "combat": {
+                  "chars": 4531,
+                  "tokens": 1779
+                },
+                "index": {
+                  "chars": 9022,
+                  "tokens": 5300
+                },
+                "output": {
+                  "chars": 1051,
+                  "tokens": 780
+                }
+              }
+            },
+            "rows": {
+              "total": 953,
+              "full": 147,
+              "indexed": 806,
+              "byTable": {
+                "0": {
+                  "full": 20,
+                  "indexed": 79
+                },
+                "1": {
+                  "full": 47,
+                  "indexed": 385
+                },
+                "8": {
+                  "full": 36,
+                  "indexed": 338
+                },
+                "35": {
+                  "full": 44,
+                  "indexed": 4
+                }
+              }
+            },
+            "savedTokens": 131060,
+            "savedPercent": 53.22,
+            "maxTokens": 160000,
+            "overBudget": false,
+            "requests": [
+              {
+                "chars": 176975,
+                "tokens": 115217,
+                "categories": {
+                  "rules": {
+                    "chars": 21439,
+                    "tokens": 12727
+                  },
+                  "extra": {
+                    "chars": 40,
+                    "tokens": 16
+                  },
+                  "evidence": {
+                    "chars": 10135,
+                    "tokens": 7449
+                  },
+                  "actors": {
+                    "chars": 41065,
+                    "tokens": 25977
+                  },
+                  "items": {
+                    "chars": 12160,
+                    "tokens": 9192
+                  },
+                  "store": {
+                    "chars": 34320,
+                    "tokens": 21155
+                  },
+                  "tasks": {
+                    "chars": 23308,
+                    "tokens": 16543
+                  },
+                  "skills": {
+                    "chars": 19904,
+                    "tokens": 14299
+                  },
+                  "combat": {
+                    "chars": 4531,
+                    "tokens": 1779
+                  },
+                  "index": {
+                    "chars": 9022,
+                    "tokens": 5300
+                  },
+                  "output": {
+                    "chars": 1051,
+                    "tokens": 780
+                  }
+                },
+                "round": 0,
+                "reason": "首轮"
+              },
+              {
+                "chars": 179387,
+                "tokens": 116641,
+                "categories": {
+                  "rules": {
+                    "chars": 21439,
+                    "tokens": 12727
+                  },
+                  "extra": {
+                    "chars": 42,
+                    "tokens": 18
+                  },
+                  "evidence": {
+                    "chars": 10135,
+                    "tokens": 7449
+                  },
+                  "actors": {
+                    "chars": 43344,
+                    "tokens": 27316
+                  },
+                  "items": {
+                    "chars": 12160,
+                    "tokens": 9192
+                  },
+                  "store": {
+                    "chars": 34320,
+                    "tokens": 21155
+                  },
+                  "tasks": {
+                    "chars": 23308,
+                    "tokens": 16542
+                  },
+                  "skills": {
+                    "chars": 19909,
+                    "tokens": 14301
+                  },
+                  "combat": {
+                    "chars": 4531,
+                    "tokens": 1779
+                  },
+                  "index": {
+                    "chars": 9148,
+                    "tokens": 5382
+                  },
+                  "output": {
+                    "chars": 1051,
+                    "tokens": 780
+                  }
+                },
+                "round": 1,
+                "reason": "模型补读"
+              }
+            ],
+            "totalTokens": 231858
+          },
+          "notice": null
+        },
+        "persistence": {
+          "edited": {
+            "maxTokens": 64000,
+            "historyTokens": 2400,
+            "maxRounds": 3,
+            "batchSize": 8
+          },
+          "reopenedValues": {
+            "maxTokens": "64000",
+            "historyTokens": "2400",
+            "maxRounds": "3",
+            "batchSize": "8"
+          },
+          "reopenedSettings": {
+            "enabled": true,
+            "maxTokens": 64000,
+            "historyTokens": 2400,
+            "maxRounds": 3,
+            "batchSize": 8
+          }
+        }
+      },
+      "exp16Ui": {
+        "builtHtmlHasFixAtTestStart": true,
+        "tempHtmlPatchedWith": [],
+        "syntheticParentApiOnly": true,
+        "bug1": {
+          "initial": {
+            "value": "",
+            "total": 94,
+            "visible": 94,
+            "visibleIds": [
+              "C179",
+              "C231",
+              "C151",
+              "C254",
+              "C75",
+              "C253",
+              "C80",
+              "C28",
+              "C237",
+              "C139",
+              "C24",
+              "C160"
+            ],
+            "visibleText": [
+              "阿贝尔C179 · 离场，可参与",
+              "埃德蒙·维恩C231 · 离场，可参与",
+              "艾姬多娜C151 · 在场，离场后参与",
+              "艾姬多娜（襟多娜）C254 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 0,
+            "hiddenDisplay": [],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": []
+          },
+          "imeDuring": {
+            "value": "照",
+            "total": 94,
+            "visible": 1,
+            "visibleIds": [
+              "C243"
+            ],
+            "visibleText": [
+              "照C243 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 93,
+            "hiddenDisplay": [
+              "none",
+              "none",
+              "none"
+            ],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": [
+              {
+                "type": "compositionstart",
+                "value": "",
+                "data": ""
+              },
+              {
+                "type": "compositionupdate",
+                "value": "",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": true
+              }
+            ]
+          },
+          "imeAfter": {
+            "value": "照",
+            "total": 94,
+            "visible": 1,
+            "visibleIds": [
+              "C243"
+            ],
+            "visibleText": [
+              "照C243 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 93,
+            "hiddenDisplay": [
+              "none",
+              "none",
+              "none"
+            ],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": [
+              {
+                "type": "compositionstart",
+                "value": "",
+                "data": ""
+              },
+              {
+                "type": "compositionupdate",
+                "value": "",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": true
+              },
+              {
+                "type": "compositionupdate",
+                "value": "照",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": true
+              },
+              {
+                "type": "compositionend",
+                "value": "照",
+                "data": "照"
+              }
+            ]
+          },
+          "expectedZhao": [
+            "C243"
+          ],
+          "cleared": {
+            "value": "",
+            "total": 94,
+            "visible": 94,
+            "visibleIds": [
+              "C179",
+              "C231",
+              "C151",
+              "C254",
+              "C75",
+              "C253",
+              "C80",
+              "C28",
+              "C237",
+              "C139",
+              "C24",
+              "C160"
+            ],
+            "visibleText": [
+              "阿贝尔C179 · 离场，可参与",
+              "埃德蒙·维恩C231 · 离场，可参与",
+              "艾姬多娜C151 · 在场，离场后参与",
+              "艾姬多娜（襟多娜）C254 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 0,
+            "hiddenDisplay": [],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": [
+              {
+                "type": "input",
+                "value": "   洛   琪 ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛   琪",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛 ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": " ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              }
+            ]
+          },
+          "luoVisibleIds": [
+            "C5"
+          ],
+          "expectedLuo": [
+            "C5"
+          ],
+          "noResult": {
+            "value": "zzz不存在的关键词",
+            "total": 94,
+            "visible": 0,
+            "visibleIds": [],
+            "visibleText": [],
+            "hiddenAttrCount": 94,
+            "hiddenDisplay": [
+              "none",
+              "none",
+              "none"
+            ],
+            "noResultExists": true,
+            "noResultHidden": false,
+            "noResultDisplay": "block",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": [
+              {
+                "type": "compositionstart",
+                "value": "",
+                "data": ""
+              },
+              {
+                "type": "compositionupdate",
+                "value": "",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": true
+              },
+              {
+                "type": "compositionupdate",
+                "value": "照",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": true
+              },
+              {
+                "type": "compositionend",
+                "value": "照",
+                "data": "照"
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "洛",
+                "data": "洛",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "zzz不存在的关键词",
+                "data": "zzz不存在的关键词",
+                "isComposing": false
+              }
+            ]
+          },
+          "restored": {
+            "value": "",
+            "total": 94,
+            "visible": 94,
+            "visibleIds": [
+              "C179",
+              "C231",
+              "C151",
+              "C254",
+              "C75",
+              "C253",
+              "C80",
+              "C28",
+              "C237",
+              "C139",
+              "C24",
+              "C160"
+            ],
+            "visibleText": [
+              "阿贝尔C179 · 离场，可参与",
+              "埃德蒙·维恩C231 · 离场，可参与",
+              "艾姬多娜C151 · 在场，离场后参与",
+              "艾姬多娜（襟多娜）C254 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 0,
+            "hiddenDisplay": [],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 0 人",
+            "state": "已载入",
+            "checkedIds": [],
+            "events": [
+              {
+                "type": "input",
+                "value": "   洛   琪 ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛   琪",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛 ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": " ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              }
+            ]
+          },
+          "chosenExtraId": "C179",
+          "countDirtyChecks": {
+            "value": "",
+            "total": 94,
+            "visible": 94,
+            "visibleIds": [
+              "C179",
+              "C231",
+              "C151",
+              "C254",
+              "C75",
+              "C253",
+              "C80",
+              "C28",
+              "C237",
+              "C139",
+              "C24",
+              "C160"
+            ],
+            "visibleText": [
+              "阿贝尔C179 · 离场，可参与",
+              "埃德蒙·维恩C231 · 离场，可参与",
+              "艾姬多娜C151 · 在场，离场后参与",
+              "艾姬多娜（襟多娜）C254 · 离场，可参与"
+            ],
+            "hiddenAttrCount": 0,
+            "hiddenDisplay": [],
+            "noResultExists": true,
+            "noResultHidden": true,
+            "noResultDisplay": "none",
+            "noResultText": "没有匹配的 NPC，请试试姓名或编号的其他关键词。",
+            "count": "已选 1 人",
+            "state": "待保存",
+            "checkedIds": [
+              "C179"
+            ],
+            "events": [
+              {
+                "type": "input",
+                "value": "   洛   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛 ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   洛",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "   ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "  ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": " ",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "照",
+                "data": "照",
+                "isComposing": false
+              },
+              {
+                "type": "input",
+                "value": "",
+                "data": "",
+                "isComposing": false
+              }
+            ]
+          }
+        },
+        "bug2": {
+          "reproducedRevertViaTestedUiPaths": false,
+          "conclusion": "Genuine gaps fixed: empty frequency/retention/presence/relation were stored as 1 or 0 instead of defaults (relation also needed removal of an earlier Number coercion); out-of-range/coupled normalized values were not repainted after save.",
+          "fixes": [
+            "numericSetting fallback for empty/invalid frequency/retention/presence/relation; frequency defaults to 10, relation uses numericSetting in pre-normalization (explicit 0 preserved)",
+            "save repaints normalized numeric/bool/select inputs immediately after persistence"
+          ],
+          "rounds": [
+            {
+              "name": "round1 user-screenshot event values + custom others",
+              "values": {
+                "frequency": 17,
+                "retention": 0,
+                "maxPromptChars": 70000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 10,
+                "maxNpcItems": 40,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 7,
+                "largeSummaryLimit": 8,
+                "smallSummaryLimit": 10,
+                "proseContextLimit": 5
+              },
+              "alert": "提示 世界推演设置已保存。 确定",
+              "afterSave": {
+                "frequency": 17,
+                "retention": 0,
+                "maxPromptChars": 70000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 10,
+                "maxNpcItems": 40,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 7,
+                "largeSummaryLimit": 8,
+                "smallSummaryLimit": 10,
+                "proseContextLimit": 5
+              },
+              "runtime": {
+                "frequency": 17,
+                "retention": 0,
+                "maxPromptChars": 70000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 10,
+                "maxNpcItems": 40,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 7,
+                "largeSummaryLimit": 8,
+                "smallSummaryLimit": 10,
+                "proseContextLimit": 5
+              },
+              "extraIds": [
+                "C179"
+              ]
+            },
+            {
+              "name": "round2 min valid values",
+              "values": {
+                "frequency": 1,
+                "retention": 0,
+                "maxPromptChars": 16000,
+                "maxOutputTokens": 1024,
+                "worldContextBudgetTokens": 2000,
+                "worldInputTokenLimit": 16000,
+                "worldSoftInputTokens": 8000,
+                "worldProseTokenLimit": 1000,
+                "maxRelevantNpcs": 1,
+                "maxNpcItems": 1,
+                "worldEventBudgetTokens": 2400,
+                "worldEventMaxOutputTokens": 600,
+                "worldEventMemoryTokens": 200,
+                "worldEventPresenceChance": 0,
+                "worldEventRelationChance": 0,
+                "worldEventDueLimit": 1,
+                "macroSummaryLimit": 1,
+                "largeSummaryLimit": 1,
+                "smallSummaryLimit": 1,
+                "proseContextLimit": 1
+              },
+              "afterSave": {
+                "frequency": 1,
+                "retention": 0,
+                "maxPromptChars": 16000,
+                "maxOutputTokens": 1024,
+                "worldContextBudgetTokens": 2000,
+                "worldInputTokenLimit": 16000,
+                "worldSoftInputTokens": 8000,
+                "worldProseTokenLimit": 1000,
+                "maxRelevantNpcs": 1,
+                "maxNpcItems": 1,
+                "worldEventBudgetTokens": 2400,
+                "worldEventMaxOutputTokens": 600,
+                "worldEventMemoryTokens": 200,
+                "worldEventPresenceChance": 0,
+                "worldEventRelationChance": 0,
+                "worldEventDueLimit": 1,
+                "macroSummaryLimit": 1,
+                "largeSummaryLimit": 1,
+                "smallSummaryLimit": 1,
+                "proseContextLimit": 1
+              },
+              "runtime": {
+                "frequency": 1,
+                "retention": 0,
+                "maxPromptChars": 16000,
+                "maxOutputTokens": 1024,
+                "worldContextBudgetTokens": 2000,
+                "worldInputTokenLimit": 16000,
+                "worldSoftInputTokens": 8000,
+                "worldProseTokenLimit": 1000,
+                "maxRelevantNpcs": 1,
+                "maxNpcItems": 1,
+                "worldEventBudgetTokens": 2400,
+                "worldEventMaxOutputTokens": 600,
+                "worldEventMemoryTokens": 200,
+                "worldEventPresenceChance": 0,
+                "worldEventRelationChance": 0,
+                "worldEventDueLimit": 1,
+                "macroSummaryLimit": 1,
+                "largeSummaryLimit": 1,
+                "smallSummaryLimit": 1,
+                "proseContextLimit": 1
+              }
+            },
+            {
+              "name": "round3 max valid values",
+              "values": {
+                "frequency": 100,
+                "retention": 10000,
+                "maxPromptChars": 180000,
+                "maxOutputTokens": 131072,
+                "worldContextBudgetTokens": 16000,
+                "worldInputTokenLimit": 1000000,
+                "worldSoftInputTokens": 300000,
+                "worldProseTokenLimit": 30000,
+                "maxRelevantNpcs": 60,
+                "maxNpcItems": 120,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 100,
+                "worldEventRelationChance": 100,
+                "worldEventDueLimit": 6,
+                "macroSummaryLimit": 30,
+                "largeSummaryLimit": 30,
+                "smallSummaryLimit": 30,
+                "proseContextLimit": 30
+              },
+              "afterSave": {
+                "frequency": 100,
+                "retention": 10000,
+                "maxPromptChars": 180000,
+                "maxOutputTokens": 131072,
+                "worldContextBudgetTokens": 16000,
+                "worldInputTokenLimit": 1000000,
+                "worldSoftInputTokens": 300000,
+                "worldProseTokenLimit": 30000,
+                "maxRelevantNpcs": 60,
+                "maxNpcItems": 120,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 100,
+                "worldEventRelationChance": 100,
+                "worldEventDueLimit": 6,
+                "macroSummaryLimit": 30,
+                "largeSummaryLimit": 30,
+                "smallSummaryLimit": 30,
+                "proseContextLimit": 30
+              },
+              "runtime": {
+                "frequency": 100,
+                "retention": 10000,
+                "maxPromptChars": 180000,
+                "maxOutputTokens": 131072,
+                "worldContextBudgetTokens": 16000,
+                "worldInputTokenLimit": 1000000,
+                "worldSoftInputTokens": 300000,
+                "worldProseTokenLimit": 30000,
+                "maxRelevantNpcs": 60,
+                "maxNpcItems": 120,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 100,
+                "worldEventRelationChance": 100,
+                "worldEventDueLimit": 6,
+                "macroSummaryLimit": 30,
+                "largeSummaryLimit": 30,
+                "smallSummaryLimit": 30,
+                "proseContextLimit": 30
+              }
+            },
+            {
+              "name": "runtime round user-screenshot values, enabled, presence/relation 60",
+              "values": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "afterSave": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "runtime": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 24000,
+                "worldContextBudgetTokens": 8000,
+                "worldInputTokenLimit": 160000,
+                "worldSoftInputTokens": 42000,
+                "worldProseTokenLimit": 7000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 4000,
+                "worldEventMemoryTokens": 2000,
+                "worldEventPresenceChance": 60,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              }
+            },
+            {
+              "name": "round4 all numeric inputs cleared -> defaults",
+              "expected": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 4000,
+                "worldInputTokenLimit": 100000,
+                "worldSoftInputTokens": 30000,
+                "worldProseTokenLimit": 4000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 5000,
+                "worldEventMaxOutputTokens": 1600,
+                "worldEventMemoryTokens": 600,
+                "worldEventPresenceChance": 50,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "afterSave": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 4000,
+                "worldInputTokenLimit": 100000,
+                "worldSoftInputTokens": 30000,
+                "worldProseTokenLimit": 4000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 5000,
+                "worldEventMaxOutputTokens": 1600,
+                "worldEventMemoryTokens": 600,
+                "worldEventPresenceChance": 50,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "runtime": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 4000,
+                "worldInputTokenLimit": 100000,
+                "worldSoftInputTokens": 30000,
+                "worldProseTokenLimit": 4000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 5000,
+                "worldEventMaxOutputTokens": 1600,
+                "worldEventMemoryTokens": 600,
+                "worldEventPresenceChance": 50,
+                "worldEventRelationChance": 60,
+                "worldEventDueLimit": 4,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              }
+            },
+            {
+              "name": "round5 out-of-range/coupling normalization + repaint",
+              "input": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 50,
+                "worldInputTokenLimit": 20000,
+                "worldSoftInputTokens": 40000,
+                "worldProseTokenLimit": 999999,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 99999,
+                "worldEventMaxOutputTokens": 10,
+                "worldEventMemoryTokens": 5,
+                "worldEventPresenceChance": 250,
+                "worldEventRelationChance": 150,
+                "worldEventDueLimit": 99,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "expected": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 2000,
+                "worldInputTokenLimit": 20000,
+                "worldSoftInputTokens": 20000,
+                "worldProseTokenLimit": 30000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 600,
+                "worldEventMemoryTokens": 200,
+                "worldEventPresenceChance": 100,
+                "worldEventRelationChance": 100,
+                "worldEventDueLimit": 6,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              },
+              "afterSave": {
+                "frequency": 10,
+                "retention": 24,
+                "maxPromptChars": 64000,
+                "maxOutputTokens": 16384,
+                "worldContextBudgetTokens": 2000,
+                "worldInputTokenLimit": 20000,
+                "worldSoftInputTokens": 20000,
+                "worldProseTokenLimit": 30000,
+                "maxRelevantNpcs": 16,
+                "maxNpcItems": 24,
+                "worldEventBudgetTokens": 12000,
+                "worldEventMaxOutputTokens": 600,
+                "worldEventMemoryTokens": 200,
+                "worldEventPresenceChance": 100,
+                "worldEventRelationChance": 100,
+                "worldEventDueLimit": 6,
+                "macroSummaryLimit": 3,
+                "largeSummaryLimit": 4,
+                "smallSummaryLimit": 8,
+                "proseContextLimit": 2
+              }
+            }
+          ],
+          "runtimePrepareEventTurnRoundR": {
+            "latest": 7188,
+            "presenceChance": 60,
+            "presenceRoll": 95,
+            "dicePresence": {
+              "value": 95,
+              "chance": 60,
+              "hasEvent": false,
+              "label": "没有新事件"
+            },
+            "diceRelation": {
+              "value": 95,
+              "chance": 60,
+              "related": false,
+              "label": "与玩家无关"
+            },
+            "promptTokens": 9827,
+            "memoryIncluded": true,
+            "needsCall": false,
+            "dueCount": 0,
+            "packetMemoryLen": 2489,
+            "promptChars": 15999
+          },
+          "runNowRuntime": {
+            "prep": {
+              "presenceChance": 60,
+              "presenceRoll": 95,
+              "dicePresence": {
+                "value": 95,
+                "chance": 60,
+                "hasEvent": false,
+                "label": "没有新事件"
+              },
+              "diceRelation": {
+                "value": 95,
+                "chance": 60,
+                "related": false,
+                "label": "与玩家无关"
+              },
+              "promptTokens": 9827,
+              "memoryIncluded": true,
+              "needsCall": false,
+              "dueCount": 0,
+              "promptChars": 15999,
+              "packetKeys": [
+                "schema",
+                "currentTurn",
+                "currentTime",
+                "player",
+                "inSceneIds",
+                "newEventRoll",
+                "dueEventIds",
+                "dueEvents",
+                "activeEventIndex",
+                "recentEventIndex",
+                "candidates",
+                "extraCandidates",
+                "sceneCount",
+                "memory",
+                "lore",
+                "calendarEvents",
+                "recentProse",
+                "relatedEntityIndex"
+              ]
+            },
+            "runOk": true,
+            "runErr": null,
+            "error": null,
+            "calls": [
+              {
+                "lane": "world",
+                "maxTokens": 24000,
+                "promptChars": 33643,
+                "paramKeys": [
+                  "should_stream",
+                  "ordered_prompts",
+                  "user_input",
+                  "max_chat_history",
+                  "signal",
+                  "max_tokens"
+                ],
+                "hasEventRules": true
+              },
+              {
+                "lane": "people",
+                "maxTokens": 24000,
+                "promptChars": 50750,
+                "paramKeys": [
+                  "should_stream",
+                  "ordered_prompts",
+                  "user_input",
+                  "max_chat_history",
+                  "signal",
+                  "max_tokens"
+                ],
+                "hasEventRules": false
+              }
+            ],
+            "eventReport": {
+              "status": "committed",
+              "errorCode": null,
+              "budgetTokens": 12000,
+              "maxOutputTokens": 4000,
+              "reason": "有无事件骰：没有新事件，且没有到期事件",
+              "estimatedInputTokens": 0,
+              "input": null,
+              "evidence": null
+            },
+            "combinedReport": {
+              "status": "committed",
+              "errorCode": null,
+              "budgetTokens": null,
+              "maxOutputTokens": null,
+              "reason": null,
+              "estimatedInputTokens": null,
+              "input": {
+                "direct": null,
+                "public": {
+                  "hardLimitTokens": 160000,
+                  "softLimitTokens": 42000,
+                  "estimatedTokens": 25812,
+                  "softExceeded": false,
+                  "routeReserveTokens": 256
+                }
+              },
+              "evidence": {
+                "proseBudget": 7000,
+                "eventRulesTokens": 0
+              }
+            },
+            "config": {
+              "enabled": true,
+              "autoEnabled": false,
+              "worldEventBudgetTokens": 12000,
+              "worldEventMaxOutputTokens": 4000,
+              "worldEventMemoryTokens": 2000,
+              "worldEventDueLimit": 4,
+              "worldEventPresenceChance": 60,
+              "worldEventRelationChance": 60,
+              "worldContextBudgetTokens": 8000,
+              "worldInputTokenLimit": 160000,
+              "worldSoftInputTokens": 42000,
+              "worldProseTokenLimit": 7000,
+              "maxOutputTokens": 24000
+            }
+          },
+          "screenshots": [
+            "ui-fixes-after-search-zhao-mobile.png",
+            "ui-fixes-after-search-noresult-mobile.png",
+            "ui-fixes-after-settings-actions-mobile.png"
+          ]
+        }
+      }
+    },
+    "releaseLoader": {
+      "passed": true,
+      "version": "8.2.2.9exp-16",
+      "artifact": "releases/v8.2.2.9exp-16/frontend.json",
+      "frontendSha256": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+      "payloadSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+      "artifactBytes": 2191163,
+      "payloadBytes": 6304362,
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "hotServedPayload": "payload-removed",
+      "pageErrors": 0,
+      "cacheEntries": 1,
+      "cachedChars": 5862169,
+      "realTavernTested": false,
+      "coldTitle": "异界幻想 8.2.2.9exp-16",
+      "hotTitle": "异界幻想 8.2.2.9exp-16",
+      "externalRequestsBlocked": 16,
+      "report": "evidence/release-loader.json",
+      "reportSha256": "d1bc184ae0c5fcf6f8e4224cd3bffb6374cb91ddc3b07bce4af92bfaf0ddcc07"
+    },
+    "updater": {
+      "passed": true,
+      "fromVersion": "8.2.2.9exp-15",
+      "toVersion": "8.2.2.9exp-16",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "realNetworkUsed": false,
+      "realSillyTavern": false,
+      "installsAndWritesBack": true,
+      "backupComplete": true,
+      "reopensInstalledVersion": true,
+      "frontendSha256": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+      "replaceStringSha256": "84f6c578cec34471eb6e09f71afdad7bead971c8332702baca7e5ec1434f5bda",
+      "previousFrontendSha256": "6975616d0e25a60ca6705f0ce698978c169d3d147b3e28a79226c5cc37bdcdd1",
+      "previousReplaceStringSha256": "f34f3b0f5999fed22d320e6dc4542142989d88df86b85c7190331330f4a6252e",
+      "report": "evidence/updater-exp16.json",
+      "reportSha256": "b179f365425a6b3573163b5bad795d676d2e31dbccf22ec4c364281d5261b498",
+      "details": "evidence/updater-exp16-details.json",
+      "detailsSha256": "e65f854a1a8b18d29be5f1c214e8e56b62dbb47db812ba88fd7c64039ff7a3c1"
+    },
+    "cleanRebuild": {
+      "passed": true,
+      "command": "python -X utf8 build_release.py",
+      "exitCode": 0,
+      "extractedFreshFromSourceArchive": true,
+      "temporaryDirectoryRemoved": true,
+      "allGeneratedByteIdentical": true,
+      "sourceHtmlSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+      "files": {
+        "frontend.json": {
+          "bytes": 2191163,
+          "candidateSha256": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+          "rebuiltSha256": "dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7",
+          "byteIdentical": true
+        },
+        "frontend.html": {
+          "bytes": 6304362,
+          "candidateSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+          "rebuiltSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+          "byteIdentical": true
+        },
+        "game-exp.html": {
+          "bytes": 6304362,
+          "candidateSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+          "rebuiltSha256": "5df7f204774d634f2183ba7b4edb52b6618d1236c5935c14fe089170e16d3427",
+          "byteIdentical": true
+        },
+        "manifest.json": {
+          "bytes": 13672,
+          "candidateSha256": "6866a868fc70acd1863739514a7629101868fc164741658cdc57ae1a7ca825a1",
+          "rebuiltSha256": "6866a868fc70acd1863739514a7629101868fc164741658cdc57ae1a7ca825a1",
+          "byteIdentical": true
+        },
+        "channels-exp.json": {
+          "bytes": 332,
+          "candidateSha256": "c4406f45af8f57f3bd2cca47a830cb148a98d3a44fc8fedab6127d9063a4619d",
+          "rebuiltSha256": "c4406f45af8f57f3bd2cca47a830cb148a98d3a44fc8fedab6127d9063a4619d",
+          "byteIdentical": true
+        },
+        "frontend-loader-source.html": {
+          "bytes": 2190451,
+          "candidateSha256": "3d61630dc0dd3c4136d2b98859ef3d700a4aae27f406bca6460be0233d6f6b1e",
+          "rebuiltSha256": "3d61630dc0dd3c4136d2b98859ef3d700a4aae27f406bca6460be0233d6f6b1e",
+          "byteIdentical": true
+        },
+        "frontend-build-manifest.json": {
+          "bytes": 614,
+          "candidateSha256": "e9a93122a5fc6f3821b08fb8d07d3fe7369729e83ce0347590e089198bfe35cd",
+          "rebuiltSha256": "e9a93122a5fc6f3821b08fb8d07d3fe7369729e83ce0347590e089198bfe35cd",
+          "byteIdentical": true
+        },
+        "SHA256SUMS": {
+          "bytes": 321,
+          "candidateSha256": "4fe546cf7ed31a41006c9f3b65320e6d93d50162c08d663aca30807b7412211b",
+          "rebuiltSha256": "4fe546cf7ed31a41006c9f3b65320e6d93d50162c08d663aca30807b7412211b",
+          "byteIdentical": true
+        },
+        "worldbook.json": {
+          "bytes": 224660,
+          "candidateSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "rebuiltSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "byteIdentical": true
+        }
+      },
+      "note": "Preliminary archive had identical build inputs; only this report and regenerated aggregate evidence were added before final archive.",
+      "tempDirectoryRemoved": true,
+      "report": "evidence/clean-rebuild.json",
+      "reportSha256": "bb42d42b308cd8879c9b05430ca940663002046e8da91de7eab5ac0ac5a55c4d"
+    }
+  },
+  "actualModelApiSamples": {
+    "authorizedByUser": true,
+    "appliedToUserArchive": false,
+    "scope": "仅用户本机网关、原生自定义 API 通道的私有存档副本；凭据未写入证据或发布包。真实样本为有限调用，不保证所有模型或死亡叙述均正确。",
+    "artifactScope": "真实请求运行于同一预算引擎/原生结算链路的 exp16 候选；其后修正限于世界事件数字设置与 NPC 检索界面，最终冻结哈希产物未再次调用供应商。",
+    "providerInputTokens": {
+      "firstRun": 68494,
+      "deathReportRun": 44469
+    },
+    "firstRun": {
+      "report": "evidence/real-api-exp16.json",
+      "reportSha256": "d7154c9bb4f99b790706ad14f6534716462493ea0cbb6b8706d921c3fcedd07e",
+      "httpStatus": 200,
+      "finishReason": "stop",
+      "model": "gemini-hydrogen",
+      "promptTokens": 68494,
+      "completionTokens": 109,
+      "totalTokens": 68603,
+      "elapsedMs": 71653,
+      "localEstimateTokens": 94066,
+      "nativeResult": true,
+      "archiveLogs": 7200
+    },
+    "deathReportRun": {
+      "report": "evidence/real-api-death-exp16.json",
+      "reportSha256": "a29df6bacb9908d9ba326718737ea7e84f01dd55433a1adc8788428e21ac89c0",
+      "httpStatus": 200,
+      "finishReason": "stop",
+      "model": "gemini-hydrogen",
+      "promptTokens": 44469,
+      "completionTokens": 351,
+      "totalTokens": 44820,
+      "elapsedMs": 40090,
+      "nativeResult": true,
+      "targetId": "C153",
+      "deadStatusApplied": true,
+      "archiveLogs": 7200
+    }
+  },
+  "tests": [
+    {
+      "name": "exp16-final-gates",
+      "path": "source-v8.2.2.9exp-16/evidence/final-gates.json",
+      "sha256": "7e6d6d627f182264a7ac2254bd70448dcbb592d027c9b3449a5add590a8d587f"
+    }
+  ]
+}
