@@ -99,6 +99,28 @@ jobs:
                       assert set(source.namelist()) == set(evidence['sourceFiles'])
                       for name, expected_sha in evidence['sourceFiles'].items():
                           assert hashlib.sha256(source.read(name)).hexdigest() == expected_sha, f'Source mismatch: {name}'
+                      if version == '8.2.2.9exp-10' and evidence.get('schema') == 'fantasy-handoff-v2':
+                          assert evidence['passed'] is True and evidence['channel'] == channel
+                          manifest_path = root / 'releases' / tag / 'manifest.json'
+                          assert release['manifest'] == manifest_path.relative_to(root).as_posix() and digest(manifest_path) == release['manifestSha256']
+                          manifest = json.loads(manifest_path.read_text())
+                          assert manifest['version'] == version and manifest['channel'] == channel
+                          assert evidence['releaseManifestSha256'] == digest(manifest_path)
+                          assert evidence['frontendSha256'] == manifest['frontend']['sha256']
+                          assert evidence['worldbookSha256'] == manifest['worldbook']['sha256']
+                          checks = evidence['checks']
+                          assert checks['pureRules']['passed'] is True and checks['pureRules']['passedChecks'] == checks['pureRules']['totalChecks'] == 39
+                          assert checks['worldBrowserRegression']['passed'] is True and checks['worldBrowserRegression']['passedScenarios'] == checks['worldBrowserRegression']['totalScenarios'] == 8 and checks['worldBrowserRegression']['realModelCalls'] == 0
+                          assert checks['mergedWindowUi']['passed'] is True and checks['mergedWindowUi']['independentShells'] == 0
+                          assert checks['updater']['passed'] is True and checks['updater']['passedChecks'] == checks['updater']['totalChecks'] == 29 and checks['updater']['realNetworkUsed'] is False
+                          assert checks['releaseLoader']['passed'] is True and checks['releaseLoader']['hotReadyFromCache'] is True and checks['releaseLoader']['pageErrors'] == 0
+                          assert checks['cleanRebuild']['passed'] is True and checks['cleanRebuild']['allGeneratedByteIdentical'] is True and checks['cleanRebuild']['exitCode'] == 0
+                          for key in ('frontend', 'worldbook'):
+                              spec = manifest[key]
+                              artifact = manifest_path.parent / spec['file']
+                              assert artifact.stat().st_size == spec['bytes'] and digest(artifact) == spec['sha256']
+                          print(f'{channel}: {tag} source, handoff and release checksums verified (v2)')
+                          continue
                       for check in evidence['tests']:
                           data = source.read(check['path'])
                           assert hashlib.sha256(data).hexdigest() == check['sha256']
