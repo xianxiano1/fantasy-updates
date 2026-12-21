@@ -1,15 +1,15 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-18**。
+当前预览包：**异界幻想 8.2.2.9exp-19**。
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【实验流程修复】修正预审与实验引导路由：通用合理性预审只进正文；情报裁决及地图/平面图引导按各自阶段注入。
-- 【硬核详情】受限人物改由情报视图展示；调查草稿可写入输入框。
-- 【更新器】exp17 真实旧包可升 exp18；exp18 自带新版更新器经实际界面升级到未发布 exp19 测试构建并重开通过。
-- 未完成真实供应商正文全流程与真实酒馆/手机签收；详见 exp18 交接。
+- 【地图持久化修复】正文 AI 直接新建存档位面地图并委托补点时，地图登记、正文与绘制任务现在同次提交落盘；回读后原生流程继续自动补点与轮廓。修复 exp18 中任务只挂到内存副本、刷新后丢失导致不绘制的问题。
+- 【真实模型验收】授权本地网关 `Gemini-Helium` 在最终候选完成地图、平面图、硬核情报、附图、苦痛与正文合理性预审六项请求；正文样本使用完整 7200 条原档日志的隔离副本，越界行动未被写成既成事实，自然续写落盘且刷新可读。详见交接摘要，原始角色扮演文本不回写原档、不公开分发。
+- 【更新器】exp18 真实旧包可升 exp19；exp19 自带新版更新器经实际界面升级到未发布 exp20 测试构建并重开通过；篡改被拒绝。
+- 世界书未改，无需重导；stable 未改。未在真实 SillyTavern、实体手机签收；地图导出后设为开局方案的完整正向路径、苦痛完整战斗 UI 等边界详见 exp19 交接。
 
 ## 许可证
 
@@ -74,12 +74,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-16/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-16/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-16/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-16/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-16/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-16)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-19/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.2.9exp-19/frontend.html)
+- [配套世界书](releases/v8.2.2.9exp-19/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-19/manifest.json)
+- [源码、构建与验证](handoff/v8.2.2.9exp-19/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-19)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
@@ -184,6 +184,7 @@
 
 后续发版前必须逐项完成 [推送前更新清单](README-RELEASE-CHECKLIST.md)：前端能正常打开、旧版能升级到新版、最终交付的新版更新器本身真实可用，是每次必做的三项硬门槛。GitHub Actions 的归档校验不能替代这些回归，也不能替代真实酒馆签收。
 
+- [8.2.2.9exp-19 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-19/)
 - [8.2.2.9exp-14 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-14/)
 - [8.2.2.9exp-11 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-11/)
 - [8.2.2.9exp-10 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-10/)
