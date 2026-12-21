@@ -1,0 +1,411 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-20",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-21T06:11:35.965Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp20 final staged release: mobile input UI redesign; cold/hot loader, real exp19 to exp20 updater installation, final exp20 built-in updater driven through its rendered UI to unpublished full exp21 test build, clean reconstruction, offline mobile input and responsive width regression. No real-model call was made for this version.",
+  "releaseManifestSha256": "b01d8486f5c80a64bbb255039578deaf14b1e938d30f3ff0880433c99cf3b3f4",
+  "frontendSha256": "48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6",
+  "htmlSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+  "replaceStringSha256": "ba528fca1ce7ba9f817dd7d505640c293f8142f1688447485533156a1889b60c",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "sourceArchiveSha256": "74f65a0d2a0bd28eb51a8179b4b858948b9ca35e521b1f78ac5e96ba028cfa57",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-20/README.md": "9ca29da27eb3d1b7aa3a406e0d0708fc32a2a19e9002ab4d0fe587b99de35a5f",
+    "source-v8.2.2.9exp-20/SHA256SUMS": "f8c2b56a7ca30fd7f2bb8cf2a2029418e1c990aa15abf28631403a1c5e228b00",
+    "source-v8.2.2.9exp-20/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-20/build_release.py": "a38ef5f403166748daa087474c98eb0c9cb32a1328fde20e8c35a7ce8c0c48f6",
+    "source-v8.2.2.9exp-20/channels-exp.json": "51c030bc7efccc6b2eefac35622f436afdd449c38fea7076389aee15ada021e2",
+    "source-v8.2.2.9exp-20/frontend-build-manifest.json": "b09a10c9bd3d1a413d8b50e5b1a2534bb733391668cea7f3cad30eb13c29d232",
+    "source-v8.2.2.9exp-20/frontend-loader-source.html": "dbf1a7f85bf3933c2c1c7f64bc49084949ee11c8998f0a2ba5f3eeb1f951c0b4",
+    "source-v8.2.2.9exp-20/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-20/frontend.html": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+    "source-v8.2.2.9exp-20/frontend.json": "48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6",
+    "source-v8.2.2.9exp-20/game-exp.html": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+    "source-v8.2.2.9exp-20/manifest.json": "b01d8486f5c80a64bbb255039578deaf14b1e938d30f3ff0880433c99cf3b3f4",
+    "source-v8.2.2.9exp-20/readable-regex-metadata.json": "0974a3518970e137b3934b040a340794952ea73f618bb65e4daab73f0ae2b8c5",
+    "source-v8.2.2.9exp-20/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+    "source-v8.2.2.9exp-20/evidence/clean-rebuild.json": "4f6f7176dd82de9a3d4cb4ce1e0c740e0fc6b9fcfe3394e31e559f633fc2f4e7",
+    "source-v8.2.2.9exp-20/evidence/exp20-android-360-tools.png": "c93c1e1463118fb73076bc5287d9fd46562434e80c52d63914607790ea8d622c",
+    "source-v8.2.2.9exp-20/evidence/exp20-desktop-tools.png": "02aeebd949a30f053fc9145fe4e2ff24e2a639d791ae311fff7cda92b68afd7a",
+    "source-v8.2.2.9exp-20/evidence/exp20-input-ui-gate.json": "bee33cdbce828f5f39ae321c479c5e54ce5e577133043b72f4ed7ca8bce0de75",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-background.png": "ac6c7453d407430ff18e388650c48958e034f486887c88d91cf16444f023c88d",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-keyboard-manual.png": "aa989bfabaae9158b89a5485cc1749f97545d0051ba57ffbbb8e4a565fd4a98e",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-keyboard.png": "6c3593e46b11580c18bcd9712192815ac4bb3de4f3726b4db9cdf305cf66e697",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-more-images.png": "92420ea9208c944759710344ae0da630305a1fd3c0db68f5b120297a1d1ba18c",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-phrases.png": "1d162cb5a3031d090df647d602c1a5327fd737118b38c41c4f26fdd229760a6f",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-picked.png": "9649e42d654df489b10d96dcbd08c2c1c33747113b80058f8223594743f69a99",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-restore-fullscreen.png": "2f3d0ce48aa183c538a0dcdb8c7ac7194d8e46e36b3089bdc891ac7d56aa621a",
+    "source-v8.2.2.9exp-20/evidence/exp20-mobile-tools.png": "f47c48541eca0de577c909989bb172f7faeb32cb8a6c3401083c6f1fab5b4ae8",
+    "source-v8.2.2.9exp-20/evidence/exp20-narrow-320-phrases.png": "d9bbb3d05ec4f116091e18c644be9c580e56d096c1b95e568b83ef77929121ac",
+    "source-v8.2.2.9exp-20/evidence/exp20-narrow-320-tools.png": "a92d4465544e21998e61facf3f4259ca0b84d7a0d1a08b9cb7a7d2e0066432d2",
+    "source-v8.2.2.9exp-20/evidence/exp20-release-loader.json": "7d7ed6af9deb32254edbe80f95093d28ef6aa0d255c5fca17df53c723c6e4b85",
+    "source-v8.2.2.9exp-20/evidence/exp20-responsive-gate.json": "6f6a7fd57cfd3306baca0595db8b780b32c077dfb666f31f90d4512ff64aac16",
+    "source-v8.2.2.9exp-20/evidence/self-updater-exp20-ui-details.json": "947bded0bc4a85df4f259768313fc039edb6986e0c2ef03a8a435281e5cc4d50",
+    "source-v8.2.2.9exp-20/evidence/self-updater-exp20-ui.json": "96ebe977a20608c8bb0ffbe71a517187b935370b21b27eb5ab409240f3e97c81",
+    "source-v8.2.2.9exp-20/evidence/updater-exp20-details.json": "52dc60da7097c8233fd668dfd5b1b49c616a5f1c3fc1b6b4f2d44b5980a913e4",
+    "source-v8.2.2.9exp-20/evidence/updater-exp20.json": "6ba49a705b0c5de071def18b1f49a296dd99c6020ae01aa7d6a453400f2eba0c",
+    "source-v8.2.2.9exp-20/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-20/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-20/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-20/source/README.md": "f9301bc0371c626b81abceeb6ede46d11c5ff987ada7d076f81edbddcce60900",
+    "source-v8.2.2.9exp-20/source/head.html": "6245b1dc2950736f3b1c79c2902534bc602301f52b37e1d5b1170976fb75e5be",
+    "source-v8.2.2.9exp-20/source/parts.json": "6ac31982fc69a90c99be642f902e6315bbaedadd72f57bdb2a1827fa4638cdf0",
+    "source-v8.2.2.9exp-20/source/tail.html": "2132245125eef39e397f2626a12c58156707cd66c2ab51501f8e5209d97aeb1d",
+    "source-v8.2.2.9exp-20/source/main/01-bootstrap-prompts-and-storage.js": "2dd16a4cfac8b8ff4f5180c11ff5e443f9aaf3b72e99d14a0d847714d39c3edc",
+    "source-v8.2.2.9exp-20/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-20/source/main/03-command-engine-api.js": "290a452016817aa49841a634c179d38a6c36743ef6748089b7c405d44052c5af",
+    "source-v8.2.2.9exp-20/source/main/04-generation-settlement-logic-config.js": "7b937ac799f3302e41b18f4a08709dcc0202262a865b6165a49c8e9a93709123",
+    "source-v8.2.2.9exp-20/source/main/04b-lab-budget.js": "c293aa94f52c4eea27bdafbbcdacfe816767e0bed2d46ef1cd8c817b38c7b87f",
+    "source-v8.2.2.9exp-20/source/main/05-variable-logic-review.js": "2175a73d5a60184155ca121ae15f94bf21bc2450eb29f514dfc83a44e9f9fa55",
+    "source-v8.2.2.9exp-20/source/main/06-listeners-details-regex.js": "2e27343ce920e7d205d0bf5668b81a541c5644f27ae6075d2a007e3b383069cb",
+    "source-v8.2.2.9exp-20/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-20/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-20/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-20/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-20/source/main/11-dialogue-multiplayer-custom-data.js": "0be5f741cad7cc5140fa0c668e1a80af63413a5c405bd0cbd99e837176cdbbaf",
+    "source-v8.2.2.9exp-20/source/main/12-combat-world-documents.js": "33b741339084e84e4c1520f20e52564a945a0661eda6b4fb0db4638b8550a727",
+    "source-v8.2.2.9exp-20/source/main/13-module-boot-ui-survival.js": "a2e962597b39acd33440ab659d3e386258aa8b68dbcdcc878006e85e07b821e9",
+    "source-v8.2.2.9exp-20/source/main/14-codex-map-settings-network.js": "1feef9e2656fcb21577327c4b6bde80c9c68fc8eba17f7d062c56e7eef8badf1",
+    "source-v8.2.2.9exp-20/source/main/15-v81-ui-achievements-abilities.js": "7c26031790ef24e37e2d7147e003bb23c7b185444d28624e4fb11aa6b43aaf5b",
+    "source-v8.2.2.9exp-20/source/main/16-v82-maps-import-scripts-music.js": "79e4583e908a0d2896c25c53e2b9e0f088ff8e09eeb526371bcd9fb3a6623ab9",
+    "source-v8.2.2.9exp-20/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-20/source/main/18-npc-images-relations.js": "a39e8b6313d3fc924d488d9c0b8f713915c9e399e504fa664b37c3dda0d8f764",
+    "source-v8.2.2.9exp-20/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-20/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-20/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-20/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-20/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-20/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-20/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-20/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-20/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-20/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-20/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-20/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-20/source/main/30-exp17-lab-modules.js": "a4dc381e252e9b35bb5e33b11941e339d9b240901c62c8effd95ae08e3826869",
+    "source-v8.2.2.9exp-20/source/main/31-exp17-adapter.js": "1c1ed524f764e23da143f21d88aef7d38a6b8dfbeaf928b537482427da30b918",
+    "source-v8.2.2.9exp-20/verification/exp17-handoff.cjs": "afa9f276f8d764e1d0b2d8037c1f4d716be2b2704347e692d54f8bc15aa08616",
+    "source-v8.2.2.9exp-20/verification/exp17-live-updater-gate.cjs": "641796b31f01513119e977f183504c6d197b811985ef72625ea8cc74fc60229c",
+    "source-v8.2.2.9exp-20/verification/exp17-real-main.cjs": "c90a06262ea030ffc9f143457586ceb595e1647c0085c47c8d04aaf74fe4d972",
+    "source-v8.2.2.9exp-20/verification/exp17-release-loader-gate.cjs": "98aef148ad630e9b34a7da59b8e26eaf6afb6d679d94bc16e3ff9cd7b4bebdd3",
+    "source-v8.2.2.9exp-20/verification/exp17-release-updater-gate.cjs": "1065aa978ebedb7b5b29bb65f0a4a7fd63b837b69b7f3afdc7ff5548ea2a910c",
+    "source-v8.2.2.9exp-20/verification/exp17-ui-audit.cjs": "6995193010b904983409e187473a2604dba92084787a86b3d8ed1dee5fbd8987",
+    "source-v8.2.2.9exp-20/verification/exp19-guidance-ui.cjs": "f3c6df406f31780eda717e9935d237b92ae87fce4ea178c00f94890b439f9cff",
+    "source-v8.2.2.9exp-20/verification/exp19-handoff.cjs": "f7e3e5e26992167e74db93cf2ec913d6f6733cc9765ccee07a87052564261897",
+    "source-v8.2.2.9exp-20/verification/exp19-map-current-check.cjs": "914acf4d59f5403221cd2cf4e40f2ffc2b231842c31f0293b89389cd290d2af9",
+    "source-v8.2.2.9exp-20/verification/exp19-map-screenshot-replay.cjs": "88ef3ae85dce8a6ab76358daef5ab70d0c23ebd775407747449b2960747ddb53",
+    "source-v8.2.2.9exp-20/verification/exp19-real-floor.cjs": "c17000283ae753a4cf1d887554bca8457b30abaa62369517432c53873c4d975b",
+    "source-v8.2.2.9exp-20/verification/exp19-real-image.cjs": "540693c48e3216313d8655a25dc10a42551ecf76618015038c9656f7f0d20121",
+    "source-v8.2.2.9exp-20/verification/exp19-real-intel.cjs": "6bcabf0d222533fa72eb9e6a18b993f4b74623f483e3137a8ed2db8570a57038",
+    "source-v8.2.2.9exp-20/verification/exp19-real-lib.cjs": "3b617d17cd528438d4a96f870da72301a3b066b0c44f882d36f13ff96a4dea23",
+    "source-v8.2.2.9exp-20/verification/exp19-real-main.cjs": "db5af2e8aeaa76a88cd8942936e8b636f9cac97f92807f137b2f4878c8035674",
+    "source-v8.2.2.9exp-20/verification/exp19-real-map.cjs": "0dfbd63e47bbd86959c6e7bb08360b41b0bfc4eef3b36ebde999df4fd591085b",
+    "source-v8.2.2.9exp-20/verification/exp19-real-pain.cjs": "ea79d51bda04773df0fa61737554aebe3057cba20c690aea5e89d21aec239bc0",
+    "source-v8.2.2.9exp-20/verification/exp19-real-prose.cjs": "c1f3f68b19dc95059cceaa52982e1d3f15530778304c01f8a63933c65c8fe150",
+    "source-v8.2.2.9exp-20/verification/exp19-real-variable.cjs": "274bb5633735de34ddc9e65e985aa6421d183f794ddbaedfebb4a3b726401fd4",
+    "source-v8.2.2.9exp-20/verification/exp19-release-loader-gate.cjs": "90595d905779d9670fd58a8a4e2e5773a9a04f721b0b6fd846538e16adab109a",
+    "source-v8.2.2.9exp-20/verification/exp19-release-updater-gate.cjs": "495cf4f53ada8e088702da57d6d76219de1f12e86e0b74c34cd530899248b441",
+    "source-v8.2.2.9exp-20/verification/exp19-self-updater-gate.cjs": "946134175bc4ec149bc50161cbe07018e2b653a9596612729d022e8db23c4964",
+    "source-v8.2.2.9exp-20/verification/exp19-ui-self-updater-gate.cjs": "94265b60cf9e46cb736081afc7218864b4708631c55e4c6ab25d3ddde78bf2ee",
+    "source-v8.2.2.9exp-20/verification/exp20-handoff.cjs": "f140bd87cdc1ef62781c11f0b7779885927a6874a773f59dd4c0352855ebca1d",
+    "source-v8.2.2.9exp-20/verification/exp20-input-ui-gate.cjs": "390ddf15ae441c31fd1651c18d9a2dbf8dfb8992dd7b6ef92597a3624cb7b3e5",
+    "source-v8.2.2.9exp-20/verification/exp20-release-loader-gate.cjs": "99b91343301e5ced78fcc0ce4e6f56b019187d8e3a843603457c191bd9291632",
+    "source-v8.2.2.9exp-20/verification/exp20-release-updater-gate.cjs": "6fbd972b21536e979929576efb404ad70797203b2ab9502c961536ff9c065a1b",
+    "source-v8.2.2.9exp-20/verification/exp20-responsive-gate.cjs": "7fdd84f55a350183c992378a9b64e760d7f23ac3286c5312333ba10321cfc01c",
+    "source-v8.2.2.9exp-20/verification/exp20-ui-self-updater-gate.cjs": "36b40d57a2e440e87c66b72dcd138aa2c41965b340c5e9cb1bf01fd967f65937",
+    "source-v8.2.2.9exp-20/verification/release-loader-gate.cjs": "d5e738b163cbdd326aeefd9df14bfeedfd50e1515e01618ecee4447a3584e751",
+    "source-v8.2.2.9exp-20/verification/release-updater-gate.cjs": "057b7e5f8fd8f81fe0a6c4d6fc2228831e96cc4e09af0f821aeb50d965f7363b",
+    "source-v8.2.2.9exp-20/verification/test-browser-exp15-ui.cjs": "49b17e95b3b88ac6f4ca874578751179c28aa1d4c9afccf948fe2dcf13c10352",
+    "source-v8.2.2.9exp-20/verification/test-browser-exp16-budget.cjs": "925ece9d2943c8f6e96ef5710422b9375db80ba0536bcc4132a6e0eeb6f548ff",
+    "source-v8.2.2.9exp-20/verification/test-browser-living-history.cjs": "59bcb3cc8fa4496b47232910dab119f832fd6e91786772dac2ee7e2599134017",
+    "source-v8.2.2.9exp-20/verification/test-browser-summary-backfill.cjs": "d89c2734b57bdf6503578313356b56eb5011e579008652f68b201be5a946adb0",
+    "source-v8.2.2.9exp-20/verification/test-browser-ui-fixes.cjs": "f0a8d538f706a0623bc9578d34f2d902ce33e9296deabbab8731ded3c15c1c1c",
+    "source-v8.2.2.9exp-20/verification/test-browser-world-repair.cjs": "9cc9b62b8ce2c874ce2d197f1da4525ebe8d81aa58f8b6b6d97bb7b8e6641c71",
+    "source-v8.2.2.9exp-20/verification/test-exp15-commitments.cjs": "c15e576c4f4b51740b13ef1f7b5a8f60a655eb2ff314caceb7edbbf6c5d576b2",
+    "source-v8.2.2.9exp-20/verification/test-exp17-offline.cjs": "3a3bd81da3f4f3f74f442f24538aa05e0098b637fe113d785d61da34c9aaf6e0",
+    "source-v8.2.2.9exp-20/verification/test-exp17-pain-native.cjs": "ba16e19760ee8de3b961316e86e4717ac1a90a9293cbb0fcfe069bedd2ba4f1d",
+    "source-v8.2.2.9exp-20/verification/test-exp17-ports.cjs": "abf4abf99e3f2174b5d0f3571a8f1e02ddb44578ac7f422d1e5ebc912901ecf5",
+    "source-v8.2.2.9exp-20/verification/test-exp17-smoke.cjs": "c0039cbc02a001e2088f8aa895270402a4f17ab7151f7c242117bf009add4c00",
+    "source-v8.2.2.9exp-20/verification/test-living-history.cjs": "0921abadb8a6890937ccf739979ceaa3c20d750361b21ce1583f8a992d05c966",
+    "source-v8.2.2.9exp-20/verification/test-real-api-death-exp16.cjs": "70186af052228adf6f9b16076ae3092befa426d642566812188a53cedd920a15",
+    "source-v8.2.2.9exp-20/verification/test-real-api-exp16.cjs": "5b59476e33cc5b2c338aa3b87d1098f030a7101a6f3f6a993d7fb90e9905f89f",
+    "source-v8.2.2.9exp-20/verification/test-real-api-exp17.cjs": "b718e8cc239e297d553d384f93eb9d816f9f09188e8c03bb9feb803a4a044794",
+    "source-v8.2.2.9exp-20/verification/test-world-json-repair.cjs": "8967cabde4fb98812fb5aad128759df727f1bedb5de6408e833a246b3dad3531",
+    "source-v8.2.2.9exp-20/verification/ui-fixes-patch.cjs": "b8b43a25301bbbe70a2d1b66ee786b114d96fe4af96f82ed691ccd6debe4eb6f",
+    "source-v8.2.2.9exp-20/verification/fixtures/real-input-red-triangle-blue-circle.png": "c2e6cad44a09427ba81aa5497f1a5616ab146d4151cca7291e73df2f930b3039",
+    "source-v8.2.2.9exp-20/verification/regression/test-combined-core.cjs": "6a1871f488607b745fab1d801011ed98beb18e5fdbcd26a78e125267c2459fe5",
+    "source-v8.2.2.9exp-20/verification/regression/test-dual-core.cjs": "53d83e746889d99d0188f06af72a70fddf13ee81a2e9730339a41529736463b5",
+    "source-v8.2.2.9exp-20/verification/regression/test-events-core.cjs": "67ec9a329e6d56b6e2ceb48ebe4143767406de62b0d7d6295c95bf51a3b5f264"
+  },
+  "releaseNotesCount": 30,
+  "scriptName": "异界幻想 8.2.2.9exp-20",
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "publisherInformedAndAuthorizedPush": true,
+  "unverified": [
+    "未在真实 SillyTavern 或实体 Android 手机签收。界面与更新器检查使用隔离 Chromium、合成宿主边界和只读原档的独立 IndexedDB副本。",
+    "手机键盘回归以 390×844→390×480 视口模拟软键盘占用，并检查原生手动抬高同步；没有驱动真实 Android 输入法或系统文件选择器。",
+    "全屏使用浏览器 Fullscreen API 验证退出后自动恢复及拒绝后的单击恢复；不保证每个手机浏览器都自动恢复。",
+    "固定悬浮锤保持原有拖拽和位置未改；窄视口或附件贴近右下时仍可能与右侧计数区域重叠，不宣称修好了锤子的位置。",
+    "本版只改手机输入交互与样式，没有重新调用真实模型；exp19 的历史真实模型验收不作为 exp20 的实测通过记录。"
+  ],
+  "previousRelease": {
+    "version": "8.2.2.9exp-19",
+    "channel": "exp",
+    "channelSha256": "dad48e3d602ecd0d087cb43e662283fe778902c18a843e8ff7cbc7caceb889e1",
+    "manifest": "releases/v8.2.2.9exp-19/manifest.json",
+    "manifestSha256": "500df5b2a0688eea8c47950ea982fe2354a4be04e19811c0a7d295d437a6a0bc",
+    "frontendSha256": "4919cb62af1b9ca8ef13c6062bc107fb3ba718d2f4066460420dab78183f8280",
+    "replaceStringSha256": "14853a955e5d86daadd8eea277c862e829fcced2fc935039a3dad9a04498b790"
+  },
+  "rollback": {
+    "channel": "channels/exp.json",
+    "release": "releases/v8.2.2.9exp-19",
+    "action": "将 exp 频道指回 exp19 并重装，或使用更新器备份恢复 exp19 前端；旧包及世界书保持原样。"
+  },
+  "legacySave": {
+    "archiveLogs": 7200,
+    "originalFileReadOnly": true,
+    "testedCopiesOnly": true,
+    "userFormalArchiveWritten": false,
+    "report": "evidence/exp20-input-ui-gate.json",
+    "originalArchiveSha256": "60d1a7306cacfb486d95c99b317379201ea5c08a137f214edee8a5af13c08887",
+    "originalArchiveUnchanged": true
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-19",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp20-release-loader.json",
+      "reportSha256": "7d7ed6af9deb32254edbe80f95093d28ef6aa0d255c5fca17df53c723c6e4b85",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "cacheEntries": 1,
+      "cachedChars": 6057429,
+      "realTavernTested": false
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp20.json",
+      "reportSha256": "6ba49a705b0c5de071def18b1f49a296dd99c6020ae01aa7d6a453400f2eba0c",
+      "details": "evidence/updater-exp20-details.json",
+      "detailsSha256": "52dc60da7097c8233fd668dfd5b1b49c616a5f1c3fc1b6b4f2d44b5980a913e4",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-19",
+      "toVersion": "8.2.2.9exp-20",
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp20-ui.json",
+      "reportSha256": "96ebe977a20608c8bb0ffbe71a517187b935370b21b27eb5ab409240f3e97c81",
+      "details": "evidence/self-updater-exp20-ui-details.json",
+      "detailsSha256": "947bded0bc4a85df4f259768313fc039edb6986e0c2ef03a8a435281e5cc4d50",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-20",
+      "toVersion": "8.2.2.9exp-21",
+      "interfaceDriven": true,
+      "targetBuild": "build-8.2.2.9exp-21-test",
+      "targetFrontendSha256": "65e4a01bcce6aa0546cb78d640fbba0f1f168a924a93aa7640bf6a051ade1a57",
+      "targetHtmlSha256": "05a383b8cd5fdb42e58ecba8595307ed1c162065eeed1f4f159f4a6e032d606a",
+      "targetReplaceStringSha256": "c449c2f9c4eb358d2537aa62647eb207d2635da7a4fd0634e475a01a4434e898",
+      "published": false,
+      "realSillyTavern": false
+    },
+    "interfaceRegression": {
+      "passed": true,
+      "realModelCalls": 0,
+      "report": "evidence/exp20-input-ui-gate.json",
+      "reportSha256": "bee33cdbce828f5f39ae321c479c5e54ce5e577133043b72f4ed7ca8bce0de75",
+      "responsiveReport": "evidence/exp20-responsive-gate.json",
+      "responsiveReportSha256": "6f6a7fd57cfd3306baca0595db8b780b32c077dfb666f31f90d4512ff64aac16",
+      "mobileSteps": 15,
+      "popover": {
+        "x": 22,
+        "y": 542.5,
+        "width": 346,
+        "height": 235.5,
+        "right": 368,
+        "bottom": 778,
+        "display": "block",
+        "opacity": "1",
+        "visibility": "visible"
+      },
+      "tileSize": [
+        78.75,
+        78.75
+      ],
+      "responsiveWidths": [
+        "desktop",
+        "android-360",
+        "narrow-320"
+      ],
+      "originalArchiveUnchanged": true,
+      "screenshots": [
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-tools.png",
+          "sha256": "f47c48541eca0de577c909989bb172f7faeb32cb8a6c3401083c6f1fab5b4ae8"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-background.png",
+          "sha256": "ac6c7453d407430ff18e388650c48958e034f486887c88d91cf16444f023c88d"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-phrases.png",
+          "sha256": "1d162cb5a3031d090df647d602c1a5327fd737118b38c41c4f26fdd229760a6f"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-picked.png",
+          "sha256": "9649e42d654df489b10d96dcbd08c2c1c33747113b80058f8223594743f69a99"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-more-images.png",
+          "sha256": "92420ea9208c944759710344ae0da630305a1fd3c0db68f5b120297a1d1ba18c"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-keyboard.png",
+          "sha256": "6c3593e46b11580c18bcd9712192815ac4bb3de4f3726b4db9cdf305cf66e697"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-keyboard-manual.png",
+          "sha256": "aa989bfabaae9158b89a5485cc1749f97545d0051ba57ffbbb8e4a565fd4a98e"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-mobile-restore-fullscreen.png",
+          "sha256": "2f3d0ce48aa183c538a0dcdb8c7ac7194d8e46e36b3089bdc891ac7d56aa621a"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-desktop-tools.png",
+          "sha256": "02aeebd949a30f053fc9145fe4e2ff24e2a639d791ae311fff7cda92b68afd7a"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-android-360-tools.png",
+          "sha256": "c93c1e1463118fb73076bc5287d9fd46562434e80c52d63914607790ea8d622c"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-narrow-320-tools.png",
+          "sha256": "a92d4465544e21998e61facf3f4259ca0b84d7a0d1a08b9cb7a7d2e0066432d2"
+        },
+        {
+          "path": "source-v8.2.2.9exp-20/evidence/exp20-narrow-320-phrases.png",
+          "sha256": "d9bbb3d05ec4f116091e18c644be9c580e56d096c1b95e568b83ef77929121ac"
+        }
+      ],
+      "boundaries": [
+        "Mobile metrics via isolated Chromium viewport; physical Android keyboard and OS picker not tested.",
+        "Screenshots use original archive read-only copy and synthetic fixture images.",
+        "Floating hammer untouched and may therefore overlap the right-hand count area on narrow layouts."
+      ]
+    },
+    "cleanRebuild": {
+      "ok": true,
+      "passed": true,
+      "exitCode": 0,
+      "command": "python -X utf8 build_release.py",
+      "extractedFreshFromSourceArchive": true,
+      "tempDirectoryRemoved": true,
+      "allGeneratedByteIdentical": true,
+      "sourceHtmlSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+      "report": "evidence/clean-rebuild.json",
+      "files": {
+        "frontend.json": {
+          "byteIdentical": true,
+          "candidateSha256": "48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6",
+          "rebuiltSha256": "48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6",
+          "bytes": 2283771
+        },
+        "frontend.html": {
+          "byteIdentical": true,
+          "candidateSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+          "rebuiltSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+          "bytes": 6512144
+        },
+        "game-exp.html": {
+          "byteIdentical": true,
+          "candidateSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+          "rebuiltSha256": "ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d",
+          "bytes": 6512144
+        },
+        "manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "b01d8486f5c80a64bbb255039578deaf14b1e938d30f3ff0880433c99cf3b3f4",
+          "rebuiltSha256": "b01d8486f5c80a64bbb255039578deaf14b1e938d30f3ff0880433c99cf3b3f4",
+          "bytes": 14591
+        },
+        "channels-exp.json": {
+          "byteIdentical": true,
+          "candidateSha256": "51c030bc7efccc6b2eefac35622f436afdd449c38fea7076389aee15ada021e2",
+          "rebuiltSha256": "51c030bc7efccc6b2eefac35622f436afdd449c38fea7076389aee15ada021e2",
+          "bytes": 332
+        },
+        "frontend-loader-source.html": {
+          "byteIdentical": true,
+          "candidateSha256": "dbf1a7f85bf3933c2c1c7f64bc49084949ee11c8998f0a2ba5f3eeb1f951c0b4",
+          "rebuiltSha256": "dbf1a7f85bf3933c2c1c7f64bc49084949ee11c8998f0a2ba5f3eeb1f951c0b4",
+          "bytes": 2283059
+        },
+        "frontend-build-manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "b09a10c9bd3d1a413d8b50e5b1a2534bb733391668cea7f3cad30eb13c29d232",
+          "rebuiltSha256": "b09a10c9bd3d1a413d8b50e5b1a2534bb733391668cea7f3cad30eb13c29d232",
+          "bytes": 614
+        },
+        "SHA256SUMS": {
+          "byteIdentical": true,
+          "candidateSha256": "f8c2b56a7ca30fd7f2bb8cf2a2029418e1c990aa15abf28631403a1c5e228b00",
+          "rebuiltSha256": "f8c2b56a7ca30fd7f2bb8cf2a2029418e1c990aa15abf28631403a1c5e228b00",
+          "bytes": 321
+        },
+        "worldbook.json": {
+          "byteIdentical": true,
+          "candidateSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "rebuiltSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "bytes": 224660
+        }
+      }
+    }
+  },
+  "realProviderAcceptance": {
+    "performedForThisRelease": false,
+    "note": "No real model request in this version; inherited exp19 model evidence is not counted as exp20 acceptance."
+  },
+  "tests": [
+    {
+      "name": "exp20-final-mobile-input",
+      "path": "source-v8.2.2.9exp-20/evidence/exp20-input-ui-gate.json",
+      "sha256": "bee33cdbce828f5f39ae321c479c5e54ce5e577133043b72f4ed7ca8bce0de75"
+    },
+    {
+      "name": "exp20-responsive-palette",
+      "path": "source-v8.2.2.9exp-20/evidence/exp20-responsive-gate.json",
+      "sha256": "6f6a7fd57cfd3306baca0595db8b780b32c077dfb666f31f90d4512ff64aac16"
+    },
+    {
+      "name": "exp20-clean-rebuild",
+      "path": "source-v8.2.2.9exp-20/evidence/clean-rebuild.json",
+      "sha256": "4f6f7176dd82de9a3d4cb4ce1e0c740e0fc6b9fcfe3394e31e559f633fc2f4e7"
+    }
+  ]
+}

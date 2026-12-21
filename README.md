@@ -1,15 +1,15 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-19**。
+当前预览包：**异界幻想 8.2.2.9exp-20**。
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【地图持久化修复】正文 AI 直接新建存档位面地图并委托补点时，地图登记、正文与绘制任务现在同次提交落盘；回读后原生流程继续自动补点与轮廓。修复 exp18 中任务只挂到内存副本、刷新后丢失导致不绘制的问题。
-- 【真实模型验收】授权本地网关 `Gemini-Helium` 在最终候选完成地图、平面图、硬核情报、附图、苦痛与正文合理性预审六项请求；正文样本使用完整 7200 条原档日志的隔离副本，越界行动未被写成既成事实，自然续写落盘且刷新可读。详见交接摘要，原始角色扮演文本不回写原档、不公开分发。
-- 【更新器】exp18 真实旧包可升 exp19；exp19 自带新版更新器经实际界面升级到未发布 exp20 测试构建并重开通过；篡改被拒绝。
-- 世界书未改，无需重导；stable 未改。未在真实 SillyTavern、实体手机签收；地图导出后设为开局方案的完整正向路径、苦痛完整战斗 UI 等边界详见 exp19 交接。
+- 【手机输入工具】八个等大的方形入口收进小型深墨铜线浮层，不再铺成整页；统一单色线稿图标，去掉亮色渐变、发光底板与入口说明。查看背景改为单击进入，轻点任意处返回。
+- 【个人常用语与选图】常用语只显示自己添加的句子，可新增、点选填入和删除，保存在当前浏览器设备，不再内置空引号示例。选图返回后保留原全屏，浏览器拒绝自动恢复时提供一键恢复；缩略图完整显示并带独立移除按钮。
+- 【更新器】真实已发布 exp19 包可升 exp20；exp20 自带新版更新器经实际界面升级到未发布的隔离 exp21 测试构建并重开通过；篡改被拒绝。
+- 世界书未改，无需重导；stable 未改。未在真实 SillyTavern、实体 Android 手机签收，未重新调用真实模型；手机回归使用隔离 Chromium 视口模拟。悬浮锤保持原有拖拽与位置未改，窄屏贴近右下时仍可能与右侧计数区域重叠，边界详见 exp20 交接。
 
 ## 许可证
 
@@ -74,12 +74,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-19/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-19/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-19/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-19/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-19/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-19)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-20/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.2.9exp-20/frontend.html)
+- [配套世界书](releases/v8.2.2.9exp-20/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-20/manifest.json)
+- [源码、构建与验证](handoff/v8.2.2.9exp-20/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-20)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
@@ -184,6 +184,7 @@
 
 后续发版前必须逐项完成 [推送前更新清单](README-RELEASE-CHECKLIST.md)：前端能正常打开、旧版能升级到新版、最终交付的新版更新器本身真实可用，是每次必做的三项硬门槛。GitHub Actions 的归档校验不能替代这些回归，也不能替代真实酒馆签收。
 
+- [8.2.2.9exp-20 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-20/)
 - [8.2.2.9exp-19 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-19/)
 - [8.2.2.9exp-14 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-14/)
 - [8.2.2.9exp-11 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-11/)

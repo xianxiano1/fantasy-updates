@@ -256,6 +256,68 @@ jobs:
                           assert evidence['tests'][0]['path'] == prefix + 'evidence/clean-rebuild.json' and hashlib.sha256(source.read(evidence['tests'][0]['path'])).hexdigest() == evidence['tests'][0]['sha256']
                           print(f'{channel}: {tag} hard gates A/B/C and clean rebuild verified (v4, exp18)')
                           continue
+                      if version == '8.2.2.9exp-20' and evidence.get('schema') == 'fantasy-handoff-v4':
+                          assert evidence['passed'] is True and evidence['channel'] == channel == 'exp'
+                          assert evidence['realSillyTavernVerified'] is False and evidence['physicalMobileVerified'] is False and evidence['publisherInformedAndAuthorizedPush'] is True
+                          manifest_path = root / 'releases' / tag / 'manifest.json'
+                          assert release['manifest'] == 'releases/' + tag + '/manifest.json' and digest(manifest_path) == release['manifestSha256'] == evidence['releaseManifestSha256']
+                          manifest = json.loads(manifest_path.read_text())
+                          assert manifest['version'] == version and manifest['channel'] == 'exp' and manifest['title'] == evidence['scriptName'] == '异界幻想 ' + version
+                          assert len(manifest['notes']) == evidence['releaseNotesCount'] == 30 and manifest['notes'][-1].startswith('【8.2.2.9exp-20')
+                          assert evidence['frontendSha256'] == manifest['frontend']['sha256'] == '48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6'
+                          assert evidence['htmlSha256'] == 'ff3b5e7997516def2fb28dc1a668cbec2a75be19eeefb2e8b88b39e6fbe2cc7d' and evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
+                          for key in ('frontend', 'worldbook'):
+                              spec = manifest[key]
+                              artifact = manifest_path.parent / spec['file']
+                              assert artifact.stat().st_size == spec['bytes'] and digest(artifact) == spec['sha256']
+                          baseline = evidence['previousRelease']
+                          assert baseline['version'] == '8.2.2.9exp-19' and baseline['channel'] == 'exp' and baseline['channelSha256'] == 'dad48e3d602ecd0d087cb43e662283fe778902c18a843e8ff7cbc7caceb889e1'
+                          assert baseline['manifestSha256'] == '500df5b2a0688eea8c47950ea982fe2354a4be04e19811c0a7d295d437a6a0bc' and baseline['frontendSha256'] == '4919cb62af1b9ca8ef13c6062bc107fb3ba718d2f4066460420dab78183f8280' and baseline['replaceStringSha256'] == '14853a955e5d86daadd8eea277c862e829fcced2fc935039a3dad9a04498b790'
+                          old_manifest = root / baseline['manifest']
+                          assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
+                          assert digest(root / 'channels/stable.json') == 'b29229269d8c4dd950229ffbb81540f82ee96d3681adc7a223608c2fc5db1fa9'
+                          checks = evidence['checks']
+                          assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'interfaceRegression', 'cleanRebuild'}
+                          assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-19', 'sha256': evidence['worldbookSha256']}
+                          prefix = 'source-v' + version + '/'
+                          for key, expected in [('releaseLoader', 1), ('updater', 23), ('selfUpdater', 23)]:
+                              gate = checks[key]
+                              assert gate['passed'] is True and gate['report'].startswith('evidence/')
+                              blob = source.read(prefix + gate['report'])
+                              assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']
+                              detail = json.loads(blob)
+                              assert detail['ok'] is True
+                              if key == 'releaseLoader':
+                                  assert detail['version'] == version and detail['coldReady'] is True and detail['hotReadyFromCache'] is True and detail['pageErrors'] == [] and detail['artifact'] == 'releases/' + tag + '/frontend.json' and detail['realSillyTavern'] is False
+                              else:
+                                  target_version = version if key == 'updater' else '8.2.2.9exp-21'
+                                  assert detail['passed'] == detail['total'] == expected and detail['version'] == target_version and all(item['pass'] is True for item in detail['checks']) and detail['realSillyTavern'] is False and detail['realNetworkUsed'] is False
+                                  dblob = source.read(prefix + gate['details'])
+                                  assert hashlib.sha256(dblob).hexdigest() == gate['detailsSha256']
+                                  dd = json.loads(dblob)
+                                  assert dd['ok'] is True and dd['installed']['phase'] == 'done' and dd['reopened']['ready'] is True and dd['newUpdaterLatest']['phase'] == 'latest' and dd['tampered']['phase'] == 'error'
+                                  assert dd['to']['version'] == target_version and dd['installed']['actualSha256'] == dd['to']['replaceStringSha256'] and dd['installed']['hostWrites'] == 1
+                          assert checks['updater']['fromVersion'] == '8.2.2.9exp-19' and checks['selfUpdater']['fromVersion'] == version and checks['selfUpdater']['toVersion'] == '8.2.2.9exp-21' and checks['selfUpdater']['interfaceDriven'] is True and checks['selfUpdater']['published'] is False
+                          regression = checks['interfaceRegression']
+                          assert regression['passed'] is True and regression['realModelCalls'] == 0 and len(regression['screenshots']) > 0
+                          for report_key, sha_key in [('report', 'reportSha256'), ('responsiveReport', 'responsiveReportSha256')]:
+                              report_blob = source.read(prefix + regression[report_key])
+                              assert hashlib.sha256(report_blob).hexdigest() == regression[sha_key]
+                          phone = json.loads(source.read(prefix + regression['report']))
+                          responsive = json.loads(source.read(prefix + regression['responsiveReport']))
+                          assert phone['passed'] is True and phone['version'] == version and phone['modelRelayCalls'] == 0 and phone['originalArchiveUnchanged'] is True and len(phone['steps']) == 15 and all(row['ok'] is True for row in phone['steps'])
+                          assert responsive['passed'] is True and responsive['relayCalls'] == 0 and len(responsive['checks']) == 3 and all(row['passed'] is True for row in responsive['checks']) and '异界幻想 ' + version in responsive['version']
+                          for row in regression['screenshots']:
+                              assert row['path'].startswith(prefix + 'evidence/') and hashlib.sha256(source.read(row['path'])).hexdigest() == row['sha256']
+                          clean = checks['cleanRebuild']
+                          assert clean['passed'] is True and clean['exitCode'] == 0 and clean['allGeneratedByteIdentical'] is True and clean['tempDirectoryRemoved'] is True
+                          for name, row in clean['files'].items():
+                              assert row['byteIdentical'] is True and row['candidateSha256'] == row['rebuiltSha256'] == evidence['sourceFiles'][prefix + name]
+                          assert {row['name'] for row in evidence['tests']} == {'exp20-final-mobile-input', 'exp20-responsive-palette', 'exp20-clean-rebuild'}
+                          for row in evidence['tests']:
+                              assert row['path'].startswith(prefix + 'evidence/') and hashlib.sha256(source.read(row['path'])).hexdigest() == row['sha256']
+                          print(f'{channel}: {tag} hard gates A/B/C, clean rebuild and mobile interface regression verified (v4, exp20)')
+                          continue
                       if version == '8.2.2.9exp-19' and evidence.get('schema') == 'fantasy-handoff-v4':
                           assert evidence['passed'] is True and evidence['channel'] == channel == 'exp'
                           assert evidence['realSillyTavernVerified'] is False and evidence['physicalMobileVerified'] is False and evidence['publisherInformedAndAuthorizedPush'] is True
