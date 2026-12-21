@@ -1,0 +1,318 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-23",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-21T14:55:39.180Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp23 variable-settlement hard total-call ceiling and multi-query protocol only: default two model calls including initial, optional one-call configuration, local merge of any explicitly supplied queries, no hidden third call or retry, truthful last-call/no-query instructions, aligned lookup bounds, and quote-aware command text extraction. Synthetic/isolated evidence only; no real provider call, billing measurement, or real SillyTavern acceptance.",
+  "releaseManifestSha256": "79c075885cbb4b17be6c0476ee211a3289c36f03ecb1af373ec877bbfc4f1bdd",
+  "frontendSha256": "2361ee600ab688651aef472cebba88dfa57769c9291488e8c1749f860e1f03a2",
+  "htmlSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+  "replaceStringSha256": "be9307b3f9c1f6f3e5fdf8985423ef15374e3a42af508d21d910d9cf344ce536",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "sourceArchiveSha256": "b8978d45855ddfeb621f6d6d782f0463491e9d2ff43c7ab9d69b82070f372634",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-23/README.md": "4d9dd0c14c532c41d8baaf164c7361221dae99aac01b8ef3272528fe4222060b",
+    "source-v8.2.2.9exp-23/SHA256SUMS": "43870195182280726199e72c5bf99691ae9dec24f2003542946a32a909d74c9d",
+    "source-v8.2.2.9exp-23/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-23/build_release.py": "de02a3384b7fc9834c5ead1cfbf5316488228bfe079fa9ce88f51f09b3ed7fb0",
+    "source-v8.2.2.9exp-23/channels-exp.json": "58f89a2690d5009b9555225bd3aafe27670dcd581f3ae23832ca04d7d89ed6c1",
+    "source-v8.2.2.9exp-23/evidence/clean-rebuild.json": "17addf2f33431d541937929e14b5f5c4828c8611f13994fb1909dfbe4f41f502",
+    "source-v8.2.2.9exp-23/evidence/exp23-query-limits.json": "33c013467344fd4cf052f3d094fda9fa5181cb65cb9fb14df5106c77a9bf296b",
+    "source-v8.2.2.9exp-23/evidence/exp23-release-loader-cold.png": "d18ca559fce6663bd4400b7c32cbedac1538166773ec93ddc66a13c0182917ef",
+    "source-v8.2.2.9exp-23/evidence/exp23-release-loader-hot.png": "8ea345e44c54630d5e8b3c181316ed10a0d5b971176dbf35c70e2f0b3b45b414",
+    "source-v8.2.2.9exp-23/evidence/exp23-release-loader.json": "f22be419b7075e0e8be5dabdbca4033e4864fb4aa229395aba38bca70796c1e4",
+    "source-v8.2.2.9exp-23/evidence/exp23-usage-telemetry.json": "2a539fe11d9e18ffa8a7aea49f657848fbc4c2d6b6bb4768b87f9433253f0cac",
+    "source-v8.2.2.9exp-23/evidence/exp23-variable-browser.json": "45b2fcb1c51a4a84209db708775ce6fcfe1f1eb2b432b6520f22feee02dd17a4",
+    "source-v8.2.2.9exp-23/evidence/exp23-variable-budget.json": "a19042a23d91a3322efedf1a7cb076d290d2538872b30cec14d2ab11184ae8f8",
+    "source-v8.2.2.9exp-23/evidence/exp23-variable-projection.json": "f5555ec34539f5c76832f512066fc69b2eddabe916c941060ada63b2c679667a",
+    "source-v8.2.2.9exp-23/evidence/self-updater-exp23-ui-details.json": "f9ad594795ecbd78b287be3c87a7225d72cf2495fab7085cedd4f1211f6bf15f",
+    "source-v8.2.2.9exp-23/evidence/self-updater-exp23-ui-installed.png": "53184761c6a00797ca800e533158d7b2c1481a0fc6fbcb29b0df74446fa20d34",
+    "source-v8.2.2.9exp-23/evidence/self-updater-exp23-ui-reopened.png": "a18f575faeb72c1520ff91da2f90264fdb9020faf83025294c53a14fb48b4b43",
+    "source-v8.2.2.9exp-23/evidence/self-updater-exp23-ui-tampered.png": "c4f1ce4ec86a0a752b59990b80d28e50d76b8efc03a7abf03cb51ade60a55bd9",
+    "source-v8.2.2.9exp-23/evidence/self-updater-exp23-ui.json": "246bab6bd5e2dae32f8684b1f2ed3679c87bcd517f6b9a5deb197979f347cd85",
+    "source-v8.2.2.9exp-23/evidence/updater-exp23-details.json": "1306abd8eedf673e65f9f66fa802c108e19e6d1163356ddc60dcf11936791a30",
+    "source-v8.2.2.9exp-23/evidence/updater-exp23-installed.png": "81d10cf24adcb0247064087547c00eb365305d6f862b527162073598cfe21ff5",
+    "source-v8.2.2.9exp-23/evidence/updater-exp23-reopened.png": "78e3a8eaa0d7d49d744990c3b49a5707b815c057f0dcc2f6754e999bc860ec82",
+    "source-v8.2.2.9exp-23/evidence/updater-exp23-tampered.png": "c74f8c14240c2c3d7e37a6fc2ff891415979f14ad508548223cc8b4cfee97f6f",
+    "source-v8.2.2.9exp-23/evidence/updater-exp23.json": "17989bdbe65ee2ffb278cb97a7bef9f309706848caa65aa0ab1773678f4fe209",
+    "source-v8.2.2.9exp-23/frontend-build-manifest.json": "4cb9c98281ab2d80bf824c450576b68f47b08e2ea5bad3c4813be1007dea1f55",
+    "source-v8.2.2.9exp-23/frontend-loader-source.html": "1dbb2e8591863e21d76c16e9dece2caccbd0ce122b85bb3127e255658811c0d2",
+    "source-v8.2.2.9exp-23/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-23/frontend.html": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+    "source-v8.2.2.9exp-23/frontend.json": "2361ee600ab688651aef472cebba88dfa57769c9291488e8c1749f860e1f03a2",
+    "source-v8.2.2.9exp-23/game-exp.html": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+    "source-v8.2.2.9exp-23/manifest.json": "79c075885cbb4b17be6c0476ee211a3289c36f03ecb1af373ec877bbfc4f1bdd",
+    "source-v8.2.2.9exp-23/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-23/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-23/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-23/readable-regex-metadata.json": "fd31acb66bffba820bf06db637b64f15b66f0c9813db2118deb6d084978755dd",
+    "source-v8.2.2.9exp-23/source/README.md": "cd6cf700a5447db2f43bcdc9ff983d337058d4ccecab2ddbac695251d252edfc",
+    "source-v8.2.2.9exp-23/source/head.html": "d68563e836f83b11e64de55dea7a1a2ae120d902f3213c97a035ec0bdf805867",
+    "source-v8.2.2.9exp-23/source/main/01-bootstrap-prompts-and-storage.js": "b3a46f39f56ed356c67ec4afd0ef32e7e9144e47df548c1c76857d2f3488c075",
+    "source-v8.2.2.9exp-23/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-23/source/main/03-command-engine-api.js": "1043ffeda21a407e51b97e5eaa490ad5ad98790b0e1fd5e15bd443fdfaf24478",
+    "source-v8.2.2.9exp-23/source/main/04-generation-settlement-logic-config.js": "7b937ac799f3302e41b18f4a08709dcc0202262a865b6165a49c8e9a93709123",
+    "source-v8.2.2.9exp-23/source/main/04b-lab-budget.js": "56d5216dd1fc147541e9162e9d6ba0ede560c5acd014c761dd3cf2e1d9e87962",
+    "source-v8.2.2.9exp-23/source/main/05-variable-logic-review.js": "96b52cf24f4a9db70feffc84af38bfef2f398325dba3522d108e6aba883bbc7b",
+    "source-v8.2.2.9exp-23/source/main/06-listeners-details-regex.js": "2e27343ce920e7d205d0bf5668b81a541c5644f27ae6075d2a007e3b383069cb",
+    "source-v8.2.2.9exp-23/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-23/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-23/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-23/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-23/source/main/11-dialogue-multiplayer-custom-data.js": "0be5f741cad7cc5140fa0c668e1a80af63413a5c405bd0cbd99e837176cdbbaf",
+    "source-v8.2.2.9exp-23/source/main/12-combat-world-documents.js": "33b741339084e84e4c1520f20e52564a945a0661eda6b4fb0db4638b8550a727",
+    "source-v8.2.2.9exp-23/source/main/13-module-boot-ui-survival.js": "f21ff2e60b0c789674822e6b8a9051f28731c6f8578a0443402ee6441a7136e6",
+    "source-v8.2.2.9exp-23/source/main/14-codex-map-settings-network.js": "3b79f2b05831c8d7bfff4289c3b872de554e5476749f6bbfd917f8c571d5eacb",
+    "source-v8.2.2.9exp-23/source/main/15-v81-ui-achievements-abilities.js": "9f6598e5f8daea974301c9bd3b64409033c374ae103ee89f323eed59b9ae184c",
+    "source-v8.2.2.9exp-23/source/main/16-v82-maps-import-scripts-music.js": "79e4583e908a0d2896c25c53e2b9e0f088ff8e09eeb526371bcd9fb3a6623ab9",
+    "source-v8.2.2.9exp-23/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-23/source/main/18-npc-images-relations.js": "a39e8b6313d3fc924d488d9c0b8f713915c9e399e504fa664b37c3dda0d8f764",
+    "source-v8.2.2.9exp-23/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-23/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-23/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-23/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-23/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-23/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-23/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-23/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-23/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-23/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-23/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-23/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-23/source/main/30-exp17-lab-modules.js": "a4dc381e252e9b35bb5e33b11941e339d9b240901c62c8effd95ae08e3826869",
+    "source-v8.2.2.9exp-23/source/main/31-exp17-adapter.js": "0231736d4cb063f220959796e3e5de964afed6cc264f8c5f7c6baa49bf5c9609",
+    "source-v8.2.2.9exp-23/source/parts.json": "8eadca0d05fa5779031f5433cbf6d746ceb7022c3e9416c91dce8035b0165e80",
+    "source-v8.2.2.9exp-23/source/tail.html": "970caa676abf3dd1c0742910f34ba28bdbede6d48a4c66a59dcc1601dd26ce97",
+    "source-v8.2.2.9exp-23/verification/exp23-handoff.cjs": "032154445e29d0a367ea25c6212cb4e67ed9a2ffb9563cad711342de5c8e606b",
+    "source-v8.2.2.9exp-23/verification/exp23-release-loader-gate.cjs": "a051ecb80cd876a8148bde48adb10b7f4e879b16b436e4b024630a027074d8e0",
+    "source-v8.2.2.9exp-23/verification/exp23-release-updater-gate.cjs": "1a724ca2c0666c3cc6f53ca02c0e5c52c5194a0be9b9d34d0a3f4d7994e5121f",
+    "source-v8.2.2.9exp-23/verification/exp23-ui-self-updater-gate.cjs": "d9a76c51e7c772bb4efd1432e96fbfb3bb4a633cbb7089b0cda853951f4b2e82",
+    "source-v8.2.2.9exp-23/verification/test-exp23-query-limits.cjs": "39e91e8ce382fab8ef2b4e10f9c359664b568bc69399539785055858a088f15e",
+    "source-v8.2.2.9exp-23/verification/test-exp23-usage-telemetry.cjs": "fcbb658d911fd064fd7cbcdc305c0f8af148b5ac6b91cd9f0614a8a3ffab3455",
+    "source-v8.2.2.9exp-23/verification/test-exp23-variable-browser.cjs": "3e1bd58c79125718e3088f8505bf7b08ada9128e73ffec8d555b6d7aab6597f1",
+    "source-v8.2.2.9exp-23/verification/test-exp23-variable-budget.cjs": "7fa02c07e546dd00fd336df4a07f1f6e02e51a888c9086394f0848991c4fa5ce",
+    "source-v8.2.2.9exp-23/verification/test-exp23-variable-projection.cjs": "6b38cac6c0464b6f4469ec26ac1c89d99b6de0a80fc43adf68e5b2291da3fc8c",
+    "source-v8.2.2.9exp-23/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "releaseNotesCount": 30,
+  "scriptName": "异界幻想 8.2.2.9exp-23",
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "publisherInformedAndAuthorizedPush": true,
+  "unverified": [
+    "未调用真实计费模型或真实供应商：所有测试使用合成回复、合成 usage 或本地只读原档估算。48,130 等数值是最终前端实际请求字符的本地启发式估测 token，不是供应商 usage.prompt_tokens 或账单。不能据此声称真实费用下降、真实缓存命中或已追回历史费用。",
+    "硬顶在变量结算发送路径强制：默认2次含首轮、可设1或2，最后一次后不再调用也不自动重试。提示明确总上限、已用、剩余、优先不查和最后仅结算；但真实模型是否遵守优先不查、是否一次列全查询未验证，不保证每次仅一次或缺失原列无需补读。",
+    "未在真实 SillyTavern、真实更新网络或实体手机现场签收；A/B/C 为隔离 Chromium、最终发布包与模拟宿主/本地更新源，C 目标 exp24 是独立派生的未发布测试构建。新更新器只证明能升级到该完整测试构建，不表示 exp24 已发布。",
+    "命令提取修复只覆盖独立确认的引号内 ASCII 括号误计问题（如 :) 、1)、未闭合左括号）及其回归；旧命令语义、所有未来模型输出和未在提示中明示的边缘格式没有穷尽形式化证明。",
+    "仍是每次整包重发，没有单消息尾追加、追加式补读或账单对账；只验证变量结算及其用量记录，不测量正文、世界推演等全部请求，也不修改世界书、stable 或已发布 exp22。"
+  ],
+  "previousRelease": {
+    "version": "8.2.2.9exp-22",
+    "channel": "exp",
+    "channelSha256": "c1d6d65a4d95c1f1827da92dd8823d01cf1872dc2eae59c3d714deba1ff2cfb9",
+    "manifest": "releases/v8.2.2.9exp-22/manifest.json",
+    "manifestSha256": "49d78df366de2f2907522b7b14dd810b313cf43a154d9d059a01198ff67432d7",
+    "frontendSha256": "6dc027531a73db20ae5ecd96329108ee9cc7163fabfd1294bd6aaae7665644e2",
+    "replaceStringSha256": "a8db68b6a378e03eabc513700765bfce053f1c4b60db26e1b2c8e4bf42c6a0e4"
+  },
+  "rollback": {
+    "channel": "channels/exp.json",
+    "release": "releases/v8.2.2.9exp-22",
+    "action": "将 exp 频道指回 exp22 并重装，或用更新器备份恢复 exp22；旧包、标签、世界书未动，不需要改档内数据。stable 未改。"
+  },
+  "legacySave": {
+    "archiveLogs": 7200,
+    "originalFileReadOnly": true,
+    "testedCopiesOnly": true,
+    "userFormalArchiveWritten": false,
+    "report": "evidence/exp23-variable-browser.json",
+    "originalArchiveSha256": "60d1a7306cacfb486d95c99b317379201ea5c08a137f214edee8a5af13c08887",
+    "originalArchiveUnchanged": true
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-22",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp23-release-loader.json",
+      "reportSha256": "f22be419b7075e0e8be5dabdbca4033e4864fb4aa229395aba38bca70796c1e4",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "artifact": "releases/v8.2.2.9exp-23/frontend.json",
+      "realSillyTavern": false
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp23.json",
+      "reportSha256": "17989bdbe65ee2ffb278cb97a7bef9f309706848caa65aa0ab1773678f4fe209",
+      "details": "evidence/updater-exp23-details.json",
+      "detailsSha256": "1306abd8eedf673e65f9f66fa802c108e19e6d1163356ddc60dcf11936791a30",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-22",
+      "toVersion": "8.2.2.9exp-23",
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp23-ui.json",
+      "reportSha256": "246bab6bd5e2dae32f8684b1f2ed3679c87bcd517f6b9a5deb197979f347cd85",
+      "details": "evidence/self-updater-exp23-ui-details.json",
+      "detailsSha256": "f9ad594795ecbd78b287be3c87a7225d72cf2495fab7085cedd4f1211f6bf15f",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-23",
+      "toVersion": "8.2.2.9exp-24",
+      "interfaceDriven": true,
+      "targetBuild": "build-8.2.2.9exp-24-test",
+      "targetFrontendSha256": "1f127a6ca3588f1b22222a4e2a1c4f9a6373b542537efef41f85c42b6ea7807d",
+      "targetHtmlSha256": "8e67b430a777f3e5260e89f9283b9f18b782753775a512124ffbd0efaddb858a",
+      "targetReplaceStringSha256": "42dfa090dd0701ab966899d58c3ede8c7ac5167b078e29d3fe2a2da6ae1b4721",
+      "published": false,
+      "realSillyTavern": false,
+      "realNetworkUsed": false
+    },
+    "variableBudgetRegression": {
+      "passed": true,
+      "report": "evidence/exp23-variable-browser.json",
+      "reportSha256": "45b2fcb1c51a4a84209db708775ce6fcfe1f1eb2b432b6520f22feee02dd17a4",
+      "unitReport": "evidence/exp23-variable-budget.json",
+      "unitReportSha256": "a19042a23d91a3322efedf1a7cb076d290d2538872b30cec14d2ab11184ae8f8",
+      "checks": 127,
+      "unitChecks": 91,
+      "queryChecks": 102,
+      "queryReport": "evidence/exp23-query-limits.json",
+      "queryReportSha256": "33c013467344fd4cf052f3d094fda9fa5181cb65cb9fb14df5106c77a9bf296b",
+      "projectionChecks": 50,
+      "telemetryChecks": 31,
+      "scenarios": 7,
+      "realProviderCalls": 0,
+      "realBillingVerified": false,
+      "estimatedTokensAreLocalHeuristic": true,
+      "sourceHtmlSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+      "originalArchiveLogs": 7200,
+      "originalArchiveUnchanged": true
+    },
+    "cleanRebuild": {
+      "ok": true,
+      "passed": true,
+      "exitCode": 0,
+      "command": "python -X utf8 build_release.py",
+      "extractedFreshFromSourceArchive": true,
+      "tempDirectoryRemoved": true,
+      "allGeneratedByteIdentical": true,
+      "sourceHtmlSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+      "report": "evidence/clean-rebuild.json",
+      "files": {
+        "frontend.json": {
+          "byteIdentical": true,
+          "candidateSha256": "2361ee600ab688651aef472cebba88dfa57769c9291488e8c1749f860e1f03a2",
+          "rebuiltSha256": "2361ee600ab688651aef472cebba88dfa57769c9291488e8c1749f860e1f03a2",
+          "bytes": 2292291
+        },
+        "frontend.html": {
+          "byteIdentical": true,
+          "candidateSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+          "rebuiltSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+          "bytes": 6532846
+        },
+        "game-exp.html": {
+          "byteIdentical": true,
+          "candidateSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+          "rebuiltSha256": "8cc8fe56012af4e0e56c7c82ff3bdff54115a3e878367272ed4dfb81bc1ac107",
+          "bytes": 6532846
+        },
+        "manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "79c075885cbb4b17be6c0476ee211a3289c36f03ecb1af373ec877bbfc4f1bdd",
+          "rebuiltSha256": "79c075885cbb4b17be6c0476ee211a3289c36f03ecb1af373ec877bbfc4f1bdd",
+          "bytes": 16252
+        },
+        "channels-exp.json": {
+          "byteIdentical": true,
+          "candidateSha256": "58f89a2690d5009b9555225bd3aafe27670dcd581f3ae23832ca04d7d89ed6c1",
+          "rebuiltSha256": "58f89a2690d5009b9555225bd3aafe27670dcd581f3ae23832ca04d7d89ed6c1",
+          "bytes": 332
+        },
+        "frontend-loader-source.html": {
+          "byteIdentical": true,
+          "candidateSha256": "1dbb2e8591863e21d76c16e9dece2caccbd0ce122b85bb3127e255658811c0d2",
+          "rebuiltSha256": "1dbb2e8591863e21d76c16e9dece2caccbd0ce122b85bb3127e255658811c0d2",
+          "bytes": 2291579
+        },
+        "frontend-build-manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "4cb9c98281ab2d80bf824c450576b68f47b08e2ea5bad3c4813be1007dea1f55",
+          "rebuiltSha256": "4cb9c98281ab2d80bf824c450576b68f47b08e2ea5bad3c4813be1007dea1f55",
+          "bytes": 614
+        },
+        "SHA256SUMS": {
+          "byteIdentical": true,
+          "candidateSha256": "43870195182280726199e72c5bf99691ae9dec24f2003542946a32a909d74c9d",
+          "rebuiltSha256": "43870195182280726199e72c5bf99691ae9dec24f2003542946a32a909d74c9d",
+          "bytes": 321
+        },
+        "worldbook.json": {
+          "byteIdentical": true,
+          "candidateSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "rebuiltSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "bytes": 224660
+        }
+      }
+    }
+  },
+  "realProviderAcceptance": {
+    "performedForThisRelease": false,
+    "note": "本版未调用真实模型；合成 usage 只验证本地归集口径，真实提示遵循、真实账单与费用节省未实测。"
+  },
+  "tests": [
+    {
+      "name": "exp23-query-limits",
+      "path": "source-v8.2.2.9exp-23/evidence/exp23-query-limits.json",
+      "sha256": "33c013467344fd4cf052f3d094fda9fa5181cb65cb9fb14df5106c77a9bf296b"
+    },
+    {
+      "name": "exp23-variable-budget",
+      "path": "source-v8.2.2.9exp-23/evidence/exp23-variable-budget.json",
+      "sha256": "a19042a23d91a3322efedf1a7cb076d290d2538872b30cec14d2ab11184ae8f8"
+    },
+    {
+      "name": "exp23-variable-browser",
+      "path": "source-v8.2.2.9exp-23/evidence/exp23-variable-browser.json",
+      "sha256": "45b2fcb1c51a4a84209db708775ce6fcfe1f1eb2b432b6520f22feee02dd17a4"
+    },
+    {
+      "name": "exp23-variable-projection",
+      "path": "source-v8.2.2.9exp-23/evidence/exp23-variable-projection.json",
+      "sha256": "f5555ec34539f5c76832f512066fc69b2eddabe916c941060ada63b2c679667a"
+    },
+    {
+      "name": "exp23-usage-telemetry",
+      "path": "source-v8.2.2.9exp-23/evidence/exp23-usage-telemetry.json",
+      "sha256": "2a539fe11d9e18ffa8a7aea49f657848fbc4c2d6b6bb4768b87f9433253f0cac"
+    },
+    {
+      "name": "exp23-clean-rebuild",
+      "path": "source-v8.2.2.9exp-23/evidence/clean-rebuild.json",
+      "sha256": "17addf2f33431d541937929e14b5f5c4828c8611f13994fb1909dfbe4f41f502"
+    }
+  ]
+}
