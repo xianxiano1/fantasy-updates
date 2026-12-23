@@ -1,15 +1,15 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-22**。
+当前预览包：**异界幻想 8.2.2.9exp-27**。
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【真实原列交付】修复可读旧信按名称补读后仍发送摘要却标记为已展开的问题。点名、真实 ID、名称、人物查询和写入复核现在先校验并交付真实可读原列；隐藏信不泄露、不谎报展开；可选资料只有实际交付后才推进旧信回执与写保护状态。补读后保留首轮已选历史。
-- 【用量归集】变量调用记录保留真实报账字段中的缓存命中、未命中与推理用量，统一别名口径，缺值保持未知；同一结算标识关联初轮、补读的届次、用途、触发来源、策略及新 NPC 能力补齐的附属调用。此版不实施追加式补读、新本地规则引擎或 MCP；补读仍会额外发送完整请求。详情见 [exp-22 交接](handoff/v8.2.2.9exp-22/README.md)。
-- 【更新器】真实已发布 exp21 包可升 exp22；exp22 自带新版更新器经实际界面升级到未发布的隔离 exp23 测试构建并重开通过；篡改被拒绝，已是最新与不误改其他正则均通过。
-- 世界书未改，无需重导；stable 未改。未在真实 SillyTavern、实体手机或真实计费供应商签收；回归使用隔离 Chromium、原档只读副本的独立 IndexedDB 和本地合成模型响应，token 是本地启发式估算，合成 usage 只验证归集字段。边界详见 exp22 交接。
+- 【双模式云存档】保留玩家自有 Google Drive，新增房主共享 Drive：普通玩家领取顺序 UID，用只存加盐慢哈希的 KEY 持久登录，云端逐请求校验，不授权 Google；房主为独立高熵凭据的无限额度角色。存档在本机口令加密后以 8 MiB 分块存入房主 Drive 的「异界幻想 / UID 数字」独立文件夹；每份保留最新三份。国内用共享盘需稳定访问 Google Drive/Cloudflare 的 VPN/代理。
+- 【配额与昵称】每 UID 从 1 GiB 起，按原前台游玩时长逐档升至最高 30 GiB；旧本地历史先进入待核验池按服务端墙钟释放，不能一次修改本机时长刷满。已有公开统计昵称可自动或手动认领；公开榜加显示 (UID n)，不公开 KEY。
+- 【验证与边界】区域单元测试 41 项；真实最终前端经真实 Worker 与房主 Google Drive 验证注册、持久登录、加密分块上传 12,669,147 字节、下载解密预览、跨 UID 拒绝和界面删除，清理了合成快照及临时测试账号。未在真实 SillyTavern 或实体手机签收，详细边界见 [exp27 交接](handoff/v8.2.2.9exp-27/README.md)。
+- 详情见 [exp27 交接](handoff/v8.2.2.9exp-27/README.md)。世界书未改，无需重导；stable 未改。
 
 ## 许可证
 
@@ -74,12 +74,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-20/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-20/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-20/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-20/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-20/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-20)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-27/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.2.9exp-27/frontend.html)
+- [配套世界书](releases/v8.2.2.9exp-27/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-27/manifest.json)
+- [源码、构建与验证](handoff/v8.2.2.9exp-27/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-27)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
@@ -184,6 +184,8 @@
 
 后续发版前必须逐项完成 [推送前更新清单](README-RELEASE-CHECKLIST.md)：前端能正常打开、旧版能升级到新版、最终交付的新版更新器本身真实可用，是每次必做的三项硬门槛。GitHub Actions 的归档校验不能替代这些回归，也不能替代真实酒馆签收。
 
+- [8.2.2.9exp-27 云同步 Worker 源码、测试与部署说明](cloud-sync-worker/README.md)
+- [8.2.2.9exp-27 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-27/)
 - [8.2.2.9exp-20 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-20/)
 - [8.2.2.9exp-19 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-19/)
 - [8.2.2.9exp-14 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-14/)

@@ -1014,7 +1014,7 @@ test("POST /v1/token：用解密出的 refresh token 换短时令牌，表单与
         response.headers.get("access-control-allow-methods"),
         "POST, OPTIONS",
       );
-      assert.equal(response.headers.get("access-control-allow-headers"), "Authorization, Content-Type");
+      assert.equal(response.headers.get("access-control-allow-headers"), "Authorization, Content-Type, X-Fantasy-UID");
       assert.equal(response.headers.get("access-control-max-age"), "600");
       assert.deepEqual(JSON.parse(text), {
         accessToken: ACCESS_TOKEN,
@@ -1305,7 +1305,7 @@ test("CORS：OPTIONS 204 预检、允许/拒绝 Origin、无 Allow-Credentials�
         assert.equal(preflight.headers.get("cache-control"), "no-store");
         assertCorsHeaders(preflight, GAME_ORIGIN);
         assert.equal(preflight.headers.get("access-control-allow-methods"), "POST, OPTIONS");
-        assert.equal(preflight.headers.get("access-control-allow-headers"), "Authorization, Content-Type");
+        assert.equal(preflight.headers.get("access-control-allow-headers"), "Authorization, Content-Type, X-Fantasy-UID");
         assert.equal(preflight.headers.get("access-control-max-age"), "600");
 
         const noOrigin = await worker.fetch(apiRequest(path, { method: "OPTIONS", origin: null }), baseEnv);

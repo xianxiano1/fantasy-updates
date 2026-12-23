@@ -5,6 +5,13 @@
   "compatibility_date": "2026-12-20",
   "workers_dev": true,
   "preview_urls": false,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "fantasy-drive-shared",
+      "database_id": "4d2db6d7-65f2-40c9-a3d8-5c96d0bd206f"
+    }
+  ],
   "vars": {
     "GOOGLE_CLIENT_ID": "1022248403764-d2q23pe21l35bhec79g1l1m4a27162p5.apps.googleusercontent.com"
   }

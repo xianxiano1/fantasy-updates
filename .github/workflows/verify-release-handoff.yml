@@ -318,6 +318,96 @@ jobs:
                               assert row['path'].startswith(prefix + 'evidence/') and hashlib.sha256(source.read(row['path'])).hexdigest() == row['sha256']
                           print(f'{channel}: {tag} hard gates A/B/C, clean rebuild and mobile interface regression verified (v4, exp20)')
                           continue
+                      if version == '8.2.2.9exp-27' and evidence.get('schema') == 'fantasy-handoff-v4':
+                          prefix = 'source-v' + version + '/'
+                          sourceFiles = evidence['sourceFiles']
+                          assert len(sourceFiles) == 107 and all(name.startswith(prefix) for name in sourceFiles)
+                          assert all(not any(bad in name for bad in ('owner-auth-helper', '.wrangler', '.dpapi', '.dev.vars')) for name in sourceFiles)
+                          frontend = json.loads(source.read(prefix + 'frontend.json'))
+                          assert evidence['passed'] is True and evidence['channel'] == channel == 'exp'
+                          assert evidence['realSillyTavernVerified'] is False and evidence['physicalMobileVerified'] is False and evidence['emulatedMobileViewportVerified'] is True
+                          assert evidence['publisherInformedAndAuthorizedPush'] is True
+                          assert evidence['realGoogleOAuthVerified'] is True and evidence['realCloudflareDeployed'] is True and evidence['cloudWorkerDeployed'] is True and evidence['realGoogleDriveRoundTripVerified'] is True
+                          assert evidence['workerDeployedUrl'] == 'https://fantasy-drive-oauth.fantasy-xianxiano1.workers.dev' and evidence['workerDeployedVersionId'] == '8c44e73d-46e0-4d62-8a9f-36e419ee2db8'
+                          assert evidence['realProviderCalls'] == 0 and evidence['realArchiveUsed'] is False and evidence['syntheticIsolatedDriveFixtureUsed'] is True and evidence['driveTestFilesCleanedByVerifier'] is True and evidence['disposableRealAccountsAndRowsCleaned'] is True
+                          assert evidence['actualUploadedTestArchive']['bytes'] == 12669147 and evidence['actualUploadedTestArchive']['chunks'] == 2 and evidence['actualUploadedTestArchive']['driveFileDeletedByRealUi'] is True
+                          manifest_path = root / 'releases' / tag / 'manifest.json'
+                          assert release['manifest'] == 'releases/' + tag + '/manifest.json' and digest(manifest_path) == release['manifestSha256'] == evidence['releaseManifestSha256']
+                          manifest = json.loads(manifest_path.read_text())
+                          assert manifest['version'] == version and manifest['channel'] == 'exp' and manifest['title'] == evidence['scriptName'] == '异界幻想 ' + version
+                          assert len(manifest['notes']) == evidence['releaseNotesCount'] == 30 and manifest['notes'][-1].startswith('【8.2.2.9exp-27')
+                          assert sum(str(note).startswith('【8.2.2.9exp-27') for note in manifest['notes']) == 1
+                          assert evidence['frontendSha256'] == manifest['frontend']['sha256'] == evidence['sourceFiles'][prefix + 'frontend.json']
+                          assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
+                          assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
+                          assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['stableChannelSha256'] == digest(root / 'channels/stable.json')
+                          for key in ('frontend', 'worldbook'):
+                              spec = manifest[key]
+                              artifact = manifest_path.parent / spec['file']
+                              assert artifact.stat().st_size == spec['bytes'] and digest(artifact) == spec['sha256'] == evidence['sourceFiles'][prefix + spec['file']]
+                          baseline = evidence['previousRelease']
+                          assert baseline['version'] == '8.2.2.9exp-26' and baseline['channel'] == 'exp' and baseline['manifest'] == 'releases/v8.2.2.9exp-26/manifest.json'
+                          assert baseline['channelSha256'] == '0558e48a49a0aac84f77cfd6843fae9de065ec0a7240d89aa6de7349497e95df'
+                          assert digest(root / baseline['manifest']) == baseline['manifestSha256'] == '961bd4cf70ffeb73d72909e7cbfa60fb7fbd140ece8c01b97892de8a8b0c8c1e'
+                          assert digest(root / 'releases/v8.2.2.9exp-26/frontend.json') == baseline['frontendSha256'] == '2f5e7e212e116faac0a84bf1b5e2e3b27e413281d8070b4a7f7f00063863aeaa'
+                          checks = evidence['checks']
+                          assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'cloudSyncLive', 'workerRegression', 'sharedUiSynthetic', 'cleanRebuild'}
+                          assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-26', 'sha256': evidence['worldbookSha256']}
+                          for key, report_name, detail_name in (('updater', 'updater-exp27.json', 'updater-exp27-details.json'), ('selfUpdater', 'self-updater-exp27-ui.json', 'self-updater-exp27-ui-details.json')):
+                              gate = checks[key]
+                              assert gate['passed'] is True and gate['passedChecks'] == gate['totalChecks'] == 23
+                              assert gate['report'] == 'evidence/' + report_name and gate['details'] == 'evidence/' + detail_name
+                              blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']
+                              detail = json.loads(blob)
+                              expected_version = version if key == 'updater' else '8.2.2.9exp-28'
+                              assert detail['ok'] is True and detail['version'] == expected_version and detail['passed'] == detail['total'] == 23 and all(row['pass'] is True for row in detail['checks']) and detail['realNetworkUsed'] is False and detail['realSillyTavern'] is False
+                              dblob = source.read(prefix + gate['details']); assert hashlib.sha256(dblob).hexdigest() == gate['detailsSha256']; dd = json.loads(dblob)
+                              assert dd['ok'] is True and dd['installed']['phase'] == 'done' and dd['reopened']['ready'] is True and dd['newUpdaterLatest']['phase'] == 'latest' and dd['tampered']['phase'] == 'error' and dd['installed']['otherRegexUnchanged'] is True
+                              assert dd['installed']['actualSha256'] == dd['to']['replaceStringSha256'] and dd['installed']['hostWrites'] == 1 and dd['to']['version'] == expected_version
+                              if key == 'updater':
+                                  assert gate['fromVersion'] == '8.2.2.9exp-26' and gate['toVersion'] == version and gate['otherRegexUnchanged'] is True and gate['realNetworkUsed'] is False and gate['realSillyTavern'] is False
+                                  assert dd['to']['frontendSha256'] == evidence['frontendSha256'] and dd['to']['payloadSha256'] == evidence['htmlSha256'] and dd['installed']['actualSha256'] == evidence['replaceStringSha256']
+                              else:
+                                  assert gate['fromVersion'] == version and gate['toVersion'] == expected_version and gate['interfaceDriven'] is True and gate['published'] is False and gate['realNetworkUsed'] is False and gate['realSillyTavern'] is False
+                                  assert gate['targetFrontendSha256'] == dd['to']['frontendSha256'] == 'f4d54802f1925c28688acbda4daafb4380794bf178190b0da9970e28deecd342'
+                                  assert gate['targetHtmlSha256'] == dd['to']['payloadSha256'] == '903f5dc54c8574ffad8ffd60743dc3e1ba6537e5dae78f1c82fd5912c681cc3a'
+                                  assert gate['targetReplaceStringSha256'] == dd['to']['replaceStringSha256'] == dd['installed']['actualSha256']
+                          gate = checks['releaseLoader']
+                          assert gate['passed'] is True and gate['report'] == 'evidence/exp27-release-loader.json' and gate['artifact'] == 'releases/' + tag + '/frontend.json' and gate['realSillyTavern'] is False
+                          blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']; detail = json.loads(blob)
+                          assert detail['ok'] is True and detail['version'] == version and detail['coldReady'] is True and detail['hotReadyFromCache'] is True and detail['pageErrors'] == [] and detail['realSillyTavern'] is False
+                          assert detail['frontendSha256'] == evidence['frontendSha256'] and detail['payloadSha256'] == evidence['htmlSha256'] and detail['mobile']['ready'] is True and detail['mobile']['horizontalOverflow'] is False and detail['mobile']['viewport'] == {'width': 390, 'height': 844}
+                          gate = checks['cloudSyncLive']
+                          assert gate['passed'] is True and gate['report'] == evidence['realCloudLiveSmokeFile'] and gate['totalChecks'] == gate['passedChecks'] == 25
+                          assert gate['realCloudflareWorkerUsed'] is True and gate['realGoogleDriveUsed'] is True and gate['realOwnerAuthorizationActive'] is True and gate['generatedLoginKeyPersistedInEvidence'] is False and gate['userProductionSaveUsed'] is False
+                          blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']; detail = json.loads(blob)
+                          assert detail['ok'] is True and detail['version'] == version and detail['passed'] == detail['total'] == 25 and all(row['pass'] is True for row in detail['checks'])
+                          assert detail['details']['actualUploadBytes'] == gate['nativeFrontendUploadBytes'] == 12669147 and gate['nativeFrontendUploadChunks'] == 2 and gate['realSignedInUidPersisted'] is True and gate['realEncryptedDownloadDecryptedPreview'] is True and gate['crossUidDeleteRejected'] is True and gate['uiDeleteCleanedRealDriveFile'] is True
+                          assert detail['realOwnerAuthorizationPresent'] is True and detail['realGoogleOAuthPerformedInThisGate'] is False and detail['syntheticIsolatedNativeFixtureUsed'] is True and detail['userProductionSaveUsed'] is False
+                          assert b'fdsk1.' not in blob and b'Real-isolated-fixture-passphrase-27' not in blob
+                          gate = checks['workerRegression']
+                          assert gate['passed'] is True and gate['report'] == 'evidence/worker-central-tests.txt' and gate['passedChecks'] == gate['totalChecks'] == 41 and gate['googleApisMocked'] is True
+                          blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256'] and 'pass 41' in blob.decode('utf-16') and 'fail 0' in blob.decode('utf-16')
+                          worker_src = source.read(prefix + 'cloud-sync-worker/src/central.mjs')
+                          assert b'const KEY_ITERATIONS = 100000' in worker_src and b'const KEY_ROUNDS = 3' in worker_src and b'FANTASY_CENTRAL_DIAG' not in worker_src
+                          assert b'FANTASY_DIAG' not in source.read(prefix + 'cloud-sync-worker/src/worker.mjs')
+                          assert prefix + 'cloud-sync-worker/schema.sql' in sourceFiles and prefix + 'release-notes.json' in sourceFiles
+                          gate = checks['sharedUiSynthetic']
+                          assert gate['passed'] is True and gate['report'] == 'evidence/exp27-shared-ui.json' and gate['passedChecks'] == gate['totalChecks'] == 28 and gate['workerResponsesMocked'] is True
+                          blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']; detail = json.loads(blob)
+                          assert detail['version'] == version and len(detail['checks']) == 28 and all(row['pass'] is True for row in detail['checks']) and 'synthetic' in detail['kind'] and 'mocked' in detail['kind']
+                          gate = checks['cleanRebuild']
+                          assert gate['passed'] is True and gate['report'] == 'evidence/clean-rebuild.json' and gate['allGeneratedByteIdentical'] is True and gate['tempDirectoryRemoved'] is True and gate['exitCode'] == 0
+                          blob = source.read(prefix + gate['report']); assert hashlib.sha256(blob).hexdigest() == gate['reportSha256']; detail = json.loads(blob)
+                          assert detail['ok'] is True and detail['allGeneratedByteIdentical'] is True and detail['tempDirectoryRemoved'] is True and len(detail['files']) == 9 and len(detail['removedGeneratedOutputsBeforeRebuild']) == 6
+                          for name, row in detail['files'].items():
+                              assert row['byteIdentical'] is True and row['candidateSha256'] == row['rebuiltSha256'] == evidence['sourceFiles'][prefix + name]
+                          assert detail['files']['frontend.json']['rebuiltSha256'] == checks['cleanRebuild']['files']['frontend.json']['rebuiltSha256'] == evidence['frontendSha256']
+                          assert {row['path'] for row in evidence['tests']} == {name for name in sourceFiles if name.startswith(prefix + 'evidence/')}
+                          for row in evidence['tests']:
+                              assert row['path'].startswith(prefix + 'evidence/') and hashlib.sha256(source.read(row['path'])).hexdigest() == row['sha256'] == evidence['sourceFiles'][row['path']]
+                          print(f'{channel}: {tag} hard gates A/B/C, clean rebuild and real UID frontend-to-Drive lifecycle verified (v4, exp27)')
+                          continue
                       if version == '8.2.2.9exp-26' and evidence.get('schema') == 'fantasy-handoff-v4':
                           prefix = 'source-v' + version + '/'
                           sourceFiles = evidence['sourceFiles']

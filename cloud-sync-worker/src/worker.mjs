@@ -1,6 +1,8 @@
 // 无状态 Google Drive OAuth 代理：不保存 state、授权码、令牌或游戏数据。
 // 仅使用 Cloudflare Workers 支持的 Web API，不依赖 Node 内置模块或 KV/Durable Objects。
 
+import { handleCentralRequest } from "./central.mjs";
+
 const SERVICE = "fantasy-drive-oauth";
 const VERSION = 1;
 const GOOGLE_SCOPE = "openid email https://www.googleapis.com/auth/drive.file";
@@ -379,7 +381,7 @@ function readCookie(request, name) {
 
 // ---------- 响应辅助 ----------
 
-function jsonResponse(data, status = 200, extraHeaders = {}) {
+export function jsonResponse(data, status = 200, extraHeaders = {}) {
   const headers = new Headers({
     "Content-Type": "application/json; charset=utf-8",
     "Cache-Control": "no-store",
@@ -389,13 +391,13 @@ function jsonResponse(data, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(data), { status, headers });
 }
 
-function getCorsHeaders(request) {
+export function getCorsHeaders(request) {
   const origin = request.headers.get("Origin");
   const headers = { Vary: "Origin" };
   if (isAllowedOrigin(origin)) {
     headers["Access-Control-Allow-Origin"] = origin;
     headers["Access-Control-Allow-Methods"] = "POST, OPTIONS";
-    headers["Access-Control-Allow-Headers"] = "Authorization, Content-Type";
+    headers["Access-Control-Allow-Headers"] = "Authorization, Content-Type, X-Fantasy-UID";
     headers["Access-Control-Max-Age"] = "600";
   }
   return headers;
@@ -919,14 +921,14 @@ async function handleCallback(request, env, url) {
   });
 }
 
-function getBearerToken(request) {
+export function getBearerToken(request) {
   const header = request.headers.get("Authorization");
   if (!header) return null;
   const match = /^Bearer[ \t]+(\S+)$/i.exec(header.trim());
   return match ? match[1] : null;
 }
 
-async function refreshAccessToken(config, refreshToken) {
+export async function refreshAccessToken(config, refreshToken) {
   let response;
   try {
     response = await fetch(config.tokenUrl, {
@@ -1047,8 +1049,8 @@ async function handleApi(request, env, route) {
 
 // 公开的服务主页与云同步隐私说明（无需脚本；仅由 Worker 自己托管，便于 OAuth 品牌审核）。
 const PAGE_STYLE = "body{margin:0;background:#f5f0e5;color:#29271f;font:16px/1.8 system-ui,sans-serif}main{max-width:760px;margin:0 auto;padding:48px 24px 72px}h1{font-size:30px;line-height:1.3;margin:0 0 12px}h2{font-size:20px;margin:32px 0 8px}p,li{color:#484336}a{color:#225c4a;text-underline-offset:3px}nav{margin-top:28px;padding-top:18px;border-top:1px solid #d8d0bf}small{color:#686153}.pill{display:inline-block;background:#e1eee4;color:#1f5a45;border-radius:999px;padding:2px 12px;font-size:14px}";
-const HOME_HTML = "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>异界幻想云同步 · 中转服务</title><style>" + PAGE_STYLE + "</style><main><span class=\"pill\">异界幻想 · 实验版</span><h1>Google Drive 云同步中转服务</h1><p>这是《异界幻想》玩家自有 Google Drive 存档同步的授权中转。云同步不是独立网盘，也不保存你的游戏数据。</p><h2>它做什么</h2><ul><li>只在你自己授权后，向 Google 获取云同步所需的访问权限。</li><li>存档、自定义内容与开局配置先在游戏内加密，再直接存入<strong>你自己的 Google Drive</strong>。</li><li>中转服务只负责 OAuth 授权与换取短期访问令牌，不接收存档密文、游戏正文、模型 API 密钥或云同步口令。</li></ul><h2>如何开始</h2><p>请在游戏中打开「云同步」，连接 Google 账号并设置仅自己记住的加密口令。你也可以在游戏内断开连接，服务端授权随即撤销。</p><nav><a href=\"/privacy\">云同步隐私说明</a>　·　<a href=\"https://xianxiano1.github.io/fantasy-updates/\">游戏与更新页面</a>　·　<a href=\"https://github.com/xianxiano1/fantasy-updates/issues\">问题反馈</a></nav><p><small>本服务独立于 Google；Google Drive 是 Google LLC 的服务。</small></p></main></html>";
-const PRIVACY_HTML = "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>云同步隐私说明 · 异界幻想</title><style>" + PAGE_STYLE + "</style><main><span class=\"pill\">隐私说明</span><h1>异界幻想 · Google Drive 云同步</h1><p><small>更新日期：2026 年 12 月 23 日。本说明只适用于云同步中转服务，不改变游戏原有的更新、统计或第三方模型服务说明。</small></p><h2>1. 保存到哪里</h2><p>只有你主动连接并上传时，游戏才把存档、玩家自创内容与开局配置加密后直接发送到<strong>你本人的 Google Drive</strong>，存放在该应用创建的专用文件夹（<code>Fantasy Drive Sync</code>）。中转服务没有存档数据库，也不转发或存储这些密文。</p><h2>2. 加密与口令</h2><p>同步包在浏览器中用 AES-GCM 加密，密钥由你的同步口令经 PBKDF2 派生。口令只保留在内存中，不上传，不重置。忘记口令无法恢复。<strong>云同步不会上传模型 API 密钥、网页账号密码或连接凭据</strong>；但请也不要把密钥写进角色描述等自由文本，或以截图形式放入自定义图片。</p><h2>3. Google Drive 上可见的信息</h2><p>Google Drive 自身可见文件名（含存档名）、大小、创建与修改时间、应用属性等元数据；同步密文及这些元数据可见于你的 Drive 与 Google。同步口令错误或密文被篡改时无法恢复内容。Google 对数据的处理适用其自身隐私政策。</p><h2>4. 授权中转处理什么</h2><ul><li>中转服务使用 Google OAuth 获取你的基本账号资料（昵称、邮箱）与仅限应用创建文件的 <code>drive.file</code> 权限。</li><li>授权时，服务端在内存中处理 Google 返回的授权码、刷新令牌与短期访问令牌。刷新令牌用服务端密钥经 AES-GCM 加密后交给游戏保存在本机浏览器；服务端不建立令牌数据库，也不写业务日志。</li><li>为换取短期访问令牌或断开连接，服务端会短暂解密所需令牌并向 Google 发起请求；不会读取你的游戏存档内容，也不向其他玩家提供访问。</li><li>Cloudflare 作为托管平台会按平台规则处理必要的网络与安全日志，例如 IP、请求时间与路径；这些日志由平台按其政策管理，本项目不声称平台完全不留日志。</li></ul><h2>5. 保留、断开与删除</h2><p>游戏内「断开连接」会请求 Google 撤销刷新令牌，并清除本机保存的连接。云同步快照保存在你的 Google Drive，可由你在游戏内删除同步版本，或在 Google Drive 中删除对应文件。<strong>断开 OAuth 授权不等于删除 Drive 里的加密存档。</strong>清除浏览器数据不会自动删除 Drive 文件；请先确认不再需要它们。</p><h2>6. 公开共享与变更</h2><p>请勿公开分享含个人内容的同步密文或口令。此服务不用于广告或出售数据。如处理方式发生实质变化，将更新本说明。</p><h2>7. 联系</h2><p>请通过<a href=\"https://github.com/xianxiano1/fantasy-updates/issues\">项目 Issues</a>反馈；Issues 是公开的，请勿提交口令、令牌、API 密钥或真实身份资料。</p><nav><a href=\"/\">返回服务主页</a>　·　<a href=\"https://xianxiano1.github.io/fantasy-updates/\">游戏页面</a></nav></main></html>";
+const HOME_HTML = "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>异界幻想云同步 · 中转服务</title><style>" + PAGE_STYLE + "</style><main><span class=\"pill\">异界幻想 · 实验版</span><h1>Google Drive 云同步中转服务</h1><p>这是《异界幻想》的加密云存档中转。支持两种方式：连接玩家自己的 Google Drive，或使用房主提供空间的 UID 共享云盘。云同步不是独立网盘，Vault 加密口令由玩家自己保管。</p><h2>玩家自有模式</h2><ul><li>玩家授权后，游戏通过 Google OAuth 将加密快照直接存入自己的 Google Drive；中转换取短期访问令牌。</li><li>这种模式不接受或保存存档密文、游戏正文、模型 API 密钥或云存档口令。</li></ul><h2>房主共享模式</h2><ul><li>普通玩家不需要登录 Google，只要用顺序 UID 与自己的 KEY 登录。KEY 经由 HTTPS 发送给服务端验证，D1 只保存加盐慢哈希；服务端无法找回或回显原 KEY。</li><li>房主单独授权自己的 Google Drive。加密快照经 Cloudflare Worker 中转，在房主的 Drive 里按「异界幻想 / UID 数字」归档；每个 UID 只能访问自己的文件，房主账号独立且不占普通配额。</li><li>D1 保存 UID、KEY 哈希、配额与用量、游玩时长防刷账本、昵称映射、文件索引和上传会话等必要资料，以及加密的房主授权。Worker 不把明文口令、原 KEY 或解密后的游戏正文写入数据库；上传分块只在内存中转发，不把完整快照存入 D1。</li><li>共享玩家必须能稳定访问 Google Drive 与 Cloudflare；中国大陆网络通常需要自行准备合规的 VPN/代理。云存档口令只用于本机密文加密，与登录 KEY 是两回事；忘记云存档口令无法解密旧快照。</li></ul><h2>如何开始</h2><p>在游戏的系统设置中打开「云存档」。自有模式连接 Google；共享模式领取 UID、保存只显示一次的 KEY，并另设云存档口令。遇到登录、配额或删除问题请先看游戏内提示。</p><nav><a href=\"/privacy\">云同步隐私说明</a>　·　<a href=\"https://xianxiano1.github.io/fantasy-updates/\">游戏与更新页面</a>　·　<a href=\"https://github.com/xianxiano1/fantasy-updates/issues\">问题反馈</a></nav><p><small>本服务不由 Google 或 Cloudflare 运营；Google Drive、Google Cloud 与 Cloudflare 是各自权利人的服务。</small></p></main></html>";
+const PRIVACY_HTML = "<!doctype html><html lang=\"zh-CN\"><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>云同步隐私说明 · 异界幻想</title><style>" + PAGE_STYLE + "</style><main><span class=\"pill\">隐私说明</span><h1>异界幻想 · Google Drive 云同步</h1><p><small>更新日期：2026 年 12 月 23 日。本说明只适用于云同步中转服务，不改变游戏原有的更新、公开统计或第三方模型服务说明。</small></p><h2>1. 两种存储路径</h2><p><strong>玩家自有模式：</strong>只有你主动连接并上传时，游戏才把存档、玩家自创内容与开局配置加密后直接发送到你本人的 Google Drive，存放在应用创建的专用文件夹。此时 Worker 只负责 OAuth 和短期令牌，不保存密文。<strong>房主共享模式：</strong>由房主单独授权自己的 Google Drive；玩家用 UID 与 KEY 登录后，加密快照经 Cloudflare Worker 分块转发到房主 Drive 的总文件夹「异界幻想」下以该 UID 命名的玩家文件夹（房主专属空间使用「房主专属」文件夹）。玩家不需要向 Google 授权，也不获得房主令牌。</p><h2>2. 加密、口令与 KEY</h2><p>两种模式都在浏览器内先用 PBKDF2-SHA-256 从云存档口令派生密钥，再用 AES-256-GCM 加密正文、进度、自定义资料与开局配置。云存档口令只保留在本页内存，不上传、不重置，忘记后无法解密旧密文。<strong>登录 KEY 与云存档口令不同：</strong>KEY 是 UID 的登录凭据，每次受保护的云盘请求都会送交 Worker 校验；D1 只保存每账号随机盐的慢哈希，不保存原 KEY，KEY 只在注册成功时返回一次。请勿把模型 API 密钥、账号密码或登录 KEY 写进角色描述、自定义文本或截图。</p><h2>3. 云盘里可见的元数据</h2><p>Google Drive 的持有者与 Google 可见文件夹名、文件名（含 UID 和存档名）、大小、时间、应用属性等元数据；房主与 Google 能看到这些信息。密文正文只有持有正确云存档口令的玩家能在游戏内解密。拥有房主 Google 账号的人可在 Drive 网页直接查看或删除物理文件，Worker 协议无法阻止房主本人的 Drive 管理操作；其他 UID 即使知道文件内部编号也只会得到不存在。</p><h2>4. Worker、D1 与平台处理哪些资料</h2><ul><li><strong>自有模式授权：</strong>Cloudflare Worker 换取 Google 短期令牌；刷新令牌用服务端密钥经 AES-GCM 封装后交回本机浏览器，自有模式不在服务端建立令牌数据库。</li><li><strong>共享模式：</strong>D1 保存普通玩家的顺序 UID、KEY 加盐哈希、失败尝试计数、配额与已用字节、累计游玩时长和防刷账本、昵称认领映射（公开昵称、UID、认领时间；不公开 KEY）、快照索引（存档名、内部编号、Drive 编号、大小、时间、修订号、设备标识）与临时上传会话。房主 Google 刷新令牌经服务端 AES-GCM 加密后保存在 D1；Worker 在内存中短暂解密以换取 Drive 短期令牌。服务器不保存可直接使用的原 KEY 或云存档口令，也不持久保存整份密文正文；上传分块仅在内存中转发。归档密文存于房主的 Google Drive。</li><li>授权或刷新时服务端会在内存中处理 Google 的授权码、短期访问令牌、账号昵称与邮箱；房主授权成功后 D1 只保留该账号的加密刷新凭据，不把令牌写入响应。</li><li>Cloudflare、Google 等平台会按其自身规则处理必要的网络、安全或计费日志，例如 IP、时间、请求路径；本项目不声称平台完全不留日志。</li></ul><h2>5. 隔离、保留与删除</h2><p>共享模式下查看列表、下载、上传、删除和认领昵称都要求服务端重新验证 UID 与 KEY，并按 UID 限定数据库记录；玩家不能列出、下载或删除其他 UID 与房主的快照。每份存档只保留最新三份；新上传成功会清理更早快照，清理失败可能在配额内暂时多留。玩家游戏内删除只删除自己的一份云端快照，不删除同账号其他存档或其他 UID 的文件。游戏内「忘记本机账号」只清除本机登录，不等于注销服务器账号或删除快照；自有模式的「断开连接」才会请求 Google 撤销授权，也不会自动删除 Drive 密文。清除浏览器数据不会自动删除云端文件。房主可联系维护者处理账号注销请求；公开 Issue 中不要提交口令、KEY、令牌、API 密钥或身份资料。</p><h2>6. 公开标识与变更</h2><p>公开排行榜 UID 映射只返回已认领的昵称与 UID，不返回 KEY、口令或邮箱。此服务不用于广告或出售数据；不把游戏正文用于训练。如处理方式发生实质变化，将更新本说明。</p><h2>7. 联系</h2><p>请通过<a href=\"https://github.com/xianxiano1/fantasy-updates/issues\">项目 Issues</a>反馈；Issues 是公开的，请勿提交口令、令牌、KEY 或真实身份资料。</p><nav><a href=\"/\">返回服务主页</a>　·　<a href=\"https://xianxiano1.github.io/fantasy-updates/\">游戏页面</a></nav></main></html>";
 function htmlPageResponse(html) {
   return new Response(html, { status: 200, headers: {
     "Content-Type": "text/html; charset=utf-8",
@@ -1109,6 +1111,12 @@ async function handleRequest(request, env) {
     return handleApi(request, env, route);
   }
 
+  if (route.startsWith("/v1/cloud/")) {
+    return handleCentralRequest(request, env, url, {
+      readConfig, unsealLink, refreshAccessToken, getBearerToken, getCorsHeaders, jsonResponse,
+    });
+  }
+
   return jsonResponse({ error: "not_found", message: MESSAGES.notFound }, 404);
 }
 
@@ -1116,12 +1124,12 @@ export default {
   async fetch(request, env) {
     try {
       return await handleRequest(request, env);
-    } catch {
+    } catch (error) {
       // 不记录异常详情，避免上游响应体、令牌或密钥意外进入日志。
       const safeHeaders = {};
       try {
         const route = new URL(request.url).pathname;
-        if (route === "/v1/token" || route === "/v1/disconnect") {
+        if (route === "/v1/token" || route === "/v1/disconnect" || route.startsWith("/v1/cloud/")) {
           Object.assign(safeHeaders, getCorsHeaders(request));
         }
       } catch {
