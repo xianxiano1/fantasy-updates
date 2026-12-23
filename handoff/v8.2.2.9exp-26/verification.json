@@ -1,0 +1,334 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-26",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-23T12:14:06.050Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp26 Google Drive encrypted snapshots, opt-in upload-only scheduling, three-snapshot retention, manual preview and confirmed restore original or copy. Final candidate built with the deployed Worker origin. Worldbook and stable unchanged.",
+  "scriptName": "异界幻想 8.2.2.9exp-26",
+  "releaseNotesCount": 30,
+  "releaseManifestSha256": "961bd4cf70ffeb73d72909e7cbfa60fb7fbd140ece8c01b97892de8a8b0c8c1e",
+  "frontendSha256": "2f5e7e212e116faac0a84bf1b5e2e3b27e413281d8070b4a7f7f00063863aeaa",
+  "htmlSha256": "2c5e0fe725883d86f1b85fe57e7765d8d653f9ef464abfc4c533b2e6efe5be87",
+  "replaceStringSha256": "3e2988e18a1ab3a1381394704c17ffd20d90acd82e85d21eec512e63daa8680e",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "channelSha256": "0558e48a49a0aac84f77cfd6843fae9de065ec0a7240d89aa6de7349497e95df",
+  "sourceArchiveSha256": "e1535b465c9a658669d035e98141a8e95774a3ea0e9595994bca16fc9eee6d85",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-26/cloud-sync-worker/.gitignore": "abd886fc582c892645db41bce1e4a49a2192d483bbb964aa69de888ed477bf73",
+    "source-v8.2.2.9exp-26/cloud-sync-worker/README.md": "4cb8261fd7ddec9329a56ca032b628a4e2a8ac06ce1b37c1aa5b1b16f0e04241",
+    "source-v8.2.2.9exp-26/cloud-sync-worker/package.json": "fe0fd0ddb225f0558342ed00e4417511a3ed8490a96cd0465894f915b2ec2cfb",
+    "source-v8.2.2.9exp-26/cloud-sync-worker/src/worker.mjs": "c91292273aed19222e94dda38bcc2bde81752a2bd0d41615edd776858ae6f17e",
+    "source-v8.2.2.9exp-26/cloud-sync-worker/test/worker.test.mjs": "8861dc4edff02a8edf0151faed85648e3896f947ffd3c37aaa3ba9ec7860cc4e",
+    "source-v8.2.2.9exp-26/cloud-sync-worker/wrangler.jsonc": "6fe2a6116430f3cae669f1f7c77c26f2057049a548b42b126cd31c0678fdb1b6",
+    "source-v8.2.2.9exp-26/README.md": "901631588414109f4e691c1483d63516bb8980fa37014a24be105305f3512ad3",
+    "source-v8.2.2.9exp-26/SHA256SUMS": "d70d2bcdd486b0d28a82af13d67f0f829a165bc8e011f8f0c968ae4dc5b3684e",
+    "source-v8.2.2.9exp-26/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-26/build_release.py": "b133d7d03f047debd31351a477624f6a7859e2fcafb815440bed6770fe3b886e",
+    "source-v8.2.2.9exp-26/channels-exp.json": "0558e48a49a0aac84f77cfd6843fae9de065ec0a7240d89aa6de7349497e95df",
+    "source-v8.2.2.9exp-26/evidence/clean-rebuild.json": "b0d6ac7f479e2f8b697c5dacd34575342a21b5d63542bd15a83c48ee0e8cddd6",
+    "source-v8.2.2.9exp-26/evidence/cloud-core-tests.txt": "a24e305c49a820ec111aad9015a23e6357fd4b51230104f862f808d1e4a64d20",
+    "source-v8.2.2.9exp-26/evidence/cloud-sync-live-drive.json": "3cf14cd4f1442538aeecb127a088ea97d4342927ec6dc4fd3d3e922034771511",
+    "source-v8.2.2.9exp-26/evidence/exp26-release-loader-cold.png": "1d3c1e76300287baba21642ffd66f9f880ee50fde1a8cd126c4494fc6b74a956",
+    "source-v8.2.2.9exp-26/evidence/exp26-release-loader-hot.png": "1d3c1e76300287baba21642ffd66f9f880ee50fde1a8cd126c4494fc6b74a956",
+    "source-v8.2.2.9exp-26/evidence/exp26-release-loader-mobile.png": "a214cfd2aab850356ea8c555e333693e3ed98ae1fa42ceb6b441d194eee4bed7",
+    "source-v8.2.2.9exp-26/evidence/exp26-release-loader.json": "0aeb2c704424109d3f65521680c064ced1b7166f1d0695bf5ce02647af0716fa",
+    "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-details.json": "52bf70efda93b70366a8c0c69d9bcb52a56a193b621404711700cb4013795f2b",
+    "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-installed.png": "43f195450d4734a268bda395702d3c230d845ff2a66ffb464c3813ea5bcdee6f",
+    "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-reopened.png": "c2726c9be07dd8e1b48b379bcf368c95d7e54abb82e262d210875f914aebbac1",
+    "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-tampered.png": "5d9537f8096ddc02d99b003ce2d1247c560a136ebca0d5400d85ca38dad9033b",
+    "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui.json": "d09ac2c4d16434bba59b8297fe03e46a2573e0c6caf59101202949f345c5319d",
+    "source-v8.2.2.9exp-26/evidence/updater-exp26-details.json": "7f6eb750f99eca639b277f4a3cb085566cca670a4f7b2a84d23991e76365f211",
+    "source-v8.2.2.9exp-26/evidence/updater-exp26-installed.png": "56bee085debc529acf55423b6506634de865e791d78e16abf1573a340fa10831",
+    "source-v8.2.2.9exp-26/evidence/updater-exp26-reopened.png": "eefd760b9e91c33350d34d09809450fa501498ad0af0ed9e6078a542605a57ec",
+    "source-v8.2.2.9exp-26/evidence/updater-exp26-tampered.png": "217cbd4b2879db4cf5722d1aa8c2e291ac26c073754adac2fad38fc74005b831",
+    "source-v8.2.2.9exp-26/evidence/updater-exp26.json": "a49898ef6b7b3cc8e769eb75bb461927ea0b296cbc8d7d477aeef23a66b69744",
+    "source-v8.2.2.9exp-26/evidence/worker-tests.txt": "f092e8c71cb553caa261ee9f5834948c8d9f66476a8267330641d125beaf571a",
+    "source-v8.2.2.9exp-26/frontend-build-manifest.json": "5000a779c336c822be9c5dc65cd27a38aa3a4a0db95816c2266f149f5534955b",
+    "source-v8.2.2.9exp-26/frontend-loader-source.html": "c336df9689f7cb462f5ea16033fa9f8a81a23202e7874d44e07dfce12eb04a22",
+    "source-v8.2.2.9exp-26/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-26/frontend.html": "2c5e0fe725883d86f1b85fe57e7765d8d653f9ef464abfc4c533b2e6efe5be87",
+    "source-v8.2.2.9exp-26/frontend.json": "2f5e7e212e116faac0a84bf1b5e2e3b27e413281d8070b4a7f7f00063863aeaa",
+    "source-v8.2.2.9exp-26/game-exp.html": "2c5e0fe725883d86f1b85fe57e7765d8d653f9ef464abfc4c533b2e6efe5be87",
+    "source-v8.2.2.9exp-26/manifest.json": "961bd4cf70ffeb73d72909e7cbfa60fb7fbd140ece8c01b97892de8a8b0c8c1e",
+    "source-v8.2.2.9exp-26/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-26/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-26/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-26/readable-regex-metadata.json": "1a382d0152440ad5a6af43dda769674dd35f32ab8f91da8e3451a78aa806010a",
+    "source-v8.2.2.9exp-26/source/README.md": "cd6cf700a5447db2f43bcdc9ff983d337058d4ccecab2ddbac695251d252edfc",
+    "source-v8.2.2.9exp-26/source/head.html": "66bcbc2d8d59b013e71fae893aa93b4d91a55987209f92dba3c0fa1b882f3aea",
+    "source-v8.2.2.9exp-26/source/main/01-bootstrap-prompts-and-storage.js": "eff082acbaa02cfe0733c841240622b4ad7e15c0c2c08e623cea3ccfb68c99d6",
+    "source-v8.2.2.9exp-26/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-26/source/main/03-command-engine-api.js": "1043ffeda21a407e51b97e5eaa490ad5ad98790b0e1fd5e15bd443fdfaf24478",
+    "source-v8.2.2.9exp-26/source/main/04-generation-settlement-logic-config.js": "0600eb8db46bcfe3cdf1e5c4a2babef4f3bdc8ff5f2cd9578a84b22ce4775c1f",
+    "source-v8.2.2.9exp-26/source/main/04b-lab-budget.js": "42b93883debc6e3a7a7a96b780f6a706f90b2c344889800d4079951a7deb4f26",
+    "source-v8.2.2.9exp-26/source/main/05-variable-logic-review.js": "068a7bcb99247dc1c890f59c8e5d3b8d6522fbbeb66758b78de40a296a2a9747",
+    "source-v8.2.2.9exp-26/source/main/06-listeners-details-regex.js": "36a5ca52bb022de9092085462bd75079c8a5c96cda6130c8074577e78681050e",
+    "source-v8.2.2.9exp-26/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-26/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-26/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-26/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-26/source/main/11-dialogue-multiplayer-custom-data.js": "0be5f741cad7cc5140fa0c668e1a80af63413a5c405bd0cbd99e837176cdbbaf",
+    "source-v8.2.2.9exp-26/source/main/12-combat-world-documents.js": "33b741339084e84e4c1520f20e52564a945a0661eda6b4fb0db4638b8550a727",
+    "source-v8.2.2.9exp-26/source/main/13-module-boot-ui-survival.js": "dddf6eec6df42e1595304c246204e927016710a5f93c10a99e5efac3255f2362",
+    "source-v8.2.2.9exp-26/source/main/14-codex-map-settings-network.js": "3b79f2b05831c8d7bfff4289c3b872de554e5476749f6bbfd917f8c571d5eacb",
+    "source-v8.2.2.9exp-26/source/main/15-v81-ui-achievements-abilities.js": "9f6598e5f8daea974301c9bd3b64409033c374ae103ee89f323eed59b9ae184c",
+    "source-v8.2.2.9exp-26/source/main/16-v82-maps-import-scripts-music.js": "79e4583e908a0d2896c25c53e2b9e0f088ff8e09eeb526371bcd9fb3a6623ab9",
+    "source-v8.2.2.9exp-26/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-26/source/main/18-npc-images-relations.js": "a39e8b6313d3fc924d488d9c0b8f713915c9e399e504fa664b37c3dda0d8f764",
+    "source-v8.2.2.9exp-26/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-26/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-26/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-26/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-26/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-26/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-26/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-26/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-26/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-26/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-26/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-26/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-26/source/main/30-exp17-lab-modules.js": "85da7486253adfbc51ef557b3f78f04cceaac94127fe4140bb3624e2fd8cb47e",
+    "source-v8.2.2.9exp-26/source/main/31-exp17-adapter.js": "fc6a9f0e4261b660de5ad860a2065db9d46927efcdc8d99091c636dc01aa938b",
+    "source-v8.2.2.9exp-26/source/main/32-drive-sync-core.js": "c77bf9dd2ab8f14c7df398d84aa9f2dceb814ce1cb3c5b978f7da31f6334c68c",
+    "source-v8.2.2.9exp-26/source/main/33-drive-sync-ui.js": "e038a261764c4224b8b0c7d32f8dccd5c0c048572cb853a913ec549cbc834f55",
+    "source-v8.2.2.9exp-26/source/parts.json": "3f8024bd118bf1335126c2290bb014354e17d1a33bd515256b3819e442909fe7",
+    "source-v8.2.2.9exp-26/source/tail.html": "1c2569ea67bdc1a2d227ef940410553fc75e56959f7bd428ac0e79be7bbee20d",
+    "source-v8.2.2.9exp-26/verification/exp26-handoff.cjs": "2474d7e243d52e3f4f2bf03e62ecda29d6a7475fd8293ed8f5344830771398ec",
+    "source-v8.2.2.9exp-26/verification/exp26-release-loader-gate.cjs": "d4b515fbad6c0b7404a689d4fdf0839d4fa934fc5f1dc5b5a119b87dca65641a",
+    "source-v8.2.2.9exp-26/verification/exp26-release-updater-gate.cjs": "a73d47b476dd2a2df323f9e4518f15236d8cdb4cec758c03a4ae92101d95fab0",
+    "source-v8.2.2.9exp-26/verification/exp26-ui-self-updater-gate.cjs": "9868dfccde94c26260fc7a40ecde72ef94f73903636e3787ed35941e52379974",
+    "source-v8.2.2.9exp-26/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "emulatedMobileViewportVerified": true,
+  "publisherInformedAndAuthorizedPush": true,
+  "realGoogleOAuthVerified": true,
+  "realCloudflareDeployed": true,
+  "cloudWorkerDeployed": true,
+  "workerDeployedUrl": "https://fantasy-drive-oauth.fantasy-xianxiano1.workers.dev",
+  "realGoogleDriveRoundTripVerified": true,
+  "googleOAuthAppVerificationStatus": "not verified; published production status; user cap/policy and revocation limits may apply",
+  "realProviderCalls": 0,
+  "realArchiveUsed": false,
+  "syntheticIsolatedDriveFixtureUsed": true,
+  "driveTestFilesCleanedByVerifier": true,
+  "realCloudLiveSmokeFile": "evidence/cloud-sync-live-drive.json",
+  "sourceArchiveLayout": "source-v8.2.2.9exp-26/{build inputs/artifacts, verification scripts, final evidence}; separate cloud-sync-worker/ with allow-listed public source, docs and tests; no OAuth secrets, real credentials, browser profiles or derived test build",
+  "previousRelease": {
+    "version": "8.2.2.9exp-25",
+    "channel": "exp",
+    "manifest": "releases/v8.2.2.9exp-25/manifest.json",
+    "manifestSha256": "24c8635b1c6657266de7e41bd7c5b4948816babb95f3b3f3f92b3e5eec197968",
+    "frontendSha256": "faa801f976c5cf4aea19069800cde7a573bb49a5a137f9c7a35ba10f279024b5"
+  },
+  "stableChannelSha256": "b29229269d8c4dd950229ffbb81540f82ee96d3681adc7a223608c2fc5db1fa9",
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-25",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp26-release-loader.json",
+      "reportSha256": "0aeb2c704424109d3f65521680c064ced1b7166f1d0695bf5ce02647af0716fa",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "artifact": "releases/v8.2.2.9exp-26/frontend.json",
+      "realSillyTavern": false,
+      "mobileViewport": {
+        "width": 390,
+        "height": 844,
+        "emulated": true,
+        "ready": true,
+        "horizontalOverflow": false
+      }
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp26.json",
+      "reportSha256": "a49898ef6b7b3cc8e769eb75bb461927ea0b296cbc8d7d477aeef23a66b69744",
+      "details": "evidence/updater-exp26-details.json",
+      "detailsSha256": "7f6eb750f99eca639b277f4a3cb085566cca670a4f7b2a84d23991e76365f211",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-25",
+      "toVersion": "8.2.2.9exp-26",
+      "otherRegexUnchanged": true,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp26-ui.json",
+      "reportSha256": "d09ac2c4d16434bba59b8297fe03e46a2573e0c6caf59101202949f345c5319d",
+      "details": "evidence/self-updater-exp26-ui-details.json",
+      "detailsSha256": "52bf70efda93b70366a8c0c69d9bcb52a56a193b621404711700cb4013795f2b",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-26",
+      "toVersion": "8.2.2.9exp-27",
+      "interfaceDriven": true,
+      "published": false,
+      "targetFrontendSha256": "939b1c362651a18ed87f1a8926a034524867fbccff8b9f34fa33d4a0ae9d31c6",
+      "targetHtmlSha256": "24ef311fd676ef9d30693c21a6c725466a25c6170968e4ac840febee2ff5b8c7",
+      "targetReplaceStringSha256": "5f586dc0feda14428cebbb962252d043a05e36dbdde652cd3cc029b15d309741"
+    },
+    "cloudSyncLiveDrive": {
+      "passed": true,
+      "report": "evidence/cloud-sync-live-drive.json",
+      "reportSha256": "3cf14cd4f1442538aeecb127a088ea97d4342927ec6dc4fd3d3e922034771511",
+      "suite": "real-google-drive-manual-sync-retention-restore",
+      "checks": 47,
+      "realGoogleOAuthVerified": true,
+      "realCloudflareWorkerUsed": true,
+      "realGoogleDriveApiUsed": true,
+      "syntheticIsolatedNativeSave": true,
+      "userProductionSaveUsed": false,
+      "autoUploadDefaultOffVerified": true,
+      "autoTimerDueDateAcceleratedOnlyInInstrumentedSmoke": true,
+      "physicalMobileVerified": false,
+      "realSillyTavernVerified": false,
+      "driveTestFilesCleaned": true,
+      "builtInWorkerOrigin": "https://fantasy-drive-oauth.fantasy-xianxiano1.workers.dev",
+      "coreContractLog": "evidence/cloud-core-tests.txt",
+      "coreContractSha256": "a24e305c49a820ec111aad9015a23e6357fd4b51230104f862f808d1e4a64d20",
+      "workerTestsLog": "evidence/worker-tests.txt",
+      "workerTestsSha256": "f092e8c71cb553caa261ee9f5834948c8d9f66476a8267330641d125beaf571a"
+    },
+    "cleanRebuild": {
+      "passed": true,
+      "ok": true,
+      "report": "evidence/clean-rebuild.json",
+      "reportSha256": "b0d6ac7f479e2f8b697c5dacd34575342a21b5d63542bd15a83c48ee0e8cddd6",
+      "allGeneratedByteIdentical": true,
+      "tempDirectoryRemoved": true,
+      "generatedFiles": 9
+    }
+  },
+  "tests": [
+    {
+      "name": "clean-rebuild",
+      "path": "source-v8.2.2.9exp-26/evidence/clean-rebuild.json",
+      "sha256": "b0d6ac7f479e2f8b697c5dacd34575342a21b5d63542bd15a83c48ee0e8cddd6"
+    },
+    {
+      "name": "cloud-core-tests",
+      "path": "source-v8.2.2.9exp-26/evidence/cloud-core-tests.txt",
+      "sha256": "a24e305c49a820ec111aad9015a23e6357fd4b51230104f862f808d1e4a64d20"
+    },
+    {
+      "name": "cloud-sync-live-drive",
+      "path": "source-v8.2.2.9exp-26/evidence/cloud-sync-live-drive.json",
+      "sha256": "3cf14cd4f1442538aeecb127a088ea97d4342927ec6dc4fd3d3e922034771511"
+    },
+    {
+      "name": "exp26-release-loader-cold",
+      "path": "source-v8.2.2.9exp-26/evidence/exp26-release-loader-cold.png",
+      "sha256": "1d3c1e76300287baba21642ffd66f9f880ee50fde1a8cd126c4494fc6b74a956"
+    },
+    {
+      "name": "exp26-release-loader-hot",
+      "path": "source-v8.2.2.9exp-26/evidence/exp26-release-loader-hot.png",
+      "sha256": "1d3c1e76300287baba21642ffd66f9f880ee50fde1a8cd126c4494fc6b74a956"
+    },
+    {
+      "name": "exp26-release-loader-mobile",
+      "path": "source-v8.2.2.9exp-26/evidence/exp26-release-loader-mobile.png",
+      "sha256": "a214cfd2aab850356ea8c555e333693e3ed98ae1fa42ceb6b441d194eee4bed7"
+    },
+    {
+      "name": "exp26-release-loader",
+      "path": "source-v8.2.2.9exp-26/evidence/exp26-release-loader.json",
+      "sha256": "0aeb2c704424109d3f65521680c064ced1b7166f1d0695bf5ce02647af0716fa"
+    },
+    {
+      "name": "self-updater-exp26-ui-details",
+      "path": "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-details.json",
+      "sha256": "52bf70efda93b70366a8c0c69d9bcb52a56a193b621404711700cb4013795f2b"
+    },
+    {
+      "name": "self-updater-exp26-ui-installed",
+      "path": "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-installed.png",
+      "sha256": "43f195450d4734a268bda395702d3c230d845ff2a66ffb464c3813ea5bcdee6f"
+    },
+    {
+      "name": "self-updater-exp26-ui-reopened",
+      "path": "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-reopened.png",
+      "sha256": "c2726c9be07dd8e1b48b379bcf368c95d7e54abb82e262d210875f914aebbac1"
+    },
+    {
+      "name": "self-updater-exp26-ui-tampered",
+      "path": "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui-tampered.png",
+      "sha256": "5d9537f8096ddc02d99b003ce2d1247c560a136ebca0d5400d85ca38dad9033b"
+    },
+    {
+      "name": "self-updater-exp26-ui",
+      "path": "source-v8.2.2.9exp-26/evidence/self-updater-exp26-ui.json",
+      "sha256": "d09ac2c4d16434bba59b8297fe03e46a2573e0c6caf59101202949f345c5319d"
+    },
+    {
+      "name": "updater-exp26-details",
+      "path": "source-v8.2.2.9exp-26/evidence/updater-exp26-details.json",
+      "sha256": "7f6eb750f99eca639b277f4a3cb085566cca670a4f7b2a84d23991e76365f211"
+    },
+    {
+      "name": "updater-exp26-installed",
+      "path": "source-v8.2.2.9exp-26/evidence/updater-exp26-installed.png",
+      "sha256": "56bee085debc529acf55423b6506634de865e791d78e16abf1573a340fa10831"
+    },
+    {
+      "name": "updater-exp26-reopened",
+      "path": "source-v8.2.2.9exp-26/evidence/updater-exp26-reopened.png",
+      "sha256": "eefd760b9e91c33350d34d09809450fa501498ad0af0ed9e6078a542605a57ec"
+    },
+    {
+      "name": "updater-exp26-tampered",
+      "path": "source-v8.2.2.9exp-26/evidence/updater-exp26-tampered.png",
+      "sha256": "217cbd4b2879db4cf5722d1aa8c2e291ac26c073754adac2fad38fc74005b831"
+    },
+    {
+      "name": "updater-exp26",
+      "path": "source-v8.2.2.9exp-26/evidence/updater-exp26.json",
+      "sha256": "a49898ef6b7b3cc8e769eb75bb461927ea0b296cbc8d7d477aeef23a66b69744"
+    },
+    {
+      "name": "worker-tests",
+      "path": "source-v8.2.2.9exp-26/evidence/worker-tests.txt",
+      "sha256": "f092e8c71cb553caa261ee9f5834948c8d9f66476a8267330641d125beaf571a"
+    }
+  ],
+  "actualUploadedTestArchive": {
+    "kind": "synthetic isolated native fixture, not a user save or production data",
+    "fileCleaned": true
+  },
+  "notes": [
+    "Hard gates A/B/C and clean rebuild ran against final staged exp26 bytes. B/C install traffic was fulfilled from local candidate files with isolated Chromium and mock TavernHelper regex host; this validates updater logic and UI, not real SillyTavern host or public internet propagation.",
+    "Live Drive verification used the final native frontend, deployed Worker and authorized real Google Drive, with only a synthetic isolated save. Scheduler deadline was accelerated through an injected test helper to avoid waiting 30 real minutes; normal initial schedule is 30 minutes. All synthetic Drive snapshot files were removed by the scoped cleanup; the empty application root folder remains.",
+    "Google OAuth application is published to production but not Google-verified. It may have a roughly 100-user limit and authorization can be revoked or expire under policy. Cloudflare/Google quotas and costs remain governed by account plans.",
+    "The automatic backup is upload-only and default off. It uploads the current opened save as a fresh revision every 30 minutes while opted in, connected, unlocked and page open; it never automatically downloads, merges, accepts remote changes or edits local saves. On divergence it pauses for manual action.",
+    "Drive retains the newest three distinct-time snapshots per archive via archive-key-hash scope; other archives and unknown files are not pruned. Manual restore decrypts to preview, has a second confirmation, offers copy or original target; replacing an existing original also gets native protected confirmation and backup. Restored disk saves are not auto-loaded into current game memory."
+  ],
+  "unverified": [
+    "real SillyTavern/TavernHelper host import and writeback",
+    "physical mobile device",
+    "Google OAuth sensitive-scope verification",
+    "full 30-minute wall-clock idle in production; timer due was accelerated only by injected smoke hook",
+    "upload of a real player production save"
+  ]
+}

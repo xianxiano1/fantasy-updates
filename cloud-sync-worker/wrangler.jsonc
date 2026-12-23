@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "fantasy-drive-oauth",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-20",
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "GOOGLE_CLIENT_ID": "1022248403764-d2q23pe21l35bhec79g1l1m4a27162p5.apps.googleusercontent.com"
+  }
+}
