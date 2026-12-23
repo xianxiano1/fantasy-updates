@@ -1,0 +1,419 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-28",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-23T14:47:30.328Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp28 adds visible User Settings with numeric UID 0 ordinary owner login, automatic sequential registration with custom KEY/nickname, moves cloud saves under archive/data, and adds encrypted-credential Nutstore/WebDAV proxy. Preserves own Google Drive and owner-shared quotas/nickname/isolation. Final staged bytes tested; Worldbook and stable unchanged.",
+  "scriptName": "异界幻想 8.2.2.9exp-28",
+  "releaseNotesCount": 30,
+  "releaseManifestSha256": "23268345ab01672047bb42c080993c5e4bbcdad9015ed36b8992d8dfd5cf4b26",
+  "frontendSha256": "199d5189d099e425dfeffed2012a60b593acf602af010054faa5d7447812b214",
+  "htmlSha256": "be98b773dadb9cc29564f9e649d5b93c69838403125d0a68ccae6a6ced0f7172",
+  "replaceStringSha256": "67f84838d9268f650af858c25d271e825b22fdfb9a76e56e7e341f4de4f11f10",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "channelSha256": "b57915bfaeed63d7a16d3e848ab37d1bc6891a7de570a5aca5900580cef2a2f7",
+  "sourceArchiveSha256": "bafcc91b0f7391ad549c3c428eb8b08aacc2488f8b6802d2338d61bd795df266",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-28/SHA256SUMS": "40d1abbc649b05b7ba1180f07b2e766e2af0908b4d4009db69fa76035f636e27",
+    "source-v8.2.2.9exp-28/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-28/build_release.py": "11224e0f0bcce1faa74b97316adf3c9bf73919faaa31513a0dcbd0d56c7285e3",
+    "source-v8.2.2.9exp-28/channels-exp.json": "b57915bfaeed63d7a16d3e848ab37d1bc6891a7de570a5aca5900580cef2a2f7",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/.gitignore": "abd886fc582c892645db41bce1e4a49a2192d483bbb964aa69de888ed477bf73",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/README.md": "aa2fb5788bf18f17e9deefaf6471a11ea092b1fef011f414ac4368c6549f1532",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/package.json": "fe0fd0ddb225f0558342ed00e4417511a3ed8490a96cd0465894f915b2ec2cfb",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/schema.sql": "45f3bd8dfdcf15d895ecdcc17ee3695a85c43076247301fe8487c6a42fd033ea",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/src/central.mjs": "772e7f774649cbc477edc0601fa4bebdce4d600c5871c0b75a80e22bfefbeb8c",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/src/worker.mjs": "73089e0be9219a841078eb530dec87159d220a6026b097d5e95698fde316eaf5",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/test/central.test.mjs": "c16973cb98392a1d0d9d029b9e2ccae8414133027f2582f926e4ec570e539478",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/test/webdav.test.mjs": "0f92c6da1b10f7b1aa4ecf479a1e81faa78cdfa5f477e701d1f768fd7bf038e5",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/test/worker.test.mjs": "a3ec1404f16fbbf48893cb7f80b81a005aad1e0855a883000601628fc63c6728",
+    "source-v8.2.2.9exp-28/cloud-sync-worker/wrangler.jsonc": "cba83d0c83114baeca05dea29d742c3c2e6d9cf2e007f349dc726499370b544c",
+    "source-v8.2.2.9exp-28/evidence/clean-rebuild.json": "23aa9116aea33c006585c2cbab12ee4b762c82fcad377a30c533f5bc66c30e5b",
+    "source-v8.2.2.9exp-28/evidence/exp28-live-cleanup.json": "4fadff04901315b88b46aeb376695a0ccc3bbaf20fa3db69cfaafbdc29f529d1",
+    "source-v8.2.2.9exp-28/evidence/exp28-production-health.json": "60ce15f13e94f220956a042174bef7e065c515763f8211b47a2df3ea6b457f9c",
+    "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-decrypted-preview.png": "8c76c4c2dcad3ac27e76443840151d4e2f8088a3bbcfaa2613285e2b1415aed3",
+    "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-drive.json": "cc63d1d287e01f5397cd85c306e899ad55d03210f2a0540473bdfc8c96c9c1c9",
+    "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-uploaded.png": "e49172afdefcbcc80a5a9759e45d6ef3e27e158b6762d5439c310ee5f4d19230",
+    "source-v8.2.2.9exp-28/evidence/exp28-release-loader-cold.png": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7",
+    "source-v8.2.2.9exp-28/evidence/exp28-release-loader-hot.png": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7",
+    "source-v8.2.2.9exp-28/evidence/exp28-release-loader-mobile.png": "e3f3afa8f510b55fdf18c585c664f42d2b9ac113d27594e7bbf16d36d52d0a0b",
+    "source-v8.2.2.9exp-28/evidence/exp28-release-loader.json": "e4c349ab04cf0625e34442144adffc90d8cef526058d5c9ac00b86259aa1a18d",
+    "source-v8.2.2.9exp-28/evidence/exp28-settings-cloud-ui.json": "8dbc55f660b022ba353d7b1436110c9e31c2e818e3a96cf9f8b7d61e078bad7a",
+    "source-v8.2.2.9exp-28/evidence/exp28-settings-groups-top.png": "0da6040119af2662dcb33f6048e34097aff0f3ceb3bfc9e11c05a36ad4bee0a6",
+    "source-v8.2.2.9exp-28/evidence/exp28-shared-mobile.png": "0d7de516ef94313515015e5ada37df691d28fb94a98f3a3cb739da84cdb5ef98",
+    "source-v8.2.2.9exp-28/evidence/exp28-shared-uploaded.png": "e739117c31b481fdb1162338ec61b7f88d3cddd49bf37758997ae561320b2982",
+    "source-v8.2.2.9exp-28/evidence/exp28-user-owner.png": "787ad4d283b575069368f4ca20a41de26fd7032a1256b5c8d530bb5c9f6707a4",
+    "source-v8.2.2.9exp-28/evidence/exp28-user-registered.png": "347411c4cd39acf2220e3cf3fd51442ee724736956b6a17b58feb4755810d222",
+    "source-v8.2.2.9exp-28/evidence/exp28-user-settings-login.png": "994f5416d22d6ed3338d4222fbcaa6429a4088e900c47eb919f9a78d044f1e07",
+    "source-v8.2.2.9exp-28/evidence/exp28-user-webdav-connected.png": "9d0a5331bb09d972975697456f58748bfa17516238a6b09ae41ff3e173fe6d4a",
+    "source-v8.2.2.9exp-28/evidence/exp28-webdav-archive.png": "7700bf04ba9ee52f3dbc656d67129cb65bfc878b6a9d7cd1e1b9dade78f1bb3e",
+    "source-v8.2.2.9exp-28/evidence/exp28-webdav-uploaded.png": "087f9f5d1627bfc68769cab679b34c11c6a9353f7bbd27b5080277a3d7a137df",
+    "source-v8.2.2.9exp-28/evidence/exp28-worker-tests.txt": "f0b05797d8d151e4e93b328ad76da866f0c323bf5019fdf12725843137c3377d",
+    "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-details.json": "2157f98bb2599b11bb2510d9bdab36a0e2b97e56080bb615e798230eb0ac5e5e",
+    "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-installed.png": "2db646ebee905589090a0a4779d8334cbfacc3ee8f59adfd4689d2a71e465cc1",
+    "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-reopened.png": "e197a524ebc391df199eacba27fc950955d1613ee6774d829a2f4f21d2db88a8",
+    "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-tampered.png": "f97e4dbfffaca60aa247d140ae4eb14102757757291a967093c6f4ff84b11b1e",
+    "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui.json": "304ea883f3ae3da749cc3c4669a7ad03c8d3375109b49de03ac60a4058e94c67",
+    "source-v8.2.2.9exp-28/evidence/updater-exp28-details.json": "eedd072323ca81f790c0b82dce2dc4b57b15464a71696b3064d2ca1a615a382c",
+    "source-v8.2.2.9exp-28/evidence/updater-exp28-installed.png": "5c5f75da41a2d4f371d2d1357f88dc0353b4db6c0cc629abe1dd5dbac02a6111",
+    "source-v8.2.2.9exp-28/evidence/updater-exp28-reopened.png": "3e88211c3dc8d2cd4a7bcd0727aeb90f1f9a89772448b9800a4d6311450224a4",
+    "source-v8.2.2.9exp-28/evidence/updater-exp28-tampered.png": "26877b15c9750e9b448e1fcd1672715f4f81de76ae71f4e9542350cb7ba7991f",
+    "source-v8.2.2.9exp-28/evidence/updater-exp28.json": "3a0de51a4377c76a4e0132d4448269b61c036511c09322cacbe0008ef31e2199",
+    "source-v8.2.2.9exp-28/frontend-build-manifest.json": "2ba17150ff320c22fcc955e9b8d4527325dbe61ee5d38a91adae933ee66ab277",
+    "source-v8.2.2.9exp-28/frontend-loader-source.html": "53efcf7b0324d5b1e59a825a33dbd1f50c647ba84a31ab2aba5cde7911035f7d",
+    "source-v8.2.2.9exp-28/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-28/frontend.html": "be98b773dadb9cc29564f9e649d5b93c69838403125d0a68ccae6a6ced0f7172",
+    "source-v8.2.2.9exp-28/frontend.json": "199d5189d099e425dfeffed2012a60b593acf602af010054faa5d7447812b214",
+    "source-v8.2.2.9exp-28/game-exp.html": "be98b773dadb9cc29564f9e649d5b93c69838403125d0a68ccae6a6ced0f7172",
+    "source-v8.2.2.9exp-28/manifest.json": "23268345ab01672047bb42c080993c5e4bbcdad9015ed36b8992d8dfd5cf4b26",
+    "source-v8.2.2.9exp-28/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-28/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-28/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-28/readable-regex-metadata.json": "04a7aa2af3e9e7a07fc4b6b351febd8fa8d0f9d6664d2eab322fe57cf92f46f7",
+    "source-v8.2.2.9exp-28/release-notes.json": "1252328f578be3c842ca79c9ee37ecd488655c4b6a5ee6eac6b49e398b094b9d",
+    "source-v8.2.2.9exp-28/source/README.md": "683c923cda32c90359ebd71dbaaaafb64c10499b4c5a920ce8abc4d87cf67056",
+    "source-v8.2.2.9exp-28/source/head.html": "8cb2d4ae9687ee9242d64b154ead976ea6557a36f2a72cab180b011c5469ac7f",
+    "source-v8.2.2.9exp-28/source/main/01-bootstrap-prompts-and-storage.js": "bd07e3b61b7db914a1adc6f933c5217d3cba4a9c77b1bffd49de3cb657c71890",
+    "source-v8.2.2.9exp-28/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-28/source/main/03-command-engine-api.js": "1043ffeda21a407e51b97e5eaa490ad5ad98790b0e1fd5e15bd443fdfaf24478",
+    "source-v8.2.2.9exp-28/source/main/04-generation-settlement-logic-config.js": "0600eb8db46bcfe3cdf1e5c4a2babef4f3bdc8ff5f2cd9578a84b22ce4775c1f",
+    "source-v8.2.2.9exp-28/source/main/04b-lab-budget.js": "42b93883debc6e3a7a7a96b780f6a706f90b2c344889800d4079951a7deb4f26",
+    "source-v8.2.2.9exp-28/source/main/05-variable-logic-review.js": "068a7bcb99247dc1c890f59c8e5d3b8d6522fbbeb66758b78de40a296a2a9747",
+    "source-v8.2.2.9exp-28/source/main/06-listeners-details-regex.js": "36a5ca52bb022de9092085462bd75079c8a5c96cda6130c8074577e78681050e",
+    "source-v8.2.2.9exp-28/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-28/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-28/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-28/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-28/source/main/11-dialogue-multiplayer-custom-data.js": "0be5f741cad7cc5140fa0c668e1a80af63413a5c405bd0cbd99e837176cdbbaf",
+    "source-v8.2.2.9exp-28/source/main/12-combat-world-documents.js": "33b741339084e84e4c1520f20e52564a945a0661eda6b4fb0db4638b8550a727",
+    "source-v8.2.2.9exp-28/source/main/13-module-boot-ui-survival.js": "17468c3b5dd9819339a15279ff7e167fd41b8ec24c7f25966bf6282b0827cfed",
+    "source-v8.2.2.9exp-28/source/main/14-codex-map-settings-network.js": "9b6dd995a32c51d7ea992dc64f7cc3ceb492141ba611b7a34b7d1b8d020e2380",
+    "source-v8.2.2.9exp-28/source/main/15-v81-ui-achievements-abilities.js": "f5ab3a2b42a0dda9407c332e055578f513e9fa72bd2566b5b0979aa7a3ab05d3",
+    "source-v8.2.2.9exp-28/source/main/16-v82-maps-import-scripts-music.js": "79e4583e908a0d2896c25c53e2b9e0f088ff8e09eeb526371bcd9fb3a6623ab9",
+    "source-v8.2.2.9exp-28/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-28/source/main/18-npc-images-relations.js": "a39e8b6313d3fc924d488d9c0b8f713915c9e399e504fa664b37c3dda0d8f764",
+    "source-v8.2.2.9exp-28/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-28/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-28/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-28/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-28/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-28/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-28/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-28/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-28/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-28/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-28/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-28/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-28/source/main/30-exp17-lab-modules.js": "85da7486253adfbc51ef557b3f78f04cceaac94127fe4140bb3624e2fd8cb47e",
+    "source-v8.2.2.9exp-28/source/main/31-exp17-adapter.js": "52abb521778a7cafd39aaa0a04871bfc66494ef29b529d6ea07d16323c5c850b",
+    "source-v8.2.2.9exp-28/source/main/32-drive-sync-core.js": "e7044af66b4e500f7c6be537d5f6213e16d0f54b6432e56dd9c49b09722a710b",
+    "source-v8.2.2.9exp-28/source/main/33-drive-sync-ui.js": "9ec0464b755ee1fed59c3c071853da9a2992e1c43490152adad51607029d1869",
+    "source-v8.2.2.9exp-28/source/parts.json": "ec27caa35692ee6a92acb5dcba655781a9bbc9eb3ff2a306610d822b9c5ee30b",
+    "source-v8.2.2.9exp-28/source/tail.html": "c919d3d7ef8c8eccf179806bd89b20173d2c609857e24cef5802457c047a3585",
+    "source-v8.2.2.9exp-28/verification/exp28-package.py": "aef181813cbcdb4827d3115e1fe13d8607cd6418c92a6c348821437b5df3ba26",
+    "source-v8.2.2.9exp-28/verification/exp28-real-frontend-drive-gate.cjs": "57fd6aef81a1f2b21bc7c19101670324ba29d527cbc52fe8308bdcda450d7430",
+    "source-v8.2.2.9exp-28/verification/exp28-release-loader-gate.cjs": "063b8e981422390cdfae5af01791b1f45f8cceaa50b1a841412176d61b12068d",
+    "source-v8.2.2.9exp-28/verification/exp28-release-updater-gate.cjs": "d90a02fb580e7189cddbb1e5ab5cdbe9430f5da8df85a2408f801d97f71576c9",
+    "source-v8.2.2.9exp-28/verification/exp28-shared-ui-gate.cjs": "473cc2845acb40c0dd919afa3e3c787ea03fac2cb24d55d7ff5731c31e7719ca",
+    "source-v8.2.2.9exp-28/verification/exp28-ui-self-updater-gate.cjs": "82403e67b9726e507d1dec8d102e66e0ad18ca7dc75452f5a401ad746cba6041",
+    "source-v8.2.2.9exp-28/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "emulatedMobileViewportVerified": true,
+  "publisherInformedAndAuthorizedPush": true,
+  "realGoogleOAuthVerified": true,
+  "realCloudflareDeployed": true,
+  "cloudWorkerDeployed": true,
+  "workerDeployedUrl": "https://fantasy-drive-oauth.fantasy-xianxiano1.workers.dev",
+  "workerDeployedVersionId": "0651f016-6391-4b64-82ca-79d5fa0c5a62",
+  "realNumericUid0OwnerLoginVerified": true,
+  "realCustomRegistrationVerified": true,
+  "realGoogleDriveRoundTripVerified": true,
+  "realNutstoreEndToEndVerified": false,
+  "nutstoreValidationBoundary": "No user Nutstore app password available. Real final frontend and Worker WebDAV proxy covered by isolated synthetic tests only; not real Nutstore traffic.",
+  "googleOAuthAppVerificationStatus": "production not Google-verified; user cap/policy/revocation limits may apply",
+  "realProviderCalls": 0,
+  "realArchiveUsed": false,
+  "syntheticIsolatedDriveFixtureUsed": true,
+  "driveTestFilesCleanedByVerifier": true,
+  "disposableRealAccountsAndRowsCleaned": true,
+  "realCloudLiveSmokeFile": "evidence/exp28-real-frontend-drive.json",
+  "realLiveCleanupEvidence": "evidence/exp28-live-cleanup.json",
+  "previousRelease": {
+    "version": "8.2.2.9exp-27",
+    "channel": "exp",
+    "manifest": "releases/v8.2.2.9exp-27/manifest.json",
+    "manifestSha256": "b23c035ee0e05e690d19e204e0f7a1eddf6998e8bc9d72cd219d56c3f4192da8",
+    "frontendSha256": "a37f07a5fdf8e62994e84bc94a3edcfcc4e1c26edac8db823ad1540917f16efa"
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-26",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp28-release-loader.json",
+      "reportSha256": "e4c349ab04cf0625e34442144adffc90d8cef526058d5c9ac00b86259aa1a18d",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "artifact": "releases/v8.2.2.9exp-28/frontend.json",
+      "realSillyTavern": false,
+      "mobileViewport": {
+        "width": 390,
+        "height": 844,
+        "emulated": true,
+        "ready": true,
+        "horizontalOverflow": false
+      }
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp28.json",
+      "reportSha256": "3a0de51a4377c76a4e0132d4448269b61c036511c09322cacbe0008ef31e2199",
+      "details": "evidence/updater-exp28-details.json",
+      "detailsSha256": "eedd072323ca81f790c0b82dce2dc4b57b15464a71696b3064d2ca1a615a382c",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-27",
+      "toVersion": "8.2.2.9exp-28",
+      "otherRegexUnchanged": true,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp28-ui.json",
+      "reportSha256": "304ea883f3ae3da749cc3c4669a7ad03c8d3375109b49de03ac60a4058e94c67",
+      "details": "evidence/self-updater-exp28-ui-details.json",
+      "detailsSha256": "2157f98bb2599b11bb2510d9bdab36a0e2b97e56080bb615e798230eb0ac5e5e",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-28",
+      "toVersion": "8.2.2.9exp-29",
+      "targetFrontendSha256": "e1de34f688369460a03f83d75f3a416a37a4f1c1dbf7dde41d844685724a9234",
+      "targetHtmlSha256": "1479fe374c9ad01ed96d0dcf9452e262b5720e00064b0369bc09fb80d41a42d5",
+      "targetReplaceStringSha256": "9a2c49fa0fbc47d918ebbcb06e84d9793890e49ee2eddc179b077d5253671119",
+      "interfaceDriven": true,
+      "published": false,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "cloudSyncLive": {
+      "passed": true,
+      "report": "evidence/exp28-real-frontend-drive.json",
+      "reportSha256": "cc63d1d287e01f5397cd85c306e899ad55d03210f2a0540473bdfc8c96c9c1c9",
+      "passedChecks": 30,
+      "totalChecks": 30,
+      "realCloudflareWorkerUsed": true,
+      "realGoogleDriveUsed": true,
+      "realNumericUid0OwnerLoginVerified": true,
+      "realCustomRegistrationVerified": true,
+      "nativeFrontendUploadBytes": 1335811,
+      "realSignedInUidPersisted": true,
+      "realEncryptedDownloadDecryptedPreview": true,
+      "crossUidDeleteRejected": true,
+      "uiDeleteCleanedRealDriveFile": true,
+      "generatedLoginKeyPersistedInEvidence": false,
+      "userProductionSaveUsed": false,
+      "realNutstoreEndToEndVerified": false
+    },
+    "workerRegression": {
+      "passed": true,
+      "report": "evidence/exp28-worker-tests.txt",
+      "passedChecks": 46,
+      "totalChecks": 46,
+      "providerAndD1AreMocks": true
+    },
+    "syntheticUiRegression": {
+      "passed": true,
+      "report": "evidence/exp28-settings-cloud-ui.json",
+      "passedChecks": 45,
+      "totalChecks": 45,
+      "workerAndNutstoreAreMocks": true
+    },
+    "cleanRebuild": {
+      "passed": true,
+      "report": "evidence/clean-rebuild.json",
+      "allGeneratedByteIdentical": true
+    },
+    "liveCleanup": {
+      "passed": true,
+      "report": "evidence/exp28-live-cleanup.json",
+      "remainingTestRows": 0
+    }
+  },
+  "tests": [
+    {
+      "name": "clean-rebuild",
+      "path": "source-v8.2.2.9exp-28/evidence/clean-rebuild.json",
+      "sha256": "23aa9116aea33c006585c2cbab12ee4b762c82fcad377a30c533f5bc66c30e5b"
+    },
+    {
+      "name": "exp28-live-cleanup",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-live-cleanup.json",
+      "sha256": "4fadff04901315b88b46aeb376695a0ccc3bbaf20fa3db69cfaafbdc29f529d1"
+    },
+    {
+      "name": "exp28-production-health",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-production-health.json",
+      "sha256": "60ce15f13e94f220956a042174bef7e065c515763f8211b47a2df3ea6b457f9c"
+    },
+    {
+      "name": "exp28-real-frontend-decrypted-preview",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-decrypted-preview.png",
+      "sha256": "8c76c4c2dcad3ac27e76443840151d4e2f8088a3bbcfaa2613285e2b1415aed3"
+    },
+    {
+      "name": "exp28-real-frontend-drive",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-drive.json",
+      "sha256": "cc63d1d287e01f5397cd85c306e899ad55d03210f2a0540473bdfc8c96c9c1c9"
+    },
+    {
+      "name": "exp28-real-frontend-uploaded",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-real-frontend-uploaded.png",
+      "sha256": "e49172afdefcbcc80a5a9759e45d6ef3e27e158b6762d5439c310ee5f4d19230"
+    },
+    {
+      "name": "exp28-release-loader-cold",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-release-loader-cold.png",
+      "sha256": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7"
+    },
+    {
+      "name": "exp28-release-loader-hot",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-release-loader-hot.png",
+      "sha256": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7"
+    },
+    {
+      "name": "exp28-release-loader-mobile",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-release-loader-mobile.png",
+      "sha256": "e3f3afa8f510b55fdf18c585c664f42d2b9ac113d27594e7bbf16d36d52d0a0b"
+    },
+    {
+      "name": "exp28-release-loader",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-release-loader.json",
+      "sha256": "e4c349ab04cf0625e34442144adffc90d8cef526058d5c9ac00b86259aa1a18d"
+    },
+    {
+      "name": "exp28-settings-cloud-ui",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-settings-cloud-ui.json",
+      "sha256": "8dbc55f660b022ba353d7b1436110c9e31c2e818e3a96cf9f8b7d61e078bad7a"
+    },
+    {
+      "name": "exp28-settings-groups-top",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-settings-groups-top.png",
+      "sha256": "0da6040119af2662dcb33f6048e34097aff0f3ceb3bfc9e11c05a36ad4bee0a6"
+    },
+    {
+      "name": "exp28-shared-mobile",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-shared-mobile.png",
+      "sha256": "0d7de516ef94313515015e5ada37df691d28fb94a98f3a3cb739da84cdb5ef98"
+    },
+    {
+      "name": "exp28-shared-uploaded",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-shared-uploaded.png",
+      "sha256": "e739117c31b481fdb1162338ec61b7f88d3cddd49bf37758997ae561320b2982"
+    },
+    {
+      "name": "exp28-user-owner",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-user-owner.png",
+      "sha256": "787ad4d283b575069368f4ca20a41de26fd7032a1256b5c8d530bb5c9f6707a4"
+    },
+    {
+      "name": "exp28-user-registered",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-user-registered.png",
+      "sha256": "347411c4cd39acf2220e3cf3fd51442ee724736956b6a17b58feb4755810d222"
+    },
+    {
+      "name": "exp28-user-settings-login",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-user-settings-login.png",
+      "sha256": "994f5416d22d6ed3338d4222fbcaa6429a4088e900c47eb919f9a78d044f1e07"
+    },
+    {
+      "name": "exp28-user-webdav-connected",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-user-webdav-connected.png",
+      "sha256": "9d0a5331bb09d972975697456f58748bfa17516238a6b09ae41ff3e173fe6d4a"
+    },
+    {
+      "name": "exp28-webdav-archive",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-webdav-archive.png",
+      "sha256": "7700bf04ba9ee52f3dbc656d67129cb65bfc878b6a9d7cd1e1b9dade78f1bb3e"
+    },
+    {
+      "name": "exp28-webdav-uploaded",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-webdav-uploaded.png",
+      "sha256": "087f9f5d1627bfc68769cab679b34c11c6a9353f7bbd27b5080277a3d7a137df"
+    },
+    {
+      "name": "exp28-worker-tests",
+      "path": "source-v8.2.2.9exp-28/evidence/exp28-worker-tests.txt",
+      "sha256": "f0b05797d8d151e4e93b328ad76da866f0c323bf5019fdf12725843137c3377d"
+    },
+    {
+      "name": "self-updater-exp28-ui-details",
+      "path": "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-details.json",
+      "sha256": "2157f98bb2599b11bb2510d9bdab36a0e2b97e56080bb615e798230eb0ac5e5e"
+    },
+    {
+      "name": "self-updater-exp28-ui-installed",
+      "path": "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-installed.png",
+      "sha256": "2db646ebee905589090a0a4779d8334cbfacc3ee8f59adfd4689d2a71e465cc1"
+    },
+    {
+      "name": "self-updater-exp28-ui-reopened",
+      "path": "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-reopened.png",
+      "sha256": "e197a524ebc391df199eacba27fc950955d1613ee6774d829a2f4f21d2db88a8"
+    },
+    {
+      "name": "self-updater-exp28-ui-tampered",
+      "path": "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui-tampered.png",
+      "sha256": "f97e4dbfffaca60aa247d140ae4eb14102757757291a967093c6f4ff84b11b1e"
+    },
+    {
+      "name": "self-updater-exp28-ui",
+      "path": "source-v8.2.2.9exp-28/evidence/self-updater-exp28-ui.json",
+      "sha256": "304ea883f3ae3da749cc3c4669a7ad03c8d3375109b49de03ac60a4058e94c67"
+    },
+    {
+      "name": "updater-exp28-details",
+      "path": "source-v8.2.2.9exp-28/evidence/updater-exp28-details.json",
+      "sha256": "eedd072323ca81f790c0b82dce2dc4b57b15464a71696b3064d2ca1a615a382c"
+    },
+    {
+      "name": "updater-exp28-installed",
+      "path": "source-v8.2.2.9exp-28/evidence/updater-exp28-installed.png",
+      "sha256": "5c5f75da41a2d4f371d2d1357f88dc0353b4db6c0cc629abe1dd5dbac02a6111"
+    },
+    {
+      "name": "updater-exp28-reopened",
+      "path": "source-v8.2.2.9exp-28/evidence/updater-exp28-reopened.png",
+      "sha256": "3e88211c3dc8d2cd4a7bcd0727aeb90f1f9a89772448b9800a4d6311450224a4"
+    },
+    {
+      "name": "updater-exp28-tampered",
+      "path": "source-v8.2.2.9exp-28/evidence/updater-exp28-tampered.png",
+      "sha256": "26877b15c9750e9b448e1fcd1672715f4f81de76ae71f4e9542350cb7ba7991f"
+    },
+    {
+      "name": "updater-exp28",
+      "path": "source-v8.2.2.9exp-28/evidence/updater-exp28.json",
+      "sha256": "3a0de51a4377c76a4e0132d4448269b61c036511c09322cacbe0008ef31e2199"
+    }
+  ]
+}

@@ -116,7 +116,7 @@ async function authenticate(request, env, deps) {
   const key = deps.getBearerToken(request);
   const uidHeader = String(request.headers.get("X-Fantasy-UID") || "").trim();
   if (!key) return null;
-  if (uidHeader === "owner") {
+  if (uidHeader === "0" || uidHeader === "owner") {
     if (key.length < 32 || key.length > 256) return null;
     const hash = await sha256Hex(key);
     const ownerHash = typeof env.OWNER_TOKEN_HASH === "string" ? env.OWNER_TOKEN_HASH.trim().toLowerCase() : "";
@@ -145,7 +145,7 @@ function canonicalNickname(value) {
   return { nickname: result, key: folded };
 }
 function publicPlayer(p) {
-  if (p.role === "owner") return { uid: "owner", role: "owner", unlimited: true, quotaBytes: null, usedBytes: Number(p.used_bytes || 0), playtimeMilliseconds: null, tier: null, nextTier: null };
+  if (p.role === "owner") return { uid: 0, role: "owner", unlimited: true, quotaBytes: null, usedBytes: Number(p.used_bytes || 0), playtimeMilliseconds: null, tier: null, nextTier: null };
   const ms = Math.max(0, Number(p.playtime_ms) || 0); const tier = tierForPlaytime(ms); const next = QUOTA_TIERS.find(t => t.level === tier.level + 1) || null;
   return { uid: Number(p.uid || p.id), role: "player", unlimited: false, quotaBytes: tier.quotaBytes, usedBytes: Number(p.used_bytes || 0), playtimeMilliseconds: ms,
     tier: { level: tier.level, rank: tier.rank, minSeconds: tier.minSeconds, quotaBytes: tier.quotaBytes }, nextTier: next ? { level: next.level, rank: next.rank, minSeconds: next.minSeconds, quotaBytes: next.quotaBytes } : null };
@@ -352,10 +352,95 @@ async function reserve(env, cfg, p, bytes, reclaim) {
   if (Number(pRes.meta?.changes) !== 1) throw error("quota-exceeded", "你的共享云盘配额不足（当前档位 " + Math.round((Number(p.quota_bytes) || 0) / GIB) + " GiB）。达到下一档所需游玩时长会自动升级；也可以删除不需要的快照后重试。");
 }
 
+// ---------- 通用 WebDAV 中转（坚果云 / Nextcloud / 其他兼容服务） ----------
+// 应用密码仅封装在 Worker 加密的 fdw1 凭据中。客户端不能指定目标主机，只能对连接时验证过的 base 做限定操作。
+const WEBDAV_NUTSTORE_BASE = "https://dav.jianguoyun.com/dav/";
+const WEBDAV_METHODS = new Set(["PROPFIND", "GET", "PUT", "MKCOL", "DELETE"]);
+const MAX_WEBDAV_ENVELOPE_BYTES = 32 * 1024 * 1024;
+const WEBDAV_PROPERTY_REQUEST = '<?xml version="1.0" encoding="utf-8"?><d:propfind xmlns:d="DAV:"><d:prop><d:displayname/><d:resourcetype/><d:getcontentlength/><d:getlastmodified/></d:prop></d:propfind>';
+function bytesToBasicUtf8(text) { return btoa([...encoder.encode(text)].map(b => String.fromCharCode(b)).join("")); }
+function normalizedWebdavBase(raw, provider, allowLocal) {
+  if (provider !== "nutstore" && provider !== "webdav") throw error("bad_request", "请选择受支持的 WebDAV 服务。");
+  let text = provider === "nutstore" ? WEBDAV_NUTSTORE_BASE : raw;
+  if (typeof text !== "string" || text.length < 1 || text.length > 1024) throw error("bad_request", "请填写有效的 WebDAV 地址。");
+  let u; try { u = new URL(text); } catch { throw error("bad_request", "WebDAV 地址格式无效。"); }
+  if (u.username || u.password || u.search || u.hash) throw error("bad_request", "WebDAV 地址不能包含账号、密码、查询参数或片段。");
+  const h = u.hostname.toLowerCase();
+  const localTest = allowLocal && u.protocol === "http:" && (h === "127.0.0.1" || h === "localhost" || h === "[::1]");
+  if (u.protocol !== "https:" && !localTest) throw error("bad_request", "WebDAV 地址必须使用 HTTPS。");
+  if (!localTest) {
+    if (!h.includes(".") || h === "localhost" || h.endsWith(".localhost") || h.endsWith(".local") || h.endsWith(".internal") || h.endsWith(".home.arpa") || /^[0-9a-f:.]+$/i.test(h)) throw error("bad_request", "WebDAV 地址必须是公网域名，不能是本机、内网或 IP 地址。");
+  }
+  let path = u.pathname || "/"; if (!path.endsWith("/")) path += "/";
+  return u.origin + path;
+}
+function normalizedWebdavPath(path) {
+  if (typeof path !== "string" || path.length > 600 || path.startsWith("/") || path.includes("\\") || /[\u0000-\u001f\u007f]/.test(path)) throw error("bad_request", "WebDAV 路径无效。");
+  if (path === "") return "";
+  const parts = path.split("/"); if (parts.some(part => !part || part === "." || part === "..")) throw error("bad_request", "WebDAV 路径无效。");
+  return parts.join("/");
+}
+async function webdavUpstream(base, username, password, method, path, { depth = "0", body, contentType } = {}) {
+  const normalized = normalizedWebdavPath(path); const parts = normalized === "" ? [] : normalized.split("/");
+  const target = base + parts.map(encodeURIComponent).join("/");
+  const headers = { Authorization: "Basic " + bytesToBasicUtf8(username + ":" + password) };
+  if (method === "PROPFIND") { headers.Depth = depth; headers["Content-Type"] = "application/xml; charset=utf-8"; }
+  if (method === "PUT") headers["Content-Type"] = contentType || "application/json";
+  const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 30000);
+  try { return await fetch(target, { method, headers, body: method === "PUT" ? body : method === "PROPFIND" ? WEBDAV_PROPERTY_REQUEST : undefined, redirect: "manual", signal: controller.signal }); }
+  catch { throw error("webdav_unreachable", "无法连接这个 WebDAV 服务，请检查地址与网络后重试。"); }
+  finally { clearTimeout(timer); }
+}
+function webdavHttpError(status) {
+  if (status === 401 || status === 403) throw error("webdav_unauthorized", "云盘账号或应用密码验证失败。坚果云请在网页版账户安全中创建应用密码，不要填网页登录密码。");
+  if (status === 404) throw error("webdav_not_found", "云盘中的这个路径不存在，可能已被移动或删除。");
+  if (status === 409) throw error("webdav_conflict", "云盘路径状态冲突，请刷新后重试。");
+  if (status === 423) throw error("webdav_locked", "云盘文件暂时被锁定，请稍后重试。");
+  if (status === 429) throw error("webdav_rate_limited", "云盘请求过于频繁，请稍后重试。");
+  if (status === 507) throw error("webdav_full", "云盘空间不足，请清理空间或更换云盘。");
+  if (status >= 300 && status < 400) throw error("webdav_upstream", "云盘返回了重定向，请核对 WebDAV 地址后重试。");
+  throw error("webdav_upstream", "云盘服务暂时不可用（" + status + "），请稍后重试。");
+}
+async function webdavConnect(request, env, deps, cors) {
+  const body = await jsonBody(request, 16384);
+  const provider = body.provider === "nutstore" ? "nutstore" : "webdav";
+  const base = normalizedWebdavBase(body.base, provider, env.WEBDAV_TEST_ALLOW_LOCAL === "1");
+  if (typeof body.username !== "string" || !body.username.trim() || body.username.length > 256 || /[\u0000-\u001f\u007f:]/.test(body.username)) throw error("bad_request", "请填写云盘登录账号（坚果云为注册邮箱）。");
+  if (typeof body.password !== "string" || body.password.length < 1 || body.password.length > 256) throw error("bad_request", "请填写云盘应用密码（不是网页登录密码）。");
+  const username = body.username.trim();
+  let response; try { response = await webdavUpstream(base, username, body.password, "PROPFIND", "", { depth: "0" }); } catch (e) { throw e; }
+  try { if (!response.ok) webdavHttpError(response.status); } finally { try { await response.body?.cancel(); } catch {} }
+  const token = await deps.sealWebdavCredential({ v: 1, kind: "webdav", iat: Date.now(), provider, base, username, password: body.password }, deps.readConfig(env).sessionSecret);
+  return json({ ok: true, token, provider, base, username, label: provider === "nutstore" ? "坚果云 WebDAV" : "WebDAV" }, 200, cors);
+}
+async function webdavOperation(request, env, deps, cors) {
+  const cfg = deps.readConfig(env); if (!cfg) throw error("not-configured", "云同步中转尚未配置。");
+  const token = deps.getBearerToken(request); const credential = token ? await deps.unsealWebdavCredential(token, cfg.sessionSecret) : null;
+  if (!credential) return json({ error: "webdav_unauthorized", message: "云盘登录已失效，请重新连接。" }, 401, cors);
+  const body = await jsonBody(request, MAX_WEBDAV_ENVELOPE_BYTES + 65536);
+  const method = body.method; if (!WEBDAV_METHODS.has(method)) throw error("bad_request", "不支持的 WebDAV 操作。");
+  let upload = null;
+  if (method === "PUT") { if (typeof body.data !== "string" || encoder.encode(body.data).length > MAX_WEBDAV_ENVELOPE_BYTES) throw error("too_large", "这份快照太大，超过 WebDAV 中转单次 32 MiB 的加密封包上限。"); upload = body.data; }
+  const response = await webdavUpstream(credential.base, credential.username, credential.password, method, body.path || "", { depth: body.depth === "1" ? "1" : "0", body: upload, contentType: "application/json; charset=utf-8" });
+  if (method === "PROPFIND") {
+    if (response.status !== 207 && response.status !== 200) { try { await response.body?.cancel(); } catch {} webdavHttpError(response.status); }
+    return new Response(await response.text(), { status: response.status, headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "no-store", ...cors } });
+  }
+  if (method === "GET") {
+    if (response.status !== 200) { try { await response.body?.cancel(); } catch {} webdavHttpError(response.status); }
+    return new Response(response.body, { status: 200, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", "X-Content-Type-Options": "nosniff", ...cors } });
+  }
+  try { await response.body?.cancel(); } catch {}
+  if (method === "MKCOL" && response.status === 405) return json({ ok: true, status: 405 }, 200, cors);
+  if (!response.ok) webdavHttpError(response.status);
+  return json({ ok: true, status: response.status }, 200, cors);
+}
 async function central(request, env, url, deps) {
   deps_unseal = deps.unsealLink; deps_refresh = deps.refreshAccessToken;
   const route = url.pathname; const cors = corsHeaders(deps, request); const pre = preflight(deps, request); if (pre) return pre;
   try {
+    if (route === "/v1/webdav/connect") return await webdavConnect(request, env, deps, cors);
+    if (route === "/v1/webdav/op") return await webdavOperation(request, env, deps, cors);
     const { cfg, ownerReady } = await config(env, deps);
     if (route === "/v1/cloud/config") {
       return json({ ok: true, available: true, ownerReady, initialQuotaBytes: INITIAL_QUOTA_BYTES, maxQuotaBytes: QUOTA_TIERS[QUOTA_TIERS.length - 1].quotaBytes, maxSnapshotBytes: MAX_SNAPSHOT_BYTES, maxInlineUploadBytes: MAX_INLINE_BYTES, uploadChunkBytes: UPLOAD_CHUNK_BYTES, tiers: QUOTA_TIERS }, 200, cors);
@@ -493,6 +578,7 @@ async function central(request, env, url, deps) {
     return json({ error: "not_found", message: "接口不存在。" }, 404, cors);
   } catch (e) {
     const safe = e?.safeCode;
+    if (safe && safe.startsWith("webdav")) { const statuses = { webdav_unauthorized: 401, webdav_not_found: 404, webdav_conflict: 409, webdav_locked: 423, webdav_rate_limited: 429, webdav_full: 507, webdav_unreachable: 502, webdav_upstream: 502 }; return json({ error: safe, message: e.message }, statuses[safe] || 502, cors); }
     if (safe) { const status = safe === "quota-exceeded" || safe === "shared-full" ? 409 : safe === "busy" ? 503 : safe === "too_large" ? 413 : safe === "bad_request" || safe === "weak_key" || safe === "bad_nickname" ? 400 : safe === "too_many_attempts" ? 429 : safe === "not-found" || safe === "file-not-found" ? 404 : safe === "forbidden" ? 403 : safe === "owner-not-connected" || safe === "owner-reauth" || safe === "not-configured" ? 503 : 502; return json({ error: safe, message: e.message }, status, cors); }
     return json({ error: "server_error", message: "共享云盘服务暂时不可用，请稍后重试。" }, 500, cors);
   }

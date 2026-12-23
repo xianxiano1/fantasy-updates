@@ -299,6 +299,41 @@ export async function unsealLink(link, sessionSecret) {
   }
 }
 
+// ---------- WebDAV 应用密码：加密为只由本 Worker 使用的中转凭据 ----------
+// 浏览器只保存此密文；上游应用密码不写日志、不进入错误响应。
+const WEBDAV_PREFIX = "fdw1";
+const WEBDAV_AAD = encoder.encode("fantasy-drive-oauth:webdav-credential:v1");
+async function deriveWebdavKey(sessionSecret) {
+  const bytes = await deriveDomainBytes(sessionSecret, "fantasy-drive-oauth:webdav-credential-aes-gcm:v1");
+  return crypto.subtle.importKey("raw", bytes, { name: "AES-GCM" }, false, ["encrypt", "decrypt"]);
+}
+export async function sealWebdavCredential(data, sessionSecret) {
+  if (!data || typeof data !== "object" || typeof data.username !== "string" || typeof data.password !== "string" || typeof data.base !== "string") throw new TypeError("Invalid WebDAV credential");
+  if (typeof sessionSecret !== "string" || sessionSecret.length === 0) throw new TypeError("Invalid sessionSecret");
+  const key = await deriveWebdavKey(sessionSecret);
+  const iv = randomBytes(12);
+  const ciphertext = new Uint8Array(await crypto.subtle.encrypt({ name: "AES-GCM", iv, additionalData: WEBDAV_AAD, tagLength: 128 }, key, encoder.encode(JSON.stringify(data))));
+  return WEBDAV_PREFIX + "." + bytesToBase64Url(iv) + "." + bytesToBase64Url(ciphertext);
+}
+export async function unsealWebdavCredential(link, sessionSecret) {
+  if (typeof link !== "string" || link.length === 0 || link.length > 16384 || typeof sessionSecret !== "string" || sessionSecret.length === 0) return null;
+  const match = /^fdw1\.([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)$/.exec(link);
+  if (!match) return null;
+  const iv = base64UrlToBytes(match[1]);
+  const ciphertext = base64UrlToBytes(match[2]);
+  if (!iv || iv.length !== 12 || !ciphertext || ciphertext.length < 16) return null;
+  try {
+    const key = await deriveWebdavKey(sessionSecret);
+    const plaintext = await crypto.subtle.decrypt({ name: "AES-GCM", iv, additionalData: WEBDAV_AAD, tagLength: 128 }, key, ciphertext);
+    const data = JSON.parse(decoder.decode(plaintext));
+    if (!data || typeof data !== "object" || Array.isArray(data)) return null;
+    if (data.v !== 1 || data.kind !== "webdav" || typeof data.base !== "string" || typeof data.username !== "string" || typeof data.password !== "string") return null;
+    return data;
+  } catch {
+    return null;
+  }
+}
+
 // ---------- 环境配置 ----------
 
 function isNonEmptyString(value) {
@@ -1111,9 +1146,9 @@ async function handleRequest(request, env) {
     return handleApi(request, env, route);
   }
 
-  if (route.startsWith("/v1/cloud/")) {
+  if (route.startsWith("/v1/cloud/") || route.startsWith("/v1/webdav/")) {
     return handleCentralRequest(request, env, url, {
-      readConfig, unsealLink, refreshAccessToken, getBearerToken, getCorsHeaders, jsonResponse,
+      readConfig, unsealLink, sealWebdavCredential, unsealWebdavCredential, refreshAccessToken, getBearerToken, getCorsHeaders, jsonResponse,
     });
   }
 
@@ -1129,7 +1164,7 @@ export default {
       const safeHeaders = {};
       try {
         const route = new URL(request.url).pathname;
-        if (route === "/v1/token" || route === "/v1/disconnect" || route.startsWith("/v1/cloud/")) {
+        if (route === "/v1/token" || route === "/v1/disconnect" || route.startsWith("/v1/cloud/") || route.startsWith("/v1/webdav/")) {
           Object.assign(safeHeaders, getCorsHeaders(request));
         }
       } catch {

@@ -1,15 +1,15 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-27**。
+当前预览包：**异界幻想 8.2.2.9exp-28**。
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【双模式云存档】保留玩家自有 Google Drive，新增房主共享 Drive：普通玩家领取顺序 UID，用只存加盐慢哈希的 KEY 持久登录，云端逐请求校验，不授权 Google；房主为独立高熵凭据的无限额度角色。存档在本机口令加密后以 8 MiB 分块存入房主 Drive 的「异界幻想 / UID 数字」独立文件夹；每份保留最新三份。国内用共享盘需稳定访问 Google Drive/Cloudflare 的 VPN/代理。
-- 【配额与昵称】每 UID 从 1 GiB 起，按原前台游玩时长逐档升至最高 30 GiB；旧本地历史先进入待核验池按服务端墙钟释放，不能一次修改本机时长刷满。已有公开统计昵称可自动或手动认领；公开榜加显示 (UID n)，不公开 KEY。
-- 【验证与边界】区域单元测试 41 项；真实最终前端经真实 Worker 与房主 Google Drive 验证注册、持久登录、加密分块上传 12,669,147 字节、下载解密预览、跨 UID 拒绝和界面删除，清理了合成快照及临时测试账号。未在真实 SillyTavern 或实体手机签收，详细边界见 [exp27 交接](handoff/v8.2.2.9exp-27/README.md)。
-- 详情见 [exp27 交接](handoff/v8.2.2.9exp-27/README.md)。世界书未改，无需重导；stable 未改。
+- 【用户设置与自动 UID】设置顶部新增「用户设置」，登录后直接看到自己的 UID、昵称、账号类型、额度与状态；「云存档」入口归到「存档与数据」。普通玩家注册由服务端顺序分配 UID，可自定义 KEY 和昵称；登录仍是数字 UID + KEY，房主用原凭证从同一个表单以 UID 0 登录。KEY 成功时只显示一次，不公开回显。
+- 【坚果云 / WebDAV】在用户设置选择坚果云或通用 WebDAV，填云盘账号与应用密码；Worker 验证后返回加密连接凭据，浏览器只保存密文，应用密码不存本机明文、不写 D1。加密存档可手动上传、列出、解密预览后确认恢复或删除；单份 WebDAV 加密信封上限 32 MiB。保留玩家自有 Google Drive、房主共享盘、专属配额、昵称和跨 UID 隔离。
+- 【实际状态与边界】Worker 已部署，最终前端经真实 Worker、D1 与房主 Google Drive 隔离验收 30/30 项（自动注册、持久登录、加密上传 1,335,811 字节、下载解密预览、跨 UID 拒绝、界面删除及 UID 0 普通登录）；临时测试数据已清理。A/B/C 硬门槛均对最终发布文件通过。**未用真实坚果云账号做线上端到端验收**；未在真实 SillyTavern 或实体手机签收。详见 [exp28 交接](handoff/v8.2.2.9exp-28/README.md)。
+- 以前预览版 exp27 的发放文件、频道历史和标签保留不动；stable 未改。世界书未改，无需重导。
 
 ## 许可证
 
@@ -74,12 +74,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-27/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-27/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-27/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-27/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-27/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-27)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-28/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.2.9exp-28/frontend.html)
+- [配套世界书](releases/v8.2.2.9exp-28/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-28/manifest.json)
+- [源码、构建与验证](handoff/v8.2.2.9exp-28/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-28)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 

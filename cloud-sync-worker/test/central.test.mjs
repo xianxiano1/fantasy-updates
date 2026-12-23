@@ -184,6 +184,28 @@ test("房主是独立高熵账号：普通 UID 不能绑定房主盘，房主额
   } finally { drive.restore(); }
 });
 
+test("UID 0：普通数字登录映射房主，注册仍从 1 发放，普通密钥不能冒用房主", async () => {
+  const { env, db } = await init(); const drive = driveMock();
+  try {
+    const wrong = await call(env, "/v1/cloud/status", { uid: 0, key: "wrong-owner-secret-012345678901234567890" }); assert.equal(wrong.status, 401);
+    const noHeader = await call(env, "/v1/cloud/status", { key: OWNER_KEY }); assert.equal(noHeader.status, 401);
+    const a = await register(env, "normal-player-key"); assert.equal(a.status, 201); assert.equal(a.data.uid, 1); assert.equal(a.data.role, "player");
+    const viaZero = await call(env, "/v1/cloud/register", { uid: 0, key: OWNER_KEY, body: { key: OWNER_KEY } }); assert.equal(viaZero.status, 201); assert.equal(viaZero.data.uid, 2);
+    const impostor = await call(env, "/v1/cloud/status", { uid: 0, key: "normal-player-key" }); assert.equal(impostor.status, 401);
+    const ordinaryAsZero = await call(env, "/v1/cloud/owner/activate", { uid: 0, key: "normal-player-key", body: { link: "fdsk1.bad.bad" } }); assert.equal(ordinaryAsZero.status, 401);
+    const ordinary = await call(env, "/v1/cloud/status", { uid: 1, key: "normal-player-key" }); assert.equal(ordinary.status, 200); assert.equal(ordinary.data.uid, 1); assert.equal(ordinary.data.role, "player"); assert.equal(ordinary.data.unlimited, false);
+    const before = await call(env, "/v1/cloud/status", { uid: 0, key: OWNER_KEY }); assert.equal(before.status, 200); assert.strictEqual(before.data.uid, 0); assert.strictEqual(before.data.unlimited, true); assert.strictEqual(before.data.quotaBytes, null); assert.equal(before.data.role, "owner");
+    const legacy = await call(env, "/v1/cloud/status", { uid: "owner", key: OWNER_KEY }); assert.equal(legacy.status, 200); assert.strictEqual(legacy.data.uid, 0);
+    const link = await sealLink(ownerLinkData, SESSION); const activated = await call(env, "/v1/cloud/owner/activate", { uid: 0, key: OWNER_KEY, body: { link } }); assert.equal(activated.status, 200); assert.equal(activated.data.ownerReady, true);
+    const up = await call(env, "/v1/cloud/upload", { uid: 0, key: OWNER_KEY, body: { archiveKey: archiveKey(), archiveName: "数字零房主存档", deviceId: device, envelopeText: envelope() } }); assert.equal(up.status, 201, JSON.stringify(up.data)); assert.strictEqual(up.data.usage.uid, 0); assert.strictEqual(up.data.usage.unlimited, true);
+    const dirs = [...drive.state.folders.values()]; assert.equal(dirs.filter(f => f.appProperties?.fantasySyncRole === "root").length, 1); assert.equal(dirs.filter(f => f.appProperties?.fantasySyncOwner === "owner").length, 1); assert.equal(dirs.some(f => f.appProperties?.fantasySyncOwner === "0" || f.appProperties?.fantasySyncOwner === "1"), false);
+    const ownerList = await call(env, "/v1/cloud/list", { uid: 0, key: OWNER_KEY, body: {} }); assert.equal(ownerList.status, 200); assert.equal(ownerList.data.files.length, 1); assert.equal(ownerList.data.files[0].appProperties.fdsArchiveName, "数字零房主存档"); assert.strictEqual(ownerList.data.usage.uid, 0);
+    const ordinaryList = await call(env, "/v1/cloud/list", { uid: 1, key: "normal-player-key", body: {} }); assert.equal(ordinaryList.status, 200); assert.equal(ordinaryList.data.files.length, 0); assert.equal(ordinaryList.data.usage.usedBytes, 0);
+    const ordinaryActivate = await call(env, "/v1/cloud/owner/activate", { uid: 1, key: "normal-player-key", body: { link } }); assert.equal(ordinaryActivate.status, 403);
+    const rows = db.raw.prepare("SELECT uid FROM players ORDER BY uid").all().map(r => Number(r.uid)); assert.deepEqual(rows, [1, 2]);
+  } finally { drive.restore(); }
+});
+
 test("共享快照：招募玩家密文写入房主盘、UID 隔离、列表/下载/删除与三份保留", async () => {
   const { env, db } = await init(); const a = await register(env, "player-a-long-key"); const b = await register(env, "player-b-long-key"); const A = { uid: 1, key: "player-a-long-key" }, B = { uid: 2, key: "player-b-long-key" }; const drive = driveMock();
   try {
