@@ -1,0 +1,332 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-25",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-23T10:20:45.865Z",
+  "executor": "Vibe Coder（DeepSeek Harness）",
+  "scope": "exp25 removes beat accounting and the per-round action-time budget from the opt-in torment battle experiment only. Actions settle in declared order with no beat cost or per-round count cap; damage, healing, MP, inventory, reaction counts, brace/focus, telegraphs, escalating hard-control resistance and ledgers remain. Hard control duration now counts the target next action items (one or two) rather than elapsed beats. No cloud sync was implemented. Evidence is synthetic/isolated; no real provider call, billing measurement, real SillyTavern or physical mobile acceptance.",
+  "releaseManifestSha256": "24c8635b1c6657266de7e41bd7c5b4948816babb95f3b3f3f92b3e5eec197968",
+  "frontendSha256": "faa801f976c5cf4aea19069800cde7a573bb49a5a137f9c7a35ba10f279024b5",
+  "htmlSha256": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+  "replaceStringSha256": "c3f0f59cc911098cacaabab7835d7e48e89a59a2bc0d1bd368548119dc6215d6",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "sourceArchiveSha256": "5d675a8c4b2f07d75b470a8860466073b08cc8b7afaf6e6ba60acb866efc0d11",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-25/README.md": "8ee2ee35f447bacb46ed2fe61aa45196e8decf96615e1407a6d5957b583d42c3",
+    "source-v8.2.2.9exp-25/SHA256SUMS": "e6e939e81b39f6f3dd72bcd7a17d95543ac2342030ecdf3d33a282641764a031",
+    "source-v8.2.2.9exp-25/build-from-parts.cjs": "818bf8bbdd1c08bfccebcc39c95e86ffa02579a9f08978216f8c2a8ea664c94f",
+    "source-v8.2.2.9exp-25/build_release.py": "beed5d75f2b9aba5657352278bf5f3df6fc92be020b772bc50c3dd2ae2c21d8f",
+    "source-v8.2.2.9exp-25/channels-exp.json": "48607370596133ef250f88c35bd8f8005b9e3f119a222a02b2f52a1fb05b9c25",
+    "source-v8.2.2.9exp-25/evidence/clean-rebuild.json": "f32bd6be398f2d2159c5aa916618e40212c866c8f6875337e3af02b9b75d9ddf",
+    "source-v8.2.2.9exp-25/evidence/exp25-pain-native.json": "d31b2f35f2515999c7039bb3666698268b43ff462a2f9ee48a253f8fa4d574f9",
+    "source-v8.2.2.9exp-25/evidence/exp25-pain-no-ticks.json": "1f66aa1a045ef341abfb700fe67d3810964924c694ad321a9de97b923ff9bbcf",
+    "source-v8.2.2.9exp-25/evidence/exp25-query-limits.json": "48e521dfa7d2d40a686d712aa07063cc5ad5e4fdcea9d736eb9909c8bedb0f13",
+    "source-v8.2.2.9exp-25/evidence/exp25-release-loader-cold.png": "56bee085debc529acf55423b6506634de865e791d78e16abf1573a340fa10831",
+    "source-v8.2.2.9exp-25/evidence/exp25-release-loader-hot.png": "56bee085debc529acf55423b6506634de865e791d78e16abf1573a340fa10831",
+    "source-v8.2.2.9exp-25/evidence/exp25-release-loader.json": "3768b51892fd43bc9befc82b2770b215b1df09da0888c8631870f5a1d6f832d6",
+    "source-v8.2.2.9exp-25/evidence/exp25-usage-telemetry.json": "70ace70a9526ce62062eafa895c8911b404af0d2a529ebdbd883e3ebb2bc5be1",
+    "source-v8.2.2.9exp-25/evidence/exp25-variable-budget.json": "e46eb8ce7d6b4f608097c6f1c85166c961eb52645cb66046317e9db47436f061",
+    "source-v8.2.2.9exp-25/evidence/exp25-variable-projection.json": "30811ea5456c6b98941bee954055323b390b3e99ea451e4c053e61c5bd81f19d",
+    "source-v8.2.2.9exp-25/evidence/self-updater-exp25-ui-details.json": "b585eb3ba6ef079c9f6352fcdb1092a85f1c998743ec1cafc53f0410c81d0f60",
+    "source-v8.2.2.9exp-25/evidence/self-updater-exp25-ui-installed.png": "10d01931e515b30bbb34afcc1bef88aa01de7aaced143579697b409c6220a3d6",
+    "source-v8.2.2.9exp-25/evidence/self-updater-exp25-ui-reopened.png": "eefd760b9e91c33350d34d09809450fa501498ad0af0ed9e6078a542605a57ec",
+    "source-v8.2.2.9exp-25/evidence/self-updater-exp25-ui-tampered.png": "2083ab790565db386af2c87fdc5a2a3559db388fb5d9970b538fcd721f41cd6d",
+    "source-v8.2.2.9exp-25/evidence/self-updater-exp25-ui.json": "f8e5cc3b0b81ec7646671e84568af693b4c6a10ef647e7f6cac86b72e66d4ab7",
+    "source-v8.2.2.9exp-25/evidence/updater-exp25-details.json": "1e0695945d2b375c6d2bddd44b698d74a8c29bac8dbbcb3ab58c900eef2dea58",
+    "source-v8.2.2.9exp-25/evidence/updater-exp25-installed.png": "73153c45255fcb8fb3d7296086a7e653b044de13dfdeb40433c7ab895837bc88",
+    "source-v8.2.2.9exp-25/evidence/updater-exp25-reopened.png": "851954b43149ce539a4be06580691b37bb2821f68ca84f4697879c38c3fe883e",
+    "source-v8.2.2.9exp-25/evidence/updater-exp25-tampered.png": "e109830df1d8ebd04b61dca869bfb3056f145553ac72c1c1465b582e8faa5f39",
+    "source-v8.2.2.9exp-25/evidence/updater-exp25.json": "1eea23e4bec8daf8e3727bc465e569aac215448a94a4364ada6ccf2f37499a86",
+    "source-v8.2.2.9exp-25/frontend-build-manifest.json": "3adec7d941babbcd4813132c6d2b3a1d72a9e967c3d7066522a0216e7ae54907",
+    "source-v8.2.2.9exp-25/frontend-loader-source.html": "b37682a7395036d4ac530af92fb0693b6777b85c31eea31900a16f118d85ef64",
+    "source-v8.2.2.9exp-25/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-25/frontend.html": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+    "source-v8.2.2.9exp-25/frontend.json": "faa801f976c5cf4aea19069800cde7a573bb49a5a137f9c7a35ba10f279024b5",
+    "source-v8.2.2.9exp-25/game-exp.html": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+    "source-v8.2.2.9exp-25/manifest.json": "24c8635b1c6657266de7e41bd7c5b4948816babb95f3b3f3f92b3e5eec197968",
+    "source-v8.2.2.9exp-25/readable-builder/markdown-safe.cjs": "70e11b86107b28bbf68baa743ac082235c5f335de4195f70d40a9153c83b1a30",
+    "source-v8.2.2.9exp-25/readable-builder/readable-frontend.cjs": "23150d8895733f724a45ae6c2fc3fa4deff3e9598640e5e21f61ae256163d684",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-25/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-25/readable-regex-metadata.json": "1c960e8cc9e78e3afa7c246e0f7bf431c82aaaedbcf9a26f18381bf178323cb8",
+    "source-v8.2.2.9exp-25/source/README.md": "cd6cf700a5447db2f43bcdc9ff983d337058d4ccecab2ddbac695251d252edfc",
+    "source-v8.2.2.9exp-25/source/head.html": "3ebe6f87bf27950c68b6d72556dca463c7f26f32ea0db3f9e774fe78595e6416",
+    "source-v8.2.2.9exp-25/source/main/01-bootstrap-prompts-and-storage.js": "d00a648a882f9865f4c716eeca71a0ace261c54771d9627f4a875c61c5b10414",
+    "source-v8.2.2.9exp-25/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-25/source/main/03-command-engine-api.js": "1043ffeda21a407e51b97e5eaa490ad5ad98790b0e1fd5e15bd443fdfaf24478",
+    "source-v8.2.2.9exp-25/source/main/04-generation-settlement-logic-config.js": "fb1911088e263db24b439d69efb046ccb2bb7630dd7b17cad3bc4b6460399659",
+    "source-v8.2.2.9exp-25/source/main/04b-lab-budget.js": "42b93883debc6e3a7a7a96b780f6a706f90b2c344889800d4079951a7deb4f26",
+    "source-v8.2.2.9exp-25/source/main/05-variable-logic-review.js": "068a7bcb99247dc1c890f59c8e5d3b8d6522fbbeb66758b78de40a296a2a9747",
+    "source-v8.2.2.9exp-25/source/main/06-listeners-details-regex.js": "2e27343ce920e7d205d0bf5668b81a541c5644f27ae6075d2a007e3b383069cb",
+    "source-v8.2.2.9exp-25/source/main/07-creation-catalog-map.js": "b667fc6ca9e9ea7d6a40412c2f21b4c09af58c935ad97a3b4224a558e5722c58",
+    "source-v8.2.2.9exp-25/source/main/08-game-ui-achievements.js": "d9cae6e3af678f4f60d4bc77e61e8ef341a284c2bf5fc1804457c1afd3b60ed1",
+    "source-v8.2.2.9exp-25/source/main/09-ux-prompt-module-api.js": "7b9e204baa473aaddfaa6195b467fab6aad21a86e5ed5bf2dfec2883ad91992f",
+    "source-v8.2.2.9exp-25/source/main/10-data-territory.js": "bd8c1f8ed7e7fc1744e972e5fba1db42bab44b13e680b17aee52e3796f07da19",
+    "source-v8.2.2.9exp-25/source/main/11-dialogue-multiplayer-custom-data.js": "0be5f741cad7cc5140fa0c668e1a80af63413a5c405bd0cbd99e837176cdbbaf",
+    "source-v8.2.2.9exp-25/source/main/12-combat-world-documents.js": "33b741339084e84e4c1520f20e52564a945a0661eda6b4fb0db4638b8550a727",
+    "source-v8.2.2.9exp-25/source/main/13-module-boot-ui-survival.js": "79044b5048933b307e23f4b98a8091a7aa6097bf14eabb4b77c97691097e90c2",
+    "source-v8.2.2.9exp-25/source/main/14-codex-map-settings-network.js": "3b79f2b05831c8d7bfff4289c3b872de554e5476749f6bbfd917f8c571d5eacb",
+    "source-v8.2.2.9exp-25/source/main/15-v81-ui-achievements-abilities.js": "9f6598e5f8daea974301c9bd3b64409033c374ae103ee89f323eed59b9ae184c",
+    "source-v8.2.2.9exp-25/source/main/16-v82-maps-import-scripts-music.js": "79e4583e908a0d2896c25c53e2b9e0f088ff8e09eeb526371bcd9fb3a6623ab9",
+    "source-v8.2.2.9exp-25/source/main/17-canon-search-summary.js": "a9b6a7b25b364af133de40c08fd82014fcc2a8b2eaa1168ceb6e8649d0d74363",
+    "source-v8.2.2.9exp-25/source/main/18-npc-images-relations.js": "a39e8b6313d3fc924d488d9c0b8f713915c9e399e504fa664b37c3dda0d8f764",
+    "source-v8.2.2.9exp-25/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-25/source/main/20-commands-init.js": "ebd8bb7c70df3caf46e6d1228638b6f7286f4261097a35d8061f7563166f5c26",
+    "source-v8.2.2.9exp-25/source/main/21-context-memory.js": "530edc333319322438fa9e9245a475db025a5ae1765cd79c8b1e37f08bdde09c",
+    "source-v8.2.2.9exp-25/source/main/22-world-dual-v831.js": "69d2654fbe5fd8d717873543d87b8629d8858a3d86b8feba2fa0bed6e2e24daf",
+    "source-v8.2.2.9exp-25/source/main/22a-world-json-repair-v841.js": "956c4eb32e2c9be2f008ba49e018ecbc6b68bb65540d89318b2af8ebe3e9d4a4",
+    "source-v8.2.2.9exp-25/source/main/23-world-events-v832.js": "2d34755932f369be4208e40e1fc0a550aab233004871a1f0d49593387d2c265c",
+    "source-v8.2.2.9exp-25/source/main/24-world-center-v832.js": "39906d106fc80fc6915cd3aa8d9d16806a28338fab9bb135e59e6728ff146784",
+    "source-v8.2.2.9exp-25/source/main/25-world-layers-v833.js": "8b12bb54c4f61e2b76effb70df69ae430cbe61d74a272e649a4c82d03b4e2619",
+    "source-v8.2.2.9exp-25/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-25/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-25/source/main/28-world-info-effects-v836.js": "cf873da1f2302acacf7c46616399285369cfc333f620fd868a1f262515b2b241",
+    "source-v8.2.2.9exp-25/source/main/29-living-world-v841.js": "b6f86ac1260b336dfaf4f9980379879cb7af61009fd8258ad6757fa6f32028e0",
+    "source-v8.2.2.9exp-25/source/main/30-exp17-lab-modules.js": "85da7486253adfbc51ef557b3f78f04cceaac94127fe4140bb3624e2fd8cb47e",
+    "source-v8.2.2.9exp-25/source/main/31-exp17-adapter.js": "a0ba21b6dde1f8ada58b855fe1ee50d1b79590b3907d11aaa1ef62cf6a148493",
+    "source-v8.2.2.9exp-25/source/parts.json": "a2cdbd12c8af3a529b0f1035a26da01f5db31e9be54a644201ecfe96f82a7c92",
+    "source-v8.2.2.9exp-25/source/tail.html": "e3eff6806444ace97296c82c7ab3a4df1ff754d3ae36d40aa3b768df60e24f53",
+    "source-v8.2.2.9exp-25/verification/exp25-handoff.cjs": "2f0c78e3bbd41cd73864a470366fff01abae125a7bbb98e0f085a9cb89211c74",
+    "source-v8.2.2.9exp-25/verification/exp25-release-loader-gate.cjs": "ae6175a8a25891000c38526570f38d76cd2b1fff8d8144d9af28e4bc34f217aa",
+    "source-v8.2.2.9exp-25/verification/exp25-release-updater-gate.cjs": "111a4cb1941bec153429108af50e688cc949b497885d127ecaaf2de16cd9033e",
+    "source-v8.2.2.9exp-25/verification/exp25-ui-self-updater-gate.cjs": "e187bbfca1ab32f84d3d8767eed8e4703e1df90f0ccf42f1563d6188a2e15caa",
+    "source-v8.2.2.9exp-25/verification/test-exp25-pain-native.cjs": "a41fd22674f603329290b693c9503c61398a72ae6e98110ea84e84c323bf4ec1",
+    "source-v8.2.2.9exp-25/verification/test-exp25-pain-no-ticks.cjs": "d03c70d0ec83d7125682e3e658601a937a236d0c5b146f0b6179ac4507ea21c1",
+    "source-v8.2.2.9exp-25/verification/test-exp25-query-limits.cjs": "7627996203a136d2709d227090d67706db68da700e68ce3786a1f0e1f7734303",
+    "source-v8.2.2.9exp-25/verification/test-exp25-usage-telemetry.cjs": "816b0474da2a393b1f9270cd07166f083915a835e7c1e5afd791d68d59837329",
+    "source-v8.2.2.9exp-25/verification/test-exp25-variable-budget.cjs": "e7cef559fc3e0eb0c0b31a65fcc2cf5b168d649883cb197ed03c099946e606af",
+    "source-v8.2.2.9exp-25/verification/test-exp25-variable-projection.cjs": "f424145ba2486d7f8ab54bee8ba426cc766791aab3ee3db021ccb709bca55cd1",
+    "source-v8.2.2.9exp-25/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "releaseNotesCount": 30,
+  "scriptName": "异界幻想 8.2.2.9exp-25",
+  "channelSha256": "48607370596133ef250f88c35bd8f8005b9e3f119a222a02b2f52a1fb05b9c25",
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "realProviderCalls": 0,
+  "realBillingVerified": false,
+  "userFormalArchiveWritten": false,
+  "publisherInformedAndAuthorizedPush": true,
+  "unverified": [
+    "未调用真实付费模型或真实计费服务；提示词与界面文案检查由本地合成裁决驱动，不证明真实模型一定遵守新规则，也不保证它不自行写出时间描述。",
+    "未在真实 SillyTavern 或实体手机上现场签收；A/B/C 均为隔离 Chromium、staged 最终包和模拟宿主/本地更新源。C 的 exp26 是独立派生的完整未发布测试目标，只证明 exp25 自带更新器能升级到它，不代表 exp26 已发布。",
+    "本版硬控以“接下来的行动项数”计，不是删除所有控制或反应限制；被硬控目标最多丢失后续一至两个行动窗口，连续控制仍会被抵抗。是否平衡或符合每种技能设定未由真实玩家对战验证。",
+    "只清理回显草稿中可识别的旧拍数措辞；未追溯重写历史聊天记录，也不为普通/简单战斗新增规则。除苦痛纯引擎、宿主集成和更新器硬门外，未重跑全部历史浏览器/地图/手机实验场景；exp24 的四项纯回归已在新源码重跑。",
+    "数据云同步尚不在本版内，没有后端、登录或跨设备同步。"
+  ],
+  "previousRelease": {
+    "version": "8.2.2.9exp-24",
+    "channel": "exp",
+    "channelSha256": "bed12c64e19c9a6fcd7677fa7aa86ada44b27e09e657d1b8c2323ddaa033dd6a",
+    "manifest": "releases/v8.2.2.9exp-24/manifest.json",
+    "manifestSha256": "9f86eb225e7bb8ed62224731b90e5e46ed698471add48a488acbc23487a2757d",
+    "frontendSha256": "ae39b394c5f31896c4f58db51e1e3e896f755285088218bc59d5222498593801",
+    "replaceStringSha256": "4b94b62d7d9e9f0fbaa377c9803d707531b887c1000d0a300f74f53408a54471"
+  },
+  "rollback": {
+    "channel": "channels/exp.json",
+    "release": "releases/v8.2.2.9exp-24",
+    "action": "将 exp 频道指回 exp24 并重装，或用更新器备份恢复 exp24；旧包、标签、世界书、stable 均未动。本版没有新的拍数持久化字段或存档表，回退不会把已经提交的战斗数值倒回。"
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-24",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp25-release-loader.json",
+      "reportSha256": "3768b51892fd43bc9befc82b2770b215b1df09da0888c8631870f5a1d6f832d6",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "artifact": "releases/v8.2.2.9exp-25/frontend.json",
+      "realSillyTavern": false
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp25.json",
+      "reportSha256": "1eea23e4bec8daf8e3727bc465e569aac215448a94a4364ada6ccf2f37499a86",
+      "details": "evidence/updater-exp25-details.json",
+      "detailsSha256": "1e0695945d2b375c6d2bddd44b698d74a8c29bac8dbbcb3ab58c900eef2dea58",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-24",
+      "toVersion": "8.2.2.9exp-25",
+      "otherRegexUnchanged": true,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp25-ui.json",
+      "reportSha256": "f8e5cc3b0b81ec7646671e84568af693b4c6a10ef647e7f6cac86b72e66d4ab7",
+      "details": "evidence/self-updater-exp25-ui-details.json",
+      "detailsSha256": "b585eb3ba6ef079c9f6352fcdb1092a85f1c998743ec1cafc53f0410c81d0f60",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-25",
+      "toVersion": "8.2.2.9exp-26",
+      "interfaceDriven": true,
+      "targetBuild": "build-8.2.2.9exp-26-test",
+      "targetFrontendSha256": "920abb42a27d69c8cf688df52a1b493dd8dda09fc4c99f0e12a500bf3ceaaa41",
+      "targetHtmlSha256": "9a65034fb479dacc4802bc1cfd57978fa785c791ec91c766e4c63d93350ca3b8",
+      "targetReplaceStringSha256": "49325f9ebdfbf2ca7820dcf75495a716b89e18207c298d734e44607677a3318a",
+      "published": false,
+      "realSillyTavern": false,
+      "realNetworkUsed": false
+    },
+    "painWithoutTicks": {
+      "passed": true,
+      "report": "evidence/exp25-pain-no-ticks.json",
+      "reportSha256": "1f66aa1a045ef341abfb700fe67d3810964924c694ad321a9de97b923ff9bbcf",
+      "cases": 23,
+      "assertions": 151,
+      "passedCases": 23,
+      "modelCalls": 0,
+      "realArchiveUsed": false,
+      "browserUsed": false
+    },
+    "painNativeIntegration": {
+      "passed": true,
+      "report": "evidence/exp25-pain-native.json",
+      "reportSha256": "d31b2f35f2515999c7039bb3666698268b43ff462a2f9ee48a253f8fa4d574f9",
+      "syntheticAdjudication": true,
+      "realProviderCalls": 0,
+      "pageErrors": 0,
+      "normalDamage": 6100,
+      "easyDamage": 6100,
+      "tormentDamage": 1650,
+      "sealedNormalHeavyActions": 2,
+      "promptNoBeats": true,
+      "panelNoBeats": true,
+      "frozenNoTicks": true,
+      "committedEnemyHp": "1350|3000",
+      "committedPlayerMp": "260|300",
+      "normalXp": "127"
+    },
+    "optInContextPureRegressions": {
+      "passed": true,
+      "queryChecks": 114,
+      "budgetChecks": 91,
+      "projectionChecks": 50,
+      "telemetryChecks": 31,
+      "realProviderCalls": 0,
+      "note": "Four pure exp24 suites rerun on exp25 source with only version/report names retargeted; no claim of new browser run for that feature."
+    },
+    "cleanRebuild": {
+      "ok": true,
+      "exitCode": 0,
+      "command": "python -X utf8 build_release.py",
+      "extractedFreshFromSourceArchive": true,
+      "allGeneratedByteIdentical": true,
+      "report": "evidence/clean-rebuild.json",
+      "files": {
+        "frontend.json": {
+          "byteIdentical": true,
+          "candidateSha256": "faa801f976c5cf4aea19069800cde7a573bb49a5a137f9c7a35ba10f279024b5",
+          "rebuiltSha256": "faa801f976c5cf4aea19069800cde7a573bb49a5a137f9c7a35ba10f279024b5",
+          "bytes": 2292687
+        },
+        "frontend.html": {
+          "byteIdentical": true,
+          "candidateSha256": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+          "rebuiltSha256": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+          "bytes": 6533578
+        },
+        "game-exp.html": {
+          "byteIdentical": true,
+          "candidateSha256": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+          "rebuiltSha256": "e6a4f08186c4357262abb070de0f23e8d87e21abd8a383b74fd66cd91c73f43f",
+          "bytes": 6533578
+        },
+        "manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "24c8635b1c6657266de7e41bd7c5b4948816babb95f3b3f3f92b3e5eec197968",
+          "rebuiltSha256": "24c8635b1c6657266de7e41bd7c5b4948816babb95f3b3f3f92b3e5eec197968",
+          "bytes": 16332
+        },
+        "channels-exp.json": {
+          "byteIdentical": true,
+          "candidateSha256": "48607370596133ef250f88c35bd8f8005b9e3f119a222a02b2f52a1fb05b9c25",
+          "rebuiltSha256": "48607370596133ef250f88c35bd8f8005b9e3f119a222a02b2f52a1fb05b9c25",
+          "bytes": 332
+        },
+        "frontend-loader-source.html": {
+          "byteIdentical": true,
+          "candidateSha256": "b37682a7395036d4ac530af92fb0693b6777b85c31eea31900a16f118d85ef64",
+          "rebuiltSha256": "b37682a7395036d4ac530af92fb0693b6777b85c31eea31900a16f118d85ef64",
+          "bytes": 2291975
+        },
+        "frontend-build-manifest.json": {
+          "byteIdentical": true,
+          "candidateSha256": "3adec7d941babbcd4813132c6d2b3a1d72a9e967c3d7066522a0216e7ae54907",
+          "rebuiltSha256": "3adec7d941babbcd4813132c6d2b3a1d72a9e967c3d7066522a0216e7ae54907",
+          "bytes": 614
+        },
+        "SHA256SUMS": {
+          "byteIdentical": true,
+          "candidateSha256": "e6e939e81b39f6f3dd72bcd7a17d95543ac2342030ecdf3d33a282641764a031",
+          "rebuiltSha256": "e6e939e81b39f6f3dd72bcd7a17d95543ac2342030ecdf3d33a282641764a031",
+          "bytes": 321
+        },
+        "worldbook.json": {
+          "byteIdentical": true,
+          "candidateSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "rebuiltSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+          "bytes": 224660
+        }
+      },
+      "tempDirectoryRemoved": true
+    }
+  },
+  "tests": [
+    {
+      "name": "exp25-pain-no-ticks",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-pain-no-ticks.json",
+      "sha256": "1f66aa1a045ef341abfb700fe67d3810964924c694ad321a9de97b923ff9bbcf"
+    },
+    {
+      "name": "exp25-pain-native",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-pain-native.json",
+      "sha256": "d31b2f35f2515999c7039bb3666698268b43ff462a2f9ee48a253f8fa4d574f9"
+    },
+    {
+      "name": "exp25-query-limits",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-query-limits.json",
+      "sha256": "48e521dfa7d2d40a686d712aa07063cc5ad5e4fdcea9d736eb9909c8bedb0f13"
+    },
+    {
+      "name": "exp25-variable-budget",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-variable-budget.json",
+      "sha256": "e46eb8ce7d6b4f608097c6f1c85166c961eb52645cb66046317e9db47436f061"
+    },
+    {
+      "name": "exp25-variable-projection",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-variable-projection.json",
+      "sha256": "30811ea5456c6b98941bee954055323b390b3e99ea451e4c053e61c5bd81f19d"
+    },
+    {
+      "name": "exp25-usage-telemetry",
+      "path": "source-v8.2.2.9exp-25/evidence/exp25-usage-telemetry.json",
+      "sha256": "70ace70a9526ce62062eafa895c8911b404af0d2a529ebdbd883e3ebb2bc5be1"
+    },
+    {
+      "name": "exp25-clean-rebuild",
+      "path": "source-v8.2.2.9exp-25/evidence/clean-rebuild.json",
+      "sha256": "f32bd6be398f2d2159c5aa916618e40212c866c8f6875337e3af02b9b75d9ddf"
+    }
+  ]
+}
