@@ -1,0 +1,270 @@
+{
+  "schema": "fantasy-handoff-v4",
+  "version": "8.2.2.9exp-30",
+  "channel": "exp",
+  "passed": true,
+  "checkedAtUTC": "2026-12-27T06:39:46.856Z",
+  "executor": "Vibe Coder（Antigravity）",
+  "scope": "exp30 consolidates exp29 background cloud upload & 11 P1 / 8 P2 bugfix waves and adds frontend peripheral fault isolation (v830ModuleGuard), declarative WEBDAV_PRESETS, module-level v830DriveSync.reload(), and independent fail-open channels/features.json remote flags. Live cloud-sync-worker, snapshot-statistics.py, worldbook, and stable unchanged.",
+  "scriptName": "异界幻想 8.2.2.9exp-30",
+  "releaseNotesCount": 30,
+  "releaseManifestSha256": "8dc464d0c8a8f83d96813d690daa65be722928e1a7fbd5503620198ac64a9df9",
+  "frontendSha256": "eb033d2bdc2ed69a5307439cbe60e35095ea268588de056bda458178766bd02c",
+  "htmlSha256": "850d16be3a755709c1bb372478cdc5d528ebfebf553d869907267ea30e233147",
+  "replaceStringSha256": "861ef9a77f3372f1cc8761c7dae5cba13042344e4d77e3d5ce3ca4b95908fa3e",
+  "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
+  "channelSha256": "2046fb067fa785a10cd7f2e7a12884c63bd05b91d1008a0bcd6ce0d21ffc8988",
+  "featuresChannelSha256": "83f8535c0f82f39f1adeecf12597fb1d489d578b6ac83f374b52de16890e9c2e",
+  "sourceArchiveSha256": "c92a6b073a9b82cda9921f7feb6c2b5b094af3cd2eae781c26b8b2a9ac5703cd",
+  "sourceFiles": {
+    "source-v8.2.2.9exp-30/SHA256SUMS": "976a82191e5f9ba751e30a11af172683b63fd0801fd8b68da4e36460794cbe89",
+    "source-v8.2.2.9exp-30/build-from-parts.cjs": "5a8201d5318d7a1d4c7645476e2c728de669cddabd2131a9a66c2d2959848c2a",
+    "source-v8.2.2.9exp-30/build_release.py": "f00b0f191626aeb35c6dd28e1bd60f6447a2a5868740c2144ed3d6181623c275",
+    "source-v8.2.2.9exp-30/channels-exp.json": "2046fb067fa785a10cd7f2e7a12884c63bd05b91d1008a0bcd6ce0d21ffc8988",
+    "source-v8.2.2.9exp-30/channels-features.json": "83f8535c0f82f39f1adeecf12597fb1d489d578b6ac83f374b52de16890e9c2e",
+    "source-v8.2.2.9exp-30/evidence/clean-rebuild.json": "624306755f56673b8ed421af0ec9aced0acb6f5096065edd144f9fb419aaa59d",
+    "source-v8.2.2.9exp-30/evidence/exp30-release-loader-cold.png": "7dfd5126bd6e3e0084effef3ad4301529bdd18b3872fbceae0dfa4a089c20ee2",
+    "source-v8.2.2.9exp-30/evidence/exp30-release-loader-hot.png": "7dfd5126bd6e3e0084effef3ad4301529bdd18b3872fbceae0dfa4a089c20ee2",
+    "source-v8.2.2.9exp-30/evidence/exp30-release-loader-mobile.png": "2b01a621708d65ecc9b0bfe5324b6d09e8114249b6146dca5da7618eab867ced",
+    "source-v8.2.2.9exp-30/evidence/exp30-release-loader.json": "ce007297f41e9053ed6fe0d8d5cafa1a827910fcde1496159ee39b43d836255d",
+    "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-details.json": "828b3e150bcc1bd3aaf0f835e9742302ee116ea525cda7227d8253673a4d2c64",
+    "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-installed.png": "d1dc149e83a058b79b6ee5c899b8c25c52b318cee415fc743f47bde7ccee95c8",
+    "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-reopened.png": "8bb47136d0d7b6fc3c4a707fee7c3e1ff124449205c6d0e97cde1f1b0ead98ab",
+    "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-tampered.png": "9ba9f3e1c287e9b8e2ae05fe5850ba84ad405d2b5d5bad214e1ad46644a31744",
+    "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui.json": "f3bee2d3b0138813f21e0ebfca0a07b82013b5d6df7677b4e6471012a0ed8c3f",
+    "source-v8.2.2.9exp-30/evidence/updater-exp30-details.json": "a7b32df45f61122c8b24fa8a4339e14b3bf286ccbf1fe6570f937363d1782c2f",
+    "source-v8.2.2.9exp-30/evidence/updater-exp30-installed.png": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7",
+    "source-v8.2.2.9exp-30/evidence/updater-exp30-reopened.png": "7c2d8fcb32ae105366ac682361189e8d4fb1989b7a49ed25f83c3a0423eaa299",
+    "source-v8.2.2.9exp-30/evidence/updater-exp30-tampered.png": "1054b4b63ba8d8ae22dad261021a81a91f80d8620b47740ba3ff9b4a82d9162d",
+    "source-v8.2.2.9exp-30/evidence/updater-exp30.json": "08f8bed852469f87d7a24725a4df1fc86c161573f62b8a8f2a605233b896b416",
+    "source-v8.2.2.9exp-30/frontend-build-manifest.json": "23287fd746894cbdd27c118d4611a968941cda864e97f2aaa180a61e06867033",
+    "source-v8.2.2.9exp-30/frontend-loader-source.html": "421d2a7df22646d58d0b88e05a06e4b779bd74468bdabc73e4ce9547f69a19be",
+    "source-v8.2.2.9exp-30/frontend-loader-template.html": "8f5a986ff031625a868cf2de88a15bda988c0a97d1ce4d338bffcd6f32a2a876",
+    "source-v8.2.2.9exp-30/frontend.html": "850d16be3a755709c1bb372478cdc5d528ebfebf553d869907267ea30e233147",
+    "source-v8.2.2.9exp-30/frontend.json": "eb033d2bdc2ed69a5307439cbe60e35095ea268588de056bda458178766bd02c",
+    "source-v8.2.2.9exp-30/game-exp.html": "850d16be3a755709c1bb372478cdc5d528ebfebf553d869907267ea30e233147",
+    "source-v8.2.2.9exp-30/manifest.json": "8dc464d0c8a8f83d96813d690daa65be722928e1a7fbd5503620198ac64a9df9",
+    "source-v8.2.2.9exp-30/readable-builder/markdown-safe.cjs": "d0c7bbfd4f4de39a73fa226554589733d437cf79a62c8cd1b9331c66566d4caa",
+    "source-v8.2.2.9exp-30/readable-builder/readable-frontend.cjs": "123505ec345ef95cfbe4cc67d6f3e718e296bf132c893cd150222fbe01685b6d",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/acorn/LICENSE": "76a876cf886ff9be2a8b5e2e86514fed06223c8c9f0c1e9ee9606e93841e00b7",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/acorn/acorn.js": "2261c5f0e4abe860e889dfc67081683a4ba4d27deb7f4cbc8ad06a1b7fdd510c",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/decode.js": "40dc92b31b1bcdebc537607db1ea05c6788586a2c6b128d54d2557a7d529aec6",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/decode_codepoint.js": "353d795ba2d5122db249498a1d04ec47271bf39facf732cf1c0e9c12c2f3fb83",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/encode.js": "9f12a86e9cb0f3f86e8b2dde36e81fe950efce94d47add0b627c9f765319d381",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/escape.js": "4577d8d88666f89232f19ca0e989318a02521373ef900cbec3abb055360897b8",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/generated/decode-data-html.js": "ab101d8fe05c8ab8d87260d073b839fe7db39a34d8dbb1a1f316585c9a393730",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/generated/decode-data-xml.js": "df2b60bce1de9276201f1a3e42a12c60553f812685c5fe190dc46489f4bcaccd",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/generated/encode-html.js": "729d927ec33d872cb2a7323e7e521711b11552f9cc9d7a2ad81a567b2261be71",
+    "source-v8.2.2.9exp-30/readable-builder/third-party/entities/lib/index.js": "da5c4857d419965b32a58c137e07267ec0170235cd7a903df8f4e8f778344dad",
+    "source-v8.2.2.9exp-30/readable-regex-metadata.json": "8f2a24b7d18070232f44dec837ef1c6060bab0626f258c8cb4b56cf5d1c382eb",
+    "source-v8.2.2.9exp-30/release-notes.json": "7d8c6c491e38401cb396cf9caf7f92fe75eccd98de5918f433e0491d62dc8a84",
+    "source-v8.2.2.9exp-30/source/README.md": "54f050ef268d902077fcfc4d16ee64d6efc10b65a1ba734e672c72e1317b959d",
+    "source-v8.2.2.9exp-30/source/head.html": "7346483f586d973c7581f43863a0e09173db603f4cf14a98c9983defdb4dbd48",
+    "source-v8.2.2.9exp-30/source/main/01-bootstrap-prompts-and-storage.js": "fb4321fb8936da2644ebdfd1c3c2931f29cb4e43125c1a33cb9226ad5829fb80",
+    "source-v8.2.2.9exp-30/source/main/02-diagnostics-render-stats.js": "8e3586a02a9c79a12b551ee843bf7f3070df07bff0c1e5b00f9e015933026b6e",
+    "source-v8.2.2.9exp-30/source/main/03-command-engine-api.js": "a0b9d7a48b04c99a70cd576e6f8537e42f8a94c9c28a951c30eae44b24f4b77c",
+    "source-v8.2.2.9exp-30/source/main/04-generation-settlement-logic-config.js": "a3b9c8d073142c4eae781a89717c5cce81d740e7c839bf2c9e8f5965ab4b7c63",
+    "source-v8.2.2.9exp-30/source/main/04b-lab-budget.js": "1b347ee73e9c921a85c56414fb47fc00e1b249387b58d323fa64672b59bbfebf",
+    "source-v8.2.2.9exp-30/source/main/05-variable-logic-review.js": "c42fc24375c065875bf02962b90202b5156c6d63a939cba426689092b7772bd2",
+    "source-v8.2.2.9exp-30/source/main/06-listeners-details-regex.js": "2f8a7eaf76c1507ea8f75ae100ccd38daec748cc1307fcf8180afeb924b7f284",
+    "source-v8.2.2.9exp-30/source/main/07-creation-catalog-map.js": "cbd94da0545b98fd5811164dc492a02b784dc027e2fac39d201308863330f03c",
+    "source-v8.2.2.9exp-30/source/main/08-game-ui-achievements.js": "47aaba217fa543dff0dab1977d6b69f8bc8aaa2636422f6585212fac859652c6",
+    "source-v8.2.2.9exp-30/source/main/09-ux-prompt-module-api.js": "a30d89d3ef919d5e5e31aa56e61287cbf54f507f8534200627ff61dc7dbf1dc1",
+    "source-v8.2.2.9exp-30/source/main/10-data-territory.js": "c5670f6dd6f5e2fb78dd2ecdaea8f778f746e67d6bfc75856ef19bf69ec89afe",
+    "source-v8.2.2.9exp-30/source/main/11-dialogue-multiplayer-custom-data.js": "481f38e91b48401c9753910ca53caed22ad63b791e160b95d0a4d6d293a6a7fe",
+    "source-v8.2.2.9exp-30/source/main/12-combat-world-documents.js": "21248a51520c107c269d11e841949a8c72f82750d4c4cf4ee38854f8011a1461",
+    "source-v8.2.2.9exp-30/source/main/13-module-boot-ui-survival.js": "67bfedb35ca08aa07037bb4cd54eb40de32b2ea66e6fb2c1cf7df81dda396f18",
+    "source-v8.2.2.9exp-30/source/main/14-codex-map-settings-network.js": "9b6dd995a32c51d7ea992dc64f7cc3ceb492141ba611b7a34b7d1b8d020e2380",
+    "source-v8.2.2.9exp-30/source/main/15-v81-ui-achievements-abilities.js": "f5ab3a2b42a0dda9407c332e055578f513e9fa72bd2566b5b0979aa7a3ab05d3",
+    "source-v8.2.2.9exp-30/source/main/16-v82-maps-import-scripts-music.js": "3e83ea2d277955c8f3ad9896077cbcd45162981aa6d22695c9ca0a191dfedf79",
+    "source-v8.2.2.9exp-30/source/main/17-canon-search-summary.js": "3ce08a317373121adffb221c9162b58b5e67612e355c645f2d9103e3c64e631a",
+    "source-v8.2.2.9exp-30/source/main/18-npc-images-relations.js": "8bb578071f319a11450b5eddf408e68d023d315be90a2d9e174db65de44aa443",
+    "source-v8.2.2.9exp-30/source/main/19-roster.js": "b86df0a5f259a8a8b02a01e0734c05de4a84d7c717c6708c9a23cbcba53c05c6",
+    "source-v8.2.2.9exp-30/source/main/20-commands-init.js": "32a92cd146f184fca9f251c869a8ff52d9182d89866a7dd1cf441de03f014474",
+    "source-v8.2.2.9exp-30/source/main/21-context-memory.js": "01f7c66392779fb81e1b345f87840fcf3b1b0229033ca57ea176ec10b5a3de11",
+    "source-v8.2.2.9exp-30/source/main/22-world-dual-v831.js": "45895b0dbbf01ddc70c4f3d82e1ad456dc52dd1714c39267062b4c8eabc76338",
+    "source-v8.2.2.9exp-30/source/main/22a-world-json-repair-v841.js": "74204174ad6ac8cd2fbae8b7e0618dd1f76003581564471c8c4e2068c5ae5d80",
+    "source-v8.2.2.9exp-30/source/main/23-world-events-v832.js": "d6fb3a4bc89c2b531dc8d5719e2e03998a1a05a57bdbd86a2405160594aab219",
+    "source-v8.2.2.9exp-30/source/main/24-world-center-v832.js": "204adbd03497cdad7954899463e89587735dd03c23e432a9d1d0bdce5bc09833",
+    "source-v8.2.2.9exp-30/source/main/25-world-layers-v833.js": "fb14c8d405e5675ea0006828c4654746d8532844e2fa576f9336f2dda91284a7",
+    "source-v8.2.2.9exp-30/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
+    "source-v8.2.2.9exp-30/source/main/27-world-powers-v836.js": "8f8d5a848920bd2c1e73d5df8b3e2dd1d9879d5e986681f5837b2e43a22b5bda",
+    "source-v8.2.2.9exp-30/source/main/28-world-info-effects-v836.js": "6801df825250bea7110e350d4c17febcbda6e4b246b13fb37365818d89d1478b",
+    "source-v8.2.2.9exp-30/source/main/29-living-world-v841.js": "dbc2e8ca83c75c7fea44d6d9e824f7f24928c3177275f076c6e04569b7e032ef",
+    "source-v8.2.2.9exp-30/source/main/30-exp17-lab-modules.js": "909985b89247932e759598c2bc01aaee14c9578115c6753aa76e10b5fc765719",
+    "source-v8.2.2.9exp-30/source/main/31-exp17-adapter.js": "2e9a9c3aa8a4ef68721e5e6f11da6e3951bf4fcc1fd8d12801bce5b9912b78e3",
+    "source-v8.2.2.9exp-30/source/main/32-drive-sync-core.js": "15b5f6b87b6c6060368475f922c5aa416619631b65f6ab1878680354f805ee03",
+    "source-v8.2.2.9exp-30/source/main/32b-drive-upload-task.js": "9a6c7c3b0d531746af5c625efab7191b4561a4d63b83b1966e01bb80d1dcb2d4",
+    "source-v8.2.2.9exp-30/source/main/33-drive-sync-ui.js": "fcefac2c9b4e6dc92f6df9cc666dc00dd3dcadb1401c4c9317c0faef5c2b9706",
+    "source-v8.2.2.9exp-30/source/parts.json": "3a98c100a52ab6bbfa7f317509e10d2bdfa52d1cbce8084cc6031b63efa0371c",
+    "source-v8.2.2.9exp-30/source/tail.html": "1211c1def5a863de02933a0f937fb7876fb76ef2439e3e81ee5d49187b457bde",
+    "source-v8.2.2.9exp-30/verification/exp30-fault-isolation.cjs": "38f9a498e8d7c56ff40a841f3e2157a4992acf66032f6d5347acd0d7c70a52ad",
+    "source-v8.2.2.9exp-30/verification/exp30-hygiene.cjs": "1015ff964d2c6e393fcac15e07421dc5fd98ec4ff151efc7321420be1df27188",
+    "source-v8.2.2.9exp-30/verification/exp30-package.py": "522a8dadf5330ca5607ceb5b6dfce4aba2d5c1b8e8d0f27f57b7fc37c2de35db",
+    "source-v8.2.2.9exp-30/verification/exp30-release-loader-gate.cjs": "b9325fc0dd853069a0c31d62dc2343bf79b512ba82a5778f7f47c47ded26c905",
+    "source-v8.2.2.9exp-30/verification/exp30-release-updater-gate.cjs": "79735af2e78794405e4ad925b91f29d3717e3069a2f86aa39fea0d4cd51ec10c",
+    "source-v8.2.2.9exp-30/verification/exp30-sync-config-flags.cjs": "df35342bdf0d98537089b9163f9caf8746be50d8ad186abb304aa97c25fc6a7b",
+    "source-v8.2.2.9exp-30/verification/exp30-ui-self-updater-gate.cjs": "2e9fb5621f8361b9c1307e7c78875d2b1b041369eda4006ccf381aca2b857024",
+    "source-v8.2.2.9exp-30/verification/exp30-worker-modules.cjs": "9a68af275f9130417ff3a5d968622a217c23cac1f0c5f89eac0c0751e4485f08",
+    "source-v8.2.2.9exp-30/verification/features-example.json": "83f8535c0f82f39f1adeecf12597fb1d489d578b6ac83f374b52de16890e9c2e",
+    "source-v8.2.2.9exp-30/verification/sync-parts-and-verify.cjs": "85b1972c2dbd85522f28ead9001f0b897b1caf915129567c1661f06a26f4129c",
+    "source-v8.2.2.9exp-30/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+  },
+  "realSillyTavernVerified": false,
+  "physicalMobileVerified": false,
+  "emulatedMobileViewportVerified": true,
+  "publisherInformedAndAuthorizedPush": true,
+  "realProviderCalls": 0,
+  "realArchiveUsed": false,
+  "localRegressionSuitesPassed": 25,
+  "localRegressionSuitesTotal": 25,
+  "previousRelease": {
+    "version": "8.2.2.9exp-28",
+    "channel": "exp",
+    "manifest": "releases/v8.2.2.9exp-28/manifest.json",
+    "manifestSha256": "23268345ab01672047bb42c080993c5e4bbcdad9015ed36b8992d8dfd5cf4b26",
+    "frontendSha256": "199d5189d099e425dfeffed2012a60b593acf602af010054faa5d7447812b214"
+  },
+  "checks": {
+    "worldbookCompatibility": {
+      "passed": true,
+      "unchangedFrom": "8.2.2.9exp-28",
+      "sha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
+    },
+    "releaseLoader": {
+      "passed": true,
+      "report": "evidence/exp30-release-loader.json",
+      "reportSha256": "ce007297f41e9053ed6fe0d8d5cafa1a827910fcde1496159ee39b43d836255d",
+      "coldReady": true,
+      "hotReadyFromCache": true,
+      "pageErrors": 0,
+      "artifact": "releases/v8.2.2.9exp-30/frontend.json",
+      "realSillyTavern": false,
+      "mobileViewport": {
+        "width": 390,
+        "height": 844,
+        "emulated": true,
+        "ready": true,
+        "horizontalOverflow": false
+      }
+    },
+    "updater": {
+      "passed": true,
+      "report": "evidence/updater-exp30.json",
+      "reportSha256": "08f8bed852469f87d7a24725a4df1fc86c161573f62b8a8f2a605233b896b416",
+      "details": "evidence/updater-exp30-details.json",
+      "detailsSha256": "a7b32df45f61122c8b24fa8a4339e14b3bf286ccbf1fe6570f937363d1782c2f",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-28",
+      "toVersion": "8.2.2.9exp-30",
+      "otherRegexUnchanged": true,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "selfUpdater": {
+      "passed": true,
+      "report": "evidence/self-updater-exp30-ui.json",
+      "reportSha256": "f3bee2d3b0138813f21e0ebfca0a07b82013b5d6df7677b4e6471012a0ed8c3f",
+      "details": "evidence/self-updater-exp30-ui-details.json",
+      "detailsSha256": "828b3e150bcc1bd3aaf0f835e9742302ee116ea525cda7227d8253673a4d2c64",
+      "passedChecks": 23,
+      "totalChecks": 23,
+      "fromVersion": "8.2.2.9exp-30",
+      "toVersion": "8.2.2.9exp-31",
+      "targetFrontendSha256": "278719cc86e29ff37b497a2e9fedf5010a6c8e382224fd503a69b0611ed6f6bf",
+      "targetHtmlSha256": "74be3c75f7b1eb6b4f7d2565d46061fdc1b83e1e0e10c3c92c21771299b2e851",
+      "targetReplaceStringSha256": "f37b78462c2a293007a71c4ae53199a30c95b12e1742ccb2af3db629648114ec",
+      "interfaceDriven": true,
+      "published": false,
+      "realNetworkUsed": false,
+      "realSillyTavern": false
+    },
+    "cleanRebuild": {
+      "passed": true,
+      "report": "evidence/clean-rebuild.json",
+      "reportSha256": "624306755f56673b8ed421af0ec9aced0acb6f5096065edd144f9fb419aaa59d",
+      "allGeneratedByteIdentical": true,
+      "tempDirectoryRemoved": true
+    }
+  },
+  "tests": [
+    {
+      "name": "clean-rebuild",
+      "path": "source-v8.2.2.9exp-30/evidence/clean-rebuild.json",
+      "sha256": "624306755f56673b8ed421af0ec9aced0acb6f5096065edd144f9fb419aaa59d"
+    },
+    {
+      "name": "exp30-release-loader-cold",
+      "path": "source-v8.2.2.9exp-30/evidence/exp30-release-loader-cold.png",
+      "sha256": "7dfd5126bd6e3e0084effef3ad4301529bdd18b3872fbceae0dfa4a089c20ee2"
+    },
+    {
+      "name": "exp30-release-loader-hot",
+      "path": "source-v8.2.2.9exp-30/evidence/exp30-release-loader-hot.png",
+      "sha256": "7dfd5126bd6e3e0084effef3ad4301529bdd18b3872fbceae0dfa4a089c20ee2"
+    },
+    {
+      "name": "exp30-release-loader-mobile",
+      "path": "source-v8.2.2.9exp-30/evidence/exp30-release-loader-mobile.png",
+      "sha256": "2b01a621708d65ecc9b0bfe5324b6d09e8114249b6146dca5da7618eab867ced"
+    },
+    {
+      "name": "exp30-release-loader",
+      "path": "source-v8.2.2.9exp-30/evidence/exp30-release-loader.json",
+      "sha256": "ce007297f41e9053ed6fe0d8d5cafa1a827910fcde1496159ee39b43d836255d"
+    },
+    {
+      "name": "self-updater-exp30-ui-details",
+      "path": "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-details.json",
+      "sha256": "828b3e150bcc1bd3aaf0f835e9742302ee116ea525cda7227d8253673a4d2c64"
+    },
+    {
+      "name": "self-updater-exp30-ui-installed",
+      "path": "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-installed.png",
+      "sha256": "d1dc149e83a058b79b6ee5c899b8c25c52b318cee415fc743f47bde7ccee95c8"
+    },
+    {
+      "name": "self-updater-exp30-ui-reopened",
+      "path": "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-reopened.png",
+      "sha256": "8bb47136d0d7b6fc3c4a707fee7c3e1ff124449205c6d0e97cde1f1b0ead98ab"
+    },
+    {
+      "name": "self-updater-exp30-ui-tampered",
+      "path": "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui-tampered.png",
+      "sha256": "9ba9f3e1c287e9b8e2ae05fe5850ba84ad405d2b5d5bad214e1ad46644a31744"
+    },
+    {
+      "name": "self-updater-exp30-ui",
+      "path": "source-v8.2.2.9exp-30/evidence/self-updater-exp30-ui.json",
+      "sha256": "f3bee2d3b0138813f21e0ebfca0a07b82013b5d6df7677b4e6471012a0ed8c3f"
+    },
+    {
+      "name": "updater-exp30-details",
+      "path": "source-v8.2.2.9exp-30/evidence/updater-exp30-details.json",
+      "sha256": "a7b32df45f61122c8b24fa8a4339e14b3bf286ccbf1fe6570f937363d1782c2f"
+    },
+    {
+      "name": "updater-exp30-installed",
+      "path": "source-v8.2.2.9exp-30/evidence/updater-exp30-installed.png",
+      "sha256": "5a3b497d93713de79b3b17afc2f250466f43fcc44c3ddc00049fd7433706bca7"
+    },
+    {
+      "name": "updater-exp30-reopened",
+      "path": "source-v8.2.2.9exp-30/evidence/updater-exp30-reopened.png",
+      "sha256": "7c2d8fcb32ae105366ac682361189e8d4fb1989b7a49ed25f83c3a0423eaa299"
+    },
+    {
+      "name": "updater-exp30-tampered",
+      "path": "source-v8.2.2.9exp-30/evidence/updater-exp30-tampered.png",
+      "sha256": "1054b4b63ba8d8ae22dad261021a81a91f80d8620b47740ba3ff9b4a82d9162d"
+    },
+    {
+      "name": "updater-exp30",
+      "path": "source-v8.2.2.9exp-30/evidence/updater-exp30.json",
+      "sha256": "08f8bed852469f87d7a24725a4df1fc86c161573f62b8a8f2a605233b896b416"
+    }
+  ]
+}
