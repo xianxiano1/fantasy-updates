@@ -1,15 +1,16 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-30**。
+当前预览包：**异界幻想 8.2.2.9exp-32**。
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【架构解耦与故障隔离】前端新增外围模块熔断壳 `v830ModuleGuard`，把云同步、游玩时长/排行榜与自定义脚本扩展隔离在独立异常捕获和超时保护内，外围异常不阻断游戏启动或本地存档。WebDAV 与坚果云改为声明式预设配置 `WEBDAV_PRESETS`；云同步新增模块级 `v830DriveSync.reload()`，无需整页刷新即可清理状态并重载；远程功能开关独立读取 [channels/features.json](channels/features.json) 并默认故障开放。
-- 【云存档后台上传与稳定性修复（合入 exp29 改动）】上传中可收起云存档面板继续游玩，浮窗查看进度、估算速度与阶段耗时，支持的浏览器优先使用原生编码减少大存档准备等待；并合入 11 项 P1 与 8 波高价值 P2 缺陷修复。
-- 【实际状态与边界】本地 25/25 套回归测试与硬门槛 A/B/C 均对最终发布文件通过（A 冷/热启动与 390×844 零溢出 0 报错；B `exp28` 真实旧包升级至 `exp30` 23/23；C `exp30` 自带界面更新器升级至 `exp31` 测试构建 23/23；干净目录重建逐字节一致）。**未在真实 SillyTavern 或实体手机签收**；本版未改动线上 Worker、世界书与 `channels/stable.json`。详见 [exp30 交接](handoff/v8.2.2.9exp-30/README.md)。
-- 以前预览版 exp28 的发放文件、频道历史和标签保留不动；stable 未改。世界书未改，无需重导。
+- 【全能规则自定义与提示词多方案】原生升级内置提示词管理器支持多套方案、统一草稿与按存档绑定；自定义规则修复自定义属性保留并新增「高级选项」一站式自定义 HP/MP 资源名与显隐、多币种换算、等级/境界开关、世界观备注与 JSON 导入导出，配合规则切换迁移预览与 5 次撤回。
+- 【10 阶+无限自定义技能阶位与全等级段特效】默认数字技能阶位提升至最高 10 阶（可调 0–20），并支持在数字阶位之外无限追加自定义阶位（如超位魔法、世界级）；玩家与 NPC 栏全等级段启用 8 档渐进视觉特效（含降级适配），且内置 AI 提示词实时同步所有自定义规则。
+- 【社区高优修复与 60 秒应急救援】修复 7 天自动清理 NPC 误删亲属（补全玩家名/别名/占位变量与新版关系图谱）；世界推演新增隐藏正则/三段式正文过滤开关（默认开启）；外层加载壳新增 60 秒安全模式应急救援（支持清缓存、回滚、SHA-256 校验安全在线更新与存档导出，正常启动后静默卸载）。
+- 【实际状态与边界】本地 **31/31 套**回归测试与硬门槛 A/B/C 均对最终发布文件通过（A 冷/热启动与 390×844 零溢出 0 报错；B `exp30` 真实旧包升级至 `exp32` 23/23；C `exp32` 自带界面更新器升级至 `exp33` 测试构建 23/23；干净目录重建逐字节一致）。**未在真实 SillyTavern 或实体手机签收**；本版未改动线上 Worker、世界书与 `channels/stable.json`。详见 [exp32 交接](handoff/v8.2.2.9exp-32/README.md)。
+- 以前预览版 exp30 及更早版本的发放文件、频道历史和标签保留不动；stable 未改。世界书未改，无需重导。
 
 ## 许可证
 
@@ -74,12 +75,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-30/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-30/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-30/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-30/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-30/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-30)
+- [完整前端正则 JSON](releases/v8.2.2.9exp-32/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.2.9exp-32/frontend.html)
+- [配套世界书](releases/v8.2.2.9exp-32/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-32/manifest.json)
+- [源码、构建与验证](handoff/v8.2.2.9exp-32/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-32)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
