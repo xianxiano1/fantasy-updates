@@ -12,7 +12,6 @@ on:
       - 'scripts/verify-exp8-1.py'
       - 'scripts/verify-readable-release.py'
       - 'scripts/verify-readable-handoff.py'
-      - 'scripts/verify-stable-823.py'
   pull_request:
     paths:
       - 'channels/**'
@@ -23,7 +22,6 @@ on:
       - 'scripts/verify-exp8-1.py'
       - 'scripts/verify-readable-release.py'
       - 'scripts/verify-readable-handoff.py'
-      - 'scripts/verify-stable-823.py'
   workflow_dispatch:
 
 permissions:
@@ -410,12 +408,6 @@ jobs:
                               assert row['path'].startswith(prefix + 'evidence/') and hashlib.sha256(source.read(row['path'])).hexdigest() == row['sha256'] == evidence['sourceFiles'][row['path']]
                           print(f'{channel}: {tag} hard gates A/B/C, clean rebuild and real UID frontend-to-Drive lifecycle verified (v4, exp27)')
                           continue
-                      if version == '8.2.3':
-                          import runpy
-                          verify = runpy.run_path('scripts/verify-stable-823.py')['verify']
-                          verify(root, channel, descriptor, evidence, source)
-                          print(f'{channel}: {tag} release, gates A/B/C and source rebuild verified')
-                          continue
                       if version == '8.2.2.9exp-35' and evidence.get('schema') == 'fantasy-handoff-v4':
                           prefix = 'source-v' + version + '/'
                           sourceFiles = evidence['sourceFiles']
@@ -435,7 +427,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '945cd5185cbf6e66efaae40f59a749a27e5b1bb95bf986698098fdb26c7d4650'
+                          assert digest(root / 'channels/stable.json') == 'b29229269d8c4dd950229ffbb81540f82ee96d3681adc7a223608c2fc5db1fa9'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
