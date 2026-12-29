@@ -1,16 +1,23 @@
 # 异界幻想更新源
 
-当前预览包：**异界幻想 8.2.2.9exp-35**。
+当前正式版 **8.2.3** · 预览版 [8.2.2.9exp-35](releases/v8.2.2.9exp-35/manifest.json)
 
 > **给后续 AI 与维护者：改动或推送任何更新前，必须先读 [README-RELEASE-CHECKLIST.md](README-RELEASE-CHECKLIST.md)（推送前必做清单）；仓库根目录的 [AGENTS.md](AGENTS.md) 已把这份清单列为 AI 必读规则。**
 
 ## 更新公告
 
-- 【全量审查与 256 项缺陷修复】基于 `exp-33` 对全部 38 个前端分片、外层加载壳与构建脚本完成 15 路零重叠深度审查与定点修复，共修复 **256 项实锤缺陷（51 高危 / 156 中危 / 49 低危）**，新增 16 组回归单测；不新增玩法、不改存档格式、世界书未改。
-- 【核心与前端稳定性加固】加固外层加载壳 60 秒安全救援、热更新并发/版本比对与构建校验；修复提示词方案损坏隔离、属性/等级段归一化、命令/正则解析（多行/转义引号/全角分隔）、开局创建与经济计算、技能/成就/图鉴/地图并发事务（拦截原型链继承与竞态覆盖）、世界推演正则兜底不再回漏思考块、7 天自动清理亲属保护与关系图谱、苦痛战斗/记忆检索（消除大数死循环）/室内图与原著搜索测试防重入。
-- 【云存档安全与生命周期修复】修复自有 Google Drive 跨账号归属碰撞、退登/切号立刻中止在途请求并复位后台上传任务、房主 UID `0`/`owner` 作用域归一化、超长存档名上传前校验、坏 UTF-8 误报网络错误，以及云同步界面恢复锁定与重连清理。
-- 【实际状态与边界】本地 **46/46 套**回归测试（含 16 组 `exp34` 新增单测、`exp33` 条状视觉、6 套 `exp32`、4 套 `exp30` 与历史 P1/P2，含 6 套真实 Chromium 套件）及硬门槛 A/B/C 均对最终发布文件通过（A 冷/热启动与 390×844 零溢出 0 报错；B `exp33` 真实旧包升级至 `exp34` 23/23；C `exp34` 自带界面更新器升级至 `exp35` 测试构建 23/23；干净目录 9 项重建逐字节一致）。**未在真实 SillyTavern 或实体手机签收**；本版未改动线上 Worker、世界书与 `channels/stable.json`。详见 [exp34 交接](handoff/v8.2.2.9exp-35/README.md)。
-- 以前预览版 exp33 及更早版本的发放文件、频道历史和标签保留不动；stable 未改。世界书未改，无需重导。
+**8.2.3 正式版**
+
+- 自定义世界规则可调整货币、生命与法力、属性和等级，主剧情、战斗、世界推演和 NPC 更新会使用同一套规则。
+- 护盾会在玩家、NPC 和敌怪面板显示。修复临时效果重复扣回合、按次增益未用即过期和异常记录清空护盾的问题。
+- 修复旧存档图鉴误隐藏、余额迁移丢失和多主角数据归属错误。自动清理 NPC 时会保留相关亲属、任务人物和领地统治者。
+- 默认隐藏正文中的思考块，可在设置里试跑正则。云存档连接卡移除了无效的重新授权按钮。
+
+**从预览版升级**　先备份存档，在「版本与更新」选择「正式版（stable）」，检查更新、下载并安装，然后重新打开前端。更新器不可用时可[手动导入前端正则](releases/v8.2.3/frontend.json)。与 exp-35 相比，**世界书未改，无需重导**。
+
+升级后如需恢复旧前端，可在「版本与更新」使用一键回滚，或[重新导入 exp-35](releases/v8.2.2.9exp-35/frontend.json)。存档需要单独从备份恢复。
+
+冷启动、缓存热启动、升级、自更新与回滚已在隔离 Chrome 中验证；本机 SillyTavern + JS-Slash-Runner 已完成启动验证，实体手机尚未验证。[查看验证记录](handoff/v8.2.3/README.md)
 
 ## 许可证
 
@@ -75,12 +82,12 @@
 
 ## 下载
 
-- [完整前端正则 JSON](releases/v8.2.2.9exp-35/frontend.json)
-- [完整 HTML（备用）](releases/v8.2.2.9exp-35/frontend.html)
-- [配套世界书](releases/v8.2.2.9exp-35/worldbook.json)
-- [版本信息与 SHA-256 校验](releases/v8.2.2.9exp-35/manifest.json)
-- [源码、构建与验证](handoff/v8.2.2.9exp-35/README.md)
-- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.2.9exp-35)
+- [完整前端正则 JSON](releases/v8.2.3/frontend.json)
+- [完整 HTML（备用）](releases/v8.2.3/frontend.html)
+- [配套世界书](releases/v8.2.3/worldbook.json)
+- [版本信息与 SHA-256 校验](releases/v8.2.3/manifest.json)
+- [源码、构建与验证](handoff/v8.2.3/README.md)
+- [版本标签](https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.3)
 - [lab 非编码版](https://github.com/xianxiano1/fantasy-updates/tree/experiment/laboratory-v1/experiments/8.2.2.9exp-lab.1)
 - [酒馆 HTML 兼容性验收工具包](tools/tavern-html-check/README.md)
 
@@ -185,6 +192,7 @@
 
 后续发版前必须逐项完成 [推送前更新清单](README-RELEASE-CHECKLIST.md)：前端能正常打开、旧版能升级到新版、最终交付的新版更新器本身真实可用，是每次必做的三项硬门槛。GitHub Actions 的归档校验不能替代这些回归，也不能替代真实酒馆签收。
 
+- [8.2.3 正式版源码包、构建步骤和验证记录](handoff/v8.2.3/)
 - [8.2.2.9exp-35 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-35/)
 - [8.2.2.9exp-33 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-33/)
 - [8.2.2.9exp-32 源码包、构建步骤和验证记录](handoff/v8.2.2.9exp-32/)
@@ -222,6 +230,6 @@
 
 ## 发布通道
 
-[exp](channels/exp.json) 指向当前预览包。[stable](channels/stable.json) 在正式版发布前保持空通道。
+[stable](channels/stable.json) 指向正式版 8.2.3。[exp](channels/exp.json) 保留预览版 8.2.2.9exp-35。
 
 配套世界书共 51 条，文件内原名为“异界幻想世界书 V8.2.1exp”。

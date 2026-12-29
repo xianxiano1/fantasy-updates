@@ -1,5 +1,10 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "release": null
+  "release": {
+    "version": "8.2.3",
+    "manifest": "releases/v8.2.3/manifest.json",
+    "manifestSha256": "26d46d3e9a32b12ea92217e027d6284ac3788c530653e0d5890733cba87e7e41",
+    "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.3"
+  }
 }
