@@ -22,7 +22,7 @@ def verify(root, channel, descriptor, evidence, source):
     assert evidence['publisherInformedAndAuthorizedPush'] is True
     assert evidence['realSillyTavernVerified'] is evidence['physicalMobileVerified'] is False
     assert evidence['emulatedMobileViewportVerified'] is True and evidence['realProviderCalls'] == 0
-    assert len(files) == 197 and all(name.startswith(prefix) for name in files)
+    assert len(files) == 198 and all(name.startswith(prefix) for name in files)
     forbidden = ('owner-auth-helper', '.wrangler', '.dpapi', '.dev.vars', '8.2.4-test', 'node_modules', '__pycache__', 'art-audit')
     for name in files:
         assert not any(part in name.lower() for part in forbidden) and '\\' not in name
@@ -33,7 +33,7 @@ def verify(root, channel, descriptor, evidence, source):
         if c != 'exp':
             assert raw == read('channels-' + c + '.json')
     assert evidence['expChannelSha256'] == '76f803eaf2c84f859c3b51323ac85ed15df03a566c708df16d00c10a6133b27d'
-    assert evidence['channelSha256'] == '289bdc28f0cd62c2a6f20f0fb573f1e630adebbbbb2f283e393cc849144c17ce'
+    assert evidence['channelSha256'] == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
     sums = {}
     for line in read('SHA256SUMS').decode().splitlines():
         sha, name = line.split('  ')
@@ -126,8 +126,8 @@ def verify(root, channel, descriptor, evidence, source):
         assert row['byteIdentical'] and row['candidateSha256'] == row['rebuiltSha256'] == files[prefix + name]
     qa = load('evidence/regression-summary.json')
     assert qa['ok'] is True and qa['frontendSha256'] == evidence['frontendSha256'] and qa['workerTestsPassed'] == 46
-    assert qa['standard']['entries'] == qa['standard']['passedEntries'] == 73
-    assert qa['standard']['tests'] == qa['standard']['pass'] == 1283 and qa['standard']['fail'] == 0
+    assert qa['standard']['entries'] == qa['standard']['passedEntries'] == 74
+    assert qa['standard']['tests'] == qa['standard']['pass'] == 1471 and qa['standard']['fail'] == 0
     assert qa['standalone']['entries'] == qa['standalone']['passedEntries'] == 8
     assert qa['saveCopy']['passed'] == [f'B{i:02d}' for i in range(1, 9)] and qa['saveCopy']['originalUnchanged']
     assert qa['saveCopy']['includedInArchive'] is False

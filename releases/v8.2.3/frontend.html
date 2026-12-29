@@ -53558,8 +53558,11 @@ ${record.rawAdjudication}`;
             function worldError(stage,error,turn,remember=true){
                 const redacted=window.FantasyAdminTelemetry?.redact(error?.message||String(error));
                 const msg=typeof redacted==='string'?redacted.slice(0,1200):'';
-                if(remember)lastWorldErrorDetail={stage:String(stage||'').slice(0,80),code:error?.code?String(error.code).slice(0,100):(error?.name?String(error.name).slice(0,100):null),message:msg};
-                window.FantasyAdminTelemetry?.record('世界推演',stage,JSON.stringify({turn,error:error?.name,code:error?.code||null,reason:msg}));
+                const safeText=(value,limit)=>{try{const safe=window.FantasyAdminTelemetry?.redact(String(value??''));return typeof safe==='string'?safe.slice(0,limit):null;}catch(_){return null;}};
+                const source=error?.detail;
+                const detail=source&&typeof source==='object'?{reason:safeText(source.reason,100),truncated:Boolean(source.truncated),incomplete:Boolean(source.incomplete),repairError:safeText(source.repairError,300),rawLength:Number.isFinite(source.rawLength)?Math.max(0,Math.min(1200000,source.rawLength)):null,headPreview:safeText(source.headPreview,120),tailPreview:safeText(source.tailPreview,120)}:null;
+                if(remember)lastWorldErrorDetail={stage:String(stage||'').slice(0,80),code:error?.code?String(error.code).slice(0,100):(error?.name?String(error.name).slice(0,100):null),message:msg,...(detail?{detail}:{})};
+                window.FantasyAdminTelemetry?.record('世界推演',stage,JSON.stringify({turn,error:error?.name,code:error?.code||null,reason:msg,...(detail?{detail}:{})}));
             }
             const textValue = value => String(value ?? '').trim();
             const clone = value => JSON.parse(JSON.stringify(value));
@@ -53621,7 +53624,7 @@ ${record.rawAdjudication}`;
                 const titleKey = value => textValue(String(value || '').replace(/<[^>]*>/g, '').replace(/\s+/g, ' ')).toLowerCase();
                 const isHiddenDetails = (attrs, inner) => {
                     const summary = String(inner || '').match(/<summary\b[^>]*>([\s\S]*?)<\/summary\s*>/i)?.[1] || '';
-                    return [...attrValues(attrs), titleKey(summary)].some(value => hiddenTitle.test(titleKey(value)));
+                    return [...attrValues(attrs), titleKey(summary)].some(value => hiddenTitle.test(titleKey(value)) || /💭|🧠/.test(value));
                 };
                 const tokenRe = /<\/?([a-z][\w:-]*)([^>]*)>/gi;
                 const stack = [], ranges = [];
@@ -54461,10 +54464,13 @@ ${record.rawAdjudication}`;
                 const strict=(backfillCall?'你正在执行历史档案补齐。只读给定历史总结和当前活世界档案，只返回约定的 livingWorld JSON，不推演新事件、不写正文、变量指令、人物行动或解释。':purpose==='search'?'你正在规划原著联网检索。只返回提示词约定的原著搜索指令，不返回世界推演 JSON。':purpose==='details'?'你正在独立查询原著资料。只返回CANON\x5fDETAILS\x5fJSON，不执行世界推演、正文续写或变量指令。':combinedCall?'你正在执行合并的世界推演：一次回复同时给出命数事件与公共世界变化。只返回顶层含 events 与 world 两区的严格 JSON 对象，不写正文、变量指令或人物自主行动，不修改系统封存骰点，不加标签或解释。':worldOnlyCall?'你正在执行公共世界推演。本轮没有事件任务，只返回顶层仅含 world 的严格 JSON 对象，不含 events 分区，不写正文、变量指令或人物自主行动，不加标签或解释。':eventCall?'你正在执行独立的世界命数事件推演。只返回事件路严格 JSON 对象，不写正文、不输出变量指令、不修改系统封存骰点。':(lane==='people'?'你正在执行独立的场外人物推演。禁止正文续写、变量指令和其他通道输出，只返回本路严格 JSON 对象，不加标签或解释。':lane==='world'?'你正在执行独立的世界事件与地区推演。禁止正文续写、变量指令、人物私有变化和其他通道输出，只返回本路严格 JSON 对象，不加标签或解释。':'你正在执行独立世界推演。禁止正文续写和变量指令，只返回一个 WORLD\x5fENGINE\x5fJSON。'))+'\n\n'+prompt;
                 if(unified)return recordUsage(await v822ApiRouting.request(requestOnParent?strict:prompt,signal,label,{max\u005ftokens:tokenCap}));
                 promptInspector?.record?.(label,prompt,{source:config.apiSource,version:VERSION,stage:purpose});
-                if(config.apiSource==='logic')return recordUsage(await callConfiguredLogicApi(prompt,signal,label,{max\u005ftokens:tokenCap}));
+                if(config.apiSource==='logic'){
+                    const logicMaxTokens=Math.max(1024,Math.min(131072,parseInt(logicConfig?.maxOutputTokens,10)||32768));
+                    return recordUsage(await callConfiguredLogicApi(prompt,signal,label,{max\u005ftokens:purpose==='search'||eventCall?tokenCap:Math.max(tokenCap,logicMaxTokens)}));
+                }
                 if(config.apiSource==='custom'){
                     const base=textValue(config.apiUrl).replace((new RegExp("\\/+$", "")),'');const model=textValue(config.apiModel);if(!base||!model)throw new Error('独立 API 地址或模型未配置。');const url=base.endsWith('/chat/completions')?base:`${base}/chat/completions`;
-                    const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${config.apiKey||''}`},body:JSON.stringify({model,messages:[{role:'user',content:prompt}],temperature:.35,max\u005ftokens:tokenCap}),signal});const raw=await response.text();if(!response.ok)throw new Error(`HTTP ${response.status}：${raw.slice(0,800)}`);try{const data=JSON.parse(raw);const found=parseProviderUsage(data?.usage);if(found)usageMeta=found;return textValue(data?.choices?.[0]?.message?.content||data?.content||data?.text||raw);}catch(\u005f){return raw;}
+                    const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${config.apiKey||''}`},body:JSON.stringify({model,messages:[{role:'user',content:prompt}],temperature:.35,max\u005ftokens:tokenCap}),signal});const raw=await response.text();if(!response.ok)throw new Error(`HTTP ${response.status}：${raw.slice(0,800)}`);try{const data=JSON.parse(raw);const found=parseProviderUsage(data?.usage);if(found)usageMeta=found;const extracted=v81Compat?.extract?.(data);return textValue(extracted)||textValue(data?.choices?.[0]?.message?.content||data?.content||data?.text||raw);}catch(\u005f){return raw;}
                 }
                 const helper=window.parent?.TavernHelper;const generate=helper?.generateRaw||helper?.generate;if(typeof generate!=='function')throw new Error('无法连接父窗口 API。');
                 return v81Compat.extract(await generate.call(helper,{should\u005fstream:false,ordered\u005fprompts:[{role:'user',content:strict}],user\u005finput:strict,max\u005fchat\u005fhistory:0,signal,...v81Compat.requestOptions(),max\u005ftokens:tokenCap}));
@@ -54497,10 +54503,14 @@ ${record.rawAdjudication}`;
             const renderDynamicItem=item=>`<div class=\x22v700-record-row\x22><b>${escapeHtml(item.title)}</b>${item.detail?`<p>${escapeHtml(item.detail)}</p>`:''}<small>${[item.source,item.status].map(escapeHtml).filter(Boolean).join(' · ')}</small></div>`;
             const parseRecord = response => {
                 const raw=textValue(response?.choices?.[0]?.message?.content||response?.content||response?.text||response);if(!raw)throw new Error('API 返回为空。');
-                const repair=window.v830WorldJsonRepair;let parsed=null;
-                if(repair){const result=repair.tryRepair(raw);if(result.ok&&!result.incomplete)parsed=result.value;}
+                const repair=window.v830WorldJsonRepair;let parsed=null,repaired=null;
+                if(repair){try{repaired=repair.tryRepair(raw);}catch(error){repaired={error:error.message,reason:error.reason,truncated:error.truncated,incomplete:error.incomplete};}if(repaired?.ok&&!repaired.incomplete)parsed=repaired.value;}
                 else try{parsed=JSON.parse(raw);}catch(_){}
-                if(!parsed||typeof parsed!=='object'||Array.isArray(parsed))throw Object.assign(Error('没有找到完整有效的 JSON 对象。'),{code:'WORLD_INVALID_RESPONSE'});
+                if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){
+                    const preview=raw.replace(/\s+/g,' '),cause=[repaired?.error,repaired?.reason].filter(Boolean).join('：');
+                    const detail={reason:repaired?.reason||null,truncated:Boolean(repaired?.truncated),incomplete:Boolean(repaired?.incomplete),repairError:repaired?.error||null,rawLength:raw.length,headPreview:preview.slice(0,120),tailPreview:preview.slice(-120)};
+                    throw Object.assign(Error('没有找到完整有效的 JSON 对象'+(cause?'（'+cause+'）':'')+'。'),{code:'WORLD_INVALID_RESPONSE',detail});
+                }
 	                const required=['schemaVersion','headline','summary','canonTimeline','canonDetails','timelineAdaptation','proseDirection','visibleSignals','eventChains','npcActions','factionMoves','longProjects','randomEvents','worldDynamics','stateChanges','nextHooks','notes','continuity'];
 	                const missing=required.filter(key=>!Object.hasOwn(parsed,key));
 	                if(textValue(parsed.schemaVersion)!=='7.0'||missing.length)throw new Error(`世界推演结果不是完整的 7.0 结构${missing.length?`，缺少：${missing.join('、')}`:''}。旧版结果不再兼容，请检查推演总规则或模型输出。`);
@@ -69446,6 +69456,84 @@ const v824Commands = (() => {
     const ESCAPES = { '"': '"', "'": "'", '\\': '\\', '/': '/', b: '\b', f: '\f', n: '\n', r: '\r', t: '\t' };
     const NUMBER = /^-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?/;
     const IDENT = /^[A-Za-z_$][A-Za-z0-9_$]*/;
+    const THINKING_TAGS = new Set(['think', 'thinking', 'thought', 'reasoning', 'analysis', 'tablethink', 'think_nya', 'think_nya~', 'thinking_nya', 'thinking_nya~', 'konatan_planning', 'konatan_planning~', 'tucao']);
+    const THINKING_TITLE = /💭|🧠|思考|思维链|推理|状态栏|状态面板|(?:^|[^a-z])(?:think(?:ing)?|thoughts?|reasoning|chain[-_ ]?of[-_ ]?thought|cot|status[-_ ]?(?:bar|panel))(?=$|[^a-z])/i;
+
+    function thinkingDetails(text, start, attrs) {
+        const attributes = /(?:^|\s)(?:id|class|data-(?:type|kind|role))\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))/gi;
+        for (const match of attrs.matchAll(attributes)) {
+            if (THINKING_TITLE.test(match[1] ?? match[2] ?? match[3] ?? '')) return true;
+        }
+        const tokens = /<\/?([a-z][\w:~-]*)(?:[^"'<>]|"[^"]*"|'[^']*')*>/gi;
+        const stack = ['details'];
+        tokens.lastIndex = start;
+        let match;
+        while ((match = tokens.exec(text))) {
+            const name = match[1].toLowerCase(), closing = /^<\//.test(match[0]);
+            if (closing) {
+                const index = stack.lastIndexOf(name);
+                if (index >= 0) stack.length = index;
+                if (!stack.length) return false;
+            } else if (!/\/\s*>$/.test(match[0]) && !/^(?:area|base|br|col|embed|hr|img|input|link|meta|param|source|track|wbr)$/.test(name)) {
+                if (name === 'summary' && stack.length === 1) {
+                    const end = /<\/summary\s*>/gi;
+                    end.lastIndex = tokens.lastIndex;
+                    const close = end.exec(text);
+                    if (close && THINKING_TITLE.test(text.slice(tokens.lastIndex, close.index).replace(/<[^>]*>/g, ''))) return true;
+                }
+                stack.push(name);
+            }
+        }
+        return false;
+    }
+
+    function thinkingBlock(text, at, baseOffset) {
+        const opening = /^<([a-z][\w:~-]*)(?=[\s>])((?:[^"'<>]|"[^"]*"|'[^']*')*)>/i.exec(text.slice(at));
+        if (!opening || /\/\s*>$/.test(opening[0])) return null;
+        const name = opening[1].toLowerCase(), details = name === 'details';
+        if (!THINKING_TAGS.has(name) && !(details && thinkingDetails(text, at + opening[0].length, opening[2]))) return null;
+        const paired = new RegExp('<(/?)' + name + '(?=[\\s>])(?:[^"\'<>]|"[^"]*"|\'[^\']*\')*>', 'gi');
+        paired.lastIndex = at + opening[0].length;
+        let depth = 1, match;
+        while ((match = paired.exec(text))) {
+            if (match[1]) depth--;
+            else if (!/\/\s*>$/.test(match[0])) depth++;
+            if (!depth) return { end: paired.lastIndex, details };
+        }
+        throw Object.assign(incomplete('open-thinking-block', baseOffset + at, true), { message: '模型思考过程未闭合，未输出完整 JSON' });
+    }
+
+    function wrapperSearchText(text, start, baseOffset) {
+        const parts = [];
+        let at = start, cursor = 0;
+        while (at < text.length) {
+            const character = text[at];
+            if (Object.hasOwn(QUOTES, character)) {
+                const close = QUOTES[character];
+                at++;
+                while (at < text.length) {
+                    if (text[at] === '\\') at += 2;
+                    else if (text[at++] === close) break;
+                }
+                continue;
+            }
+            if (text.startsWith('//', at)) {
+                while (at < text.length && !/[\r\n]/.test(text[at])) at++;
+                continue;
+            }
+            if (text.startsWith('/*', at)) {
+                const end = text.indexOf('*/', at + 2);
+                at = end < 0 ? text.length : end + 2;
+                continue;
+            }
+            const block = character === '<' ? thinkingBlock(text, at, baseOffset) : null;
+            if (block) {
+                parts.push(text.slice(cursor, at), ' '.repeat(block.end - at));
+                at = cursor = block.end;
+            } else at++;
+        }
+        return parts.length ? parts.join('') + text.slice(cursor) : text;
+    }
 
     function incomplete(reason, at, truncated = true) {
         return Object.assign(Error(truncated ? 'JSON 返回被截断' : 'JSON 顶层值之后有未识别的内容'), { incomplete: true, truncated, reason, at });
@@ -69454,6 +69542,11 @@ const v824Commands = (() => {
         while (at < text.length) {
             const c = text[at];
             if (c === '\uFEFF' || /\s/.test(c)) { at++; continue; }
+            const block = c === '<' ? thinkingBlock(text, at, baseOffset) : null;
+            if (block) {
+                add(block.details ? 'strip-trailing-thinking-details' : 'strip-trailing-thinking-block', at);
+                at = block.end; continue;
+            }
             if (c === '/' && text[at + 1] === '/') {
                 const start = at; at += 2; while (at < text.length && text[at] !== '\n' && text[at] !== '\r') at++;
                 add('remove-line-comment', start); continue;
@@ -69669,7 +69762,7 @@ const v824Commands = (() => {
             // Treat the first document boundary as authoritative, not a nested recovery candidate.
             if (!'{[｛［'.includes(trimmed[0])) {
                 // Find the first document outside comments, including commented-out fences.
-                const boundary = /\/\/|\/\*|[{\[｛［]|<WORLD_ENGINE_JSON>|```[ \t]*(?:jsonc?)?[ \t]*(?:\r?\n)?/gi;
+                const boundary = /\/\/|\/\*|[{\[｛［]|<WORLD_ENGINE_JSON>|<[a-z][\w:~-]*(?=[\s>])(?:[^"'<>]|"[^"]*"|'[^']*')*>|```[ \t]*(?:jsonc?)?[ \t]*(?:\r?\n)?/gi;
                 let match, wrapper = null, rootAt = -1;
                 while ((match = boundary.exec(trimmed))) {
                     const at = match.index;
@@ -69682,6 +69775,12 @@ const v824Commands = (() => {
                         if (end < 0) throw incomplete('open-comment', lead + at);
                         boundary.lastIndex = end + 2;
                         add('remove-block-comment', lead + at);
+                    } else if (match[0][0] === '<' && !/^<WORLD_ENGINE_JSON>$/i.test(match[0])) {
+                        const block = thinkingBlock(trimmed, at, lead);
+                        if (block) {
+                            boundary.lastIndex = block.end;
+                            add(block.details ? 'strip-thinking-details' : 'strip-thinking-block', lead + at);
+                        }
                     } else {
                         if (match[0].length === 1) rootAt = at;
                         else wrapper = match;
@@ -69691,10 +69790,11 @@ const v824Commands = (() => {
                 if (wrapper) {
                     const tag = wrapper[0][0] === '<', closer = tag ? '</world_engine_json>' : '```';
                     const start = wrapper.index + wrapper[0].length;
+                    const searchable = wrapperSearchText(trimmed, start, lead);
                     let end = -1;
                     if (tag) {
-                        for (const match of trimmed.matchAll(/<\/WORLD_ENGINE_JSON>/gi)) end = match.index;
-                    } else end = trimmed.lastIndexOf(closer);
+                        for (const match of searchable.matchAll(/<\/WORLD_ENGINE_JSON>/gi)) end = match.index;
+                    } else end = searchable.lastIndexOf(closer);
                     if (end < start) throw incomplete('open-wrapper', lead + trimmed.length);
                     body = trimmed.slice(start, end);
                     offset = lead + start + body.length - body.trimStart().length;
@@ -69797,15 +69897,20 @@ const v824Commands = (() => {
         let source = text(raw);
         requireValue(source.length > 0 && source.length <= 600000, '返回内容为空或过长');
         let repaired = null;
-        try { repaired = worldJson.tryRepair(source); } catch (_) {}
-        requireValue(Boolean(repaired && repaired.ok && !repaired.incomplete), '需要完整的 JSON 对象');
+        try { repaired = worldJson.tryRepair(source); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
+        const preview = source.replace(/\s+/g, ' ');
+        const detail = { reason: repaired?.reason || null, truncated: Boolean(repaired?.truncated), incomplete: Boolean(repaired?.incomplete), repairError: repaired?.error || null, rawLength: source.length, headPreview: preview.slice(0, 120), tailPreview: preview.slice(-120) };
+        if (!repaired?.ok || repaired.incomplete) {
+            const cause = [repaired?.error, repaired?.reason].filter(Boolean).join('：');
+            throw Object.assign(Error('需要完整的 JSON 对象' + (cause ? '（' + cause + '）' : '')), { code: 'WORLD_INVALID_RESPONSE', detail });
+        }
         try {
             return JSON.parse(repaired.candidate, (key, value) => {
                 if (['__proto__', 'constructor', 'prototype'].includes(key)) throw Error();
                 return value;
             });
         } catch (_) {
-            throw Object.assign(Error('需要完整的 JSON 对象'), { code: 'WORLD_INVALID_RESPONSE' });
+            throw Object.assign(Error('需要完整的 JSON 对象'), { code: 'WORLD_INVALID_RESPONSE', detail });
         }
     }
     function requireValue(ok, message) {
@@ -70348,9 +70453,14 @@ const v824Commands = (() => {
     function parseResponse(raw) {
         const s = text(raw); if (!s) fail('事件模型没有返回内容', 'WORLD_EVENT_INVALID_RESPONSE');
         let repaired = null;
-        try { repaired = worldJson.tryRepair(s); } catch (_) {}
-        if (!repaired || !repaired.ok || repaired.incomplete) fail('事件结果不是完整合法的 JSON', 'WORLD_EVENT_INVALID_RESPONSE');
-        if (!obj(repaired.value)) fail('事件结果必须是 JSON 对象', 'WORLD_EVENT_INVALID_RESPONSE');
+        try { repaired = worldJson.tryRepair(s); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
+        const preview = s.replace(/\s+/g, ' ');
+        const detail = { reason: repaired?.reason || null, truncated: Boolean(repaired?.truncated), incomplete: Boolean(repaired?.incomplete), repairError: repaired?.error || null, rawLength: s.length, headPreview: preview.slice(0, 120), tailPreview: preview.slice(-120) };
+        if (!repaired?.ok || repaired.incomplete || !obj(repaired.value)) {
+            const cause = [repaired?.error, repaired?.reason].filter(Boolean).join('：');
+            const message = repaired?.ok && !repaired.incomplete ? '事件结果必须是 JSON 对象' : '事件结果不是完整合法的 JSON';
+            throw Object.assign(Error(message + (cause ? '（' + cause + '）' : '')), { code: 'WORLD_EVENT_INVALID_RESPONSE', detail });
+        }
         return repaired.value;
     }
     function str(value, key, max, required) {
