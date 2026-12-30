@@ -3,49 +3,49 @@
   "version": "8.2.3",
   "channel": "stable",
   "passed": true,
-  "checkedAtUTC": "2026-12-29T20:24:24.458Z",
-  "executor": "Vibe Coder (Antigravity), Pirten (gpt-6.3-astra), Xingchi (gpt-6.1-sol), Keyruo (gpt-6.3-astra)",
-  "scope": "8.2.3 formal stable release (updated with world-evolution thinking/CoT JSON repair, logic maxOutputTokens preservation, 💭 thinking details prose filtering, and repair failure diagnostics): promotes exp-35 plus all 20 confirmed audit bugs (6 P1, 12 P2, 2 P3) & 5 suspects, world-evolution floor catchup & legacy ledger loading fix, small-hammer profile & default skills, 5 UI refinements, and live CAS cloud-sync-worker (46/46 tests). 74/74 standard regression suites (1,471/1,471 tests) + 8/8 standalone scripts + Gates A/B/C (28/28 & 28/28) + fresh clean rebuild (10/10) passing. Worldbook unchanged since exp-35; exp channel untouched.",
+  "checkedAtUTC": "2026-12-30T08:55:04Z",
+  "executor": "Codex",
+  "scope": "Stable 8.2.3 world evolution update, including JSON mode with provider fallback, finish-reason handling, guarded outer-brace repair and thinking-block filtering. Reran 7 targeted suites (335/335) and isolated Chromium gates A, B (28/28) and C (28/28). Clean source rebuild matched 10/10 files. Cumulative standard results cover 76 suites (1511/1511). The other 69 suites, 8 standalone scripts, 46 worker tests and save-copy checks are historical. No real SillyTavern or physical mobile verification on this build. Worldbook unchanged from exp-35. No publication performed.",
   "scriptName": "异界幻想 8.2.3",
   "releaseNotesCount": 30,
-  "releaseManifestSha256": "dfecdf4cc6b9f3f2d33b29955d5aadf58544d2f2483c8d3472043d1431be81ec",
-  "frontendSha256": "455842293b5b9c80c746eb6d10a0961efb4292a971289373ce90cfb9190e28e8",
-  "htmlSha256": "2264beb17b52e547a5062da20f67ae0659519bd4dd759f7767261f4cdc445a19",
-  "replaceStringSha256": "c1b3835a37723e379cd8272e669d6d8b54a78cdc35aa43aa94bb0aa6c8ac5fc7",
+  "releaseManifestSha256": "20ce2d7e858f61c0852c82eaaaaef5575ee72743781b8ab4fd79cdd63e2b0788",
+  "frontendSha256": "aee1836ae9406f41f5c971200186f3908aa609c1ad198c961fa4120b3aceb5a2",
+  "htmlSha256": "1faa322e2f99be1c015dd07f8b4cf059aa590940656fb67e29f0f2b0370146d9",
+  "replaceStringSha256": "d75d4cfd56e3a3227131f01940b54bb76f641772a421fd1176fb0453cfbd7190",
   "worldbookSha256": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892",
-  "channelSha256": "8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e",
+  "channelSha256": "7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687",
   "expChannelSha256": "76f803eaf2c84f859c3b51323ac85ed15df03a566c708df16d00c10a6133b27d",
   "featuresChannelSha256": "83f8535c0f82f39f1adeecf12597fb1d489d578b6ac83f374b52de16890e9c2e",
-  "sourceArchiveSha256": "c3a6e972ce769fad0a45d266c3f8a517bad04862bcf66ad457e985396d7bf2cd",
+  "sourceArchiveSha256": "d4f46a0616d289e8542120a81d55a30dc4099ab3112856d0ba1c678c4bbb84cc",
   "sourceFiles": {
-    "source-v8.2.3/SHA256SUMS": "01c34cad10d7da8dc7172b7ee3030875c97a1f637012e0c11b810015084c5b62",
+    "source-v8.2.3/SHA256SUMS": "08e6968ef4edbe4a64ac366b74054c945d8c2682ba95f43b4a0bf7838b8eabde",
     "source-v8.2.3/build-from-parts.cjs": "5a8201d5318d7a1d4c7645476e2c728de669cddabd2131a9a66c2d2959848c2a",
     "source-v8.2.3/build_release.py": "ed41072ade2a71a70a3dc3cedc3ad76bf5bab2f696cd463c87886a19fc002cc8",
     "source-v8.2.3/channels-features.json": "83f8535c0f82f39f1adeecf12597fb1d489d578b6ac83f374b52de16890e9c2e",
-    "source-v8.2.3/channels-stable.json": "8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e",
-    "source-v8.2.3/evidence/clean-rebuild.json": "9e7df0cf224d3c4adebc4044899f8e5925864fd6e2c22a7e3c24f214183d212c",
-    "source-v8.2.3/evidence/regression-summary.json": "b80b499185cc7e23a3e71534f6afb6cb5a71c7992b8d37d59f45551623f9a7fe",
-    "source-v8.2.3/evidence/self-updater-v823-ui-details.json": "0df69346e968b6c43dfaa122542dd8adbdab90465b7693a8d423510b1fe2429a",
-    "source-v8.2.3/evidence/self-updater-v823-ui-installed.png": "fa7957a308c7c97d4b81f42a4898bafbcee88d3e771c70685a6c2fe9618d5001",
+    "source-v8.2.3/channels-stable.json": "7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687",
+    "source-v8.2.3/evidence/clean-rebuild.json": "8055a9b698040740ca1849128b8ed3cb03539273bb2ac95b3fea682e0d440e10",
+    "source-v8.2.3/evidence/regression-summary.json": "1f143a13f8b1c2f44f03e3288cba16c21f25843d32d8ceb48794b498a3673602",
+    "source-v8.2.3/evidence/self-updater-v823-ui-details.json": "154c9eb8842a1f1e0495a1f98b0ae52374c5cc04295fbf2d162fcaec8c5f085b",
+    "source-v8.2.3/evidence/self-updater-v823-ui-installed.png": "7b17deed4fb028945a5e96b5f9ee499b60a0825372710e3b3eb94e7fc94dcc2b",
     "source-v8.2.3/evidence/self-updater-v823-ui-reopened.png": "ec45e504a6c02602cbea8f4c64c5b2af909e272ea18116cd6794085e482e00a6",
-    "source-v8.2.3/evidence/self-updater-v823-ui-tampered.png": "4513975995cb4dfffb51a6f604b3f671366286f32ef445e9d19e3d477dd1ba0e",
+    "source-v8.2.3/evidence/self-updater-v823-ui-tampered.png": "fad18df4c20f4d97a07d8e1cd81d73800e08ec488f9f8c189b63f6fa851b6fdb",
     "source-v8.2.3/evidence/self-updater-v823-ui.json": "bbabc789c5b745586bd9e258f5ae54704ae2098618452bc5330448169e4a0ee2",
-    "source-v8.2.3/evidence/updater-v823-details.json": "cc416a9156cd60ba2bef4b4cd44d4cdc50bce5d654b138dca0e677f235e76de0",
+    "source-v8.2.3/evidence/updater-v823-details.json": "3cae978365f67ef216d78d1d8680d140d0b35430269ad996d5288f0dba8cbdf9",
     "source-v8.2.3/evidence/updater-v823-installed.png": "bd08c1272ed23b604993e8bf41e1bc7562b3c880ee8f9f2ddf5ed0146890e5df",
     "source-v8.2.3/evidence/updater-v823-reopened.png": "b02abf01d10ed779bd7fafb6d7d7230e645c26eaca230b404f00068714b0bec4",
-    "source-v8.2.3/evidence/updater-v823-tampered.png": "61f26b3fa60a0545513ba8def8f259be865f4bb8e7723386ff95a79eeb363598",
+    "source-v8.2.3/evidence/updater-v823-tampered.png": "381d15d898b951fde5e1c4e08c59203c2dcbf6a64e2a011c2fbad92096969f5e",
     "source-v8.2.3/evidence/updater-v823.json": "64a58d76c57e2c6fd389774c8c4d308d0f969a23a0fd954a875a6c5a1b9b0b93",
     "source-v8.2.3/evidence/v823-release-loader-cold.png": "4613af75e8ac37af17d27c3b5f96bbc539644fcb1b1f32bdc64aadfd601d40e4",
     "source-v8.2.3/evidence/v823-release-loader-hot.png": "4613af75e8ac37af17d27c3b5f96bbc539644fcb1b1f32bdc64aadfd601d40e4",
-    "source-v8.2.3/evidence/v823-release-loader-mobile.png": "d60c2406f7889cff3f9f2a16ea602a6decb008363535e5174583cee79f7855d3",
-    "source-v8.2.3/evidence/v823-release-loader.json": "f39e7fac8088e352708b57c5ffe58c568fc93d24c27112cb2c50867b2ea3c844",
-    "source-v8.2.3/frontend-build-manifest.json": "2e4e5fd3f6d220ad34a475dbde910822886b428fd20b16965b5f4edaa9b01131",
-    "source-v8.2.3/frontend-loader-source.html": "c7d95e7de02413ec2a9febc1ba97cde827dd092a2ca6acc980c7435c33ecd913",
+    "source-v8.2.3/evidence/v823-release-loader-mobile.png": "6f5e9b8196d4a3db4c86b38069a734e8de6c3e526f9419f36c986d8477dfed86",
+    "source-v8.2.3/evidence/v823-release-loader.json": "41e944883986acd2ba08cd1fb4848accee6863942de73a94668df88f5922eb9b",
+    "source-v8.2.3/frontend-build-manifest.json": "c27f4d7e3bb09271c37e73a4be679e21b9bfd39ab55685364e320e7ff2650f9a",
+    "source-v8.2.3/frontend-loader-source.html": "a57820d7e79e0f8a73df7e2c697100bfacadc40eaaef1e9395c37b5644319941",
     "source-v8.2.3/frontend-loader-template.html": "a11aa674083e4de71d32de718f3674b487c139d0fd43d5c46d403574f42fe3c4",
-    "source-v8.2.3/frontend.html": "2264beb17b52e547a5062da20f67ae0659519bd4dd759f7767261f4cdc445a19",
-    "source-v8.2.3/frontend.json": "455842293b5b9c80c746eb6d10a0961efb4292a971289373ce90cfb9190e28e8",
-    "source-v8.2.3/game-exp.html": "a52a50c3c92e726b9ee7abfa8793f4cc18885bc57fe30647245d67031f3f643e",
-    "source-v8.2.3/manifest.json": "dfecdf4cc6b9f3f2d33b29955d5aadf58544d2f2483c8d3472043d1431be81ec",
+    "source-v8.2.3/frontend.html": "1faa322e2f99be1c015dd07f8b4cf059aa590940656fb67e29f0f2b0370146d9",
+    "source-v8.2.3/frontend.json": "aee1836ae9406f41f5c971200186f3908aa609c1ad198c961fa4120b3aceb5a2",
+    "source-v8.2.3/game-exp.html": "2f972db746c225018864383fe7375f173bb00674bac9de0e5767fd85f0e68e39",
+    "source-v8.2.3/manifest.json": "20ce2d7e858f61c0852c82eaaaaef5575ee72743781b8ab4fd79cdd63e2b0788",
     "source-v8.2.3/readable-builder/markdown-safe.cjs": "d0c7bbfd4f4de39a73fa226554589733d437cf79a62c8cd1b9331c66566d4caa",
     "source-v8.2.3/readable-builder/readable-frontend.cjs": "123505ec345ef95cfbe4cc67d6f3e718e296bf132c893cd150222fbe01685b6d",
     "source-v8.2.3/readable-builder/third-party/README.md": "87e680b64cc6cd24c3f9e7233fe33aed8479a64cd2e4c983be577b849ed971cf",
@@ -77,7 +77,7 @@
     "source-v8.2.3/source/main/09-ux-prompt-module-api.js": "d24f0b3500d2644396bc02604d0293e937170645af9a4658c99a25e3458e518c",
     "source-v8.2.3/source/main/10-data-territory.js": "c6c34b58672bf053f79a31c883b54c9ae7488bf5bb14b1426d82af1edc3c317d",
     "source-v8.2.3/source/main/11-dialogue-multiplayer-custom-data.js": "b6396006d8d98c81026cb1223e5f7a6eb08edb86fb3c2977d9ce2529758e2c67",
-    "source-v8.2.3/source/main/12-combat-world-documents.js": "ee5b388a3a79d890a00f261da4117494b1bbd7b914782308d4ba7c95f41724f2",
+    "source-v8.2.3/source/main/12-combat-world-documents.js": "01193dbd206283a0c8e123a7fa938f43fbabd2fc510f0edec9ee53646f836639",
     "source-v8.2.3/source/main/13-module-boot-ui-survival.js": "dd0cb27773b145e17e896a1f382c917fb0da1d77ad05f55609c08ef675610ebe",
     "source-v8.2.3/source/main/14-codex-map-settings-network.js": "c95ef77097812bfa4ac241b0c9d199edef223290be66ca75ff79dd19398168dd",
     "source-v8.2.3/source/main/15-v81-ui-achievements-abilities.js": "968a6f79f286f0b1295050482e72c841d12faadaa676e86292e8e05b003bf63a",
@@ -87,9 +87,9 @@
     "source-v8.2.3/source/main/19-roster.js": "4c85cf8b882b2deaf45fab5f818313ade6d2adebb1834068d59fbfbdb9b41f88",
     "source-v8.2.3/source/main/20-commands-init.js": "d2b498ef6170a60af2971e196c859acfebf213d773bb0a1679f9308d762ca0cc",
     "source-v8.2.3/source/main/21-context-memory.js": "cc3f79b6286d80a58576ded7f2b930918b994d85910e47bdaaf39078562529ff",
-    "source-v8.2.3/source/main/22-world-dual-v831.js": "75f41fa9b68295697cb801be8e595bee3c103da4f9cd3e760231fedb5f7fbbfc",
-    "source-v8.2.3/source/main/22a-world-json-repair-v841.js": "04d396e1cd9a94e8516b6016b7d8c9cbe74f69445d00438a26f28719483e9bd8",
-    "source-v8.2.3/source/main/23-world-events-v832.js": "af551d0ec3aeb2f1a0d8c795587151eacf429cec94eebde81960a8795dbeb0b4",
+    "source-v8.2.3/source/main/22-world-dual-v831.js": "e387208f1ca453dae10c23802e4c4f8f77ea41531af35605f3d1d8f5df755062",
+    "source-v8.2.3/source/main/22a-world-json-repair-v841.js": "9c0c5500d9bc1f8cfc40b409ee9291a770533c96d18d31e7dcc6fe834a2e1587",
+    "source-v8.2.3/source/main/23-world-events-v832.js": "a833609f7b6a1f201005c3ddd95f8f1cafbd415cff606a373651a9e6059f0805",
     "source-v8.2.3/source/main/24-world-center-v832.js": "b5a260a0fed8c47947ec657df53211e8a3fc452edc3d70039cf34cb0164bf3ed",
     "source-v8.2.3/source/main/25-world-layers-v833.js": "32344a716e8b2ba17710ca7ec24fa75097a530808e1d0a6c81d827205a98b045",
     "source-v8.2.3/source/main/26-world-society-v834.js": "daccfdac9cfce5672c8b9e1c711ead28c2062ca779032e6b5e5366c7d82036e9",
@@ -101,7 +101,7 @@
     "source-v8.2.3/source/main/32-drive-sync-core.js": "5dc5ca339728ee59da3a5a601e8a8f9e4e9943489ddaaf03a06c3b4381ac791a",
     "source-v8.2.3/source/main/32b-drive-upload-task.js": "5fafecca72fde23618171c0e60f58261013b736e8896598b191142fbbb74e8c2",
     "source-v8.2.3/source/main/33-drive-sync-ui.js": "dfefc0d33d1ae3cea83897d37c535cceac5db76fdfbcbdd3a9c8f3c03bc57aa7",
-    "source-v8.2.3/source/parts.json": "5a49128d8715bcf42c79b610fba95b2862946102db95e1e807163ab8d3063863",
+    "source-v8.2.3/source/parts.json": "dc290ffb2e048507874ba658e24522420dca9d1c1b5d8867cff462890481e44d",
     "source-v8.2.3/source/tail.html": "8c31ad30f8dd4b6e439f7e8a83c5a7455ef93e212b9de4f0a23ba8a0831e6e70",
     "source-v8.2.3/verification/exp29-background.cjs": "1cbdb621b3f9a1b725c80e7b9f2297255eb0b2b0fc2c4da096a73c1271cb1ca1",
     "source-v8.2.3/verification/exp29-build-tools.test.cjs": "6069d5675f7e039125aa7de11edb476da905d5e96f350bf31de95c51867c7cd5",
@@ -123,7 +123,7 @@
     "source-v8.2.3/verification/exp29-r2-p2-06.cjs": "bf48a884305ce0b72d4a06e48e5d35c175804f50c25a8655b4b118552ebbb657",
     "source-v8.2.3/verification/exp29-r2-p2-07-09.cjs": "5501ee5893bfa51d40fad566e26387506164d113ce635721f8165f39f1576145",
     "source-v8.2.3/verification/exp29-r2-p2-13-20.cjs": "0ee8f2a9ce9efec795ed1151709296e5ef808bdbd9d431e6e9a8b3123094db98",
-    "source-v8.2.3/verification/exp29-r2-p2-22-23.cjs": "43697e151167a6ed77d2ba20eb0c4f49e85d6209fa6da3e5f9dfdb43ef647207",
+    "source-v8.2.3/verification/exp29-r2-p2-22-23.cjs": "ab93f572b2503e6019bf0041c865ed870b65334246f7419450305062ed4bbde8",
     "source-v8.2.3/verification/exp29-r2-p2-24-30.cjs": "b29a24fdbce4dee7607894cd84318f4b834d42959fbfde11ef9e7878cce88a87",
     "source-v8.2.3/verification/exp29-r2-p2-build.cjs": "2fe2ab9bbd46989d87382e95460736e555eed742f4827ff2ad81b74cb728d72a",
     "source-v8.2.3/verification/exp29-r2-p2-cloud.cjs": "7f2632471eb26b014f5a4478c5c37b3f641516fa3b8a71ac5cad536e8266c938",
@@ -214,7 +214,9 @@
     "source-v8.2.3/verification/v823-release-loader-gate.cjs": "344a29400a6cf71f81343cbede6eaa88be10e3b8f56a56ece7de09cfdcf70085",
     "source-v8.2.3/verification/v823-release-updater-gate.cjs": "5e2a0c28d4182df2bb24d8a5c289a6f7babbc58d49869f99a35ed1c6c413770f",
     "source-v8.2.3/verification/v823-ui-self-updater-gate.cjs": "e2fe9560fabfbba94e6d7d93a33acca02605b72523641d9ee2379e4a57c118b5",
-    "source-v8.2.3/verification/v823-world-json-thinking-fix.cjs": "caa3d14b45fa186a449a527d06ecc5cd98da477a121f81f6c4f59dcf105d2016",
+    "source-v8.2.3/verification/v823-world-api-json-mode.cjs": "64850bd7713375f92df2a6fd2d5f335f1f68702f41fd557a2ad3b12c5674a16f",
+    "source-v8.2.3/verification/v823-world-json-clean-stop.cjs": "809c18eafc3d09251693d68b048b3489c4490a783e48d19188db0e19168631e2",
+    "source-v8.2.3/verification/v823-world-json-thinking-fix.cjs": "cbea58170a699fce443a94e4a7f8578b4022d050be3fa6286a4a79f14c292b7a",
     "source-v8.2.3/worldbook.json": "0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892"
   },
   "realSillyTavernVerified": false,
@@ -223,9 +225,9 @@
   "publisherInformedAndAuthorizedPush": true,
   "realProviderCalls": 0,
   "realArchiveUsed": false,
-  "localRegressionSuitesPassed": 73,
-  "localRegressionSuitesTotal": 73,
-  "localRegressionTestsPassed": 1283,
+  "localRegressionSuitesPassed": 76,
+  "localRegressionSuitesTotal": 76,
+  "localRegressionTestsPassed": 1511,
   "standaloneScriptsPassed": 8,
   "standaloneScriptsTotal": 8,
   "workerTestsPassed": 46,
@@ -245,7 +247,7 @@
     "releaseLoader": {
       "passed": true,
       "report": "evidence/v823-release-loader.json",
-      "reportSha256": "f39e7fac8088e352708b57c5ffe58c568fc93d24c27112cb2c50867b2ea3c844",
+      "reportSha256": "41e944883986acd2ba08cd1fb4848accee6863942de73a94668df88f5922eb9b",
       "coldReady": true,
       "hotReadyFromCache": true,
       "pageErrors": 0,
@@ -264,7 +266,7 @@
       "report": "evidence/updater-v823.json",
       "reportSha256": "64a58d76c57e2c6fd389774c8c4d308d0f969a23a0fd954a875a6c5a1b9b0b93",
       "details": "evidence/updater-v823-details.json",
-      "detailsSha256": "cc416a9156cd60ba2bef4b4cd44d4cdc50bce5d654b138dca0e677f235e76de0",
+      "detailsSha256": "3cae978365f67ef216d78d1d8680d140d0b35430269ad996d5288f0dba8cbdf9",
       "passedChecks": 28,
       "totalChecks": 28,
       "updateChannel": "stable",
@@ -281,7 +283,7 @@
       "report": "evidence/self-updater-v823-ui.json",
       "reportSha256": "bbabc789c5b745586bd9e258f5ae54704ae2098618452bc5330448169e4a0ee2",
       "details": "evidence/self-updater-v823-ui-details.json",
-      "detailsSha256": "0df69346e968b6c43dfaa122542dd8adbdab90465b7693a8d423510b1fe2429a",
+      "detailsSha256": "154c9eb8842a1f1e0495a1f98b0ae52374c5cc04295fbf2d162fcaec8c5f085b",
       "passedChecks": 28,
       "totalChecks": 28,
       "updateChannel": "stable",
@@ -289,18 +291,19 @@
       "uiOneClickRollbackRestoredOriginal": true,
       "fromVersion": "8.2.3",
       "toVersion": "8.2.4-test",
-      "targetFrontendSha256": "5c91f2842557c35ef4d3a34b51cd6e3abe434ef07cd07c66b794e8d0809ea45c",
-      "targetHtmlSha256": "c36d856d742661cbf090ff5a0c12caf310e0679c8bf806c2f97d25d8a66319af",
-      "targetReplaceStringSha256": "dd00d75d643459363a7b427ccbc7daff0f9170f623b96828d60e2de042d0d090",
+      "targetFrontendSha256": "dec13eb98e2390fcb916524c2c06c838556f53cdc8461d084375f4efd41c0054",
+      "targetHtmlSha256": "c2786e327b5ae134c1c81c0b50a95da42632b678f380350170d4f7acf7354c79",
+      "targetReplaceStringSha256": "387007db601701081b41562747ca25bd2bba4deba4dd5a1bee412d787e8a3463",
       "interfaceDriven": true,
       "published": false,
       "realNetworkUsed": false,
-      "realSillyTavern": false
+      "realSillyTavern": false,
+      "otherRegexUnchanged": true
     },
     "cleanRebuild": {
       "passed": true,
       "report": "evidence/clean-rebuild.json",
-      "reportSha256": "9e7df0cf224d3c4adebc4044899f8e5925864fd6e2c22a7e3c24f214183d212c",
+      "reportSha256": "8055a9b698040740ca1849128b8ed3cb03539273bb2ac95b3fea682e0d440e10",
       "allGeneratedByteIdentical": true,
       "tempDirectoryRemoved": true
     }
@@ -309,22 +312,22 @@
     {
       "name": "clean-rebuild",
       "path": "source-v8.2.3/evidence/clean-rebuild.json",
-      "sha256": "9e7df0cf224d3c4adebc4044899f8e5925864fd6e2c22a7e3c24f214183d212c"
+      "sha256": "8055a9b698040740ca1849128b8ed3cb03539273bb2ac95b3fea682e0d440e10"
     },
     {
       "name": "regression-summary",
       "path": "source-v8.2.3/evidence/regression-summary.json",
-      "sha256": "b80b499185cc7e23a3e71534f6afb6cb5a71c7992b8d37d59f45551623f9a7fe"
+      "sha256": "1f143a13f8b1c2f44f03e3288cba16c21f25843d32d8ceb48794b498a3673602"
     },
     {
       "name": "self-updater-v823-ui-details",
       "path": "source-v8.2.3/evidence/self-updater-v823-ui-details.json",
-      "sha256": "0df69346e968b6c43dfaa122542dd8adbdab90465b7693a8d423510b1fe2429a"
+      "sha256": "154c9eb8842a1f1e0495a1f98b0ae52374c5cc04295fbf2d162fcaec8c5f085b"
     },
     {
       "name": "self-updater-v823-ui-installed",
       "path": "source-v8.2.3/evidence/self-updater-v823-ui-installed.png",
-      "sha256": "fa7957a308c7c97d4b81f42a4898bafbcee88d3e771c70685a6c2fe9618d5001"
+      "sha256": "7b17deed4fb028945a5e96b5f9ee499b60a0825372710e3b3eb94e7fc94dcc2b"
     },
     {
       "name": "self-updater-v823-ui-reopened",
@@ -334,7 +337,7 @@
     {
       "name": "self-updater-v823-ui-tampered",
       "path": "source-v8.2.3/evidence/self-updater-v823-ui-tampered.png",
-      "sha256": "4513975995cb4dfffb51a6f604b3f671366286f32ef445e9d19e3d477dd1ba0e"
+      "sha256": "fad18df4c20f4d97a07d8e1cd81d73800e08ec488f9f8c189b63f6fa851b6fdb"
     },
     {
       "name": "self-updater-v823-ui",
@@ -344,7 +347,7 @@
     {
       "name": "updater-v823-details",
       "path": "source-v8.2.3/evidence/updater-v823-details.json",
-      "sha256": "cc416a9156cd60ba2bef4b4cd44d4cdc50bce5d654b138dca0e677f235e76de0"
+      "sha256": "3cae978365f67ef216d78d1d8680d140d0b35430269ad996d5288f0dba8cbdf9"
     },
     {
       "name": "updater-v823-installed",
@@ -359,7 +362,7 @@
     {
       "name": "updater-v823-tampered",
       "path": "source-v8.2.3/evidence/updater-v823-tampered.png",
-      "sha256": "61f26b3fa60a0545513ba8def8f259be865f4bb8e7723386ff95a79eeb363598"
+      "sha256": "381d15d898b951fde5e1c4e08c59203c2dcbf6a64e2a011c2fbad92096969f5e"
     },
     {
       "name": "updater-v823",
@@ -379,12 +382,12 @@
     {
       "name": "v823-release-loader-mobile",
       "path": "source-v8.2.3/evidence/v823-release-loader-mobile.png",
-      "sha256": "d60c2406f7889cff3f9f2a16ea602a6decb008363535e5174583cee79f7855d3"
+      "sha256": "6f5e9b8196d4a3db4c86b38069a734e8de6c3e526f9419f36c986d8477dfed86"
     },
     {
       "name": "v823-release-loader",
       "path": "source-v8.2.3/evidence/v823-release-loader.json",
-      "sha256": "f39e7fac8088e352708b57c5ffe58c568fc93d24c27112cb2c50867b2ea3c844"
+      "sha256": "41e944883986acd2ba08cd1fb4848accee6863942de73a94668df88f5922eb9b"
     }
   ]
 }

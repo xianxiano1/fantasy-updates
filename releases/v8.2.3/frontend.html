@@ -53515,6 +53515,7 @@ ${record.rawAdjudication}`;
              let lastPromptBudget = null;
             let worldPhase='', queuedScope=null, autoRevision=0, lastWorldErrorDetail=null;
             let backfillRunning=false, lastBackfillReport=null;
+            const jsonResponseFormatUnsupported = new Set();
             const BACKFILL_STATE_KEY='worldLivingBackfillV842';
             const scope=()=>({archive:currentArchiveName,owner:activePlayerId,epoch:v821ContextEpoch});
             const currentScope=value=>value.archive===currentArchiveName&&value.owner===activePlayerId&&value.epoch===v821ContextEpoch;
@@ -53561,6 +53562,7 @@ ${record.rawAdjudication}`;
                 const safeText=(value,limit)=>{try{const safe=window.FantasyAdminTelemetry?.redact(String(value??''));return typeof safe==='string'?safe.slice(0,limit):null;}catch(_){return null;}};
                 const source=error?.detail;
                 const detail=source&&typeof source==='object'?{reason:safeText(source.reason,100),truncated:Boolean(source.truncated),incomplete:Boolean(source.incomplete),repairError:safeText(source.repairError,300),rawLength:Number.isFinite(source.rawLength)?Math.max(0,Math.min(1200000,source.rawLength)):null,headPreview:safeText(source.headPreview,120),tailPreview:safeText(source.tailPreview,120)}:null;
+                if(detail&&typeof source.finishReason==='string'&&source.finishReason.trim())detail.finishReason=safeText(source.finishReason,100);
                 if(remember)lastWorldErrorDetail={stage:String(stage||'').slice(0,80),code:error?.code?String(error.code).slice(0,100):(error?.name?String(error.name).slice(0,100):null),message:msg,...(detail?{detail}:{})};
                 window.FantasyAdminTelemetry?.record('世界推演',stage,JSON.stringify({turn,error:error?.name,code:error?.code||null,reason:msg,...(detail?{detail}:{})}));
             }
@@ -54137,10 +54139,11 @@ ${record.rawAdjudication}`;
             };
             const eventReport=(prep,rawText,usage,applied)=>{const E=eventModule();return {version:E.VERSION,tickKey:prep.tickKey,turn:Number(prep.c.turn)||0,time:prep.c.location,at:Date.now(),status:'planned',reason:'',dice:prep.tick.dice?clone(prep.tick.dice):null,neutral:Boolean(prep.tick.neutral),noRoll:Boolean(prep.tick.noRoll),budgetTokens:config.worldEventBudgetTokens,maxOutputTokens:config.worldEventMaxOutputTokens,estimatedInputTokens:prep.promptTokens,estimatedOutputTokens:E.estimateTokens(rawText),actualInputTokens:usage?usage.input:null,actualOutputTokens:usage?usage.output:null,actualTotalTokens:usage?usage.total:null,usageSource:usage?'provider':'local_estimate',promptChars:prep.prompt.length,outputChars:String(rawText||'').length,memoryIncluded:Boolean(prep.memoryIncluded),dueIds:prep.due.map(row=>row.id),createdIds:applied.created.map(row=>row.id),advancedIds:applied.advanced.map(row=>row.id),changedIds:applied.changed.map(row=>row.id)};};
             const noCallEventPlan=prep=>{const E=eventModule(),ledgerAfter=prep.skip?clone(prep.ledgerWithTick):E.finalizeNeutral(prep.ledgerWithTick,prep.tickKey);const report={version:E.VERSION,tickKey:prep.tickKey,turn:Number(prep.c.turn)||0,time:prep.c.location,at:Date.now(),status:'no_call',reason:prep.skip?'本轮骰点已提交，不重掷':prep.tick.dice?.presence&&!prep.tick.dice.presence.hasEvent?'有无事件骰：没有新事件，且没有到期事件':prep.tick.noRoll?'随机事件已关闭且没有到期事件':'命数平稳且没有到期事件',dice:prep.tick.dice?clone(prep.tick.dice):null,neutral:Boolean(prep.tick.neutral),noRoll:Boolean(prep.tick.noRoll),budgetTokens:config.worldEventBudgetTokens,maxOutputTokens:config.worldEventMaxOutputTokens,estimatedInputTokens:0,estimatedOutputTokens:0,actualInputTokens:null,actualOutputTokens:null,actualTotalTokens:null,usageSource:'none',promptChars:0,outputChars:0,memoryIncluded:false,dueIds:[],createdIds:[],advancedIds:[],changedIds:[]};return {ledgerBefore:prep.ledgerBefore,ledgerBeforeText:prep.ledgerBeforeText,ledgerAfter,ledgerWithTick:prep.ledgerWithTick,tickKey:prep.tickKey,tick:prep.tick,output:null,changedIds:[],createdIds:[],advancedIds:[],extraIds:[],handoff:{world:'',people:'',native:''},report,journalKey:prep.journalKey,noCall:true,reused:false};};
-            const completeEventTurn=async(prep,rawText,usage)=>{
+            const completeEventTurn=async(prep,rawText,usage=null,parseOptions=null)=>{
                 const E=eventModule(),c=prep.c,allowed=new Set(prep.allowedSubjectIds||[c.playerId,...c.relevant.map(row=>row.id)]),npcExists=id=>isOffstageNpc(currentState?.['0']?.[id])&&!window.v82NPC?.dead(currentState?.['0']?.[id]);
                 const committedEvidence=[prep.packet?.recentProse||'',...prep.due.flatMap(view=>{const prior=E.eventById(prep.ledgerWithTick,view.id);return [...(prior?.involvement?.receipts||[]).map(row=>row.evidence||row.summary||''),...(prior?.timeline||[]).filter(row=>row.kind==='player').map(row=>row.evidence||'')];})].join('\n');
-                const checked=E.validateOutput(E.parseResponse(rawText),{nonNeutralRoll:!prep.tick.neutral,dueIds:prep.due.map(row=>row.id),ledger:prep.ledgerWithTick,playerId:c.playerId,npcExists,allowedSubjectIds:allowed,peopleWritable:config.npcMode!=='off'&&config.npcLane!==false,clock:window.v82NPC?.clock,now:c.location,committedEvidenceText:committedEvidence,relatedSubjectIds:prep.relatedNpcIds||[],relation:prep.tick?.dice?.relation||null,peopleWritable:config.npcMode!=='off'&&config.npcLane!==false});
+                const parsed=E.parseResponse(rawText,{allowCleanStopClose:Boolean(parseOptions?.allowCleanStopClose)});
+                const checked=E.validateOutput(parsed,{nonNeutralRoll:!prep.tick.neutral,dueIds:prep.due.map(row=>row.id),ledger:prep.ledgerWithTick,playerId:c.playerId,npcExists,allowedSubjectIds:allowed,peopleWritable:config.npcMode!=='off'&&config.npcLane!==false,clock:window.v82NPC?.clock,now:c.location,committedEvidenceText:committedEvidence,relatedSubjectIds:prep.relatedNpcIds||[],relation:prep.tick?.dice?.relation||null,peopleWritable:config.npcMode!=='off'&&config.npcLane!==false});
                 const applied=E.applyOutput(prep.ledgerWithTick,{tickKey:prep.tickKey,turn:Number(c.turn)||0,time:c.location,output:checked});
                 const report=eventReport(prep,rawText,usage,applied),journal={version:1,archiveName:c.archiveName,playerId:c.playerId,turn:Number(c.turn)||0,time:c.location,tickKey:prep.tickKey,baseHash:prep.ledgerBeforeText,tick:clone(prep.tick),phase:'planned',ledgerAfter:clone(applied.ledger),output:clone(checked),changedIds:applied.changed.map(row=>row.id),createdIds:applied.created.map(row=>row.id),advancedIds:applied.advanced.map(row=>row.id),report:clone(report),forcedEventId:prep.forcedEventId||null,createdAt:Date.now()};
                 await db.settings.put({key:prep.journalKey,value:journal});
@@ -54443,20 +54446,38 @@ ${record.rawAdjudication}`;
                 if(running&& requestOnParent){const controller=window.simAbortController;controller?.abort();const stop=window.parent?.TavernHelper?.stopAllGeneration;if(typeof stop==='function'){try{await v821TextTrace.stopOther(window.parent.TavernHelper,'暂停世界推演');}catch(error){console.warn('暂停世界推演的共享请求失败',error);}}showDanmaku('世界推演已暂停，先生成正文','system');}
                 while(applyingWorld)await new Promise(r=>setTimeout(r,15));
             };
-            const callApi = async (prompt,signal,purpose='world',lane='') => {
+            const readFinishReason = data => {
+                const reason=data?.choices?.[0]?.finish_reason ?? data?.finish_reason ?? data?.candidates?.[0]?.finishReason;
+                return typeof reason==='string'&&reason.trim()?reason.trim().toLowerCase():null;
+            };
+            const isJsonFormatRejected = err => /\bHTTP\s*(?:400|422)\b/i.test(String(err?.message||'')) || /response_format|json_object/i.test(String(err?.message||''));
+            const withFinishReason = (error,meta) => {
+                if(meta?.finishReason&&error&&typeof error==='object'&&!error.detail?.finishReason){
+                    try{error.detail={...error.detail,finishReason:meta.finishReason};}catch(_){}
+                }
+                return error;
+            };
+            const callApi = async (prompt,signal,purpose='world',lane='',meta=null) => {
                 if(config.apiSource==='logic'&&!logicConfig?.apiSource){try{logicConfig=await dbGet(LOGIC\u005fCONFIG\u005fKEY)||logicConfig||{};}catch(\u005f){}}
                 const unified=v822ApiRouting.active();
                 const hostRoute=unified?v822ApiRouting.usesHost():config.apiSource!=='custom'&&(config.apiSource!=='logic'||logicConfig.apiSource==='parent');
                 const eventCall=purpose==='event', combinedCall=purpose==='combined'||lane==='combined', worldOnlyCall=purpose==='worldonly', backfillCall=purpose==='backfill';
+                const wantsJsonObject=['world','combined','worldonly','event','backfill'].includes(purpose);
                 const label=purpose==='search'?'原著检索规划 API':backfillCall?'历史总结补齐 API':eventCall?'世界事件推演 API':combinedCall?'世界推演合并 API':worldOnlyCall?'世界推演公共路 API':'活体世界推演 API';
                 const tokenCap=purpose==='search'?2048:eventCall?Math.min(config.maxOutputTokens,config.worldEventMaxOutputTokens):config.maxOutputTokens;
                 if(hostRoute)requestOnParent++;
                 let usageMeta=null;
-                const recordUsage=value=>{
+                const captureResponse=data=>{
+                    const finishReason=readFinishReason(data);
+                    if(finishReason&&meta&&typeof meta==='object')meta.finishReason=finishReason;
+                    const found=parseProviderUsage(data?.usage||data?.usageMetadata||data?.providerUsage);
+                    if(found)usageMeta=found;
+                };
+                const recordUsage=(value,unwrap=true)=>{
                     if(value&&typeof value==='object'){
-                        const found=parseProviderUsage(value.usage||value.usageMetadata||value.providerUsage);if(found)usageMeta=found;
-                        if(typeof value.text==='string')return value.text;
-                        if(typeof value.content==='string')return value.content;
+                        captureResponse(value);
+                        if(unwrap&&typeof value.text==='string')return value.text;
+                        if(unwrap&&typeof value.content==='string')return value.content;
                     }
                     return value;
                 };
@@ -54466,15 +54487,48 @@ ${record.rawAdjudication}`;
                 promptInspector?.record?.(label,prompt,{source:config.apiSource,version:VERSION,stage:purpose});
                 if(config.apiSource==='logic'){
                     const logicMaxTokens=Math.max(1024,Math.min(131072,parseInt(logicConfig?.maxOutputTokens,10)||32768));
-                    return recordUsage(await callConfiguredLogicApi(prompt,signal,label,{max\u005ftokens:purpose==='search'||eventCall?tokenCap:Math.max(tokenCap,logicMaxTokens)}));
+                    const logicOverrides={max\u005ftokens:purpose==='search'||eventCall?tokenCap:Math.max(tokenCap,logicMaxTokens)};
+                    const telemetry={response:captureResponse};
+                    const rfKey='logic|'+textValue(logicConfig?.apiUrl)+'|'+textValue(logicConfig?.apiModel);
+                    if(wantsJsonObject&&logicConfig?.apiSource!=='parent'&&!jsonResponseFormatUnsupported.has(rfKey)){
+                        try{
+                            return recordUsage(await callConfiguredLogicApi(prompt,signal,label,{...logicOverrides,response_format:{type:'json_object'}},telemetry));
+                        }catch(error){
+                            if(signal?.aborted||error?.name==='AbortError'||!isJsonFormatRejected(error))throw error;
+                            jsonResponseFormatUnsupported.add(rfKey);
+                            if(meta&&typeof meta==='object')delete meta.finishReason;
+                            usageMeta=null;
+                        }
+                    }
+                    return recordUsage(await callConfiguredLogicApi(prompt,signal,label,logicOverrides,telemetry));
                 }
                 if(config.apiSource==='custom'){
                     const base=textValue(config.apiUrl).replace((new RegExp("\\/+$", "")),'');const model=textValue(config.apiModel);if(!base||!model)throw new Error('独立 API 地址或模型未配置。');const url=base.endsWith('/chat/completions')?base:`${base}/chat/completions`;
-                    const response=await fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${config.apiKey||''}`},body:JSON.stringify({model,messages:[{role:'user',content:prompt}],temperature:.35,max\u005ftokens:tokenCap}),signal});const raw=await response.text();if(!response.ok)throw new Error(`HTTP ${response.status}：${raw.slice(0,800)}`);try{const data=JSON.parse(raw);const found=parseProviderUsage(data?.usage);if(found)usageMeta=found;const extracted=v81Compat?.extract?.(data);return textValue(extracted)||textValue(data?.choices?.[0]?.message?.content||data?.content||data?.text||raw);}catch(\u005f){return raw;}
+                    const rfKey='custom|'+url+'|'+model;
+                    const body={model,messages:[{role:'user',content:prompt}],temperature:.35,max\u005ftokens:tokenCap};
+                    const send=requestBody=>fetch(url,{method:'POST',headers:{'Content-Type':'application/json','Authorization':`Bearer ${config.apiKey||''}`},body:JSON.stringify(requestBody),signal});
+                    const useJsonObject=wantsJsonObject&&!jsonResponseFormatUnsupported.has(rfKey);
+                    let response=await send(useJsonObject?{...body,response_format:{type:'json_object'}}:body);
+                    let raw=await response.text();
+                    if(useJsonObject&&!response.ok&&(response.status===400||response.status===422)&&!signal?.aborted){
+                        jsonResponseFormatUnsupported.add(rfKey);
+                        response=await send(body);
+                        raw=await response.text();
+                    }
+                    if(!response.ok)throw new Error(`HTTP ${response.status}：${raw.slice(0,800)}`);
+                    try{
+                        const data=JSON.parse(raw);
+                        captureResponse(data);
+                        const extracted=v81Compat?.extract?.(data);
+                        return textValue(extracted)||textValue(data?.choices?.[0]?.message?.content||data?.content||data?.text||raw);
+                    }catch(_){return raw;}
                 }
                 const helper=window.parent?.TavernHelper;const generate=helper?.generateRaw||helper?.generate;if(typeof generate!=='function')throw new Error('无法连接父窗口 API。');
-                return v81Compat.extract(await generate.call(helper,{should\u005fstream:false,ordered\u005fprompts:[{role:'user',content:strict}],user\u005finput:strict,max\u005fchat\u005fhistory:0,signal,...v81Compat.requestOptions(),max\u005ftokens:tokenCap}));
-                },signal).then(value=>{if(eventCall)lastEventCallMeta={usage:usageMeta?{...usageMeta}:null};return v82CanonSearch.checkModelResponse(value,purpose);});}finally{if(hostRoute)requestOnParent=Math.max(0,requestOnParent-1);}
+                const result=await generate.call(helper,{should\u005fstream:false,ordered\u005fprompts:[{role:'user',content:strict}],user\u005finput:strict,max\u005fchat\u005fhistory:0,signal,...v81Compat.requestOptions(),max\u005ftokens:tokenCap});
+                return v81Compat.extract(recordUsage(result,false));
+                },signal).then(value=>{if(eventCall)lastEventCallMeta={usage:usageMeta?{...usageMeta}:null};return v82CanonSearch.checkModelResponse(value,purpose);});}
+                catch(error){throw withFinishReason(error,meta);}
+                finally{if(hostRoute)requestOnParent=Math.max(0,requestOnParent-1);}
             };
 
 	            const normalizeDynamicItem = (kind,item) => {
@@ -54501,10 +54555,10 @@ ${record.rawAdjudication}`;
                 return Boolean(!id&& name&& item.sceneScope==='offstage'&& textValue(item.presenceBasis)&& textValue(item.status)==='待条件');
             };
             const renderDynamicItem=item=>`<div class=\x22v700-record-row\x22><b>${escapeHtml(item.title)}</b>${item.detail?`<p>${escapeHtml(item.detail)}</p>`:''}<small>${[item.source,item.status].map(escapeHtml).filter(Boolean).join(' · ')}</small></div>`;
-            const parseRecord = response => {
+            const parseRecord = (response,parseOptions=null) => {
                 const raw=textValue(response?.choices?.[0]?.message?.content||response?.content||response?.text||response);if(!raw)throw new Error('API 返回为空。');
                 const repair=window.v830WorldJsonRepair;let parsed=null,repaired=null;
-                if(repair){try{repaired=repair.tryRepair(raw);}catch(error){repaired={error:error.message,reason:error.reason,truncated:error.truncated,incomplete:error.incomplete};}if(repaired?.ok&&!repaired.incomplete)parsed=repaired.value;}
+                if(repair){try{repaired=repair.tryRepair(raw,{allowCleanStopClose:Boolean(parseOptions?.allowCleanStopClose)});}catch(error){repaired={error:error.message,reason:error.reason,truncated:error.truncated,incomplete:error.incomplete};}if(repaired?.ok&&!repaired.incomplete)parsed=repaired.value;}
                 else try{parsed=JSON.parse(raw);}catch(_){}
                 if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)){
                     const preview=raw.replace(/\s+/g,' '),cause=[repaired?.error,repaired?.reason].filter(Boolean).join('：');
@@ -54771,6 +54825,7 @@ ${record.rawAdjudication}`;
                 const task={...scope(),controller:new AbortController(),dual:dualEnabled(),events:eventsActive(),combined:combinedActive()}, {controller,archive}=task;
                 window.simAbortController=controller;running=true;worldPhase='等待其他任务';paintWorldControls();
                 let turn=0,research=null,stage='等待其他任务',dualInputs=null,eventPrep=null,eventPlan=null,combinedPublic=null,combinedPeople=null;
+                const eventMeta={},publicMeta={},peopleMeta={},laneMeta={world:{},people:{}},legacyMeta={};
                 let actors=[],resources=new Set(),fingerprint=null;eventReportScope=scope();lastEventReport=null;lastCombinedReport=null;
                 const phase=value=>{stage=worldPhase=value;paintWorldControls();};
                 const assertOwner=()=>{if(!config.enabled||controller.signal.aborted||!currentScope(task))throw new DOMException('推演已停止或上下文已切换','AbortError');};
@@ -54801,9 +54856,11 @@ ${record.rawAdjudication}`;
                     }else if(eventPrep?.needsCall){
                         await checkContext();phase('推演世界事件');lastEventCallMeta=null;
                         lastEventReport={version:eventModule().VERSION,tickKey:eventPrep.tickKey,turn,time:eventPrep.c.location,status:'requesting',estimatedInputTokens:eventPrep.promptTokens,estimatedOutputTokens:0,actualInputTokens:null,actualOutputTokens:null,usageSource:'none',budgetTokens:config.worldEventBudgetTokens,maxOutputTokens:config.worldEventMaxOutputTokens,dice:eventPrep.tick.dice?clone(eventPrep.tick.dice):null,neutral:Boolean(eventPrep.tick.neutral),noRoll:Boolean(eventPrep.tick.noRoll),createdIds:[],advancedIds:[],dueIds:eventPrep.due.map(row=>row.id)};
-                        let raw='';try{raw=await callApi(eventPrep.prompt,controller.signal,'event');controller.signal.throwIfAborted();}catch(error){if(controller.signal.aborted||error?.name==='AbortError')throw error;const detail=['API_EMPTY_CONTENT','SEARCH_TRUNCATED','WORLD_MODEL','SEARCH_MODEL','WORLD_INVALID_RESPONSE'].includes(error?.code)?error.message:'接口请求失败或没有返回可用内容';throw Object.assign(Error('世界事件推演：'+detail),{code:error?.code||'WORLD_EVENT_REQUEST_FAILED',lane:'event'});}
+                        let raw='';try{raw=await callApi(eventPrep.prompt,controller.signal,'event','',eventMeta);controller.signal.throwIfAborted();}catch(error){if(controller.signal.aborted||error?.name==='AbortError')throw error;const detail=['API_EMPTY_CONTENT','SEARCH_TRUNCATED','WORLD_MODEL','SEARCH_MODEL','WORLD_INVALID_RESPONSE'].includes(error?.code)?error.message:'接口请求失败或没有返回可用内容';throw Object.assign(Error('世界事件推演：'+detail),{code:error?.code||'WORLD_EVENT_REQUEST_FAILED',lane:'event',detail:error?.detail});}
                         assertOwner();await waitForPriorityTasks(controller.signal);await checkContext();phase('校验世界事件');
-                        eventPlan=await completeEventTurn(eventPrep,raw,lastEventCallMeta?.usage||null);lastEventReport=clone(eventPlan.report);
+                        try{eventPlan=await completeEventTurn(eventPrep,raw,lastEventCallMeta?.usage||null,{allowCleanStopClose:eventMeta.finishReason==='stop'});}
+                        catch(error){throw withFinishReason(error,eventMeta);}
+                        lastEventReport=clone(eventPlan.report);
                     }else if(eventPrep){eventPlan=noCallEventPlan(eventPrep);lastEventReport=clone(eventPlan.report);}
                     phase('准备推演');
                     let prompt='';
@@ -54844,8 +54901,8 @@ ${record.rawAdjudication}`;
                         const bindContext=ctx=>{task.labContext=ctx;lastBuildContext=ctx;c=ctx;c.eventPlan=eventPlan||null;actors=c.relevant.map(row=>row.id);resources=c.sentResourceIds||new Set();fingerprint=clone(worldSnapshot(currentState,actors,resources));c.fingerprint=clone(fingerprint);c.persistedFingerprint=clone(worldSnapshot(saved?.data?.state?.currentState,actors,resources));};
                         let rawPublic='',rawPeople=null;
                         if(!eventTask){
-                            const work=[runCall('combined',()=>callApi(combinedPublic.prompt,signal,'worldonly'))];
-                            if(combinedPeople)work.push(runCall('people',()=>callApi(combinedPeople.prompt,signal,'world','people')));
+                            const work=[runCall('combined',()=>callApi(combinedPublic.prompt,signal,'worldonly','',publicMeta))];
+                            if(combinedPeople)work.push(runCall('people',()=>callApi(combinedPeople.prompt,signal,'world','people',peopleMeta)));
                             const results=await Promise.allSettled(work);
                             await waitForPriorityTasks(signal);await checkContext();
                             const errors=results.filter(row=>row.status==='rejected').map(row=>row.reason);
@@ -54856,16 +54913,17 @@ ${record.rawAdjudication}`;
                             }
                             rawPublic=results[0].value;rawPeople=results[1]?.status==='fulfilled'?results[1].value:null;
                         }else{
-                            rawPublic=await runCall('combined',()=>callApi(combinedPublic.prompt,signal,'combined'));
+                            rawPublic=await runCall('combined',()=>callApi(combinedPublic.prompt,signal,'combined','',publicMeta));
                             await waitForPriorityTasks(signal);await checkContext();
                         }
                         let envelope;
-                        try{envelope=dual.parseCombined(rawPublic,eventTask);}catch(error){throw Object.assign(error,{lane:'combined',code:error?.code||'WORLD_INVALID_RESPONSE'});}
+                        const publicParseOptions={allowCleanStopClose:publicMeta.finishReason==='stop'};
+                        try{envelope=dual.parseCombined(rawPublic,eventTask,publicParseOptions);}catch(error){throw Object.assign(error,{lane:'combined',code:error?.code||'WORLD_INVALID_RESPONSE'});}
                         const publicContext={...combinedPublic.c,config,currentState,isAllowedOffstageAction,isNpc};
                         let parsedWorld;
-                        try{parsedWorld=dual.worldResult(JSON.stringify(envelope.world),publicContext);}catch(error){throw Object.assign(error,{lane:'combined',code:error?.code||'WORLD_INVALID_RESPONSE'});}
+                        try{parsedWorld=dual.worldResult(JSON.stringify(envelope.world),publicContext,publicParseOptions);}catch(error){throw Object.assign(error,{lane:'combined',code:error?.code||'WORLD_INVALID_RESPONSE'});}
                         if(eventTask){
-                            try{eventPlan=await completeEventTurn(eventPrep,JSON.stringify(envelope.events));}catch(error){if(error&&typeof error==='object'&&!error.lane)try{error.lane='event';}catch(_){}throw error;}
+                            try{eventPlan=await completeEventTurn(eventPrep,JSON.stringify(envelope.events),null,publicParseOptions);}catch(error){if(error&&typeof error==='object'&&!error.lane)try{error.lane='event';}catch(_){}throw withFinishReason(error,publicMeta);}
                             const eventSlice=combinedPublic.report.evidence.eventRulesAndPacket||{estimatedTokens:0,chars:0};
                             eventPlan.report={...clone(eventPlan.report),combinedRequest:true,estimatedInputTokens:eventSlice.estimatedTokens,promptChars:eventSlice.chars,standaloneEventEstimate:eventPlan.report.estimatedInputTokens,combinedRequestEstimatedTokens:combinedPublic.report.input.estimatedTokens};
                             lastEventReport=clone(eventPlan.report);
@@ -54873,7 +54931,7 @@ ${record.rawAdjudication}`;
                             combinedPeople=await buildCombinedPeoplePrompt(turn,eventPlan);
                             if(combinedPeople){
                                 requestReport.input.people=clone(combinedPeople.report.input);requestReport.evidence.people=clone(combinedPeople.report.evidence);
-                                rawPeople=await runCall('people',()=>callApi(combinedPeople.prompt,signal,'world','people'));
+                                rawPeople=await runCall('people',()=>callApi(combinedPeople.prompt,signal,'world','people',peopleMeta));
                                 await waitForPriorityTasks(signal);await checkContext();
                                 bindContext(combinedPeople.c);
                             }else{bindContext(combinedPublic.c);}
@@ -54882,7 +54940,7 @@ ${record.rawAdjudication}`;
                         lastDualReport={...lastDualReport,chars:{world:combinedPublic.prompt.length,people:combinedPeople?.prompt.length||0},eventTaskRequired:eventTask};
                         let parsedPeople=null;
                         if(rawPeople!=null&&combinedPeople){
-                            try{parsedPeople=dual.peopleResult(rawPeople,{...combinedPeople.c,config,currentState,isAllowedOffstageAction,isNpc});}catch(error){throw Object.assign(error,{lane:'people',code:error?.code||'WORLD_INVALID_RESPONSE'});}
+                            try{parsedPeople=dual.peopleResult(rawPeople,{...combinedPeople.c,config,currentState,isAllowedOffstageAction,isNpc},{allowCleanStopClose:peopleMeta.finishReason==='stop'});}catch(error){throw Object.assign(error,{lane:'people',code:error?.code||'WORLD_INVALID_RESPONSE'});}
                         }
                         record=parseRecord(JSON.stringify(dual.mergeRecord(parsedWorld,parsedPeople,config)));
                         v82CanonSearch.attach(record,research);
@@ -54891,7 +54949,7 @@ ${record.rawAdjudication}`;
                     }else if(task.dual){
 
                         const dual=window.v830WorldDual,signal=controller.signal,worldPrompt=dual.evidence(prompt,research,c.dual.budget);
-                        const runLane=async(key,text)=>{try{const answer=await callApi(text,signal,'world',key);signal.throwIfAborted();return answer;}catch(error){if(signal.aborted||error?.name==='AbortError')throw error;const detail=['WORLD_INVALID_RESPONSE','API_EMPTY_CONTENT','SEARCH_TRUNCATED','WORLD_MODEL','SEARCH_MODEL'].includes(error?.code)?error.message:'接口请求失败，请检查连接和模型设置';throw Object.assign(Error(dual.labels[key]+'：'+detail),{lane:key,code:error?.code||'WORLD_REQUEST_FAILED'});}};
+                        const runLane=async(key,text)=>{try{const answer=await callApi(text,signal,'world',key,laneMeta[key]);signal.throwIfAborted();return answer;}catch(error){if(signal.aborted||error?.name==='AbortError')throw error;const detail=['WORLD_INVALID_RESPONSE','API_EMPTY_CONTENT','SEARCH_TRUNCATED','WORLD_MODEL','SEARCH_MODEL'].includes(error?.code)?error.message:'接口请求失败，请检查连接和模型设置';throw Object.assign(Error(dual.labels[key]+'：'+detail),{lane:key,code:error?.code||'WORLD_REQUEST_FAILED',detail:error?.detail});}};
                         const work=[runLane('world',worldPrompt)];if(dualInputs.people)work.push(runLane('people',dualInputs.people));
                         const results=await Promise.allSettled(work);
                         await waitForPriorityTasks(signal);await checkContext();
@@ -54900,23 +54958,27 @@ ${record.rawAdjudication}`;
                         phase('解析世界推演');
                         const dualContext={...c,config,currentState,isAllowedOffstageAction,isNpc};
                         const checked=(key,fn)=>{try{return fn();}catch(error){throw Object.assign(error,{lane:key,message:dual.labels[key]+'：'+error.message});}};
-                        const parsedWorld=checked('world',()=>dual.worldResult(results[0].value,dualContext));
+                        const parsedWorld=checked('world',()=>dual.worldResult(results[0].value,dualContext,{allowCleanStopClose:laneMeta.world.finishReason==='stop'}));
                         if((parsedWorld.longProjects||[]).some(row=>{const id=textValue(row?.npcId||row?.ownerId||row?.id);return isNpc(id)&&!isOffstageNpc(currentState?.['0']?.[id]);}))throw Object.assign(Error('世界事件与地区：不能推进非场外人物的私人项目'),{code:'WORLD_INVALID_RESPONSE',lane:'world'});
-                        const parsedPeople=results[1]?.status==='fulfilled'?checked('people',()=>dual.peopleResult(results[1].value,dualContext)):null;
+                        const parsedPeople=results[1]?.status==='fulfilled'?checked('people',()=>dual.peopleResult(results[1].value,dualContext,{allowCleanStopClose:laneMeta.people.finishReason==='stop'})):null;
                         record=parseRecord(JSON.stringify(dual.mergeRecord(parsedWorld,parsedPeople,config)));
                         v82CanonSearch.attach(record,research);
                         lastDualReport={...lastDualReport,status:'validated',turn,lanes:work.length};
                     }else{
-                        const response=await callApi(research?.prompt||prompt,controller.signal);assertOwner();
+                        const response=await callApi(research?.prompt||prompt,controller.signal,'world','',legacyMeta);assertOwner();
                         await waitForPriorityTasks(controller.signal);await checkContext();
                         phase('解析世界推演');
-                        record=parseRecord(response);v82CanonSearch.attach(record,research);
+                        record=parseRecord(response,{allowCleanStopClose:legacyMeta.finishReason==='stop'});v82CanonSearch.attach(record,research);
                     }
                     stageRecord(record,turn,task);
                     phase('写入世界推演');const applyResult=await applyPending();
                     if(task.dual)lastDualReport={...lastDualReport,status:'committed',turn};
                     return applyResult===undefined?true:applyResult;
                 }catch(error){
+                    const callMeta={event:eventMeta,combined:publicMeta,world:laneMeta.world,people:task.combined?peopleMeta:laneMeta.people};
+                    const failedLanes=error?.failedLanes||(error?.lane?[error.lane]:null);
+                    const diagnosticMeta=failedLanes?failedLanes.map(lane=>callMeta[lane]).find(meta=>meta?.finishReason):[publicMeta,laneMeta.world,legacyMeta,eventMeta,callMeta.people].find(meta=>meta.finishReason);
+                    withFinishReason(error,diagnosticMeta);
                     if(task.dual)lastDualReport={...(lastDualReport||{}),status:'failed',turn,errorCode:error?.code||error?.name||'WORLD_ERROR',failedLanes:error?.failedLanes||(error?.lane?[error.lane]:undefined)};
                     if(task.combinedReport && currentScope(task))lastCombinedReport={...task.combinedReport,status:'failed',turn,errorCode:error?.code||error?.name||'WORLD_ERROR',failedLanes:error?.failedLanes||(error?.lane?[error.lane]:undefined)};
                     if(lastEventReport)lastEventReport={...clone(lastEventReport),status:'failed',committed:false,errorCode:error?.code||error?.name||'WORLD_ERROR'};
@@ -54998,6 +55060,7 @@ ${record.rawAdjudication}`;
                 if(!LW?.backfillSources||!LW?.backfillPrompt||!LW?.applyBackfill)throw Error('历史补齐模块未载入');
                 const owner=scope();
                 backfillRunning=true;setBackfillBusy(true);
+                const backfillMeta={};
                 try{
                     const scan=await scanHistoryBackfill();
                     if(!scan.sources.length)throw Error('没有找到可补齐的历史资料：存档里没有非空的宏观总结、宏观未覆盖的大总结或小总结，也没有可读取的最新正文。');
@@ -55011,10 +55074,10 @@ ${record.rawAdjudication}`;
                     setBackfillStatus('已收齐 '+scan.sources.length+' 个来源块，正在交给 AI 整理。请勿关闭页面。','busy');
                     const controller=new AbortController();
                     let raw;
-                    try{raw=await callApi(prompt,controller.signal,'backfill');}
+                    try{raw=await callApi(prompt,controller.signal,'backfill','',backfillMeta);}
                     finally{if(window.simAbortController===controller)window.simAbortController=null;}
                     if(!currentScope(owner))throw new DOMException('存档或操控角色已切换','AbortError');
-                    const parsed=window.v830WorldDual.parseJson(raw);
+                    const parsed=window.v830WorldDual.parseJson(raw,{allowCleanStopClose:backfillMeta.finishReason==='stop'});
                     if(!parsed||typeof parsed!=='object'||Array.isArray(parsed)||Object.keys(parsed).some(key=>key!=='livingWorld')||!parsed.livingWorld||typeof parsed.livingWorld!=='object'||Array.isArray(parsed.livingWorld))throw Error('AI 返回的内容不是约定的 livingWorld JSON，本次未改动档案');
                     const fresh=await v829Archives.get(currentArchiveName);
                     if(!currentScope(owner)||!fresh?.data?.state?.currentState)throw new DOMException('存档或操控角色已切换','AbortError');
@@ -55034,6 +55097,10 @@ ${record.rawAdjudication}`;
                     const details='新增：'+(count(applied.added)||'无')+'；补全现有条目：'+(count(applied.enriched)||'无');
                     setBackfillStatus('已补齐并保存。'+details+(applied.rejected.length?'；另有 '+applied.rejected.length+' 项因数量上限未写入。':'。'),'ok');
                     return {report,ledger:applied.ledger};
+                }catch(error){
+                    withFinishReason(error,backfillMeta);
+                    if(backfillMeta.finishReason)worldError('历史总结补齐',error,null,false);
+                    throw error;
                 }finally{
                     backfillRunning=false;setBackfillBusy(false);
                     if(queuedScope && currentScope(queuedScope))scheduleAuto(350);
@@ -69562,7 +69629,7 @@ const v824Commands = (() => {
         }
     }
 
-    function repairCandidate(text, fixes, baseOffset) {
+    function repairCandidate(text, fixes, baseOffset, { allowCleanStopClose }) {
         function add(type, at) {
             if (fixes.length >= MAX_FIXES) throw Error('格式异常过多');
             fixes.push({ type, at: baseOffset + at });
@@ -69617,6 +69684,8 @@ const v824Commands = (() => {
             }
             if (i >= text.length) return null;
             const at = i, c = text[i];
+            // A complete trailing thinking block marks the end of the JSON body.
+            if (allowCleanStopClose === true && c === '<' && thinkingBlock(text, at, baseOffset)) return null;
             if ('{}[]:,'.includes(c)) { i++; return { type: c, text: c, at, end: i }; }
             if (Object.hasOwn(PUNCTUATION, c)) { const n = PUNCTUATION[c]; i++; add('normalize-fullwidth-punctuation', at); return { type: n, text: n, at, end: i }; }
             if (Object.hasOwn(QUOTES, c)) return readString(at, c, QUOTES[c]);
@@ -69639,7 +69708,7 @@ const v824Commands = (() => {
             }
             throw Error('无法识别字符，位置 ' + i);
         }
-        let i = 0, cached = null, hasCached = false, lastTaken = null;
+        let i = 0, cached = null, hasCached = false, lastTaken = null, cleanStopAt = null;
         function peek() { if (!hasCached) { cached = nextToken(); hasCached = true; } return cached; }
         function take() { const token = peek(); if (token) { lastTaken = token; hasCached = false; cached = null; } return token; }
         function valueStart(token) { return Boolean(token) && ['string', 'number', 'literal', '{', '['].includes(token.type); }
@@ -69661,7 +69730,16 @@ const v824Commands = (() => {
             try {
                 for (;;) {
                     const token = peek();
-                    if (!token) throw pendingComma ? cutoff('dangling-comma', commaAt) : cutoff('open-object');
+                    if (!token) {
+                        if (allowCleanStopClose === true && !pendingComma && emitted > 0
+                            && stack.length <= 2 && stack.every(closer => closer === '}')) {
+                            output.push('}');
+                            add('close-clean-stop-brace', text.length);
+                            cleanStopAt = i;
+                            return;
+                        }
+                        throw pendingComma ? cutoff('dangling-comma', commaAt) : cutoff('open-object');
+                    }
                     if (token.type === '}') {
                         take(); if (pendingComma) add('remove-trailing-comma', commaAt);
                         output.push('}'); return;
@@ -69741,11 +69819,11 @@ const v824Commands = (() => {
         }
         parseValue(0);
         if (!lastTaken) throw Error('没有可解析的 JSON');
-        scanTail(text, lastTaken.end, add, baseOffset);
+        scanTail(text, cleanStopAt ?? lastTaken.end, add, baseOffset, cleanStopAt !== null);
         return output.join('');
     }
 
-    function tryRepair(raw) {
+    function tryRepair(raw, options = {}) {
         const original = String(raw == null ? '' : raw);
         if (original.length > MAX_INPUT) return { ok: false, error: '返回内容过长' };
         const fixes = [];
@@ -69807,7 +69885,8 @@ const v824Commands = (() => {
             }
             let value;
             try { value = JSON.parse(body); } catch (_) {
-                const repaired = repairCandidate(body, fixes, offset);
+                const allowCleanStopClose = options?.allowCleanStopClose === true;
+                const repaired = repairCandidate(body, fixes, offset, { allowCleanStopClose });
                 return { ok: true, value: JSON.parse(repaired), candidate: repaired, fixes, originalError: '原始 JSON 格式无效' };
             }
             return { ok: true, value, candidate: body, fixes, originalError: null };
@@ -69819,8 +69898,8 @@ const v824Commands = (() => {
         }
     }
 
-    function parse(raw) {
-        const result = tryRepair(raw);
+    function parse(raw, options = {}) {
+        const result = tryRepair(raw, options);
         if (!result.ok) throw Object.assign(Error(result.error), { code: 'WORLD_JSON_REPAIR_FAILED', detail: result });
         return result;
     }
@@ -69865,8 +69944,8 @@ const v824Commands = (() => {
             get text() { return body; }, get tokens() { return used(); },
         };
     }
-    function parseCombined(raw, eventRequired = false) {
-        const value = parseJson(raw); requireValue(obj(value), '合并推演结果必须是 JSON 对象');
+    function parseCombined(raw, eventRequired = false, options = {}) {
+        const value = parseJson(raw, options); requireValue(obj(value), '合并推演结果必须是 JSON 对象');
         const sections = eventRequired ? ['events', 'world'] : ['world'];
         keys(value, sections, sections, '合并推演');
         requireValue(obj(value.world), '缺少 world 分区');
@@ -69893,11 +69972,11 @@ const v824Commands = (() => {
         };
     }
 
-    function parseJson(raw) {
+    function parseJson(raw, options = {}) {
         let source = text(raw);
         requireValue(source.length > 0 && source.length <= 600000, '返回内容为空或过长');
         let repaired = null;
-        try { repaired = worldJson.tryRepair(source); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
+        try { repaired = worldJson.tryRepair(source, { allowCleanStopClose: Boolean(options?.allowCleanStopClose) }); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
         const preview = source.replace(/\s+/g, ' ');
         const detail = { reason: repaired?.reason || null, truncated: Boolean(repaired?.truncated), incomplete: Boolean(repaired?.incomplete), repairError: repaired?.error || null, rawLength: source.length, headPreview: preview.slice(0, 120), tailPreview: preview.slice(-120) };
         if (!repaired?.ok || repaired.incomplete) {
@@ -69954,8 +70033,8 @@ const v824Commands = (() => {
         return value;
     }
 
-    function worldResult(raw, c) {
-        const value = parseJson(raw);
+    function worldResult(raw, c, options = {}) {
+        const value = parseJson(raw, options);
         normalizeCanonSections(value);
         const config = c.config || {};
         const dual = c.dual || {};
@@ -70014,8 +70093,8 @@ const v824Commands = (() => {
         return value;
     }
 
-    function peopleResult(raw, c) {
-        const value = parseJson(raw);
+    function peopleResult(raw, c, options = {}) {
+        const value = parseJson(raw, options);
         const config = c.config || {};
         const ids = c.dual && c.dual.ids instanceof Set ? c.dual.ids : new Set();
         const resources = config.npcResourceMode !== 'off';
@@ -70450,10 +70529,10 @@ const v824Commands = (() => {
         while (estimateTokens(prompt) > cap) { if (!drop()) return { prompt, packet: p, tokens: estimateTokens(prompt), fitted: false }; prompt = attempt(); }
         return { prompt, packet: p, tokens: estimateTokens(prompt), fitted: true };
     }
-    function parseResponse(raw) {
+    function parseResponse(raw, options = {}) {
         const s = text(raw); if (!s) fail('事件模型没有返回内容', 'WORLD_EVENT_INVALID_RESPONSE');
         let repaired = null;
-        try { repaired = worldJson.tryRepair(s); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
+        try { repaired = worldJson.tryRepair(s, { allowCleanStopClose: Boolean(options?.allowCleanStopClose) }); } catch (error) { repaired = { error: error.message, reason: error.reason, truncated: error.truncated, incomplete: error.incomplete }; }
         const preview = s.replace(/\s+/g, ' ');
         const detail = { reason: repaired?.reason || null, truncated: Boolean(repaired?.truncated), incomplete: Boolean(repaired?.incomplete), repairError: repaired?.error || null, rawLength: s.length, headPreview: preview.slice(0, 120), tailPreview: preview.slice(-120) };
         if (!repaired?.ok || repaired.incomplete || !obj(repaired.value)) {

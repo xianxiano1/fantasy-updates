@@ -228,7 +228,7 @@ jobs:
                           assert baseline['manifestSha256'] == 'e5bb24a3b0e5300411571d5cd82823881fa837bb6c74e4c915c1025b438c1549' and baseline['frontendSha256'] == '614ecc98dd59b055c6ce34488244e377bb80b5af7b692b75d5c76a816d08006a' and baseline['replaceStringSha256'] == '635c34e01aadbdfaffce1edd4508be9aeb0537f1842a384d6445b482ce909e21'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-17', 'sha256': evidence['worldbookSha256']}
@@ -277,7 +277,7 @@ jobs:
                           assert baseline['manifestSha256'] == '500df5b2a0688eea8c47950ea982fe2354a4be04e19811c0a7d295d437a6a0bc' and baseline['frontendSha256'] == '4919cb62af1b9ca8ef13c6062bc107fb3ba718d2f4066460420dab78183f8280' and baseline['replaceStringSha256'] == '14853a955e5d86daadd8eea277c862e829fcced2fc935039a3dad9a04498b790'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'interfaceRegression', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-19', 'sha256': evidence['worldbookSha256']}
@@ -435,7 +435,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -501,7 +501,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -567,7 +567,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -633,7 +633,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -699,7 +699,7 @@ jobs:
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
                           assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and evidence['featuresChannelSha256'] == digest(root / 'channels/features.json')
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -769,7 +769,7 @@ jobs:
                           assert evidence['frontendSha256'] == manifest['frontend']['sha256'] == evidence['sourceFiles'][prefix + 'frontend.json']
                           assert evidence['htmlSha256'] == evidence['sourceFiles'][prefix + 'frontend.html'] and evidence['replaceStringSha256'] == hashlib.sha256(frontend['replaceString'].encode('utf-8')).hexdigest()
                           assert evidence['worldbookSha256'] == manifest['worldbook']['sha256'] == '0c0a29d82bffcb2a0b2bfb2b7e8d2029ef788fc9526daf4b72d320ef7b062892'
-                          assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and digest(root / 'channels/stable.json') == 'b29229269d8c4dd950229ffbb81540f82ee96d3681adc7a223608c2fc5db1fa9'
+                          assert evidence['channelSha256'] == digest(root / 'channels/exp.json') and digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           for key in ('frontend', 'worldbook'):
                               spec = manifest[key]
                               artifact = manifest_path.parent / spec['file']
@@ -941,7 +941,7 @@ jobs:
                           assert baseline['manifestSha256'] == '9f86eb225e7bb8ed62224731b90e5e46ed698471add48a488acbc23487a2757d' and baseline['frontendSha256'] == 'ae39b394c5f31896c4f58db51e1e3e896f755285088218bc59d5222498593801' and baseline['replaceStringSha256'] == '4b94b62d7d9e9f0fbaa377c9803d707531b887c1000d0a300f74f53408a54471'
                           old_manifest = root / baseline['manifest']
                           assert baseline['manifest'] == 'releases/v8.2.2.9exp-24/manifest.json' and digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'painWithoutTicks', 'painNativeIntegration', 'optInContextPureRegressions', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-24', 'sha256': evidence['worldbookSha256']}
@@ -1012,7 +1012,7 @@ jobs:
                           assert baseline['manifestSha256'] == '79c075885cbb4b17be6c0476ee211a3289c36f03ecb1af373ec877bbfc4f1bdd' and baseline['frontendSha256'] == '2361ee600ab688651aef472cebba88dfa57769c9291488e8c1749f860e1f03a2' and baseline['replaceStringSha256'] == 'be9307b3f9c1f6f3e5fdf8985423ef15374e3a42af508d21d910d9cf344ce536'
                           old_manifest = root / baseline['manifest']
                           assert baseline['manifest'] == 'releases/v8.2.2.9exp-23/manifest.json' and digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'compactDefaultOff', 'variableBudgetRegression', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-23', 'sha256': evidence['worldbookSha256']}
@@ -1106,7 +1106,7 @@ jobs:
                           assert baseline['manifestSha256'] == '49d78df366de2f2907522b7b14dd810b313cf43a154d9d059a01198ff67432d7' and baseline['frontendSha256'] == '6dc027531a73db20ae5ecd96329108ee9cc7163fabfd1294bd6aaae7665644e2' and baseline['replaceStringSha256'] == 'a8db68b6a378e03eabc513700765bfce053f1c4b60db26e1b2c8e4bf42c6a0e4'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'variableBudgetRegression', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-22', 'sha256': evidence['worldbookSha256']}
@@ -1180,7 +1180,7 @@ jobs:
                           assert baseline['manifestSha256'] == '46ca605e37e3e402810ab68599194dd524a8345743b1a5f683bad7b27d8a9ffe' and baseline['frontendSha256'] == '5bc5895d56863e5925db0983367a29cc72db61b11d6eefa664622c13c3d63490' and baseline['replaceStringSha256'] == '2426863dfe375d28b8678ecb7c73066741fc22755f8fbf5a29cef5614a9ccfba'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'variableBudgetRegression', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-21', 'sha256': evidence['worldbookSha256']}
@@ -1248,7 +1248,7 @@ jobs:
                           assert baseline['manifestSha256'] == 'b01d8486f5c80a64bbb255039578deaf14b1e938d30f3ff0880433c99cf3b3f4' and baseline['frontendSha256'] == '48520b31513d417abd2decf307f848e8563701f16b8480c8545abf142ef35ea6' and baseline['replaceStringSha256'] == 'ba528fca1ce7ba9f817dd7d505640c293f8142f1688447485533156a1889b60c'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'variableBudgetRegression', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-20', 'sha256': evidence['worldbookSha256']}
@@ -1309,7 +1309,7 @@ jobs:
                           assert baseline['manifestSha256'] == 'd225b5293c3e916cee352ecf4041bc9b68683c81fb898c4cd100bc0ba1197916' and baseline['frontendSha256'] == '0152c26cbfece05448911c90619d4f58dc159fac89b67bdd7a923e2975769824' and baseline['replaceStringSha256'] == 'f37561e79befde712e9d666276fcefd009697468ed4a2b881d7ff79122cf14ee'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'selfUpdater', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-18', 'sha256': evidence['worldbookSha256']}
@@ -1368,7 +1368,7 @@ jobs:
                           assert baseline['frontendSha256'] == 'dfbf37ee90b0b4bc5e58e7c8b6599ba7c4bf26bdc5cf87491f1c1255823e39f7' and baseline['replaceStringSha256'] == '84f6c578cec34471eb6e09f71afdad7bead971c8332702baca7e5ec1434f5bda'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'releaseLoader', 'updater', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-16', 'sha256': evidence['worldbookSha256']}
@@ -1436,7 +1436,7 @@ jobs:
                           assert baseline['frontendSha256'] == '6975616d0e25a60ca6705f0ce698978c169d3d147b3e28a79226c5cc37bdcdd1' and baseline['replaceStringSha256'] == 'f34f3b0f5999fed22d320e6dc4542142989d88df86b85c7190331330f4a6252e'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert set(checks) == {'worldbookCompatibility', 'pureRules', 'featureBrowser', 'releaseLoader', 'updater', 'cleanRebuild'}
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-15', 'sha256': evidence['worldbookSha256']}
@@ -1540,7 +1540,7 @@ jobs:
                           assert baseline['replaceStringSha256'] == 'd4db7aee96ff832d8b4e20fd7a5c96cf07ef8c8e96ae1f0fb30d5a118dfbd8dc'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-14', 'sha256': evidence['worldbookSha256']}
                           pure = checks['pureRules']
@@ -1632,7 +1632,7 @@ jobs:
                           assert baseline['replaceStringSha256'] == '2711ea57dd5079a3d5cd71dfe19e9bda8fbc9133a3535714e97b79c82bb2d501'
                           old_manifest = root / baseline['manifest']
                           assert digest(old_manifest) == baseline['manifestSha256'] and digest(old_manifest.parent / 'frontend.json') == baseline['frontendSha256']
-                          assert digest(root / 'channels/stable.json') == '8064aa511bf1ad9da1ec38f8d33a79b82abea793171a2235a3868576f97da86e'
+                          assert digest(root / 'channels/stable.json') == '7cf833e2a6403c8fe624d69ef5475af2bb36c7b00b6a03c128a5f2414e427687'
                           checks = evidence['checks']
                           assert checks['worldbookCompatibility'] == {'passed': True, 'unchangedFrom': '8.2.2.9exp-11', 'sha256': evidence['worldbookSha256']}
                           pure = checks['pureRules']
