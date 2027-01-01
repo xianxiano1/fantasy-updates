@@ -22,7 +22,7 @@ def verify(root, channel, descriptor, evidence, source):
     assert evidence['publisherInformedAndAuthorizedPush'] is True
     assert evidence['realSillyTavernVerified'] is evidence['physicalMobileVerified'] is False
     assert evidence['emulatedMobileViewportVerified'] is True and evidence['realProviderCalls'] == 0
-    assert len(files) == 206 and all(name.startswith(prefix) for name in files)
+    assert len(files) == 207 and all(name.startswith(prefix) for name in files)
     forbidden = ('owner-auth-helper', '.wrangler', '.dpapi', '.dev.vars', '8.2.4-test', 'node_modules', '__pycache__', 'art-audit')
     for name in files:
         assert not any(part in name.lower() for part in forbidden) and '\\' not in name
@@ -33,7 +33,7 @@ def verify(root, channel, descriptor, evidence, source):
         if c != 'exp':
             assert raw == read('channels-' + c + '.json')
     assert evidence['expChannelSha256'] == '76f803eaf2c84f859c3b51323ac85ed15df03a566c708df16d00c10a6133b27d'
-    assert evidence['channelSha256'] == '25159456a029397505889d0c3c25a059061ea4ca829665dd89290f5f5cf68087'
+    assert evidence['channelSha256'] == 'f4650db76431662fa159613b8810a54abad771ed20cdef68a03b1b698d16bbc2'
     sums = {}
     for line in read('SHA256SUMS').decode().splitlines():
         sha, name = line.split('  ')

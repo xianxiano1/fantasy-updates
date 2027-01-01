@@ -4,7 +4,7 @@
   "release": {
     "version": "8.2.3",
     "manifest": "releases/v8.2.3/manifest.json",
-    "manifestSha256": "50f1d42b3337f5e3fe3f49808a1e0a91f17106c9e240fe6fd69361007175b670",
+    "manifestSha256": "e53c3339ffb3cf0ad72a8ebba6f41a43c868f1b569379cda25ac9e81e507c9bc",
     "page": "https://github.com/xianxiano1/fantasy-updates/releases/tag/v8.2.3"
   }
 }

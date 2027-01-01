@@ -38,8 +38,8 @@
   ],
   "frontend": {
     "file": "frontend.json",
-    "bytes": 2642372,
-    "sha256": "4273611436c7f55b1345f4591dbfbfdc419419319ca33f4745f4fe7b7dc32db0",
+    "bytes": 2667964,
+    "sha256": "b819a934cf7ee0b9ef42dd2216ce16a863a12ff0827bd80498470b0122b4b6eb",
     "scriptId": "3420d341-dde3-43bf-b564-bcab1bacf083",
     "scriptName": "异界幻想 8.2.3"
   },
